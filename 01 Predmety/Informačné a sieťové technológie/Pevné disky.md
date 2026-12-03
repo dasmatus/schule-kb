@@ -11,7 +11,7 @@ tags:
   - ist
   - hardvér
   - referát
-aktualizované: 2026-11-26
+aktualizované: 2026-12-03
 ---
 
 # Pevné disky
@@ -113,9 +113,8 @@ Obr.4.: Všetky disky a ich význam
 
 > [!info] Ďalší zdroj
 > `Pevné disky.pdf` (zadanie 14. 10. 2026) je výňatok 1.2.8 z kapitoly
-> *Úvod do hardvéru osobných počítačov*. Doplňa referát o HDD o SSD,
-> hybridné disky a rozhrania. Originál v trezore ešte nie je
-> (`99 Zdroje/pdf/Pevné disky.pdf`).
+> *Úvod do hardvéru osobných počítačov*. Dopĺňa referát o HDD o SSD,
+> hybridné disky a rozhrania. Tento výňatok v trezore nie je.
 
 Dátové jednotky sú **energeticky nezávislé**: po strate napájania dáta ostanú. Médiá môžu byť pevné alebo vymeniteľné; niektoré jednotky len čítajú. Podľa média sa delia na **magnetické** (HDD, páskové mechaniky), **polovodičové** (SSD) a **optické**.
 
@@ -143,4 +142,4 @@ SSD ukladajú dáta ako elektrický náboj vo flash pamäti. Sú rýchlejšie ak
 - [[Informačné a sieťové technológie]] — predmet
 
 > [!info] Naposledy aktualizované
-> 2026-11-26 — Doplnenie poznámok z PC architektúry a kybernetickej bezpečnosti
+> 2026-12-03 — Odstránenie ciest k nepridaným originálom z EduPage (1. polrok 2026/27)

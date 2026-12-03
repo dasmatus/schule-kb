@@ -6,7 +6,7 @@ ročník_teraz: "IV.IST"
 tags:
   - referencia
   - zdroje
-aktualizované: 2026-11-28
+aktualizované: 2026-12-03
 ---
 
 # 📦 Zdroje — pôvodné dokumenty
@@ -230,12 +230,11 @@ Tieto súbory poznámku nemajú — buď sú prázdne, alebo nejde o školský m
 
 ## EduPage – 1. polrok 2026/27 (26. 11. 2026)
 
-Dávka 67 súborov z EduPage (SPŠE Hálova, IV.IST). Poznámky sú pripravené
-v trezore; **binárne originály (44 MB) do tohto commitu nie sú
-pridané** — čaká sa, či ich Matus chce commitnúť. Súbory, ktoré už
-v `99 Zdroje/` sú a sú zhodné, sa neopakujú. Navrhované cesty pre
-nové originály: `99 Zdroje/docx/`, `99 Zdroje/pdf/`, nové
-`99 Zdroje/audio/` pre mp3 a `90 Prílohy/obrazky/` pre fotky z tabule.
+Dávka 67 súborov z EduPage (SPŠE Hálova, IV.IST). Poznámky z tejto dávky
+sú v trezore. Nové originály z dávky v trezore nie sú a do repozitára
+sa pridávať nebudú. Súbory, ktoré už v `99 Zdroje/` sú a sú zhodné s touto dávkou,
+ostávajú na svojich miestach. V tabuľkách sú názvy zdrojov
+a odkazy na spracované poznámky, nie cesty k chýbajúcim súborom.
 
 ### Už v trezore (zhodné s touto dávkou)
 
@@ -253,7 +252,7 @@ nové originály: `99 Zdroje/docx/`, `99 Zdroje/pdf/`, nové
 | `Maturitné otázky_B2.pdf` | [[Maturitné zadania – B2]] |
 | `PL - geometrická postupnosť č 21.docx` | [[Geometrická postupnosť – pracovný list č. 21]] |
 
-### Nové zdroje (poznámka je pripravená, súbor ešte nie je v repozitári)
+### Zdroje mimo repozitára (poznámka je v trezore, originál nie)
 
 | Súbor | Poznámka |
 | --- | --- |
@@ -281,8 +280,8 @@ nové originály: `99 Zdroje/docx/`, `99 Zdroje/pdf/`, nové
 Fotografie z tabule matematiky (35 súborov, september–november 2026) sú
 spracované v poznámkach [[Postupnosti]], [[Rekurentné postupnosti]],
 [[Aritmetická postupnosť – poznámky]], [[Geometrická postupnosť – poznámky]],
-[[Kombinatorika]] a [[Faktoriál – úpravy a rovnice]]. Povinná DÚ z 7. 9.
-je v [[Definičný obor a inverzná funkcia – DÚ]].
+[[Kombinatorika]] a [[Faktoriál – úpravy a rovnice]]; samotné fotografie
+v trezore nie sú. Povinná DÚ z 7. 9. je v [[Definičný obor a inverzná funkcia – DÚ]].
 
 > [!info] Naposledy aktualizované
-> 2026-11-28 — Spracovanie zdroja `IV_literatura_Svetova_literatura_po_1945.pdf`
+> 2026-12-03 — Odstránenie ciest k nepridaným originálom z EduPage (1. polrok 2026/27)

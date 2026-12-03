@@ -5,12 +5,12 @@ typ: "prehľad"
 trieda: "IV.IST"
 ročník_teraz: "IV.IST"
 dátum: 2026-10-05
-zdroj: "99 Zdroje/pdf/Maturitné otázky_B1.pdf"
+zdroj: "EduPage – Maturitné otázky_B1.pdf, 5. 10. 2026"
 tags:
   - "maturita"
   - "anj"
   - "zadania"
-aktualizované: 2026-11-26
+aktualizované: 2026-12-03
 ---
 
 # Maturitné zadania – B1
@@ -19,9 +19,9 @@ aktualizované: 2026-11-26
 > `Maturitné otázky_B1.pdf` — *Maturitné zadania z anglického jazyka,
 > úroveň B1* (v internej časti spolu s B2, 5. 10. 2026). Dokument má
 > 64 strán a 30 sád po troch úlohách (Task 1–3). Originál v trezore
-> ešte nie je; B2 banka z tej istej dávky už áno
-> ([[Maturitné zadania – B2]]). Presné znenie úloh je v PDF; nižšie
-> je mapa sád na vypracované témy.
+> nie je; B2 banka z tej istej dávky už áno
+> ([[Maturitné zadania – B2]]). Presné znenie úloh je v zdrojovom PDF;
+> nižšie je mapa sád na vypracované témy.
 
 Na titulnej strane je preklep *MATURINÉ ZADANIA*. Oficiálny názov v podtitule je *Maturitné zadania z anglického jazyka, úroveň B1*.
 
@@ -81,4 +81,4 @@ Stĺpce a), b) a c) zodpovedajú Task 1, Task 2 a Task 3. Položka *krajiny, kto
 - [[Anglický jazyk]] — predmet
 
 > [!info] Naposledy aktualizované
-> 2026-11-26 — Poznámky z angličtiny – maturita, Frankenstein a nahrávky (1. polrok 2026/27)
+> 2026-12-03 — Odstránenie ciest k nepridaným originálom z EduPage (1. polrok 2026/27)

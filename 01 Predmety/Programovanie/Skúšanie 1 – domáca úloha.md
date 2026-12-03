@@ -5,19 +5,18 @@ typ: "zadanie"
 trieda: "IV.IST"
 ročník_teraz: "IV.IST"
 dátum: 2026-10-22
-zdroj: "99 Zdroje/pdf/Skusanie 1.pdf"
+zdroj: "EduPage – Skusanie 1.pdf, 22. 10. 2026"
 tags:
   - "programovanie"
   - "zadanie"
   - "csharp"
-aktualizované: 2026-11-26
+aktualizované: 2026-12-03
 ---
 
 # Skúšanie 1 – domáca úloha
 
 > [!info] Zdrojový dokument
-> `Skusanie 1.pdf` — 1. domáca úloha na body (22. 10. 2026, vyučujúci Miloš Vojtek). Zadanie je pre MS Visual Studio. Originál by patril do
-> `99 Zdroje/pdf/`; do trezoru zatiaľ nie je pridaný.
+> `Skusanie 1.pdf` — 1. domáca úloha na body (22. 10. 2026, vyučujúci Miloš Vojtek). Zadanie je pre MS Visual Studio. Originál v trezore nie je.
 > V zadaní je 16 bodov za praktickú časť a 6 bodov za teoretickú.
 
 ## Praktická časť (16 b)
@@ -59,4 +58,4 @@ Projektový priečinok skomprimujte a pošlite cez EduPage.
 - [[Programovanie – TČOZ]]
 
 > [!info] Naposledy aktualizované
-> 2026-11-26 — Poznámky z programovania – 1. domáca úloha
+> 2026-12-03 — Odstránenie ciest k nepridaným originálom z EduPage (1. polrok 2026/27)

@@ -5,12 +5,12 @@ typ: "cvičenie"
 trieda: "IV.IST"
 ročník_teraz: "IV.IST"
 dátum: 2026-09-23
-zdroj: "99 Zdroje/docx/Opakovanie na písomku.docx"
+zdroj: "EduPage – Opakovanie na písomku.docx, 23. 9. 2026"
 tags:
   - "anj"
   - "cvičenie"
   - "maturita"
-aktualizované: 2026-11-26
+aktualizované: 2026-12-03
 ---
 
 # Opakovanie na písomku
@@ -80,4 +80,4 @@ Describe one real example of cultural misunderstanding or intolerance and explai
 - [[Anglický jazyk]] — predmet
 
 > [!info] Naposledy aktualizované
-> 2026-11-26 — Poznámky z angličtiny – maturita, Frankenstein a nahrávky (1. polrok 2026/27)
+> 2026-12-03 — Odstránenie ciest k nepridaným originálom z EduPage (1. polrok 2026/27)

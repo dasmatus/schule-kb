@@ -10,15 +10,14 @@ tags:
   - "matematika"
   - "postupnosti"
   - "poznámky"
-aktualizované: 2026-11-26
+aktualizované: 2026-12-03
 ---
 
 # Postupnosti
 
 > [!info] Zdroj
 > Tabuľa z hodín Kataríny Baškovej (8. 9., 14. 9. a 15. 9. 2026).
-> Fotografie sú v `/workspace/edupage-homework/matematika/`; do
-> `90 Prílohy/obrazky/` zatiaľ nie sú pridané. Súvisí s pojmom
+> Fotografie z tabule v trezore nie sú. Súvisí s pojmom
 > [[Postupnosť]].
 
 ## Čo je postupnosť
@@ -80,4 +79,4 @@ teda postupnosť je klesajúca.
 - [[Matematika]] — predmet
 
 > [!info] Naposledy aktualizované
-> 2026-11-26 — Poznámky z matematiky – postupnosti a kombinatorika (1. polrok 2026/27)
+> 2026-12-03 — Odstránenie ciest k nepridaným originálom z EduPage (1. polrok 2026/27)

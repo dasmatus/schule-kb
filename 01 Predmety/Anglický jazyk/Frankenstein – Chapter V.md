@@ -5,13 +5,13 @@ typ: "cvičenie"
 trieda: "IV.IST"
 ročník_teraz: "IV.IST"
 dátum: 2026-10-26
-zdroj: "99 Zdroje/docx/Frankenstein - Chapter V..docx"
+zdroj: "EduPage – Frankenstein - Chapter V..docx a Comprehension Questions.docx, 26. 10. 2026"
 tags:
   - "anj"
   - "cvičenie"
   - "literatúra"
   - "frankenstein"
-aktualizované: 2026-11-26
+aktualizované: 2026-12-03
 ---
 
 # Frankenstein – Chapter V
@@ -19,8 +19,8 @@ aktualizované: 2026-11-26
 > [!info] Zdrojové dokumenty
 > `Frankenstein - Chapter V..docx` (text 5. kapitoly románu Mary
 > Shelleyovej) a `Comprehension Questions.docx` (šesť otázok na
-> porozumenie). Dátum zadania: 26. 10. 2026. Originály by patrili do
-> `99 Zdroje/docx/`. Text kapitoly je voľné dielo; do poznámky dávam
+> porozumenie). Dátum zadania: 26. 10. 2026. Originály v trezore
+> nie sú. Text kapitoly je voľné dielo; do poznámky dávam
 > len úvodný úryvok a odpovede, ktoré vyplývajú priamo z kapitoly.
 
 ## Úryvok (začiatok kapitoly)
@@ -54,4 +54,4 @@ Odpovede sú zhrnutím príslušných miest v kapitole, nie samostatnou interpre
 - [[Anglický jazyk]] — predmet
 
 > [!info] Naposledy aktualizované
-> 2026-11-26 — Poznámky z angličtiny – maturita, Frankenstein a nahrávky (1. polrok 2026/27)
+> 2026-12-03 — Odstránenie ciest k nepridaným originálom z EduPage (1. polrok 2026/27)

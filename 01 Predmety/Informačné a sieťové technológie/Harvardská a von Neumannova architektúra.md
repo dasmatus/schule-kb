@@ -5,13 +5,13 @@ typ: "poznámky"
 trieda: "IV.IST"
 ročník_teraz: "IV.IST"
 dátum: 2026-09-21
-zdroj: "99 Zdroje/pdf/Harvardská architektúra.pdf"
+zdroj: "EduPage – Harvardská architektúra.pdf a Koncepcia Johna von Neumanna.pdf, 21. 9. 2026"
 tags:
   - "ist"
   - "hardvér"
   - "architektúra"
   - "poznámky"
-aktualizované: 2026-11-26
+aktualizované: 2026-12-03
 ---
 
 # Harvardská a von Neumannova architektúra
@@ -19,7 +19,7 @@ aktualizované: 2026-11-26
 > [!info] Zdrojové dokumenty
 > `Harvardská architektúra.pdf` (3 strany) a `Koncepcia Johna von
 > Neumanna.pdf` (1 strana), zadanie z 21. 9. 2026 (PC architektúra,
-> Mário Jurik). V trezore tieto dva súbory ešte nie sú; širší
+> Mário Jurik). Tieto dva súbory v trezore nie sú; širší
 > kontext je v [[História počítačov]] a v maturitnej téme
 > [[T14 – Architektúra počítača a operačné systémy]]. Atomické heslá:
 > [[Harvardská architektúra]], [[Von Neumannova architektúra]].
@@ -63,4 +63,4 @@ Na rozdiel od von Neumannovej architektúry je pamäť rozdelená na dva bloky: 
 - [[Informačné a sieťové technológie]] — predmet
 
 > [!info] Naposledy aktualizované
-> 2026-11-26 — Doplnenie poznámok z PC architektúry a kybernetickej bezpečnosti
+> 2026-12-03 — Odstránenie ciest k nepridaným originálom z EduPage (1. polrok 2026/27)

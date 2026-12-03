@@ -5,19 +5,19 @@ typ: "poznámky"
 trieda: "IV.IST"
 ročník_teraz: "IV.IST"
 dátum: 2026-11-09
-zdroj: "99 Zdroje/pdf/1 Nebezpečenstvo.pdf"
+zdroj: "EduPage – 1 Nebezpečenstvo.pdf, 9. 11. 2026"
 tags:
   - "ist"
   - "kybernetická-bezpečnosť"
   - "poznámky"
-aktualizované: 2026-11-26
+aktualizované: 2026-12-03
 ---
 
 # Nebezpečenstvo v kybernetickom priestore
 
 > [!info] Zdrojový dokument
 > `1 Nebezpečenstvo.pdf` — modul 1 kurzu CyberOps Associate v1.0
-> (11 strán, zadanie 9. 11. 2026, 1 KB). Originál v trezore ešte nie
+> (11 strán, zadanie 9. 11. 2026, 1 KB). Originál v trezore nie
 > je. Nadväzujúci modul 2 je už spracovaný v
 > [[Kybernetická bezpečnosť – SOC a kariéra]] (`2 Bojovníci vo vojne
 > proti počítačovej kriminalite.pdf`). Čísla a príklady nižšie sú
@@ -72,4 +72,4 @@ Kurz uvádza odhad, že podniky stratia do roku 2024 v dôsledku kybernetických
 - [[Informačné a sieťové technológie]] — predmet
 
 > [!info] Naposledy aktualizované
-> 2026-11-26 — Doplnenie poznámok z PC architektúry a kybernetickej bezpečnosti
+> 2026-12-03 — Odstránenie ciest k nepridaným originálom z EduPage (1. polrok 2026/27)

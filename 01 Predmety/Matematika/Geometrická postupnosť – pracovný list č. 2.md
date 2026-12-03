@@ -5,12 +5,12 @@ typ: "cvičenie"
 trieda: "IV.IST"
 ročník_teraz: "IV.IST"
 dátum: 2026-10-14
-zdroj: "99 Zdroje/docx/PL - geometrická postupnosť č 2.docx"
+zdroj: "EduPage – PL - geometrická postupnosť č 2.docx, 14. 10. 2026"
 tags:
   - "matematika"
   - "postupnosti"
   - "cvičenie"
-aktualizované: 2026-11-26
+aktualizované: 2026-12-03
 ---
 
 # Geometrická postupnosť – pracovný list č. 2
@@ -20,7 +20,7 @@ aktualizované: 2026-11-26
 > (14. 10. 2026). Textová časť odkazuje na prezentáciu a interaktívne
 > testy; niekoľko úloh je vložených ako obrázky (časť sa prekrýva s
 > úlohami v [[Geometrická postupnosť – pracovný list č. 21]]). Originál
-> by patril do `99 Zdroje/docx/`.
+> v trezore nie je.
 
 ## Postup zo zadania
 
@@ -41,4 +41,4 @@ V tabuľke na konci listu je uvedený aj údaj $a_1 = -0{,}5$ (rovnaký začiato
 - [[Matematika]] — predmet
 
 > [!info] Naposledy aktualizované
-> 2026-11-26 — Poznámky z matematiky – postupnosti a kombinatorika (1. polrok 2026/27)
+> 2026-12-03 — Odstránenie ciest k nepridaným originálom z EduPage (1. polrok 2026/27)

@@ -5,13 +5,13 @@ typ: "zadanie"
 trieda: "IV.IST"
 ročník_teraz: "IV.IST"
 dátum: 2026-09-08
-zdroj: "99 Zdroje/docx/Maturita presentations - topics and requirements.docx"
+zdroj: "EduPage – Maturita presentations - topics and requirements.docx, 8. 9. 2026"
 tags:
   - "anj"
   - "maturita"
   - "zadanie"
   - "prezentácia"
-aktualizované: 2026-11-26
+aktualizované: 2026-12-03
 ---
 
 # Maturitné prezentácie – pokyny a rozdelenie tém
@@ -20,7 +20,7 @@ aktualizované: 2026-11-26
 > `Maturita presentations - topics and requirements.docx` (8. 9. 2026,
 > Michaela Dulovcová). Pokyny sú v origináli po anglicky; nižšie
 > je slovenský prehľad a zoznam dvojíc študent–téma tak, ako sú v
-> dokumente. Originál by patril do `99 Zdroje/docx/`.
+> dokumente. Originál v trezore nie je.
 
 ## Pokyny
 
@@ -62,4 +62,4 @@ Meno študenta — téma — meno v zátvorke je v dokumente pripojené bez ďal
 - [[Anglický jazyk]] — predmet
 
 > [!info] Naposledy aktualizované
-> 2026-11-26 — Poznámky z angličtiny – maturita, Frankenstein a nahrávky (1. polrok 2026/27)
+> 2026-12-03 — Odstránenie ciest k nepridaným originálom z EduPage (1. polrok 2026/27)

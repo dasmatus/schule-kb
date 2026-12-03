@@ -11,17 +11,16 @@ tags:
   - "maturita"
   - "nahrávka"
   - "referencia"
-aktualizované: 2026-11-26
+aktualizované: 2026-12-03
 ---
 
 # Maturitné nahrávky B1
 
 > [!info] Zdroj
 > Tri zvukové súbory z dištančných hodín (28. 10. 2026 — maturitný test;
-> 11. 11. 2026 — ďalšia dištančná hodina). Transkripčný nástroj na
-> boxe nie je k dispozícii, preto sú nahrávky len zaradené do katalógu.
-> Ak sa majú dostať do trezoru, prirodzené miesto by bolo
-> `99 Zdroje/audio/` (taký priečinok zatiaľ neexistuje).
+> 11. 11. 2026 — ďalšia dištančná hodina). Transkripcia nie je k dispozícii,
+> preto sú nahrávky len zaradené do katalógu. Samotné nahrávky
+> v trezore nie sú.
 
 | Súbor | Dátum hodiny | Dĺžka | Poznámka |
 | --- | --- | --- | --- |
@@ -37,4 +36,4 @@ Nahrávka s poradovým číslom 1 z ročníka 2025 v tejto dávke nie je. Bez pr
 - [[Anglický jazyk]] — predmet
 
 > [!info] Naposledy aktualizované
-> 2026-11-26 — Poznámky z angličtiny – maturita, Frankenstein a nahrávky (1. polrok 2026/27)
+> 2026-12-03 — Odstránenie ciest k nepridaným originálom z EduPage (1. polrok 2026/27)

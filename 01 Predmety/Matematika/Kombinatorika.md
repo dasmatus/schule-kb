@@ -11,7 +11,7 @@ tags:
   - "kombinatorika"
   - "poznámky"
   - "cvičenie"
-aktualizované: 2026-11-26
+aktualizované: 2026-12-03
 ---
 
 # Kombinatorika
@@ -21,7 +21,7 @@ aktualizované: 2026-11-26
 > `PERMUTÁCIE.docx`, `Variácia bez opakovania – skratena forma.docx`,
 > `Variácie s opakovanim.docx`, `Kombinácie bez opakovania – skratena f.docx`
 > a `Kombinarorika , aj faktorial PL.docx` (rovnaký list aj ako úlohy na
-> písomku). Originály by patrili do `99 Zdroje/docx/`. Súvisí s pojmami
+> písomku). Tieto dokumenty v trezore nie sú. Súvisí s pojmami
 > [[Variácie]], [[Permutácie]], [[Kombinácie]] a [[Faktoriál]].
 
 ## Rozdelenie
@@ -89,4 +89,4 @@ Teoretické listy obsahujú aj ďalšie vyriešené príklady (permutácie slova
 - [[Matematika]] — predmet
 
 > [!info] Naposledy aktualizované
-> 2026-11-26 — Poznámky z matematiky – postupnosti a kombinatorika (1. polrok 2026/27)
+> 2026-12-03 — Odstránenie ciest k nepridaným originálom z EduPage (1. polrok 2026/27)
