@@ -11,6 +11,7 @@ tags:
   - rečnícky-štýl
   - hodnotenie
   - maturitná-téma
+aktualizované: 2026-12-10
 ---
 
 # Rečnícky štýl – prezentácia
@@ -610,9 +611,13 @@ Exemplum/aforizmus, bonmot/okrídlený výraz
 ## Súvisiace poznámky
 
 - [[J06 – Rečnícky jazykový štýl]]
+- [[Diskusný príspevok – obsah a kritériá]]
 - [[J12 – Komunikácia]]
 - [[J18 – Prozodické vlastnosti reči]]
 - [[Úvaha – prezentácia]]
 - [[Kritériá na písanie úvahy]]
 - [[Zvuková rovina jazyka]]
 - [[PFIČ MS – výklad a kritériá]]
+
+> [!info] Naposledy aktualizované
+> 2026-12-10 — Poznámky o diskusnom príspevku – obsah a kritériá písania

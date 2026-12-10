@@ -4,12 +4,12 @@ typ: "rozcestník"
 tags:
   - rozcestník
   - pojem
-aktualizované: 2026-11-26
+aktualizované: 2026-12-10
 ---
 
 # 🔑 Pojmy
 
-> [!abstract] 243 položiek
+> [!abstract] 244 položiek
 
 ## TČOZ – IST
 
@@ -60,6 +60,7 @@ aktualizované: 2026-11-26
 | [[Daň]] | — |
 | [[Daň z pridanej hodnoty]] | — |
 | [[DDR SDRAM]] | — |
+| [[diskusný príspevok]] | — |
 | [[Dlhodobý majetok]] | — |
 | [[dolorizmus]] | — |
 | [[05 Pojmy/Pojmy/dráma|dráma]] | — |
@@ -263,4 +264,4 @@ aktualizované: 2026-11-26
 | [[životopis]] | — |
 
 > [!info] Naposledy aktualizované
-> 2026-11-26 — Aktualizácia rozcestníkov a katalógu zdrojov po poznámkach z 1. polroka 2026/27
+> 2026-12-10 — Poznámky o diskusnom príspevku – obsah a kritériá písania

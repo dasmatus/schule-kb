@@ -3,7 +3,7 @@ title: "Pojmy"
 typ: "rozcestník"
 tags:
   - rozcestník
-aktualizované: 2026-11-26
+akualizované: 2026-12-10
 ---
 
 # 🔑 Pojmy
@@ -16,7 +16,7 @@ aktualizované: 2026-11-26
 - ✍️ [[Autori]] — 77 položiek
 - 📕 [[Diela]] — 69 položiek
 - 🌊 [[Smery a obdobia]] — 31 položiek
-- 🔑 [[Pojmy]] — 243 položiek
+- 🔑 [[Pojmy]] — 244 položiek
 
 > [!info] Naposledy aktualizované
-> 2026-11-26 — Aktualizácia rozcestníkov a katalógu zdrojov po poznámkach z 1. polroka 2026/27
+> 2026-12-10 — Poznámky o diskusnom príspevku – obsah a kritériá písania

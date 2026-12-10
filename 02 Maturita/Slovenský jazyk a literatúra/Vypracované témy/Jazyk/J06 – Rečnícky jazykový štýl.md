@@ -9,6 +9,7 @@ tags:
   - maturita
   - sjl/jazyk
   - vypracovaná-téma
+aktualizované: 2026-12-10
 ---
 # J06 – Rečnícky jazykový štýl
 
@@ -67,6 +68,7 @@ Podľa školskej prezentácie sa útvary delia do troch skupín:
 
 - **Slávnostný prejav** – vyjadruje úctu, pripomína význam udalosti, ďakuje a vytvára slávnostnú atmosféru. Kompozícia: oslovenie (od najvyššej funkcie) – pomenovanie príležitosti – jadro (hodnotenie, porovnanie, citát, presvedčenie) – záverečné pokyny (poďakovanie, prianie, výzva).
 - **Náučné prejavy** (prednáška, referát) hraničia s [[náučný štýl|náučným štýlom]], prevažuje v nich vecná argumentácia.
+- **[[diskusný príspevok|Diskusný príspevok]]** – dialogický, situačný náučný prejav, v ktorom rečník ako účastník diskusie nadviaže na predchádzajúci príspevok a zdôvodní svoj názor. Kompozícia: oslovenie – úvod (nadviazanie) – jadro (vlastný názor a argumenty) – záver – poďakovanie. Obsah a kritériá hodnotenia: [[Diskusný príspevok – obsah a kritériá]].
 - **Smútočná (pohrebná) reč** – rozlúčka so zosnulým. Treba ju odlíšiť od nekrológu, ktorý je písaný a patrí do publicistiky.
 
 Podľa dĺžky sa rozlišuje **prejav** (10 – 45 minút, kompozícia úvod – jadro – záver), **príhovor** (asi 5 minút, bez výrazného členenia) a **prívet** (do 5 minút, krátke uvítanie).
@@ -115,6 +117,7 @@ Rečnícky štýl je štýlom živého, verejného a adresného prejavu, ktoréh
 ## Súvisiace poznámky
 
 - [[Rečnícky štýl – prezentácia]]
+- [[Diskusný príspevok – obsah a kritériá]]
 - [[J12 – Komunikácia]]
 - [[J18 – Prozodické vlastnosti reči]]
 - [[Zvuková rovina jazyka]]
@@ -162,3 +165,6 @@ Rečnícky štýl je štýlom živého, verejného a adresného prejavu, ktoréh
 > [!question]- Aké chyby treba v prejave vynechať?
 > Dlhé súvetia, nevysvetlené cudzie slová, chýbajúci kontakt s publikom,
 > nevhodné miešanie štýlových vrstiev.
+
+> [!info] Naposledy aktualizované
+> 2026-12-10 — Poznámky o diskusnom príspevku – obsah a kritériá písania

@@ -7,7 +7,7 @@ ročník_teraz: "IV.IST"
 tags:
   - rozcestník
   - domov
-aktualizované: 2026-11-28
+akualizované: 2026-12-10
 ---
 
 # 🎓 Školský trezor — III.IST
@@ -32,7 +32,7 @@ aktualizované: 2026-11-28
 
 ## 🧠 Prepojenia a mapy
 
-- [[Pojmy]] — 420 poznámok o autoroch, dielach, smeroch a pojmoch
+- [[Pojmy]] — 421 poznámok o autoroch, dielach, smeroch a pojmoch
   (každá zbiera **backlinky** odvšadiaľ, kde sa spomína)
 - [[Anglické ekvivalenty]] — názvy diel a termíny po anglicky
 - Myšlienkové mapy v `06 Mapy/`: **Mapa – štyri roky** ·
@@ -79,4 +79,4 @@ aktualizované: 2026-11-28
 > z merania, `tag:#rozbor-diela` rozbory literárnych diel.
 
 > [!info] Naposledy aktualizované
-> 2026-11-28 — Spracovanie prezentácie k svetovej literatúre po roku 1945
+> 2026-12-10 — Poznámky o diskusnom príspevku – obsah a kritériá písania

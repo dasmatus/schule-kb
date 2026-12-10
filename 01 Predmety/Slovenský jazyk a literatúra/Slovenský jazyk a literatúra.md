@@ -7,7 +7,7 @@ maturitný: "áno – EČ, PFIČ, ÚFIČ"
 tags:
   - rozcestník
   - predmet
-aktualizované: 2026-11-28
+akualizované: 2026-12-10
 ---
 
 # 📖 Slovenský jazyk a literatúra
@@ -65,10 +65,11 @@ aktualizované: 2026-11-28
 - [[Úvaha – prezentácia]] — *prezentácia* · 2026-03-19
 - [[Kritériá na písanie úvahy]] — *poznámky*
 - [[Rečnícky štýl – prezentácia]] — *prezentácia* · 2026-09-23
+- [[Diskusný príspevok – obsah a kritériá]] — *poznámky* · 2026-12-10
 
 ## Poznámky
 
 - [[SJL – pravidlá a hodnotenie 2026-2027]] — *organizačné*
 
 > [!info] Naposledy aktualizované
-> 2026-11-28 — Doplnenie prezentácie k svetovej literatúre po roku 1945
+> 2026-12-10 — Poznámky o diskusnom príspevku – obsah a kritériá písania
