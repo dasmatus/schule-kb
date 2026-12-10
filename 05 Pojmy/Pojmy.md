@@ -3,7 +3,7 @@ title: "Pojmy"
 typ: "rozcestník"
 tags:
   - rozcestník
-akualizované: 2026-12-10
+aktualizované: 2026-12-10
 ---
 
 # 🔑 Pojmy

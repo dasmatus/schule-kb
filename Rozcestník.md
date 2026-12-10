@@ -7,7 +7,7 @@ ročník_teraz: "IV.IST"
 tags:
   - rozcestník
   - domov
-akualizované: 2026-12-10
+aktualizované: 2026-12-10
 ---
 
 # 🎓 Školský trezor — III.IST

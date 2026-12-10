@@ -10,12 +10,12 @@ aliasy:
   - "diskusné príspevky"
 tags:
   - pojem
-akualizované: 2026-12-10
+aktualizované: 2026-12-10
 ---
 
 # 🔑 diskusný príspevok
 
-Diskusný príspevok je dialogický útvar [[rečnícky štýl|rečníckeho štýlu]] (náučné prejavy – dialogické, situačné príspevky), v ktorom rečník ako účastník diskusie verejne vyjadrí a zdôvodní svoj názor na prerokúvanú tému. Nadväzuje na to, čo už odznelo v referáte, prednáške alebo predchádzajúcom príspevku, a jeho cieľom je presvedčiť poslucháčov. Spája prostriedky rečníckeho a [[náučný štýl|náučného štýlu]] a má subjektívno-objektívny ráz: vlastný názor opiera o fakty a aktuálne poznatky. Preváda [[výkladový slohový postup]], doplnený [[úvahový slohový postup|úvahovým]]. [[kompozícia|Kompozícia]]: **oslovenie – úvod (nadviazanie) – jadro (vlastný názor a [[argumentácia|argumenty]]) – záver (zhrnutie, návrh riešenia, výzva) – poďakovenie**. Ako slohová práca sa hodnotí 28 bodmi; pri rozsahu menšom ako 200 slov sa hodnotí 0 bodmi. Podrobne: [[Diskusný príspevok – obsah a kritériá]].
+Diskusný príspevok je dialogický útvar [[rečnícky štýl|rečníckeho štýlu]] (náučné prejavy – dialogické, situačné príspevky), v ktorom rečník ako účastník diskusie verejne vyjadrí a zdôvodní svoj názor na prerokúvanú tému. Nadväzuje na to, čo už odznelo v referáte, prednáške alebo predchádzajúcom príspevku, a jeho cieľom je presvedčiť poslucháčov. Spája prostriedky rečníckeho a [[náučný štýl|náučného štýlu]] a má subjektívno-objektívny ráz: vlastný názor opiera o fakty a aktuálne poznatky. Prevláda [[výkladový slohový postup]], doplnený [[úvahový slohový postup|úvahovým]]. [[kompozícia|Kompozícia]]: **oslovenie – úvod (nadviazanie) – jadro (vlastný názor a [[argumentácia|argumenty]]) – záver (zhrnutie, návrh riešenia, výzva) – poďakovanie**. Ako slohová práca sa hodnotí 28 bodmi; pri rozsahu menšom ako 200 slov sa hodnotí 0 bodmi. Podrobne: [[Diskusný príspevok – obsah a kritériá]].
 
 ## Súvisí
 

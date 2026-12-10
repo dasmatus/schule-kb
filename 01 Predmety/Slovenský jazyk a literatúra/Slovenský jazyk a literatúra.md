@@ -7,7 +7,7 @@ maturitný: "áno – EČ, PFIČ, ÚFIČ"
 tags:
   - rozcestník
   - predmet
-akualizované: 2026-12-10
+aktualizované: 2026-12-10
 ---
 
 # 📖 Slovenský jazyk a literatúra
