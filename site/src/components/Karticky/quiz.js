@@ -17,11 +17,13 @@ export function fold(s) {
   return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 }
 
-const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", nbsp: ' ' };
+// The text is only compared (key words, duplicate answers), never shown, so
+// &lt; and &gt; become look-alikes: the result can hold no tag at all.
+const ENTITIES = { amp: '&', lt: '‹', gt: '›', quot: '"', '#39': "'", nbsp: ' ' };
 export function plainText(html) {
   return html
     .replace(/<\/(p|li)>/g, ' ')
-    .replace(/<[^>]+>/g, '')
+    .replace(/<[^>]*>?/g, '')
     .replace(/&(amp|lt|gt|quot|#39|nbsp);/g, (_, e) => ENTITIES[e])
     .replace(/\s+/g, ' ')
     .trim();
