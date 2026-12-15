@@ -14,7 +14,7 @@ tags:
 # E09 – Finančné zdroje a finančný manažér
 
 > [!abstract] Zadanie
-> dokáže vysvetliť, aké finančné zdroje môže využívať výrobca PC a dokážeopísať obsah práce finančného manažéra podniku
+> dokáže vysvetliť, aké finančné zdroje môže využívať výrobca PC a dokáže opísať obsah práce finančného manažéra podniku
 
 ## 1. Vymedzenie pojmu
 

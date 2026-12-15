@@ -14,7 +14,7 @@ tags:
 # E01 – Právne formy podnikania
 
 > [!abstract] Zadanie
-> dokáže vysvetliť akú právnu formu podniku môže mať výrobca napájacích zdrojov
+> dokáže vysvetliť, akú právnu formu podniku môže mať výrobca napájacích zdrojov
 
 ## 1. Vymedzenie pojmu
 

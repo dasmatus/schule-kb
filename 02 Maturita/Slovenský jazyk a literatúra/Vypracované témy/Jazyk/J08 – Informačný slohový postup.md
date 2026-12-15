@@ -20,7 +20,7 @@ tags:
 
 Informačný [[slohový postup]] slúži na **vecné, presné, stručné a objektívne** sprostredkovanie faktov o udalosti, jave alebo skutočnosti. Základom je zodpovedanie otázok **Kto? Čo? Kde? Kedy? Ako?** Najčastejšie sa uplatňuje v publicistickom a administratívnom štýle, no prelína sa aj do bežnej [[komunikácia|komunikácie]] – napríklad v oznamoch, pozvánkach či krátkych správach.
 
-Na rozdiel od výkladového postupu, ktorý javy vysvetľuje a hľadá ich príčiny a súvislosti, [[informačný slohový postup|informačný postup]] fakty **iba oznamuje** – príčinu udalosti nanajvýš uvedie ako ďalší holý údaj, nerozvíja ju ani nedokazuje. Rovnako sa odlišuje od opisného postupu: informačný text nepopisuje vlastnosti javu do hĺbky, ale sústreďuje sa na jeho holé, overiteľné okolnosti.
+Na rozdiel od výkladového postupu, ktorý javy vysvetľuje a hľadá ich príčiny a súvislosti, [[informačný slohový postup|informačný postup]] fakty **iba oznamuje** – príčinu udalosti nanajvýš uvedie ako ďalší holý údaj, nerozvíja ju ani nedokazuje. Rovnako sa odlišuje od opisného postupu: informačný text neopisuje vlastnosti javu do hĺbky, ale sústreďuje sa na jeho holé, overiteľné okolnosti.
 
 ## 2. Znaky a vlastnosti
 

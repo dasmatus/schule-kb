@@ -40,7 +40,7 @@ Pomenúvajú osoby, zvieratá, veci, javy a abstraktné vlastnosti. Gramatické 
 
 ### b) Prídavné mená (adjektíva)
 
-Vyjadrujú vlastnosti osôb, vecí a javov. Druhy: **akostné** (aký? – vyjadrujú vlastnosť priamo, stupňujú sa), **vzťahové** (aký? čí? – vyjadrujú vzťah k inému javu, nestupňujú sa) a **privlastňovacie** (čí? – odvodené príponami -ov/-in). Skloňujú sa podľa piatich vzorov – *pekný, cudzí, páví* (vzor *páví* majú živočíšne prídavné mená typu *psí, líščí*), *otcov, matkin* – v zhode s podstatným menom (rod, číslo, pád). Akostné prídavné mená sa **stupňujú**: pozitív – komparatív – superlatív (*pekný – krajší – najkrajší*; *dobrý – lepší – najlepší*).
+Vyjadrujú vlastnosti osôb, vecí a javov. Druhy: **akostné** (aký? – vyjadrujú vlastnosť priamo, stupňujú sa), **vzťahové** (aký? ktorý? – vyjadrujú vzťah k inému javu, nestupňujú sa) a **privlastňovacie** (čí? – odvodené príponami -ov/-in). Skloňujú sa podľa piatich vzorov – *pekný, cudzí, páví* (vzor *páví* majú živočíšne prídavné mená typu *psí, líščí*), *otcov, matkin* – v zhode s podstatným menom (rod, číslo, pád). Akostné prídavné mená sa **stupňujú**: pozitív – komparatív – superlatív (*pekný – krajší – najkrajší*; *dobrý – lepší – najlepší*).
 
 ### c) Zámená
 

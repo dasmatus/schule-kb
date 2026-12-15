@@ -14,7 +14,7 @@ tags:
 # J22 – Charakteristika a opis
 
 > [!abstract] Zadanie
-> Charakteristika - opis
+> Charakteristika – opis
 
 ## 1. Definícia a vymedzenie
 

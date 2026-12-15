@@ -34,7 +34,7 @@ Názov smeru je odvodený od slova *natura* (príroda) a treba ho dôsledne odli
 - postavy sú **tajomné, nezaradené**, často neznámeho pôvodu, s pripísanými rozprávkovými atribútmi
 - **biologický čas** – plynutie času je merané vekom postáv a cyklami prírody, nie kalendárnymi udalosťami
 - **rámcová [[kompozícia]]** (napr. *[[Drak sa vracia]]*)
-- **symbolika a mýtus**, miestami aj číselná symbolika (napr. číslo tri vo *Troch gaštanových koňoch*)
+- **symbolika a mýtus**, miestami aj číselná symbolika (napr. číslo tri v *Troch gaštanových koňoch*)
 - dobrý, takmer inštinktívny vzťah postáv k zvieratám a k prírode, pudové správanie (vplyv [[Expresionizmus|expresionizmu]])
 - vnútorný svet postáv je často sprostredkovaný priamym [[rozprávač|rozprávačom]] v 1. osobe
 
@@ -55,14 +55,14 @@ Názov smeru je odvodený od slova *natura* (príroda) a treba ho dôsledne odli
 - **Autor:** [[Dobroslav Chrobák]]. **Rok vydania:** 1943. **Literárny druh:** [[epika]]. **Žáner:** lyrizovaná [[novela]].
 - **Kompozícia:** rámcová – príbeh rozpráva stará matka svojmu vnukovi, až v samom závere sa čitateľ dozvie, že rozprávačkou je samotná **Eva**, jedna z hlavných postáv príbehu.
 - **Postavy a milostný trojuholník:** **Drak** – samotár tajomného pôvodu (vychovaný hrnčiarom), dedina ho vníma ako nositeľa nešťastia, k prírode má úctivý vzťah (neničí vtáčie hniezda); **Eva** – milovala Draka, po jeho odchode ostala sama a tehotná, z rozumu si vzala Šimona; **Šimon** – Evin manžel, ktorý ju úprimne miluje a predstavuje stabilitu a trpezlivosť.
-- **Dej:** expozícia (Drak odchádza, Eva si z rozumu berie Šimona) → zápletka (Drak sa po rokoch vracia, dedina naňho zvaľuje všetko zlé) → kolízia (Šimon a Drak dostanú spoločnú úlohu zachrániť stádo dobytka z horiaceho lesa – skúška charakteru) → rozuzlenie (Eva si po návrate mužov uvedomí, že v skutočnosti čakala na Šimona, nie na Draka) → pointa (rámec sa uzatvára zisťujeme, že rozprávačkou celého príbehu je stará Eva).
+- **Dej:** expozícia (Drak odchádza, Eva si z rozumu berie Šimona) → zápletka (Drak sa po rokoch vracia, dedina naňho zvaľuje všetko zlé) → kolízia (Šimon a Drak dostanú spoločnú úlohu zachrániť stádo dobytka z horiaceho lesa – skúška charakteru) → rozuzlenie (Eva si po návrate mužov uvedomí, že v skutočnosti čakala na Šimona, nie na Draka) → pointa (rámec sa uzatvára – zisťujeme, že rozprávačkou celého príbehu je stará Eva).
 - **Konflikty v diele:** interpersonálny (Šimon a Drak o priazeň Evy), sociálny (Drak proti predsudkom dediny, ktorá ho démonizuje), intrapersonálny (Evino váhanie medzi povinnosťou k manželovi a starou láskou k Drakovi).
 - **Ľudové rituály:** jánske ohne a skok cez oheň majú v texte očistný charakter – symbolizujú zbavenie sa zlého a nový začiatok; pranostiky viazané na prírodné cykly dotvárajú atmosféru osudovosti.
 - **Hlavná myšlienka:** vernosť a pevný charakter napokon prevážia nad vášňou a tajomnom; človek sa zmieruje s prírodou aj s vlastným osudom.
 
 ## 5. Literárna teória k téme
 
-- **Novela** – stredne rozsiahla epická forma s jednou dejovou líniou a výrazným, často prekvapivým bodom zvratu; naturistické diela (*Drak sa vracia*, *[[Nevesta hôľ]]*) majú práve túto formu.
+- **Novela** – stredne rozsiahla epická forma s jednou dejovou líniou a výrazným, často prekvapivým bodom zvratu; naturistické diela (*Drak sa vracia*, *Tri gaštanové kone*) majú práve túto formu; *[[Nevesta hôľ]]* sa zvyčajne označuje ako román.
 - **Rámcová [[kompozícia]]** – príbeh v príbehu: vonkajší rámec (rozprávanie starej mamy vnukovi) uzatvára vnútorný príbeh a dodáva mu nový, prekvapivý význam.
 - **Lyrizácia prózy** – vnášanie básnických prostriedkov do epického textu.
 - **Personifikácia** – prisudzovanie ľudských vlastností neživým javom alebo prírode (najvýraznejšie u [[František Švantner|Švantnera]]).

@@ -39,7 +39,7 @@ Ekonomika sa nevyvíja rovnomerne, ale **cyklicky** – jej výkonnosť prechád
 
 **Dôsledky inflácie:** klesajú reálne príjmy a kúpyschopnosť obyvateľstva, znehodnocujú sa úspory, rastú výdavky na základné potreby, najviac postihuje najchudobnejšie vrstvy; naopak určité výhody prináša dlžníkom (splácajú dlh znehodnotenými peniazmi).
 
-**Nezamestnanosť** je sociálno-ekonomický jav, ktorý vzniká, ak na [[Trh|trhu]] práce existuje skupina ľudí bez práce, ktorí si ju aktívne hľadajú. Za **prirodzenú nezamestnanosť** sa považuje stav, keď sa počet voľných pracovných miest rovná alebo prevyšuje počet nezamestnaných (za plnú zamestnanosť sa spravidla považuje [[Nezamestnanosť|miera nezamestnanosti]] okolo 5 %).
+**Nezamestnanosť** je sociálno-ekonomický jav, ktorý vzniká, ak na [[Trh|trhu]] práce existuje skupina ľudí bez práce, ktorí si ju aktívne hľadajú. Za **prirodzenú nezamestnanosť** sa považuje stav, keď sa počet voľných pracovných miest rovná počtu nezamestnaných alebo ho prevyšuje (za plnú zamestnanosť sa spravidla považuje [[Nezamestnanosť|miera nezamestnanosti]] okolo 5 %).
 
 | Druh nezamestnanosti | Príčina |
 | --- | --- |
@@ -69,7 +69,7 @@ V období **recesie** výrobca počítačových zostáv zaznamenáva pokles dopy
 
 Ak firma zároveň prechádza od výroby klasických stolových počítačov k výrobe serverov a zariadení pre dátové centrá, časť montážnych pracovníkov bez potrebnej kvalifikácie stráca uplatnenie, kým firma súčasne hľadá kvalifikovaných sieťových technikov a programátorov – ide o **štrukturálnu nezamestnanosť**, ktorú rieši rekvalifikácia.
 
-Ak zároveň rastú ceny vstupných komponentov (čipy, pamäte, dostupné len z dovozu) rýchlejšie ako ceny hotových zostáv, e-shopu s komponentmi sa znižuje zisková marža a musí zdražovať svoj tovar – ide o prejav **inflácie**, ktorá súčasne znižuje kúpnu silu zákazníkov a tlmí odbyt.
+Ak zároveň rastú ceny vstupných komponentov (čipy, pamäte, dostupné len z dovozu) rýchlejšie ako ceny hotových zostáv, e-shopu s komponentmi sa znižuje zisková marža a e-shop musí zdražovať svoj tovar – ide o prejav **inflácie**, ktorá súčasne znižuje kúpnu silu zákazníkov a tlmí odbyt.
 
 ## 5. Zhrnutie na ústnu odpoveď
 

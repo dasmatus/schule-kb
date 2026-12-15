@@ -172,3 +172,23 @@ mark {
   display: block;
   overflow-x: auto;
 }
+
+/* link to the theme's Leitner deck, under "Kontrolné otázky" */
+.leitner-cta {
+  margin: 0 0 var(--ifm-leading);
+  font-size: 0.92rem;
+}
+
+.leitner-cta a {
+  display: inline-block;
+  padding: 0.35rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  color: var(--ifm-color-emphasis-800);
+}
+
+.leitner-cta a:hover {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}

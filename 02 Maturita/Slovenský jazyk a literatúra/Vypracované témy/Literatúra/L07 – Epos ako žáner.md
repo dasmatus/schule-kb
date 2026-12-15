@@ -14,7 +14,7 @@ tags:
 # L07 – Epos ako žáner
 
 > [!abstract] Zadanie
-> Epos – charakteristika žánru, znaky, kompozícia, diela (Epos o Gilgamešovi, Ilias, Odysea, rytiersky epos, Svatopluk, zemiansky epos – Ežo Vlkolínsky, Hájnikova žena)
+> Epos – charakteristika žánru, znaky, kompozícia, diela (Epos o Gilgamešovi, Ilias, Odysea, rytiersky epos, Svatopluk, zemiansky epos – Ežo Vlkolinský, Hájnikova žena)
 
 ## 1. Vymedzenie a kontext
 
@@ -53,7 +53,7 @@ Epos je najstarší a najrozsiahlejší žáner veršovanej epiky. Sprevádza ľ
 
 > [!info] Hviezdoslav — overené roky
 > *[[Ežo Vlkolinský]]* **1890** · *[[Hájnikova žena]]* **1884 – 1886**
-> (vychádzala na pokračovanie) · *[[Krvavé sonety]]* **1914 – 1918**.
+> (vychádzala na pokračovanie) · *[[Krvavé sonety]]* **1914** (knižne 1919).
 
 > [!info] Hájnikova žena — rozuzlenie (overené)
 > Podľa zhrnutia deja (čitateľský denník na cesky-jazyk.cz, keďže heslo o

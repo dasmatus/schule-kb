@@ -172,7 +172,7 @@ Sieť diagnostikujem od fyzickej vrstvy cez linkovú a IP až po DNS a aplikáci
 
 > [!question]- Na čo slúži ping, traceroute a nslookup?
 > Ping – dosiahnuteľnosť a odozva (ICMP). Traceroute – cesta po skokoch.
-> nslookup – overenie preložení DNS mena na IP.
+> nslookup – overenie preloženia DNS mena na IP.
 
 > [!question]- Ktoré príkazy show použiješ na switchi a routeri?
 > `show running-config`, `show ip interface brief`, `show interfaces`,

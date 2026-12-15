@@ -38,6 +38,9 @@ K hlavným účtovným výkazom patria:
 | **Výkaz cash flow (peňažných tokov)** | Peňažné príjmy a výdavky podniku a ich rozdiel | za určité obdobie |
 | **Výkaz o použití/rozdelení zisku** | Ako sa naložilo s dosiahnutým hospodárskym výsledkom | za určité obdobie |
 
+> [!note] Upresnenie k účtovnej závierke
+> Podľa § 17 zákona o účtovníctve tvoria riadnu účtovnú závierku v podvojnom účtovníctve **súvaha, výkaz ziskov a strát a poznámky**; prehľad peňažných tokov (cash flow) sa u nás uvádza v poznámkach. Výsledok hospodárenia z **mimoriadnej činnosti** sa vo výkaze ziskov a strát od roku 2014 už neuvádza – ostala hospodárska a finančná činnosť.
+
 **Súvaha** vychádza zo základnej bilančnej rovnice:
 
 **MAJETOK = KAPITÁL** (aktíva = pasíva)
@@ -81,7 +84,7 @@ Firma tento zisk následne rozdelí – časť použije na tvorbu rezervného fo
 
 ## 4. Príklad z praxe
 
-E-shop s počítačovými komponentmi žiada banku o **prevádzkový úver** na nákup väčšej [[Krátkodobý majetok|zásoby]] tovaru pred vianočnou sezónou. [[Banka]] pri posudzovaní **bonity klienta** požaduje **súvahu a [[Účtovné výkazy|výkaz ziskov a strát]]** za posledné účtovné obdobia. Zo súvahy zistí pomer vlastného a cudzieho kapitálu a štruktúru [[Majetok|majetku]] (koľko je viazané v zásobách, koľko v pohľadávkach), z výkazu ziskov a strát vývoj tržieb a ziskovosti. Z **výkazu cash flow** banka zároveň overí, či firma reálne generuje dostatok peňazí na splácanie [[Úver|úveru]] – teda či dosahovaný účtovný zisk nie je len „papierový" (napríklad viazaný v nezaplatených pohľadávkach od odberateľov).
+E-shop s počítačovými komponentmi žiada banku o **prevádzkový úver** na nákup väčšej [[Krátkodobý majetok|zásoby]] tovaru pred vianočnou sezónou. [[Banka]] pri posudzovaní **bonity klienta** požaduje **súvahu a [[Účtovné výkazy|výkaz ziskov a strát]]** za posledné účtovné obdobia. Zo súvahy zistí pomer vlastného a cudzieho kapitálu a štruktúru [[Majetok|majetku]] (koľko je viazané v zásobách, koľko v pohľadávkach), z výkazu ziskov a strát vývoj tržieb a ziskovosti. Z **výkazu cash flow** banka zároveň overí, či firma reálne generuje dostatok peňazí na splácanie [[Úver|úveru]] – teda či dosahovaný účtovný zisk nie je len „papierový“ (napríklad viazaný v nezaplatených pohľadávkach od odberateľov).
 
 ## 5. Zhrnutie na ústnu odpoveď
 

@@ -39,7 +39,7 @@ Tieto tri triedenia sa nevylučujú – jedna konkrétna veta sa dá opísať s�
 
 | Typ | Charakteristika | Príklad |
 | --- | --- | --- |
-| **Jednoduchá veta** | jeden základ (jeden prísudok/predikačné jadro) | *Slnko zapadá za horami.* |
+| **Jednoduchá veta** | jeden základ (jeden prísudok/predikačné jadro) | *Slnko zapadá za hory.* |
 | **Súvetie priraďovacie** | dve a viac rovnocenných viet spojených priraďovacou spojkou alebo bez spojky | *Vietor stíchol a mesiac vyšiel.* |
 | **Súvetie podraďovacie** | hlavná veta a od nej závislá vedľajšia veta | *Videl som, že prší.* |
 | **Zložené súvetie** | tri a viac viet (jednoduché súvetie má dve vety); môže spájať priraďovací aj podraďovací vzťah | *Keď sa zotmelo, deti sa vrátili domov, lebo sa báli.* |
@@ -53,7 +53,7 @@ Vedľajšie vety v podraďovacom súvetí sa pomenúvajú podľa [[vetný člen|
 | Typ | Charakteristika | Príklad |
 | --- | --- | --- |
 | **Dvojčlenná veta** | vyjadrený (alebo jednoznačne doplniteľný) podmet aj prísudok | *Žiaci píšu test.* / *Píšu test.* (podmet vypustený, ale doplniteľný) |
-| **Jednočlenná slovesná veta** | jediný základný vetný člen vyjadrený slovesom, podmet nemožno doplniť | *Prší. Svitá. Mrzne. Bolí ma hlava.* |
+| **Jednočlenná slovesná veta** | jediný základný vetný člen vyjadrený slovesom, podmet nemožno doplniť | *Prší. Svitá. Mrzne. Bolí ma v krku.* |
 | **Jednočlenná neslovesná (menná) veta** | základ vyjadrený podstatným menom, prídavným menom alebo príslovkou, bez slovesa | *Ticho. Krásna noc. Oheň!* |
 | **Vetný ekvivalent** | výraz bez vetného základu, ktorý plní funkciu vety | *Áno. Bohužiaľ. Ahoj! Prosím?* |
 
@@ -72,7 +72,7 @@ Vedľajšie vety v podraďovacom súvetí sa pomenúvajú podľa [[vetný člen|
 
 Rozbor vety: **„Keď sa učiteľka pozrela do triedy, žiaci rýchlo schovali telefóny, lebo vedeli, že za ich používanie na hodine nasleduje poznámka.“**
 
-- Podľa **zloženia**: ide o **zložené podraďovacie súvetie** so štyrmi vetami – hlavná veta (*žiaci rýchlo schovali telefóny*), vedľajšia veta príslovková časová (*keď sa učiteľka pozrela do triedy*), vedľajšia veta príslovková príčinná (*lebo vedeli*) a v nej vnorená vedľajšia veta predmetová (*že za ich používanie na hodine nasleduje poznámka*).
+- Podľa **zloženia**: ide o **zložené podraďovacie súvetie** so štyrmi vetami – hlavná veta (*žiaci rýchlo schovali telefóny*), vedľajšia veta príslovková časová (*keď sa učiteľka pozrela do triedy*), vedľajšia veta príslovková príčinná (*lebo vedeli*) a od nej závislá vedľajšia veta predmetová (*že za ich používanie na hodine nasleduje poznámka*).
 - Podľa **členitosti**: každá z čiastkových viet je **dvojčlenná** (učiteľka – sa pozrela; žiaci – schovali; oni – vedeli; poznámka – nasleduje).
 - Podľa **obsahu/modálnosti**: celé súvetie je **oznamovacia veta** (konštatovanie deja, klesavá [[prozodické vlastnosti reči|intonácia]] na konci).
 
@@ -83,7 +83,7 @@ Rozbor vety: **„Keď sa učiteľka pozrela do triedy, žiaci rýchlo schovali 
 - Zamieňanie **priraďovacieho** a **podraďovacieho** súvetia – kritériom je, či sú vety rovnocenné (možno ich zameniť poradím bez zmeny zmyslu), alebo je jedna závislá od druhej.
 - Nesprávne rozlíšenie **zisťovacej** a **doplňovacej** otázky – zisťovacia sa dá odpovedať áno/nie, doplňovacia obsahuje opytovacie zámeno alebo príslovku (kto, čo, kde, kedy, prečo, ako).
 - Zamieňanie **jednočlennej vety** a **vetného ekvivalentu** – jednočlenná veta má vetný základ vyjadrený plnovýznamovým slovným druhom (sloveso, podstatné meno), vetný ekvivalent je citoslovce, čiastica alebo oslovenie bez vetného základu.
-- Neistota pri interpunkcii súvetí – pred zlučovacími spojkami *a, i, aj, ani, alebo, či* sa čiarka nepíše, a to ani vtedy, keď spájajú dve celé vety (*Vietor stíchol a mesiac vyšiel.*). Čiarka sa píše pred ostatnými priraďovacími spojkami (*ale, lež, no, veď*), pred spojkovými výrazmi s iným ako zlučovacím významom (*a preto, a tak, a predsa*) a pred podraďovacími spojkami (*že, keď, aby, pretože*).
+- Neistota pri interpunkcii súvetí – pred zlučovacími a vylučovacími spojkami *a, i, aj, ani, alebo, či* sa čiarka nepíše, a to ani vtedy, keď spájajú dve celé vety (*Vietor stíchol a mesiac vyšiel.*). Čiarka sa píše pred ostatnými priraďovacími spojkami (*ale, lež, no, veď*), pred spojkovými výrazmi s iným ako zlučovacím významom (*a preto, a tak, a predsa*) a pred podraďovacími spojkami (*že, keď, aby, pretože*).
 - Zvolaciu vetu netreba chápať ako samostatnú štvrtú kategóriu popri oznamovacej/opytovacej/rozkazovacej – ide o citové zafarbenie, ktoré sa môže pridať k viacerým typom.
 
 ## 6. Zhrnutie na ústnu odpoveď

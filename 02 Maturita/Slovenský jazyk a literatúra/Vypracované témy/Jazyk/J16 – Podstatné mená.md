@@ -70,7 +70,7 @@ Vzor sa určuje podľa zakončenia slova a podľa spôsobu skloňovania v jednot
 
 ## 4. Príklady a rozbor ukážky
 
-Vo vete: **„Chlapec kúpil svojej sestre krásnu kyticu kvetov v starom obchode na námestí."**
+Vo vete: **„Chlapec kúpil svojej sestre krásnu kyticu kvetov v starom obchode na námestí.“**
 
 | Slovo | Rod | Číslo | Pád | Vzor |
 | --- | --- | --- | --- | --- |
@@ -83,7 +83,7 @@ Vo vete: **„Chlapec kúpil svojej sestre krásnu kyticu kvetov v starom obchod
 
 Rozbor ukazuje typický postup pri určovaní [[gramatická kategória|gramatických kategórií]]: najprv sa zistí základný tvar slova (nominatív jednotného čísla), potom rod (podľa zámeny zámenom *ten/tá/to*), následne pád (podľa otázky a syntaktickej funkcie vo vete) a napokon vzor (podľa zhody koncoviek v jednotlivých pádoch so vzorovým slovom).
 
-Ďalší príklad na osobitné skupiny: slovo **„dvere"** je pomnožné (*otvoril dvere*, nie *jeden dvere*, ale *jedny dvere* ako osobitný číslovkový výraz pre pomnožné podstatné mená), slovo **„lístie"** je hromadné (jednotné číslo, ale označuje množstvo listov), slovo **„múka"** je látkové (nedá sa povedať *dve múky* v zmysle počítateľných kusov, iba *dva druhy múky*).
+Ďalší príklad na osobitné skupiny: slovo **„dvere“** je pomnožné (*otvoril dvere*, nie *jeden dvere*, ale *jedny dvere* ako osobitný číslovkový výraz pre pomnožné podstatné mená), slovo **„lístie“** je hromadné (jednotné číslo, ale označuje množstvo listov), slovo **„múka“** je látkové (nedá sa povedať *dve múky* v zmysle počítateľných kusov, iba *dva druhy múky*).
 
 ## 5. Časté chyby a na čo si dať pozor
 

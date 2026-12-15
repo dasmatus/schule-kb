@@ -14,7 +14,7 @@ tags:
 # L22 – Totalitná a protitotalitná literatúra
 
 > [!abstract] Zadanie
-> Slovenská totalitná aprotitotalitná literatúra –R. Jašík, L. Mňačko – Ako chutí moc, A. Bednár – Kolíska, L+S - Soirée
+> Slovenská totalitná a protitotalitná literatúra – R. Jašík, L. Mňačko – Ako chutí moc, A. Bednár – Kolíska, L+S - Soirée
 
 ## 1. Vymedzenie a kontext
 

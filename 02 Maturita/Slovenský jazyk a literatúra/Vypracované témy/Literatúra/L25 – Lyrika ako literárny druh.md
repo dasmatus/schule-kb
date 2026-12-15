@@ -66,14 +66,14 @@ Na tomto diele možno demonštrovať rozdiel medzi [[lyrika|lyrikou]] osobnou (k
 
 ## 5. Literárna teória k téme
 
-- **Literárne druhy** – [[epika]], lyrika, [[05 Pojmy/Pojmy/dráma]]; lyrika sa od ostatných dvoch odlišuje absenciou rozvinutého deja a dôrazom na subjektívne prežívanie.
+- **Literárne druhy** – [[epika]], lyrika, [[05 Pojmy/Pojmy/dráma|dráma]]; lyrika sa od ostatných dvoch odlišuje absenciou rozvinutého deja a dôrazom na subjektívne prežívanie.
 - **Verš** – základná rytmická jednotka viazanej reči; súbor veršov tvorí **strofu**.
 - **Veršové systémy:**
   - **sylabický** – pravidelný počet [[slabika|slabík]] vo verši (bez ohľadu na prízvuk),
   - **sylabotonický** – pravidelné striedanie prízvučných a neprízvučných [[slabika|slabík]],
   - **tonický** – pravidelný počet prízvukov vo verši bez ohľadu na celkový počet slabík,
   - **voľný verš** – bez pravidelného počtu slabík či prízvukov, bez povinného rýmu, typický pre modernú poéziu 20. storočia.
-- **Rým** – zvuková zhoda koncov veršov. Typy: **združený** (aabb), **striedavý** (abab), **obkročný** (abba), **prerývaný** (nepravidelný, časť veršov sa nerýmuje). Verš bez rýmu sa nazýva **biely verš**.
+- **Rým** – zvuková zhoda koncov veršov. Typy: **združený** (aabb), **striedavý** (abab), **obkročný** (abba), **prerývaný** (abcb – rýmujú sa len párne verše, ostatné nie). Verš bez rýmu sa nazýva **biely verš**.
 - **Trópy** (obrazné pomenovania) – **[[metafora]]** (prenesenie významu na základe podobnosti), **[[personifikácia]]** (zosobnenie, prisúdenie ľudských vlastností neživým javom), **epiteton** (básnický [[epiteton|prívlastok]]), **[[symbol]]** (obraz s hlbším, opakovane sa vracajúcim významom), **[[metonymia]]** (prenesenie na základe vecnej súvislosti).
 - **Figúry** (zvukové a syntaktické prostriedky) – **[[anafora]]** (opakovanie slova na začiatku veršov), **[[apostrofa]]** (oslovenie neprítomnej osoby či javu), **gradácia** (stupňovanie významu), **[[litotes]]** (zjemnenie, zmiernenie výpovede dvojitým záporom – opak [[hyperbola|hyperboly]]).
 

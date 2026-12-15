@@ -18,7 +18,7 @@ tags:
 
 ## 1. Vymedzenie pojmu
 
-**[[Majetok]] [[Podnik|podniku]] predstavujú prostriedky, ktoré podnik pri svojej činnosti obstaráva, používa, vytvára a vo vlastnom záujme účelne hospodári.** Z časového hľadiska sa majetok člení na **dlhodobý** a **krátkodobý**, pričom kritériom je najmä to, ako dlho majetok slúži [[Podnik|podniku]] a či sa v transformačnom procese spotrebuje naraz alebo postupne.
+**[[Majetok]] [[Podnik|podniku]] predstavujú prostriedky, ktoré podnik pri svojej činnosti obstaráva, používa, vytvára a s ktorými vo vlastnom záujme účelne hospodári.** Z časového hľadiska sa majetok člení na **dlhodobý** a **krátkodobý**, pričom kritériom je najmä to, ako dlho majetok slúži [[Podnik|podniku]] a či sa v transformačnom procese spotrebuje naraz alebo postupne.
 
 ## 2. Členenie a charakteristika
 

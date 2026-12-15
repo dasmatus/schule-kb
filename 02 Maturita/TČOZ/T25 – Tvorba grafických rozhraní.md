@@ -35,7 +35,7 @@ Komponent má identifikátor, text, veľkosť, pozíciu, viditeľnosť a povolen
 
 ## Základné udalosti
 
-Udalosť môže byť kliknutie, načítanie formulára, zmena textu alebo výberu, stlačenie/uvolnenie klávesu, pohyb/kliknutie myšou, zatvorenie okna alebo zmena veľkosti. Handler udalosti:
+Udalosť môže byť kliknutie, načítanie formulára, zmena textu alebo výberu, stlačenie/uvoľnenie klávesu, pohyb/kliknutie myšou, zatvorenie okna alebo zmena veľkosti. Handler udalosti:
 
 1. prečíta vstup,
 2. overí formát a rozsah,

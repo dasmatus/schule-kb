@@ -18,7 +18,7 @@ tags:
 
 ## 1. Vymedzenie a kontext
 
-Slovenská [[05 Pojmy/Pojmy/dráma]] sa rozvíja pomalšie a neskôr ako [[lyrika]] a [[epika]] – dlho chýbalo profesionálne divadlo a jeho úlohu preberalo ochotnícke divadlo. Vývin drámy od [[Klasicizmus|klasicizmu]] po realizmus možno sledovať na troch osobnostiach: **Jánovi [[Samo Chalupka|Chalupkovi]]** (klasicizmus, prvá polovica 19. storočia, obdobie pred nástupom štúrovcov), **Jánovi Palárikovi** (zmierovacia [[05 Pojmy/Pojmy/dráma]] na rozhraní [[Romantizmus|romantizmu]] a [[Realizmus|realizmu]], 60. roky 19. storočia) a **Jozefovi Gregorovi Tajovskému** (realistická dráma, prelom 19. a 20. storočia). Cez týchto troch autorov sa dá ukázať premena slovenskej drámy od výchovno-satirickej komédie cez spoločensky zmierlivú veselohru až po sociálno-psychologickú dedinskú drámu.
+Slovenská [[05 Pojmy/Pojmy/dráma]] sa rozvíja pomalšie a neskôr ako [[lyrika]] a [[epika]] – dlho chýbalo profesionálne divadlo a jeho úlohu preberalo ochotnícke divadlo. Vývin drámy od [[Klasicizmus|klasicizmu]] po realizmus možno sledovať na troch osobnostiach: **Jánovi [[Ján Chalupka|Chalupkovi]]** (klasicizmus, prvá polovica 19. storočia, obdobie pred nástupom štúrovcov), **Jánovi Palárikovi** (zmierovacia [[05 Pojmy/Pojmy/dráma]] na rozhraní [[Romantizmus|romantizmu]] a [[Realizmus|realizmu]], 60. roky 19. storočia) a **Jozefovi Gregorovi Tajovskému** (realistická dráma, prelom 19. a 20. storočia). Cez týchto troch autorov sa dá ukázať premena slovenskej drámy od výchovno-satirickej komédie cez spoločensky zmierlivú veselohru až po sociálno-psychologickú dedinskú drámu.
 
 ## 2. Znaky drámy v jednotlivých obdobiach
 
@@ -28,7 +28,7 @@ Slovenská [[05 Pojmy/Pojmy/dráma]] sa rozvíja pomalšie a neskôr ako [[lyrik
 
 ## 3. Predstavitelia a diela
 
-**[[Ján Chalupka]]** – označovaný za „otca slovenskej veselohry". Jeho najznámejšou hrou je *[[Kocúrkovo alebo Len aby sme v hanbe nezostali]]* (1830, tri dejstvá) – [[satira]] na odrodilstvo malomestských mešťanov a zemana z Chudobíc, ktorí predstierajú vyššie vzdelanie a spoločenské postavenie, než v skutočnosti majú. Kladnou postavou je učiteľ **Svoboda**, vzdelaný Slovák, ktorý ironicky komentuje malichernosť Kocúrkova, komickou postavou je **Honzík**, syn remeselníka Tesnošila – klamár, no napriek tomu sympatický.
+**[[Ján Chalupka]]** – označovaný za „otca slovenskej veselohry“. Jeho najznámejšou hrou je *[[Kocúrkovo alebo Len aby sme v hanbe nezostali]]* (1830, tri dejstvá) – [[satira]] na odrodilstvo malomestských mešťanov a zemana z Chudobíc, ktorí predstierajú vyššie vzdelanie a spoločenské postavenie, než v skutočnosti majú. Kladnou postavou je učiteľ **Svoboda**, vzdelaný Slovák, ktorý ironicky komentuje malichernosť Kocúrkova, komickou postavou je **Honzík**, syn remeselníka Tesnošila – klamár, no napriek tomu sympatický.
 
 **[[Ján Palárik]]** – dramatik zmierenia, autor viacerých veselohier presadzujúcich myšlienku národnej a spoločenskej znášanlivosti. Hlavné dielo: *[[Zmierenie alebo Dobrodružstvo pri obžinkoch]]* (1862).
 
@@ -41,7 +41,7 @@ Slovenská [[05 Pojmy/Pojmy/dráma]] sa rozvíja pomalšie a neskôr ako [[lyrik
 - **Téma:** moc majetku nad medziľudskými vzťahmi, konflikt medzi citom a materiálnym prospechom.
 - **Dej:** bohatí Palčíkovci nahovoria chudobných Ľavkovcov, aby ich syna **Ďurka** dali za vlastného a oženili ho so **Zuzkou Kamenskou** – po ich smrti mal majetok pripadnúť práve Ľavkovcom. Manželstvo je však uzavreté z vypočítavosti, nie z lásky. Ďurko a Zuzka si nerozumejú, Ďurko sa vracia k svojej bývalej láske **Bete**, chodí po krčmách a zanedbáva hospodárstvo aj manželku.
 - **Postavy:** Zuzka Kamenská sa v priebehu deja vyvíja z poslušného, naivného dievčaťa na sebavedomú ženu, ktorá sa napokon postaví za seba. Ďuro Ľavko je robotný, no slabej vôle – túži po majetku, no podlieha nevere a pitiu.
-- **Hlavná myšlienka:** medzi slová „statky" a „zmätky" možno položiť rovnítko – honba za majetkom bez ohľadu na cit prináša do rodiny len nešťastie a rozvrat.
+- **Hlavná myšlienka:** medzi slová „statky“ a „zmätky“ možno položiť rovnítko – honba za majetkom bez ohľadu na cit prináša do rodiny len nešťastie a rozvrat.
 
 ## 5. Literárna teória k téme
 
@@ -49,7 +49,7 @@ Slovenská [[05 Pojmy/Pojmy/dráma]] sa rozvíja pomalšie a neskôr ako [[lyrik
 - **Žánre drámy:** **[[tragédia]]** (vážny, spravidla neriešiteľný konflikt, tragický koniec), **komédia/[[komédia|veselohra]]** (komický konflikt, šťastný alebo zmierlivý koniec, výsmech ľudských nedostatkov), **činohra** (vážna dráma zo súčasného života bez tragickej nevyhnutnosti).
 - **Kompozícia drámy:** **dejstvo** (najväčšia kompozičná časť, oddelená prestávkou), **výstup/scéna** (časť dejstva vymedzená príchodom alebo odchodom postavy), **replika** (text jednej postavy), **dialóg** a **monológ**, **scénická poznámka (didaskália)** – autorský pokyn pre réžiu a hercov, ktorý netvorí súčasť reči postáv.
 - **Dramatický konflikt** – hybná sila deja; u Palárika sa rieši harmonicky (zmierenie), u Tajovského zostáva otvorený a nezmierený.
-- **Veselohra** – žáner postavený na komickom rozpore, spravidla končí šťastne; u [[Samo Chalupka|Chalupku]] a Palárika má navyše výrazný výchovný a spoločenský presah.
+- **Veselohra** – žáner postavený na komickom rozpore, spravidla končí šťastne; u [[Ján Chalupka|Chalupku]] a Palárika má navyše výrazný výchovný a spoločenský presah.
 
 ## 6. Zhrnutie na ústnu odpoveď
 

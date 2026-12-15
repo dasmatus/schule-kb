@@ -54,8 +54,8 @@ Kľúčové kritériá, podľa ktorých etapy rozlišujeme: **nárečový zákla
 
 Po vzniku ČSR kodifikáciu prevzala **Matica slovenská** a neskôr štátne inštitúcie formou postupných vydaní **Pravidiel slovenského pravopisu**:
 
-- **1931** – prvé oficiálne Pravidlá slovenského pravopisu (jazykový odbor Matice slovenskej) s pravopisným slovníkom; pre výrazné počeštené prvky vyvolali tzv. „spor o slovenčinu".
-- **1940** – revidované vydanie, čiastočný odklon od predchádzajúcich purizmov.
+- **1931** – prvé oficiálne Pravidlá slovenského pravopisu (jazykový odbor Matice slovenskej) s pravopisným slovníkom; pre výrazné počeštené prvky vyvolali tzv. „spor o slovenčinu“.
+- **1940** – revidované vydanie, odstránenie mnohých čechizmov z vydania 1931.
 - **1953** – Pravidlá slovenského pravopisu vydané Slovenskou akadémiou vied, s výraznou reformou (napr. zrušenie zakončenia *-ly* v minulom čase, zjednodušenie písania predpôn *s-/z-*).
 - **1991, 1998, 2000, 2013** – ďalšie, postupne upravované vydania pripravené v Jazykovednom ústave Ľudovíta Štúra SAV (J. Kačala, M. Považaj a kolektív); aktuálne platné je 4. vydanie z roku 2013.
 
@@ -67,14 +67,14 @@ Vývin pravopisného princípu možno demonštrovať na rozlišovaní **y/i**. �
 
 ## 5. Časté chyby a na čo si dať pozor
 
-- Zamieňanie poradia kodifikácií – Bernolák (1787) predchádza [[Ľudovít Štúr|Štúrovi]] (1843), Hodžovsko-hattalovská reforma (1851) prichádza **po** Štúrovej kodifikácii, nie súčasne s ňou.
+- Zamieňanie poradia kodifikácií – Bernolák (1787) predchádza [[Ľudovít Štúr|Štúrovi]] (1843), hodžovsko-hattalovská reforma (1851) prichádza **po** Štúrovej kodifikácii, nie súčasne s ňou.
 - Pripisovanie *Krátkej mluvnice slovenskej* Štúrovi namiesto Hattalovi – ide o dielo vzniknuté z reformy, ktorá Štúrov pôvodný fonetický pravopis práve upravila.
 - Zamieňanie Bernolákovho nárečového základu (**západoslovenčina**) so štúrovským (**stredoslovenčina**) – ide o zásadný rozdiel medzi oboma kodifikáciami.
 - Neistota v datovaní vydaní Pravidiel slovenského pravopisu – dôležité je vedieť aspoň prvé oficiálne vydanie (1931) a fakt, že norma sa odvtedy niekoľkokrát reformovala (naposledy 2013).
 
 ## 6. Zhrnutie na ústnu odpoveď
 
-Spisovné obdobie slovenčiny sa začína Bernolákovou [[kodifikácia|kodifikáciou]] (1787, západoslovenský základ) a pokračuje Štúrovou [[kodifikácia|kodifikáciou]] (1843/1846, stredoslovenský základ, fonetický pravopis), ktorú upravila Hodžovsko-hattalovská reforma (1851/52, zavedenie etymologického princípu, *Krátka mluvnica slovenská* M. Hattalu) a spresnila Czambelova *Rukoväť spisovnej reči slovenskej* (1902). Od vzniku ČSR normu upravujú postupné vydania Pravidiel slovenského pravopisu (1931, 1940, 1953, 1991, 1998, 2000, 2013).
+Spisovné obdobie slovenčiny sa začína Bernolákovou [[kodifikácia|kodifikáciou]] (1787, západoslovenský základ) a pokračuje Štúrovou [[kodifikácia|kodifikáciou]] (1843/1846, stredoslovenský základ, fonetický pravopis), ktorú upravila hodžovsko-hattalovská reforma (1851/52, zavedenie etymologického princípu, *Krátka mluvnica slovenská* M. Hattalu) a spresnila Czambelova *Rukoväť spisovnej reči slovenskej* (1902). Od vzniku ČSR normu upravujú postupné vydania Pravidiel slovenského pravopisu (1931, 1940, 1953, 1991, 1998, 2000, 2013).
 
 ## Súvisiace poznámky
 

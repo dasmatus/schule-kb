@@ -14,7 +14,7 @@ tags:
 # J29 – Jazyk a reč – vývin, jazykové rodiny
 
 > [!abstract] Zadanie
-> Jazyk a reč – vývin ; jazykové rodiny
+> Jazyk a reč – vývin; jazykové rodiny
 
 ## 1. Definícia a vymedzenie
 
@@ -87,7 +87,7 @@ Príbuznosť slovanských jazykov (spoločný pôvod v rámci jednej jazykovej r
 | dom | dům | dom |
 | mať | mít | mieć |
 
-Podobnosť koreňov slov *voda – voda – woda* alebo *dom – dům – dom* nie je náhoda, ale dôsledok spoločného praslovanského pôvodu – dokladá príslušnosť slovenčiny, češtiny a poľštiny do tej istej, západoslovanskej skupiny.
+Podobnosť koreňov slov *voda – voda – woda* alebo *dom – dům – dom* nie je náhoda, ale dôsledok spoločného praslovanského pôvodu – dokladá príbuznosť slovenčiny, češtiny a poľštiny (takéto slová sú však spoločné všetkým slovanským jazykom, porov. rus. *voda, dom*, preto samy osebe nedokazujú práve západoslovanskú skupinu).
 
 ## 5. Časté chyby a na čo si dať pozor
 

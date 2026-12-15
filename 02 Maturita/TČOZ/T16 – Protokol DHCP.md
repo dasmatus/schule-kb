@@ -64,7 +64,8 @@ Používajú sa na zapuzdrenie: verejné rozhranie zostane malé a interná impl
 
 **Obnovenie prenájmu:** v čase **T1 = 50 %** prenájmu klient pošle unicast
 Request svojmu serveru; v čase **T2 = 87,5 %** skúša broadcastom akýkoľvek
-server. Pri odmietnutí server pošle **DHCPNAK**, klient uvoľní adresu správou
+server. Pri odmietnutí server pošle **DHCPNAK** a klient musí adresu prestať
+používať a začať znova od Discover; dobrovoľne klient uvoľní adresu správou
 **DHCPRELEASE**.
 
 ## Ďalšie príkazy

@@ -60,7 +60,7 @@ Znaky viditeľné v ukážke: **heslovitosť** (vety bez slovies, nominálny št
 
 > Narodil som sa v Bratislave. Od detstva ma priťahovala technika, a preto som sa po základnej škole rozhodol pre štúdium na SPŠE. Počas štúdia som si obľúbil programovanie a začal som sa mu venovať aj vo voľnom čase.
 
-Znaky: **1. osoba** („narodil som sa", „rozhodol som sa"), **súvislé súvetia** namiesto heslovitosti, **časové spojky** naznačujúce postup deja („od detstva", „a preto", „počas štúdia"), prvky **rozprávacieho postupu** (slovesá v minulom čase, plynulé rozprávanie).
+Znaky: **1. osoba** („narodil som sa", „rozhodol som sa"), **súvislé súvetia** namiesto heslovitosti, **časové a spojovacie výrazy** naznačujúce postup deja („od detstva", „a preto", „počas štúdia"), prvky **rozprávacieho postupu** (slovesá v minulom čase, plynulé rozprávanie).
 
 ## 5. Časté chyby a na čo si dať pozor
 

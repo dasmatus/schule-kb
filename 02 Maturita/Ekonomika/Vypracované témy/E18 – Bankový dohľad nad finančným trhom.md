@@ -64,7 +64,7 @@ Táto téma nie je výpočtová v zmysle [[Nulový bod|nulového bodu]] či [[Mz
 
 ## 4. Príklad z praxe
 
-Bankový dohľad má priamy dosah aj na IT sektor. IT spoločnosť, ktorá pre banku vyvíja a prevádzkuje **aplikáciu internet bankingu alebo mobilnej aplikácie**, musí pri návrhu systému rešpektovať bezpečnostné požiadavky vyplývajúce z [[Bankový dohľad|bankového dohľadu]] – napríklad silné (dvojfaktorové) overenie platobných príkazov, šifrovanie [[komunikácia|komunikácie]] klienta s bankou a pravidelný nezávislý audit informačnej bezpečnosti. NBS totiž v rámci dohľadu posudzuje aj to, ako banka zabezpečuje svoju IT infraštruktúru a ochranu klientskych dát, pretože výpadok alebo prienik do informačného systému banky môže ohroziť platobný styk aj dôveru klientov rovnako závažne ako finančné problémy banky.
+Bankový dohľad má priamy dosah aj na IT sektor. IT spoločnosť, ktorá pre banku vyvíja a prevádzkuje **aplikáciu internet bankingu alebo mobilnú aplikáciu**, musí pri návrhu systému rešpektovať bezpečnostné požiadavky vyplývajúce z [[Bankový dohľad|bankového dohľadu]] – napríklad silné (dvojfaktorové) overenie platobných príkazov, šifrovanie [[komunikácia|komunikácie]] klienta s bankou a pravidelný nezávislý audit informačnej bezpečnosti. NBS totiž v rámci dohľadu posudzuje aj to, ako banka zabezpečuje svoju IT infraštruktúru a ochranu klientskych dát, pretože výpadok alebo prienik do informačného systému banky môže ohroziť platobný styk aj dôveru klientov rovnako závažne ako finančné problémy banky.
 
 ## 5. Zhrnutie na ústnu odpoveď
 

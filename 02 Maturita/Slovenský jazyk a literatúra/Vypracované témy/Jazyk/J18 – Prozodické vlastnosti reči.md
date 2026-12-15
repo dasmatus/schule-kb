@@ -68,7 +68,7 @@ tags:
 
 Všimnime si, že doplňovacia otázka *Kto ho režíroval?* má napriek otáznemu charakteru **klesavú** melódiu – obsahuje totiž opytovacie zámeno *kto*, ktoré už samo osebe signalizuje otázku, a melódia preto nemusí (na rozdiel od zisťovacej otázky) stúpať.
 
-**Vetný prízvuk (dôraz) a zmena významu:** Vo vete *Ja som to urobil.* leží pri neutrálnom prejave dôraz na poslednom plnovýznamovom slove (*urobil*) – ide o nepríznakový dôraz. Ak sa dôraz zámerne presunie na zámeno (*JA som to urobil*), ide o **príznakový (citový) dôraz – emfázu**, ktorý mení význam výpovede na zdôraznenie osoby („to urobil práve ja, nie niekto iný").
+**Vetný prízvuk (dôraz) a zmena významu:** Vo vete *Ja som to urobil.* leží pri neutrálnom prejave dôraz na poslednom plnovýznamovom slove (*urobil*) – ide o nepríznakový dôraz. Ak sa dôraz zámerne presunie na zámeno (*JA som to urobil*), ide o **príznakový (citový) dôraz – emfázu**, ktorý mení význam výpovede na zdôraznenie osoby („to som urobil práve ja, nie niekto iný“).
 
 **Prestávka:** Vo vete *Videl som ho – nečakane – priamo pred školou.* pomlčky signalizujú **významovú pauzu**, ktorá vyčleňuje vsuvku a zároveň vytvára krátke napätie pred dokončením výpovede.
 
@@ -77,7 +77,7 @@ Všimnime si, že doplňovacia otázka *Kto ho režíroval?* má napriek otázne
 - **Zamieňanie kadencie a antikadencie** – vyslovenie zisťovacej otázky s klesavou melódiou namiesto stúpavej pôsobí neisto alebo znie ako oznam.
 - **Nesprávne umiestnenie vetného prízvuku** – môže úplne zmeniť zmysel výpovede (napr. presunutie dôrazu z jedného slova na iné mení, čo hovoriaci vyzdvihuje ako najdôležitejšie).
 - **Defektná pauza** – nadbytočná prestávka uprostred vetného úseku pôsobí neplynulo a sťažuje porozumenie.
-- **Monotónny prejav** – absencia tónovej a silovej modulácie robí reč nezrozumiteľnou a neposlucháčsky nezaujímavou.
+- **Monotónny prejav** – absencia tónovej a silovej modulácie robí reč nezrozumiteľnou a pre poslucháča nezaujímavou.
 - **Zámena prízvuku a dôrazu** – slovný prízvuk je v slovenčine vždy na prvej slabike a je nepohyblivý, dôraz (vetný prízvuk) je naopak pohyblivý a závisí od zámeru hovoriaceho; tieto dva javy sa nesmú stotožňovať.
 
 ## 6. Zhrnutie na ústnu odpoveď

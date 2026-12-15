@@ -14,11 +14,11 @@ tags:
 # L21 – Slovenská próza po roku 1945
 
 > [!abstract] Zadanie
-> Vývinové tendencie v slovenskej próze po r. 1945. ( A. Bednár – Kolíska, Mňačko – Ako chutí moc, D. Dušek, Kufor na sny)
+> Vývinové tendencie v slovenskej próze po r. 1945. (A. Bednár – Kolíska, Mňačko – Ako chutí moc, D. Dušek, Kufor na sny)
 
 ## 1. Vymedzenie a kontext
 
-Rok 1945 znamená koniec vojny, ale zásadnejší zlom pre literatúru priniesol až rok 1948 a nástup komunistického režimu, ktorý si podriadil kultúrnu politiku. Vývin slovenskej prózy po roku 1945 preto nemožno chápať ako plynulý proces – je to séria zlomov vynútených politickou situáciou, nie len prirodzeným literárnym vývinom.
+Rok 1945 znamená koniec vojny, ale zásadnejší zlom pre literatúru priniesol až rok 1948 a nástup komunistického režimu, ktorý si podriadil kultúrnu politiku. Vývin slovenskej prózy po roku 1945 preto nemožno chápať ako plynulý proces – je to séria zlomov vynútených politickou situáciou, nielen prirodzeným literárnym vývinom.
 
 Dajú sa rozlíšiť tieto etapy:
 

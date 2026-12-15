@@ -14,7 +14,7 @@ tags:
 # L03 – Svetový humanizmus a renesancia
 
 > [!abstract] Zadanie
-> Svetový humanizmus a renesancia - znaky, autori a ich tvorba - Shakespeare (Hamlet), Cervantes, Boccacio, Dante...
+> Svetový humanizmus a renesancia - znaky, autori a ich tvorba - Shakespeare (Hamlet), Cervantes, Boccaccio, Dante...
 
 ## 1. Vymedzenie a kontext
 

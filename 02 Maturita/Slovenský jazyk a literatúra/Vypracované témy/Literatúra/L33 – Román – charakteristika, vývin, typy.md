@@ -38,6 +38,9 @@ Román je **najrozsiahlejší epický žáner**, spravidla písaný prózou (vý
 - **[[Realizmus]] 19. storočia:** vrchol žánru – **spoločenský a psychologický román** (Balzac, Tolstoj, Dostojevskij), ktorý sa snaží objektívne a kriticky zobraziť dobovú spoločnosť.
 - **20. storočie:** na Slovensku vzniká **sociálno-psychologický román** medzivojnového obdobia ([[Jozef Cíger Hronský|J. C. Hronský]]), neskôr sa forma [[román|románu]] ďalej experimentálne obmieňa (napr. tzv. **nový román**, ktorý popiera tradičný dej a vystavanú postavu v prospech jazyka a podtextu).
 
+> [!note] Upresnenie k pikaresknému románu
+> Pikareskný (šibalský) román sleduje putovanie chudobného, prefíkaného hrdinu (pícaro) naprieč spoločnosťou; vzorovým príkladom je anonymný *Život Lazarilla z Tormesu* (1554). *Don Quijote* je predovšetkým paródiou na rytiersky román, pikareskné prvky (putovanie, epizodický dej) však obsahuje.
+
 ## 4. Typy románu
 
 | Typ románu | Charakteristika | Príklad |

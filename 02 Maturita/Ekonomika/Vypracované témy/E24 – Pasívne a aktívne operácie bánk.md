@@ -41,6 +41,9 @@ Všetky operácie obchodných bánk delíme na dve základné skupiny: **pasívn
 
 Vklady fyzických osôb chráni **[[Fond ochrany vkladov]]**, zriadený zákonom NR SR o ochrane vkladov účinným od 1. 7. 1996. Od 30. 12. 2010 poskytuje náhradu za nedostupný vklad vo výške **100 %** vkladu, najviac do výšky **100 000 €** na jedného vkladateľa v jednej banke.
 
+> [!note] Upresnenie k ochrane vkladov
+> Dnes Fond ochrany vkladov nechráni len vklady fyzických osôb – chránené sú aj vklady väčšiny právnických osôb (napr. bežných firiem); vylúčené sú najmä vklady bánk, poisťovní a iných finančných inštitúcií a orgánov verejnej moci.
+
 **AKTÍVNE OPERÁCIE** zahŕňajú **úverové operácie** a **investičnú činnosť** bánk. Banka tu vystupuje ako veriteľ, klient ako dlžník; bankovým úverom rozumieme dočasné poskytnutie peňazí za odplatu – úrok.
 
 *Krátkodobé úvery:*

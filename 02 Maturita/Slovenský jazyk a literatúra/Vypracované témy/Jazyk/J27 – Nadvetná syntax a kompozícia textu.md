@@ -18,7 +18,7 @@ tags:
 
 ## 1. Definícia a vymedzenie
 
-**Nadvetná (textová) syntax** je oblasť jazykovedy, ktorá skúma jednotky **väčšie ako jedna veta** – teda **text** ako celok, jeho vnútornú organizáciu a spôsoby, akými na seba jednotlivé vety a odseky nadväzujú. Kým veta a súvetie sú predmetom „klasickej" syntaxe, nadvetná syntax sa pýta, čo robí zo súboru viet **súvislý a zmysluplný text**, a nie len náhodné zoskupenie výpovedí.
+**Nadvetná (textová) syntax** je oblasť jazykovedy, ktorá skúma jednotky **väčšie ako jedna veta** – teda **text** ako celok, jeho vnútornú organizáciu a spôsoby, akými na seba jednotlivé vety a odseky nadväzujú. Kým veta a súvetie sú predmetom „klasickej“ syntaxe, nadvetná syntax sa pýta, čo robí zo súboru viet **súvislý a zmysluplný text**, a nie len náhodné zoskupenie výpovedí.
 
 Základné pojmy tejto oblasti sú:
 
@@ -60,7 +60,7 @@ Ukážka: *„Slovenčina patrí medzi slovanské jazyky. Tento jazyk sa vyvíja
 Rozbor nadväznosti:
 
 - Vo vete 2 zámeno **„Tento jazyk“** je gramatický kohézny prostriedok, ktorý odkazuje späť na tému prvej vety (*slovenčina*) – ide o **anaforické** (spätné) odkazovanie.
-- Slovo **„Obe reči“** vo vete 3 je lexikálny prostriedok (nahrádza opakovanie *slovenčina a čeština*) a zároveň zhŕňa informácie z predchádzajúcich viet.
+- Spojenie **„Obe reči“** vo vete 3 je lexikálny prostriedok (nahrádza opakovanie *slovenčina a čeština*) a zároveň zhŕňa informácie z predchádzajúcich viet.
 - **Aktuálne členenie**: v 1. vete je témou *slovenčina*, rémou *patrí medzi slovanské jazyky*; v 2. vete zostáva tá istá téma (*tento jazyk* = slovenčina) a pripája sa k nej nová réma – ide teda o tematickú postupnosť so **stálou (prierezovou) témou**, nie o reťazovú postupnosť, pri ktorej sa réma predchádzajúcej vety stáva témou nasledujúcej.
 - Spojka **„hoci“** signalizuje **prípustkový** vzťah medzi blízkosťou jazykov a ich postupným vzďaľovaním sa – ide o gramatický prostriedok kohézie na úrovni súvetia v rámci textu.
 

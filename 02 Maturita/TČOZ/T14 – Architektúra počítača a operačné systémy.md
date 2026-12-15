@@ -24,7 +24,7 @@ Osobný počítač tvoria najmä:
 
 Vo **von Neumannovej architektúre** sú program aj dáta v spoločnej pamäti a komunikujú s CPU po spoločnej zbernici. Jednoduchá bloková schéma je `CPU ↔ zbernica ↔ pamäť + vstup/výstup`. Výhodou je flexibilita, nevýhodou zdieľaná cesta a takzvané von Neumannovo hrdlo.
 
-V **Harvardskej architektúre** sú programová a dátová pamäť oddelené a môžu mať samostatné zbernice. Modifikovaná Harvardova architektúra kombinuje princípy; používa sa v mnohých procesoroch s oddelenými cache pre inštrukcie a dáta. Pri návrhu blokovej schémy treba označiť CPU, pamäť, zbernice, radiče a I/O, nie iba jednotlivé periférie.
+V **harvardskej architektúre** sú programová a dátová pamäť oddelené a môžu mať samostatné zbernice. Modifikovaná Harvardova architektúra kombinuje princípy; používa sa v mnohých procesoroch s oddelenými cache pre inštrukcie a dáta. Pri návrhu blokovej schémy treba označiť CPU, pamäť, zbernice, radiče a I/O, nie iba jednotlivé periférie.
 
 ## Druhy pamätí
 
@@ -158,7 +158,7 @@ PC sa skladá z CPU, základnej dosky, RAM, úložiska, zdroja, GPU, sieťového
 > CPU, základná doska (čipset, UEFI, sloty), RAM, úložisko SSD/HDD, zdroj, GPU,
 > sieťová karta, chladenie, vstupno-výstupné zariadenia.
 
-> [!question]- Porovnaj von Neumannovu a Harvardskú architektúru.
+> [!question]- Porovnaj von Neumannovu a harvardskú architektúru.
 > Von Neumann: spoločná pamäť a zbernica pre program aj dáta, flexibilná, ale
 > úzke hrdlo. Harvard: oddelená pamäť programu a dát, súčasný prístup,
 > mikrokontroléry a cache L1.

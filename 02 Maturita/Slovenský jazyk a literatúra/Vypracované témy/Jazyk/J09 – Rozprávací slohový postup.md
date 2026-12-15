@@ -37,7 +37,7 @@ Rozprávací (naratívny) [[slohový postup]] je **dynamický** spôsob spracova
 
 **Dialóg, replika, vnútorný monológ**
 
-- **Dialóg** je rozhovor dvoch alebo viacerých postáv, zložený z jednotlivých replík, ktoré sa striedajú. Uvádza sa uvádzacou vetou (pred, za alebo v strede priamej reči) a graficky sa v slovenčine zvyčajne označuje pomlčkou na začiatku riadku alebo úvodzovkami.
+- **Dialóg** je rozhovor dvoch alebo viacerých postáv, zložený z jednotlivých replík, ktoré sa striedajú. Uvádza sa uvádzacou vetou (pred, za alebo v strede priamej reči) a graficky sa v slovenčine zvyčajne označuje pomlčkou na začiatku riadka alebo úvodzovkami.
 - **Replika** je jedna súvislá výpoveď jednej postavy v rámci dialógu – jeden „ťah" v rozhovore.
 - **Vnútorný monológ** je nevyslovená, vnútorná reč postavy, ktorou postava vyjadruje svoje myšlienky, pocity a [[úvaha|úvahy]] bez toho, aby mala poslucháča. V krajnej podobe (tzv. prúd vedomia) môže byť útržkovitý a asociatívny – zachytáva plynutie myslenia postavy tak, ako prichádza.
 
@@ -97,7 +97,7 @@ Rozprávací [[slohový postup]] dynamicky zachytáva dej v časovej postupnosti
 > priama reč postáv (dialóg, monológ, vnútorný monológ).
 
 > [!question]- Čo je dialóg a replika?
-> Dialóg – rozhovor dvoch a viacerých postáv. Replika – jedna súvislá výpoveď
+> Dialóg – rozhovor dvoch alebo viacerých postáv. Replika – jedna súvislá výpoveď
 > jednej postavy v dialógu.
 
 > [!question]- Čo je vnútorný monológ a prúd vedomia?

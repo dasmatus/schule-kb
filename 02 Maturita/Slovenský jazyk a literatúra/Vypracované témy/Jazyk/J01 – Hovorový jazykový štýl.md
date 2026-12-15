@@ -21,7 +21,7 @@ tags:
 - Slúži na bežnú, každodennú komunikáciu v neoficiálnych, súkromných a poloformálnych situáciách (rodina, priatelia, spolužiaci, susedia).
 - Je to primárne štýl **hovorenej** podoby jazyka, dialogický a bezprostredný; sekundárne sa realizuje aj písomne (SMS, chat, súkromný list, odkaz).
 - Základná funkcia je **komunikačná (dorozumievacia)**, sprevádzaná funkciou kontaktovou (udržiavanie vzťahu) a expresívnou (vyjadrenie postoja, citu).
-- Na rozdiel od ostatných štýlov je jediný, ktorý v obmedzenej miere pripúšťa aj bežne rozšírené nespisovné prostriedky (hovorové slová, slang), no sám osebe zostáva štýlom **spisovného** jazyka.
+- Na rozdiel od väčšiny ostatných štýlov v obmedzenej miere pripúšťa aj bežne rozšírené nespisovné prostriedky (napr. slang), no sám osebe zostáva štýlom **spisovného** jazyka.
 
 ## 2. Znaky a vlastnosti
 - **Neoficiálnosť a spontánnosť** – prejav vzniká väčšinou nepripravene, priamo v [[komunikácia|komunikačnej]] situácii.
@@ -48,7 +48,7 @@ Ukážka: *"No vieš čo, ja som si to vôbec nevšimol, fakt. Bež radšej ty, 
 Rozbor:
 - **častica "no"** na začiatku výpovede – kontaktový a výplňový prvok typický pre spontánnu reč;
 - **kontaktový výraz "vieš čo"** – nadväzovanie kontaktu s poslucháčom;
-- **hovorové slovo "fakt"** namiesto spisovného "naozaj" – bežne tolerovaný hovorový výraz;
+- **hovorové slovo "fakt"** namiesto neutrálneho "naozaj" – spisovný hovorový výraz;
 - **frazeologizované spojenie "kopu roboty"** namiesto neutrálneho "veľa práce" – expresívne vyjadrenie množstva;
 - **krátke, jednoduché a rozkazovacie vety** ("Bež radšej ty.") – typická jednoduchá syntax hovoreného prejavu;
 - **situačnosť** – výpoveď je štylisticky voľná, opiera sa o kontext situácie, nie o úplnú vetnú stavbu.

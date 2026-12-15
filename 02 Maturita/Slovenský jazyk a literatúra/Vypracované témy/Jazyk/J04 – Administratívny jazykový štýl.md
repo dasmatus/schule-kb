@@ -52,7 +52,7 @@ Rozbor:
 - **explicitné pomenovanie predmetu žiadosti** – "potvrdenie o návšteve školy" – jednoznačnosť, žiadny priestor na dvojzmyselnosť.
 
 ## 5. Časté chyby a na čo si dať pozor
-- Neplietať [[administratívny štýl]] s náučným – oba sú vecné a neosobné, no administratívny štýl **rieši konkrétny právny/úradný úkon**, kým [[náučný štýl]] **sprostredkúva poznatky**.
+- Nepliesť si [[administratívny štýl]] s náučným – oba sú vecné a neosobné, no administratívny štýl **rieši konkrétny právny/úradný úkon**, kým [[náučný štýl]] **sprostredkúva poznatky**.
 - Pri písaní žiadosti či [[životopis|životopisu]] netreba používať citovo zafarbené slová ani [[frazeologizmus|frazeologizmy]] – to je chyba proti štýlovej norme.
 - Dbať na to, že rôzne útvary majú **odlišnú záväznú štruktúru** (žiadosť ≠ zápisnica ≠ zmluva) – pri ústnej odpovedi je vhodné vedieť aspoň v skratke opísať štruktúru jedného-dvoch útvarov.
 - Nezabúdať spomenúť **grafickú stránku** (hlavička, dátum, podpis) ako znak štýlu, nielen lexiku.

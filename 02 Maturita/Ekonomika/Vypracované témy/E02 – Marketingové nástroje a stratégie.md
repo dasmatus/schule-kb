@@ -73,7 +73,7 @@ Téma nemá číselný výpočet, podstatný je **postup zostavenia marketingove
 - **Place** – vlastný e-shop, doprava kuriérom alebo výdajnými boxmi, prípadne kamenná predajňa/výdajné miesto v Bratislave.
 - **Promotion** – SEO a PPC reklama, prezentácia na sociálnych sieťach, recenzie a videá s rozbalením produktu, vernostný program pre opakovaných zákazníkov.
 
-Ak by takýto e-shop doteraz predával iba komponenty pre stolné počítače na slovenskom trhu a rozhodol sa **rozšíriť sortiment o notebooky a herné príslušenstvo** (nový výrobok na existujúcom trhu), ide o **stratégiu diferenciácie výrobkov** – vyžaduje si prieskum, akým notebookom dávajú slovenskí zákazníci prednosť, a investíciu do propagácie novej kategórie. Ak by naopak so svojím súčasným sortimentom začal predávať aj na český trh, ide o **stratégiu rozšírenia trhu**.
+Ak by takýto e-shop doteraz predával iba komponenty pre stolné počítače na slovenskom trhu a rozhodol sa **rozšíriť sortiment o notebooky a herné príslušenstvo** (nový výrobok na existujúcom trhu), ide o **stratégiu diferenciácie výrobkov** – vyžaduje si prieskum, akým notebookom dávajú slovenskí zákazníci prednosť, a investíciu do propagácie novej kategórie. Ak by naopak so svojím súčasným sortimentom začal predávať aj na českom trhu, ide o **stratégiu rozšírenia trhu**.
 
 ## 5. Zhrnutie na ústnu odpoveď
 

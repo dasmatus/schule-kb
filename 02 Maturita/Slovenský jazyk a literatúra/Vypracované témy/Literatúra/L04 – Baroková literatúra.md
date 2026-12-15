@@ -44,7 +44,7 @@ Slovo „barok“ pôvodne označovalo nepravidelnú, zvláštne tvarovanú perl
 - **téma:** prostredníctvom obrazov zo života valachov a bačov (pastierov oviec) podáva Gavlovič mravoučné [[úvaha|úvahy]] o živote, smrti, spravodlivosti, práci a láske k blížnemu, ale aj kritiku spoločenských neduhov
 - **[[rozprávač]]/postavy:** [[rozprávač]] v úlohe učiteľa (bača) sa prihovára svojim „žiakom“ (valachom); forma je blízka podobenstvu a ľudovej múdrosti
 - **hlavná myšlienka:** kresťanská mravouka podaná zrozumiteľne a ľudovo, s využitím obrazov z bežného vidieckeho života – spojenie učenej barokovej poézie so slovenským ľudovým prostredím
-- **jazyk:** dielo je písané slovakizovanou češtinou (bibličtinou) s výraznými prvkami západoslovenského (trenčianskeho) nárečia z okolia Pruského, kde Gavlovič ako františkán pôsobil, čím sa stáva dôležitým predstupňom neskoršej spisovnej slovenčiny
+- **jazyk:** dielo je písané slovakizovanou češtinou (tzv. kultúrnou západoslovenčinou) s výraznými prvkami západoslovenského (trenčianskeho) nárečia z okolia Pruského, kde Gavlovič ako františkán pôsobil, čím sa stáva dôležitým predstupňom neskoršej spisovnej slovenčiny
 
 > [!info] Valaská škola mravúv stodola — čo je overené
 > **Rok vzniku: 1755. Rok prvého knižného vydania: 1830 – 1831** (dielo teda
@@ -72,7 +72,7 @@ Popri veršovanej didaktickej poézii patrí k barokovým žánrom aj **kázeň*
 
 ## 6. Zhrnutie na ústnu odpoveď
 
-Barok stavia na kontraste pozemského a večného a na silnom náboženskom cite. Slovenská baroková literatúra sa delí na katolícku a protestantskú líniu; [[Hugolín Gavlovič|Gavlovičova]] Valaská škola mravúv stodola je vrcholom katolíckej didaktickej poézie – mravoučné posolstvo v nej autor podáva prostredníctvom ľudového, valašského prostredia a jazyka blízkeho vtedajšiemu ľudu. Práve spojenie učenej, kazateľsky školenej poézie s domácim, ľudovým prostredím robí z Gavlovičovho diela jeden z najvýraznejších dokladov toho, že aj [[Baroková literatúra|barokový]] autor dokázal písať zrozumiteľne pre bežného čitateľa svojej doby.
+Barok stavia na kontraste pozemského a večného a na silnom náboženskom cite. Slovenská baroková literatúra sa delí na katolícku a protestantskú líniu; [[Hugolín Gavlovič|Gavlovičova]] Valaská škola mravúv stodola je vrcholom katolíckej didaktickej poézie – mravoučné posolstvo v nej autor podáva prostredníctvom ľudového, valaského prostredia a jazyka blízkeho vtedajšiemu ľudu. Práve spojenie učenej, kazateľsky školenej poézie s domácim, ľudovým prostredím robí z Gavlovičovho diela jeden z najvýraznejších dokladov toho, že aj [[Baroková literatúra|barokový]] autor dokázal písať zrozumiteľne pre bežného čitateľa svojej doby.
 
 ## Súvisiace poznámky
 

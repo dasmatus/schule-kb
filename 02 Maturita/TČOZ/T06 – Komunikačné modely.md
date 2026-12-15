@@ -105,7 +105,7 @@ súčet hlavičky, **zdrojová** a **cieľová IP adresa**. Hlavička má minim�
 | **hromadnosť** (všeobecnosť) | rieši celú triedu úloh, nie jeden prípad |
 | **rezultatívnosť** | pre správny vstup dá výsledok |
 | **elementárnosť** | skladá sa z jednoduchých, vykonateľných krokov |
-| **efektívnosť** | používa primerane času a pamäte |
+| **efektívnosť** | používa primerane veľa času a pamäte |
 
 Algoritmus sa dá zapísať **slovne**, **pseudokódom**, **vývojovým diagramom**
 alebo priamo v **programovacom jazyku** (pozri

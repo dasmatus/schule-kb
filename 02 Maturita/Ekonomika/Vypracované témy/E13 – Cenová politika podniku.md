@@ -58,7 +58,7 @@ Ide o spodnú hranicu ceny, pri ktorej firma nedosahuje zisk ani stratu. Ak firm
 
 Predajná cena = 395 × 1,15 = **454,25 €/ks**
 
-Ak firma tento produkt zároveň predáva IT reselleru, ktorý odoberie naraz 50 kusov, môže mu poskytnúť **[[Rabat|množstvový rabat]]** vo výške napríklad 5 % z ceny:
+Ak firma tento produkt zároveň predáva IT resellerovi, ktorý odoberie naraz 50 kusov, môže mu poskytnúť **[[Rabat|množstvový rabat]]** vo výške napríklad 5 % z ceny:
 
 Cena po rabate = 454,25 × (1 − 0,05) = 454,25 − 22,71 = **431,54 €/ks**
 

@@ -44,6 +44,9 @@ Rozdiel medzi výnosmi a nákladmi za určité obdobie (spravidla kalendárny ro
 
 **Členenie [[Výnosy|výnosov]]** je obdobné: **druhové** (tržby za vlastné výkony, zmena stavu zásob, aktivovanie výkonov vlastnej činnosti, finančné a mimoriadne výnosy), **podľa spôsobu realizácie** (tržby z predaja externému odberateľovi, vnútroorganizačné výnosy, ostatné výnosy) a **podľa charakteru činnosti** (bežná a mimoriadna činnosť).
 
+> [!note] Upresnenie k mimoriadnej činnosti
+> Členenie na bežnú a mimoriadnu činnosť je učebnicové. Podľa súčasných slovenských účtovných predpisov (v nadväznosti na smernicu EÚ 2013/34/EÚ) sa mimoriadne náklady a výnosy vo výkaze ziskov a strát samostatne nevykazujú – rozlišuje sa len hospodárska a finančná činnosť.
+
 | Hľadisko | Náklady | Výnosy |
 | --- | --- | --- |
 | Podstata | úbytok majetku v peniazoch | prírastok majetku/výkonu v peniazoch |

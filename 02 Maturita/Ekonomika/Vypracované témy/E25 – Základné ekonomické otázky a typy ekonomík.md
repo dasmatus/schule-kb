@@ -47,7 +47,7 @@ tags:
 
 ## 3. Postup / vzorce / výpočet
 
-Táto téma je čisto teoretická, výpočet neobsahuje. Namiesto vzorca možno postup „vyriešenia" troch ekonomických otázok v jednotlivých typoch ekonomík zhrnúť do schémy:
+Táto téma je čisto teoretická, výpočet neobsahuje. Namiesto vzorca možno postup „vyriešenia“ troch ekonomických otázok v jednotlivých typoch ekonomík zhrnúť do schémy:
 
 | Ekonomická otázka | Tradičná | Príkazová | Trhová / zmiešaná |
 | --- | --- | --- | --- |

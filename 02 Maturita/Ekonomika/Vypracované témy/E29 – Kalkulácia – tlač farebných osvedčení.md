@@ -18,7 +18,7 @@ tags:
 
 ## 1. Vymedzenie pojmu
 
-**[[Kalkulácia]]** je spôsob zisťovania alebo stanovenia nákladov, ceny alebo iných hodnotových veličín na kalkulačnú jednotku (napr. na jeden výrobok, jednu službu, jedno osvedčenie). Pri rozhodovaní typu „vyrobiť/zabezpečiť vo vlastnej réžii, alebo objednať externe" (tzv. rozhodnutie **vyrobiť, alebo kúpiť**) sa kalkulácia opiera o rozdelenie nákladov na:
+**[[Kalkulácia]]** je spôsob zisťovania alebo stanovenia nákladov, ceny alebo iných hodnotových veličín na kalkulačnú jednotku (napr. na jeden výrobok, jednu službu, jedno osvedčenie). Pri rozhodovaní typu „vyrobiť/zabezpečiť vo vlastnej réžii, alebo objednať externe“ (tzv. rozhodnutie **vyrobiť, alebo kúpiť**) sa kalkulácia opiera o rozdelenie nákladov na:
 
 - **fixné (zriaďovacie) náklady** – nemenia sa s objemom výroby (napr. obstaranie tlačiarne),
 - **variabilné (prevádzkové) náklady** – rastú úmerne s počtom vyrobených kusov (napr. spotrebný materiál na jedno osvedčenie).
@@ -26,7 +26,7 @@ tags:
 Firma vykonávajúca školenia a skúšky z **elektrotechnickej spôsobilosti** vydáva účastníkom po úspešnom absolvovaní **osvedčenie** (doklad o odbornej spôsobilosti). Podľa zadania ide o vyhlášku č. 508/2009 Z. z., ktorá upravuje podrobnosti o zaistení bezpečnosti a ochrany zdravia pri práci s vyhradenými technickými zariadeniami vrátane elektrických, a teda aj podmienky a stupne odbornej spôsobilosti elektrotechnikov. Firma musí ročne vytlačiť **5 000 farebných osvedčení**.
 
 > [!info] Overené
-> Presný celý názov predpisu (podľa [slov-lex.sk](https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/)) je: *„Vyhláška Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 508/2009 Z. z., ktorou sa ustanovujú podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci s technickými zariadeniami tlakovými, zdvíhacími, elektrickými a plynovými a ktorou sa ustanovujú technické zariadenia, ktoré sa považujú za vyhradené technické zariadenia."* Ide teda o vyhlášku spoločnú pre viaceré typy vyhradených technických zariadení, elektrické sú len jednou z nich. Stupne odbornej spôsobilosti v elektrotechnike upravujú **§ 20 – 24** (poučená osoba, elektrotechnik, samostatný elektrotechnik, elektrotechnik na riadenie činnosti/prevádzky, revízny technik), náležitosti dokladov k jednotlivým stupňom rieši **príloha č. 11**. Keďže sa táto vyhláška priebežne novelizuje, presné aktuálne znenie paragrafov si pred maturitou over na slov-lex.sk.
+> Presný celý názov predpisu (podľa [slov-lex.sk](https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/)) je: *„Vyhláška Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 508/2009 Z. z., ktorou sa ustanovujú podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci s technickými zariadeniami tlakovými, zdvíhacími, elektrickými a plynovými a ktorou sa ustanovujú technické zariadenia, ktoré sa považujú za vyhradené technické zariadenia.“* Ide teda o vyhlášku spoločnú pre viaceré typy vyhradených technických zariadení, elektrické sú len jednou z nich. Stupne odbornej spôsobilosti v elektrotechnike upravujú **§ 20 – 24** (poučená osoba, elektrotechnik, samostatný elektrotechnik, elektrotechnik na riadenie činnosti/prevádzky, revízny technik), náležitosti dokladov k jednotlivým stupňom rieši **príloha č. 11**. Keďže sa táto vyhláška priebežne novelizuje, presné aktuálne znenie paragrafov si pred maturitou over na slov-lex.sk.
 
 ## 2. Členenie a charakteristika
 
@@ -73,7 +73,7 @@ Pri reálnom rozhodovaní by firma navyše zohľadnila aj **riziká**, ktoré č
 
 ## 5. Zhrnutie na ústnu odpoveď
 
-- Rozhodnutie „vlastná tlač vs. externý dodávateľ" je typické rozhodnutie **vyrobiť, alebo kúpiť**, riešené porovnaním fixných a variabilných nákladov.
+- Rozhodnutie „vlastná tlač vs. externý dodávateľ“ je typické rozhodnutie **vyrobiť, alebo kúpiť**, riešené porovnaním fixných a variabilných nákladov.
 - Kritický objem = fixné náklady vlastného riešenia : (cena externe − variabilné náklady vlastného riešenia na kus).
 - Pod kritickým objemom je výhodnejšie externé obstaranie, nad ním vlastná výroba/tlač.
 - V modelovom príklade s fixnými nákladmi 950 €, cenou 0,60 €/ks externe a 0,25 €/ks vlastnými nákladmi vychádza kritický objem cca 2 715 ks – pri požadovaných 5 000 ks ročne sa preto oplatí vlastná tlačiareň (úspora cca 800 €/rok).

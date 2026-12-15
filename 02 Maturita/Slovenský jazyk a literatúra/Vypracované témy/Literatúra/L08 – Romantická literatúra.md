@@ -14,7 +14,7 @@ tags:
 # L08 – Romantická literatúra
 
 > [!abstract] Zadanie
-> Romantická literatúra - znaky, predstavitelia, lit. diela , A.S.Puškin – Kapitánova dcéra, V. Hugo, lord Byron, E.A. Poe
+> Romantická literatúra - znaky, predstavitelia, lit. diela, A. S. Puškin – Kapitánova dcéra, V. Hugo, lord Byron, E.A. Poe
 
 ## 1. Vymedzenie a kontext
 

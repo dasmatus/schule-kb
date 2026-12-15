@@ -15,13 +15,13 @@ aktualizované: 2026-11-28
 # L20 – Svetová literatúra po roku 1945
 
 > [!abstract] Zadanie
-> Literárne smery vo svetovej literatúre po r. 1945.(Salinger – Kto chytá v žite a ...)
+> Literárne smery vo svetovej literatúre po r. 1945. (Salinger – Kto chytá v žite a ...)
 
 ## 1. Vymedzenie a kontext
 
 Po roku 1945 sa svetová literatúra vyrovnáva s dôsledkami druhej svetovej vojny, holokaustu a totalitných režimov. Dôvera v rozum, pokrok a zmysel dejín, ktorá formovala predchádzajúce generácie, je hlboko otrasená. Z tejto krízy hodnôt vyrastá niekoľko nových myšlienkových a umeleckých prúdov – **existencializmus**, **beat generation** a **divadlo absurdna**. Spoločným menovateľom je pocit odcudzenia jednotlivca, kritika pokryteckej a konzumnej spoločnosti a hľadanie autentického spôsobu bytia.
 
-Politický rámec určila **bipolarita sveta** a **studená vojna** (Kórea, Vietnam, hrozba jadrovej vojny). Politické hranice ovplyvnili slobodu tvorby a kontrolu kultúry. V západnom bloku sa popri sebe rozvíjali neorealizmus, existencializmus, beatnici, rozhnevaní mladí muži, nový román, absurdná dráma, epické divadlo, magický realizmus, fantastická literatúra a postmodernizmus. Vo východnom bloku dominoval **socialistický realizmus** v oficiálnej, exilovej a samizdatovej podobe.
+Politický rámec určila **bipolarita sveta** a **studená vojna** (Kórea, Vietnam, hrozba jadrovej vojny). Politické hranice ovplyvnili slobodu tvorby a kontrolu kultúry. V západnom bloku sa popri sebe rozvíjali neorealizmus, existencializmus, beatnici, rozhnevaní mladí muži, nový román, absurdná dráma, epické divadlo, magický realizmus, fantastická literatúra a postmodernizmus. Vo východnom bloku dominoval **socialistický realizmus**; literatúra tu existovala v oficiálnej, exilovej a samizdatovej podobe.
 
 ## 2. Znaky jednotlivých smerov
 
@@ -58,7 +58,7 @@ Politický rámec určila **bipolarita sveta** a **studená vojna** (Kórea, Vie
 - **Rozprávač:** 1. osoba – subjektivizovaný (nespoľahlivý) [[rozprávač]]; rozprávanie je retrospektívne, Holden spomína zo sanatória s odstupom jedného roka.
 - **Dej:** **Holden Caulfield** je po štvrtom vylúčení z internátu Pencey (prepadol zo štyroch predmetov) niekoľko dní v New Yorku. Utečie o tri dni skôr, aby sa vyhol rodičom; nocuje v lacnom hoteli Edmont, blúdi po baroch a džezových kluboch, stretne prostitútku Sunny, taxikárov a mníšky, tajne navštívi sestru Phoebe a napokon sa psychicky zrúti.
 - **Postavy:** Holden – citlivý, zraniteľný mladík, ktorý si pod maskou cynizmu a rebélie chráni vlastnú zraniteľnosť; jeho mladšia sestra **Phoebe** je [[symbol|symbolom]] detskej nevinnosti, ktorú chce chrániť; zosnulý brat **Allie** (leukémia), starší brat **D. B.** (spisovateľ, ktorý odišiel do Hollywoodu), spolužiaci **Stradlater** a **Luce**.
-- **Symbol:** názov diela odkazuje na pieseň/báseň Roberta Burnsa, ktorú spomína Phoebe, a na Holdenovu predstavu seba samého ako záchrancu – chcel by byť tým, kto chytá deti hrajúce sa v žite skôr, než spadnú z priepasti do sveta dospelých, teda do sveta faloše a pokrytectva. Priepasť je symbolom dospelosti; Holden si uvedomuje, že jeho predstava je bláznivá.
+- **Symbol:** názov diela odkazuje na pieseň/báseň Roberta Burnsa, ktorú Holden cituje nesprávne („catch“ namiesto „meet“) a Phoebe ho opraví, a na Holdenovu predstavu seba samého ako záchrancu – chcel by byť tým, kto chytá deti hrajúce sa v žite skôr, než spadnú z priepasti do sveta dospelých, teda do sveta faloše a pokrytectva. Priepasť je symbolom dospelosti; Holden si uvedomuje, že jeho predstava je bláznivá.
 - **Jazyk:** hovorový, slangový, typický pre rozprávanie mladého Američana – jazyk sám je charakterizačným prostriedkom postavy.
 - **Hlavná myšlienka:** kritika povrchnosti a pokrytectva („falošnosti“) dospelej spoločnosti, potreba chrániť detskú nevinnosť pred jej stratou; hranica dospelosti ako bolestivý prechod a nostalgický návrat k detstvu.
 - **Kontext vzniku:** román vyšiel v roku 1951 a stal sa kultovým; zákazy v školských knižniciach jeho šírenie ešte zrýchlili. Salinger sa po úspechu stiahol do ústrania (Cornish, New Hampshire).
@@ -70,7 +70,7 @@ Politický rámec určila **bipolarita sveta** a **studená vojna** (Kórea, Vie
 - **[[Existencializmus]] ako filozofický a literárny smer** – kľúčové pojmy: absurdno (rozpor medzi túžbou človeka po zmysle a mlčaním sveta), hraničná situácia (extrémna situácia, v ktorej sa odhaľuje pravá podstata postavy), sloboda a zodpovednosť voľby.
 - **[[Divadlo absurdna]] – kompozičné špecifiká:** cyklická [[kompozícia]] (dej sa vracia na začiatok bez posunu), absencia gradácie a klasického rozuzlenia, groteskný dialóg, v ktorom postavy hovoria „popri sebe“.
 - **Symbol a motív** – [[symbol]] nesie prenesený, hlbší význam presahujúci doslovný text (žito a priepasť u Salingera), motív je opakujúci sa významový prvok textu.
-- **Rozprávač** – ich-forma, retrospektívny [[rozprávač]], ktorý hodnotí udalosti so odstupom od ich prežívania v momente deja.
+- **Rozprávač** – ich-forma, retrospektívny [[rozprávač]], ktorý hodnotí udalosti s odstupom od ich prežívania v momente deja.
 - **Hovorový štýl ako charakterizačný prostriedok** – jazyk postavy (slang, opakovanie slov, neúplné vety) vypovedá o jej veku, vzdelaní a psychickom rozpoložení.
 
 ## 6. Zhrnutie na ústnu odpoveď
@@ -133,7 +133,7 @@ Povojnová svetová literatúra reaguje na krízu hodnôt spôsobenú druhou sve
 > a Strana; hlavný hrdina Winston Smith sa vzoprie a je zlomený mučením.
 
 > [!question]- O čom je Sto rokov samoty?
-> Román-kronika o rodu Buendiovcov a meste Macondo; samota, cyklický čas,
+> Román-kronika o rode Buendiovcov a meste Macondo; samota, cyklický čas,
 > magický realizmus a podobenstvo o histórii Latinskej Ameriky.
 
 ## Zdroje z učebnice Literatúra IV

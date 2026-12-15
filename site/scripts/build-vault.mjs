@@ -5,7 +5,11 @@
 // backlinks, simple Dataview TABLE/LIST queries and .canvas mind maps.
 // Callouts and ==highlights== are rendered by plugins/remark-obsidian.mjs.
 //
-// Output (all gitignored): docs/, static/attachments/, src/data/canvas/
+// The maturita themes' self-test callouts also become the Leitner deck
+// (src/data/leitner.json, played at /karticky by src/pages/karticky.jsx).
+//
+// Output (all gitignored): docs/, static/attachments/, src/data/canvas/,
+// src/data/leitner.json
 
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -18,6 +22,7 @@ const VAULT = path.resolve(process.env.VAULT_DIR ?? path.join(SITE, '..'));
 const OUT_DOCS = path.join(SITE, 'docs');
 const OUT_ATT = path.join(SITE, 'static', 'attachments');
 const OUT_CANVAS = path.join(SITE, 'src', 'data', 'canvas');
+const OUT_DECK = path.join(SITE, 'src', 'data', 'leitner.json');
 
 const REPO_URL =
   process.env.GITHUB_SERVER_URL && process.env.GITHUB_REPOSITORY
@@ -82,6 +87,9 @@ function parseFrontmatter(text) {
   }
   return { data: typeof data === 'object' ? data : {}, body: text.slice(m[0].length) };
 }
+
+// Slovak plural: 1 kartičku, 2–4 kartičky, 5+ kartičiek
+const plural = (n, one, few, many) => (n === 1 ? one : n >= 2 && n <= 4 ? few : many);
 
 const asArray = (v) => (v == null ? [] : Array.isArray(v) ? v : [v]);
 
@@ -500,6 +508,107 @@ function propertiesCallout(note) {
   return lines.join('\n');
 }
 
+// ---------------------------------------------------------------- flashcards
+
+// A maturita theme is a note in "02 Maturita" named like "E07 – …"; its
+// "> [!question]- Otázka" callouts (answer on the following "> " lines) are
+// the cards. Ids hash the question, so editing an answer keeps the progress.
+const SUBJECTS = [
+  { id: 'E', label: 'Ekonomika' },
+  { id: 'T', label: 'TČOZ' },
+  { id: 'J', label: 'Slovenčina – jazyk' },
+  { id: 'L', label: 'Slovenčina – literatúra' },
+];
+const THEME_RE = /^([ETJL])(\d{2}) – (.+)$/;
+const QUESTION_RE = /^>[ \t]*\[!(?:question|help|faq)\][-+]?[ \t]*(.*)$/i;
+
+function fnv1a(s) {
+  let h = 0x811c9dc5;
+  for (const ch of s) h = Math.imul(h ^ ch.codePointAt(0), 0x01000193) >>> 0;
+  return h.toString(36);
+}
+
+// Card text is our own vault, but it is still escaped: only this tiny subset
+// of markdown turns into HTML (wikilinks become their label).
+function cardInline(s) {
+  return escHtml(
+    s.replace(/!?\[\[([^\]]+)\]\]/g, (all, inner) => {
+      const { file, heading, label } = parseLinkInner(inner);
+      return label || (heading ? `${file} › ${heading}` : file);
+    }),
+  )
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?![*\w])/g, '$1<em>$2</em>')
+    .replace(/(^|[^\w])_([^_\s][^_]*?)_(?![\w])/g, '$1<em>$2</em>')
+    .replace(/==([^=]+)==/g, '<mark>$1</mark>')
+    .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+}
+
+function cardBlocks(lines) {
+  const out = [];
+  let para = [];
+  let list = null; // { tag, start, items }
+  const flushPara = () => { if (para.length) out.push(`<p>${cardInline(para.join(' '))}</p>`); para = []; };
+  const flushList = () => {
+    if (!list) return;
+    const start = list.tag === 'ol' && list.start !== 1 ? ` start="${list.start}"` : '';
+    out.push(`<${list.tag}${start}>${list.items.map((i) => `<li>${cardInline(i)}</li>`).join('')}</${list.tag}>`);
+    list = null;
+  };
+  for (const raw of lines) {
+    const line = raw.trim();
+    // as in CommonMark: only an ordered list starting at 1 interrupts a paragraph
+    const item = line.match(/^(?:([-*+])|(\d{1,9})[.)])\s+(.*)$/);
+    const startsList = item && (list || !para.length || item[1] || item[2] === '1');
+    if (!line) { flushPara(); flushList(); continue; }
+    if (startsList) {
+      flushPara();
+      const tag = item[1] ? 'ul' : 'ol';
+      if (list?.tag !== tag) { flushList(); list = { tag, start: Number(item[2] ?? 1), items: [] }; }
+      list.items.push(item[3]);
+    } else if (list) {
+      list.items[list.items.length - 1] += ' ' + line; // lazy continuation
+    } else {
+      para.push(line);
+    }
+  }
+  flushPara();
+  flushList();
+  return out.join('');
+}
+
+const deckThemes = [];
+const deckCards = [];
+const cardsByNote = new Map();
+for (const note of notes.values()) {
+  const m = note.rel.startsWith('02 Maturita/') && note.base.match(THEME_RE);
+  if (!m) continue;
+  const code = m[1] + m[2];
+  const lines = splitFences(note.body).map((c) => (c.type === 'text' ? c.text : '')).join('\n').split('\n');
+  const seen = new Set();
+  let count = 0;
+  for (let i = 0; i < lines.length; i++) {
+    const q = lines[i].match(QUESTION_RE);
+    if (!q || !q[1].trim()) continue;
+    const answer = [];
+    while (i + 1 < lines.length && /^>/.test(lines[i + 1])) answer.push(lines[++i].replace(/^>[ \t]?/, ''));
+    if (!answer.some((l) => l.trim())) continue;
+    let id = `${code}-${fnv1a(q[1].trim().toLowerCase())}`;
+    while (seen.has(id)) id += '+';
+    seen.add(id);
+    deckCards.push({ id, t: code, q: cardInline(q[1].trim()), a: cardBlocks(answer) });
+    count++;
+  }
+  if (!count) continue;
+  cardsByNote.set(note, { code, count });
+  deckThemes.push({ code, subject: m[1], title: m[3], route: note.route });
+}
+const subjectOrder = new Map(SUBJECTS.map((s, i) => [s.id, i]));
+deckThemes.sort((a, b) => subjectOrder.get(a.subject) - subjectOrder.get(b.subject) || collator.compare(a.code, b.code));
+const themeOrder = new Map(deckThemes.map((t, i) => [t.code, i]));
+deckCards.sort((a, b) => themeOrder.get(a.t) - themeOrder.get(b.t)); // stable: keeps question order
+
 // ---------------------------------------------------------------- write notes
 
 fs.rmSync(OUT_DOCS, { recursive: true, force: true });
@@ -541,6 +650,12 @@ for (const n of notes.values()) {
 
 for (const note of notes.values()) {
   let body = note.out;
+
+  const deck = cardsByNote.get(note);
+  if (deck) {
+    const cta = `<div class="leitner-cta">\n\n[🗂️ Precvičiť ${deck.count} ${plural(deck.count, 'kartičku', 'kartičky', 'kartičiek')} v Leitnerovej krabici](/karticky?tema=${deck.code})\n\n</div>`;
+    body = body.replace(/^## Kontrolné otázky[ \t]*$/m, (h) => `${h}\n\n${cta}`);
+  }
 
   const refs = (backlinks.get(note) ?? []).sort((a, b) => collator.compare(a.title, b.title));
   const list = refs.map((r) => `- [${escLabel(r.title)}](${relLink(note.outRel, r.outRel)})`).join('\n');
@@ -651,5 +766,9 @@ import data from '@site/src/data/canvas/${jsonName}';
 `);
 }
 
+// ---------------------------------------------------------------- leitner deck
+
+fs.writeFileSync(OUT_DECK, JSON.stringify({ subjects: SUBJECTS.filter((s) => deckThemes.some((t) => t.subject === s.id)), themes: deckThemes, cards: deckCards }));
+
 const imgs = [...attachments.values()].filter((a) => a.published).length;
-console.log(`vault → docs: ${notes.size} notes, ${canvases.length} canvases, ${imgs} images (${VAULT})`);
+console.log(`vault → docs: ${notes.size} notes, ${canvases.length} canvases, ${imgs} images, ${deckCards.length} cards (${VAULT})`);

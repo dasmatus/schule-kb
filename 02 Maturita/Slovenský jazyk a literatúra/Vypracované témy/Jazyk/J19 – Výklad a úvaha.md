@@ -14,7 +14,7 @@ tags:
 # J19 – Výklad a úvaha
 
 > [!abstract] Zadanie
-> Výklad - úvaha
+> Výklad – úvaha
 
 ## 1. Definícia a vymedzenie
 
@@ -66,7 +66,7 @@ Všetky tieto prostriedky slúžia jedinému cieľu – **presvedčiť čitateľ
 
 **Kompozícia úvahy:**
 
-- **Úvod** – predstavenie témy, problému alebo javu, často výrokom či citátom, a **zdôvodnenie výberu témy**: prečo je jav aktuálny, na akú konkrétnu udalosť autor reaguje, prípadne že ide o všeobecne známy problém. Za zdôvodnenie sa nepokladá konštatovanie typu „túto úvahu píšem, lebo som ju dostal na maturite".
+- **Úvod** – predstavenie témy, problému alebo javu, často výrokom či citátom, a **zdôvodnenie výberu témy**: prečo je jav aktuálny, na akú konkrétnu udalosť autor reaguje, prípadne že ide o všeobecne známy problém. Za zdôvodnenie sa nepokladá konštatovanie typu „túto úvahu píšem, lebo som ju dostal na maturite“.
 - **Jadro** – analýza témy a vystihnutie jej charakteristických znakov, hodnotenie javu, zaujatie **subjektívneho stanoviska pomocou [[argumentácia|argumentácie]]** a hľadanie riešenia problému. K hľadaniu riešenia patria netradičné riešenia, úvahové a rozvažovacie otázky (autor si na ne odpovie sám alebo ich ponechá čitateľovi), oslovenie neprítomného čitateľa a vyslovenie predpokladov do budúcnosti.
 - **Záver** – **[[úvahový oblúk]]**, teda návrat k myšlienke z úvodu, zhrnutie subjektívneho postoja, odpoveď na formulované otázky (alebo zopakovanie tej, ktorá zostala nezodpovedaná) a výzva na nutnosť riešiť problém.
 
@@ -74,13 +74,13 @@ Všetky tieto prostriedky slúžia jedinému cieľu – **presvedčiť čitateľ
 
 Porovnanie logického dôsledku v oboch útvaroch na rovnakej téme (vplyv online sveta):
 
-- **Výklad:** *„Ak čas strávený online presiahne tri hodiny, zvyšuje sa riziko porúch spánku."* – Vetu charakterizuje neutrálna, odborná lexika (*riziko, poruchy spánku*), neosobné vyjadrenie, zložené podmienkové súvetie a **faktický kauzálny vzťah** bez citového zafarbenia.
-- **Úvaha:** *„Ak sa virtuálny svet stane dôležitejším než vzťahy, vzniká nerovnováha."* – Ide o **hodnotiaci úsudok**: slovo *nerovnováha* nesie subjektívne hodnotenie, veta nevyjadruje overiteľné dáta, ale autorov postoj.
+- **Výklad:** *„Ak čas strávený online presiahne tri hodiny, zvyšuje sa riziko porúch spánku.“* – Vetu charakterizuje neutrálna, odborná lexika (*riziko, poruchy spánku*), neosobné vyjadrenie, podraďovacie súvetie s podmienkovou vedľajšou vetou a **faktický kauzálny vzťah** bez citového zafarbenia.
+- **Úvaha:** *„Ak sa virtuálny svet stane dôležitejším než vzťahy, vzniká nerovnováha.“* – Ide o **hodnotiaci úsudok**: slovo *nerovnováha* nesie subjektívne hodnotenie, veta nevyjadruje overiteľné dáta, ale autorov postoj.
 
 Vlastný príklad na tému šport, ktorý demonštruje rovnaký rozdiel:
 
-- **Výklad:** *„Pravidelný pohyb znižuje riziko srdcovo-cievnych ochorení, pretože posilňuje srdcový sval a zlepšuje krvný obeh."* – odborná terminológia (*srdcovo-cievne ochorenia, krvný obeh*), kauzálne spojenie *pretože*, neosobné vyjadrenie v 3. osobe.
-- **Úvaha:** *„Keď behám, mám pocit, že sa mi v hlave upratuje – šport mi dáva viac než len zdravie."* – 1. osoba jednotného čísla, citovo zafarbený výraz (*upratuje sa v hlave*), osobná skúsenosť ako argument, pomlčka ako prostriedok modifikácie vetnej stavby typický pre úvahu.
+- **Výklad:** *„Pravidelný pohyb znižuje riziko srdcovo-cievnych ochorení, pretože posilňuje srdcový sval a zlepšuje krvný obeh.“* – odborná terminológia (*srdcovo-cievne ochorenia, krvný obeh*), kauzálne spojenie *pretože*, neosobné vyjadrenie v 3. osobe.
+- **Úvaha:** *„Keď behám, mám pocit, že sa mi v hlave upratuje – šport mi dáva viac než len zdravie.“* – 1. osoba jednotného čísla, citovo zafarbený výraz (*upratuje sa v hlave*), osobná skúsenosť ako argument, pomlčka ako prostriedok modifikácie vetnej stavby typický pre úvahu.
 
 Pri praktickej analýze ukážky je teda potrebné všímať si: slovesnú osobu, mieru odbornosti lexiky, prítomnosť alebo neprítomnosť hodnotiacich výrazov a typ syntaktických konštrukcií (súvetia s kauzálnymi spojkami vo výklade, neukončené výpovede a [[rečnícka otázka|rečnícke otázky]] v úvahe).
 
@@ -123,7 +123,7 @@ Pri praktickej analýze ukážky je teda potrebné všímať si: slovesnú osobu
 - **Miešanie postupov** – vkladanie subjektívnych hodnotení do [[výklad|výkladu]] alebo naopak suchý výpočet faktov bez vlastného postoja v úvahe.
 - **Nedodržanie rozsahu** – pri nedodržaní minimálneho rozsahu 200 slov sa práca hodnotí 0 bodmi (pozri kritériá vyššie).
 - **Chýbajúci úvahový oblúk** – záver úvahy, ktorý sa nevracia k myšlienke z úvodu, pôsobí nedotiahnuto.
-- **Príliš všeobecný nadpis bez aktualizácie témy** – namiesto všeobecného „Priateľstvo" je vhodnejšie konkrétnejšie zameranie, napr. „Čo je ideou priateľstva v dnešnej dobe".
+- **Príliš všeobecný nadpis bez aktualizácie témy** – namiesto všeobecného „Priateľstvo“ je vhodnejšie konkrétnejšie zameranie, napr. „Čo je ideou priateľstva v dnešnej dobe“.
 - **Opakovanie slov a zámen**, najmä vo výklade, kde sa vyžaduje štylistická úspornosť a variabilita pomenovania.
 - **Miešanie minulého a prítomného času v jednej vete.**
 - **Použitie opisného postupu viac ako raz v jednom odseku úvahy.**
