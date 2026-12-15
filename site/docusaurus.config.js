@@ -86,6 +86,7 @@ export default {
           { to: '/maturita', label: 'Maturita', position: 'left' },
           { to: '/pojmy', label: 'Pojmy', position: 'left' },
           { to: '/mapy', label: 'Mapy', position: 'left' },
+          { to: '/karticky', label: 'Kartičky', position: 'left' },
           { to: '/tags', label: 'Štítky', position: 'left' },
           { href: REPO, label: 'GitHub', position: 'right' },
         ],
