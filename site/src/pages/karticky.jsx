@@ -14,7 +14,7 @@ import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import deck from '@site/src/data/leitner.json';
 import Confetti from '@site/src/components/Karticky/Confetti';
-import { generate, loadClaudeOn, saveClaudeOn } from '@site/src/components/Karticky/claude';
+import { generate, loadClaudeOn, saveClaudeOn, wake } from '@site/src/components/Karticky/claude';
 import {
   CREDIT, delta as creditDelta, fmtCredit, nextMaturita, rankOf,
 } from '@site/src/components/Karticky/credit';
@@ -266,6 +266,7 @@ export default function Karticky() {
   }, []);
 
   const aiActive = Boolean(endpoint && claudeOn);
+  useEffect(() => { if (aiActive) wake(endpoint); }, [aiActive, endpoint]);
   const celebrate = useCallback((size) => setParty((p) => ({ burst: p.burst + 1, size })), []);
 
   const scopeCards = useMemo(
@@ -313,7 +314,7 @@ export default function Karticky() {
       if (!made.current.has(q.card.id) && !ahead.includes(q.card)) ahead.push(q.card);
     }
     if (!ahead.length) return;
-    // the Worker takes at most four ids per request
+    // the service takes at most four ids per request
     const first = session.index === 0 && made.current.size === 0 ? 2 : 4;
     const batches = [ahead.slice(0, first)];
     for (let i = first; i < ahead.length; i += 4) batches.push(ahead.slice(i, i + 4));
@@ -349,6 +350,14 @@ export default function Karticky() {
       setAiTick((n) => n + 1);
     }
   }, [current]);
+
+  // A card waits for Claude a few seconds at most (a sleeping service can
+  // take a minute to wake); then it is asked the local way.
+  useEffect(() => {
+    if (!waiting) return undefined;
+    const t = setTimeout(skipWait, 8000);
+    return () => clearTimeout(t);
+  }, [waiting, skipWait]);
 
   // ---------------------------------------------------------- answering
 

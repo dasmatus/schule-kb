@@ -1,6 +1,7 @@
-// Claude's questions for the cards come from site/worker, a Cloudflare Worker
-// that holds the Anthropic API key. The browser sends only card ids and
-// never sees a key; the Worker builds the prompt from the published deck,
+// Claude's questions for the cards come from site/worker, a Rust service
+// compiled to WebAssembly (Spin, on Render) that holds the Anthropic API key.
+// The browser sends only card ids and never sees a key; the service builds
+// the prompt from the published deck,
 // caches the answers and caps what it spends. With no endpoint configured
 // (customFields.claudeEndpoint) the page asks the cards locally (quiz.js).
 
@@ -16,7 +17,7 @@ export function saveClaudeOn(on) {
 
 export class ClaudeError extends Error {}
 
-// The Worker validates what Claude wrote, and the page checks it again
+// The service validates what Claude wrote, and the page checks it again
 // before showing it: anything off and the card is asked the local way.
 function valid(item) {
   const { mcq, short } = item ?? {};
@@ -28,8 +29,15 @@ function valid(item) {
   );
 }
 
+// A free Render service sleeps when idle and takes a while to wake, so the
+// page knocks once when it opens with Claude on. No CORS: the answer is
+// opaque and only the wake-up matters.
+export function wake(endpoint) {
+  fetch(`${endpoint.replace(/\/$/, '')}/healthz`, { mode: 'no-cors', cache: 'no-store' }).catch(() => {});
+}
+
 // Questions for up to four cards. Resolves to Map(cardId -> {mcq, short});
-// a card the Worker could not do is simply absent.
+// a card the service could not do is simply absent.
 export async function generate(endpoint, ids) {
   let res;
   try {

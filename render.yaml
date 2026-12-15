@@ -1,0 +1,40 @@
+# Render Blueprint: Claude's questions for the Leitner box (site/worker).
+# A Rust component compiled to WebAssembly, run by Spin in a Docker image,
+# with a Key Value (Redis) instance for the question cache and the limits.
+# The Anthropic API key is entered in Render, never kept in this file.
+services:
+  - type: web
+    name: karticky-claude
+    runtime: docker
+    rootDir: site/worker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    region: frankfurt
+    healthCheckPath: /healthz
+    envVars:
+      - key: SPIN_VARIABLE_ANTHROPIC_API_KEY
+        sync: false
+      - key: SPIN_VARIABLE_REDIS_URL
+        fromService:
+          type: keyvalue
+          name: karticky-cache
+          property: connectionString
+      - key: SPIN_VARIABLE_ALLOWED_ORIGINS
+        value: https://abitur.dasmat.us
+      - key: SPIN_VARIABLE_DECK_ORIGIN
+        value: https://abitur.dasmat.us
+      - key: SPIN_VARIABLE_MODEL
+        value: claude-opus-5-5
+      # cards generated per day over all visitors; past it, cache only
+      - key: SPIN_VARIABLE_DAILY_LIMIT
+        value: "500"
+
+  - type: keyvalue
+    name: karticky-cache
+    plan: free
+    region: frankfurt
+    # the cache may lose old questions; it must not refuse new ones
+    maxmemoryPolicy: allkeys-lru
+    # no outside connections: only services in this workspace reach it
+    ipAllowList: []
