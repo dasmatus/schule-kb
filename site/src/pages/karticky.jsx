@@ -1,12 +1,27 @@
 // Leitnerova krabica: the maturita themes' self-test questions as index cards.
-// Cards climb five compartments (I–V) when you know them and fall back to I
-// when you don't; compartment n comes back after INTERVAL[n] days. Progress
-// lives in this browser only (localStorage). Deck: scripts/build-vault.mjs.
+// Cards climb five compartments (I–V) when you answer them and fall back to I
+// when you don't; compartment n comes back after INTERVAL[n] days. A card is
+// asked either as ABCD or as a typed answer (src/components/Karticky/quiz.js);
+// with the visitor's own API key Claude writes those questions on the fly
+// (claude.js, through site/worker). Answers pay or cost social credit
+// (credit.js) with a jingle (sound.js). Progress lives in this browser only
+// (localStorage).
+// Deck: scripts/build-vault.mjs.
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import clsx from 'clsx';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import deck from '@site/src/data/leitner.json';
+import Confetti from '@site/src/components/Karticky/Confetti';
+import { generate, loadClaudeOn, saveClaudeOn, wake } from '@site/src/components/Karticky/claude';
+import {
+  CREDIT, delta as creditDelta, fmtCredit, nextMaturita, rankOf,
+} from '@site/src/components/Karticky/credit';
+import { play } from '@site/src/components/Karticky/sound';
+import {
+  distractors, escHtml, markAnswer, matchShort, pickMode, scoreTyped, shuffle,
+} from '@site/src/components/Karticky/quiz';
 import styles from './karticky.module.css';
 
 const STORE = 'schule-kb:leitner:v1';
@@ -14,6 +29,13 @@ const BOXES = [1, 2, 3, 4, 5];
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V'];
 const INTERVAL = { 1: 1, 2: 2, 3: 4, 4: 8, 5: 16 }; // days
 const SIZES = [10, 20, 50];
+const MODES = [
+  { id: 'mix', label: 'Zmiešane', title: 'Nové a slabšie kartičky ABCD, zvládnutejšie písaním' },
+  { id: 'choice', label: 'ABCD', title: 'Vždy výber zo štyroch možností' },
+  { id: 'type', label: 'Písanie', title: 'Vždy napíšeš odpoveď' },
+];
+const LETTERS = ['A', 'B', 'C', 'D'];
+const AHEAD = 6; // cards Claude prepares ahead of the one you are on
 
 const themeByCode = new Map(deck.themes.map((t) => [t.code, t]));
 const cardsByTheme = new Map();
@@ -23,6 +45,7 @@ for (const c of deck.cards) cardsByTheme.set(c.t, [...(cardsByTheme.get(c.t) ?? 
 
 const plural = (n, one, few, many) => (n === 1 ? one : n >= 2 && n <= 4 ? few : many);
 const karticiek = (n) => `${n} ${plural(n, 'kartička', 'kartičky', 'kartičiek')}`;
+const tem = (n) => `${n} ${plural(n, 'téma', 'témy', 'tém')}`;
 const dni = (n) => `${n} ${plural(n, 'deň', 'dni', 'dní')}`;
 
 function dayKey(d = new Date()) {
@@ -32,24 +55,26 @@ function addDays(key, n) {
   const [y, m, d] = key.split('-').map(Number);
   return dayKey(new Date(y, m - 1, d + n));
 }
-function shuffle(a) {
-  const r = [...a];
-  for (let i = r.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [r[i], r[j]] = [r[j], r[i]];
-  }
-  return r;
-}
 function intervalLabel(box) {
   return box === 1 ? 'denne' : `o ${dni(INTERVAL[box])}`;
 }
 
 function loadProgress() {
+  const base = { cards: {}, days: [], size: 20, subject: 'all', mode: 'mix', selected: [], credit: 0, sound: true };
   try {
     const p = JSON.parse(localStorage.getItem(STORE));
-    if (p && typeof p.cards === 'object') return { cards: p.cards, days: p.days ?? [], size: p.size ?? 20, subject: p.subject ?? 'all' };
+    if (p && typeof p.cards === 'object') {
+      return {
+        ...base,
+        ...p,
+        mode: MODES.some((m) => m.id === p.mode) ? p.mode : 'mix',
+        selected: Array.isArray(p.selected) ? p.selected.filter((c) => cardsByTheme.has(c)) : [],
+        credit: Number.isFinite(p.credit) ? p.credit : 0,
+        sound: p.sound !== false,
+      };
+    }
   } catch { /* fall through */ }
-  return { cards: {}, days: [], size: 20, subject: 'all' };
+  return base;
 }
 
 function streakOf(days, today) {
@@ -61,7 +86,7 @@ function streakOf(days, today) {
 }
 
 // Due cards first (lowest compartment first, shuffled within it), then new
-// ones in the order of the themes.
+// ones in the order of the themes. Each card is dealt as ABCD or typed.
 function buildSession(cards, progress, today, size, { all = false } = {}) {
   const due = [];
   const fresh = [];
@@ -71,7 +96,11 @@ function buildSession(cards, progress, today, size, { all = false } = {}) {
     else if (all || s.d <= today) due.push(c);
   }
   const byBox = BOXES.flatMap((b) => shuffle(due.filter((c) => progress.cards[c.id].b === b)));
-  return [...byBox, ...fresh].slice(0, size).map((c) => ({ card: c, retry: false }));
+  return [...byBox, ...fresh].slice(0, size).map((c) => ({
+    card: c,
+    retry: false,
+    mode: pickMode(progress.mode, progress.cards[c.id]?.b ?? 0),
+  }));
 }
 
 function countBoxes(cards, progress, today) {
@@ -83,6 +112,45 @@ function countBoxes(cards, progress, today) {
     if (s && s.d <= today) due++;
   }
   return { boxes, due, fresh: boxes[0] };
+}
+
+// What is on the card right now: the question, and either four options or
+// the things a typed answer is checked against. Claude's version when it
+// made one, the local one otherwise.
+function makeView(item, made) {
+  const { card } = item;
+  if (item.mode === 'choice') {
+    if (made) {
+      const { mcq } = made;
+      return {
+        kind: 'choice',
+        source: 'claude',
+        question: escHtml(mcq.question),
+        options: shuffle(mcq.options.map((t, i) => ({ html: escHtml(t), correct: i === mcq.correct }))),
+        explain: escHtml(mcq.explanation),
+      };
+    }
+    const wrong = distractors(card, deck.cards);
+    if (wrong.length === 3) {
+      return {
+        kind: 'choice',
+        source: 'local',
+        question: card.q,
+        options: shuffle([{ html: card.a, correct: true }, ...wrong.map((c) => ({ html: c.a, correct: false }))]),
+      };
+    }
+  }
+  if (made) {
+    const { short } = made;
+    return {
+      kind: 'type',
+      source: 'claude',
+      question: escHtml(short.question),
+      accepted: short.answers.filter((a) => a.trim()),
+      explain: escHtml(short.explanation),
+    };
+  }
+  return { kind: 'type', source: 'local', question: card.q };
 }
 
 // ------------------------------------------------------------ pieces
@@ -128,20 +196,62 @@ function MiniBar({ counts, total }) {
   );
 }
 
+function ClaudeSwitch({ on, onChange, note }) {
+  return (
+    <div className={styles.claude}>
+      <label className={styles.claudeToggle}>
+        <input type="checkbox" role="switch" checked={on} onChange={(e) => onChange(e.target.checked)} />
+        <span className={styles.spark} aria-hidden="true">✦</span>
+        <span>
+          <b>Otázky od Clauda</b>
+          <small>Claude ku každej kartičke napíše novú otázku so štyrmi možnosťami a krátku otázku na písanie, len z odpovede na kartičke.</small>
+        </span>
+      </label>
+      {note && <p className={styles.claudeNote}>{note}</p>}
+    </div>
+  );
+}
+
+// The score as a stamp: the number, the rank, and below zero the date.
+function CreditBadge({ credit, today, compact = false }) {
+  const doom = credit < 0 && nextMaturita(today);
+  return (
+    <div className={clsx(styles.creditBadge, credit < 0 && styles.creditBad, compact && styles.creditCompact)}>
+      <span className={styles.creditValue}>{fmtCredit(credit)}</span>
+      <span className={styles.creditLabel}>sociálny kredit · {rankOf(credit)}</span>
+      {doom && !compact && (
+        <span className={styles.doom} title={doom.label}>
+          Dátum popravy: <b>{doom.pretty}</b> · {doom.label}
+          {doom.days > 0 && ` · o ${dni(doom.days)}`}
+        </span>
+      )}
+    </div>
+  );
+}
+
 // ------------------------------------------------------------ page
 
 export default function Karticky() {
   const [progress, setProgress] = useState(null);
   const [subject, setSubject] = useState('all');
-  const [session, setSession] = useState(null); // { queue, index, flipped, log, scope, leaving }
+  const [session, setSession] = useState(null);
   const [bump, setBump] = useState(null);
+  const endpoint = useDocusaurusContext().siteConfig.customFields?.claudeEndpoint || '';
+  const [claudeOn, setClaudeOn] = useState(true);
+  const [aiNote, setAiNote] = useState('');
+  const [, setAiTick] = useState(0);
+  const made = useRef(new Map()); // cardId -> { status: 'pending' | 'ok' | 'err', data }
+  const [party, setParty] = useState({ burst: 0, size: 'big' });
   const today = dayKey();
   const startedFromUrl = useRef(false);
+  const answerBox = useRef(null);
+  const nextButton = useRef(null);
 
   useEffect(() => {
     const p = loadProgress();
     setProgress(p);
     setSubject(p.subject);
+    setClaudeOn(loadClaudeOn());
   }, []);
 
   const save = useCallback((next) => {
@@ -149,17 +259,35 @@ export default function Karticky() {
     try { localStorage.setItem(STORE, JSON.stringify(next)); } catch { /* private mode */ }
   }, []);
 
+  const switchClaude = useCallback((on) => {
+    setClaudeOn(on);
+    saveClaudeOn(on);
+    setAiNote('');
+  }, []);
+
+  const aiActive = Boolean(endpoint && claudeOn);
+  useEffect(() => { if (aiActive) wake(endpoint); }, [aiActive, endpoint]);
+  const celebrate = useCallback((size) => setParty((p) => ({ burst: p.burst + 1, size })), []);
+
   const scopeCards = useMemo(
     () => (subject === 'all' ? deck.cards : deck.cards.filter((c) => c.t[0] === subject)),
     [subject],
   );
   const stats = useMemo(() => progress && countBoxes(scopeCards, progress, today), [scopeCards, progress, today]);
+  const selectedCards = useMemo(() => {
+    if (!progress?.selected.length) return [];
+    const set = new Set(progress.selected);
+    return deck.cards.filter((c) => set.has(c.t));
+  }, [progress]);
 
   const start = useCallback((cards, label, opts) => {
     if (!progress) return;
     const queue = buildSession(cards, progress, today, opts?.size ?? progress.size, opts);
     if (!queue.length) return;
-    setSession({ queue, index: 0, flipped: false, log: [], label, leaving: null });
+    setSession({
+      queue, index: 0, view: null, phase: 'ask', pick: null, typed: '', result: null,
+      log: [], label, leaving: null, streak: 0, best: 0, partied: false, committed: false, earned: 0, flash: null,
+    });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [progress, today]);
 
@@ -177,51 +305,194 @@ export default function Karticky() {
 
   const current = session && session.queue[session.index];
 
-  const grade = useCallback((known) => {
-    if (!session || !session.flipped || session.leaving) return;
-    const { card, retry } = session.queue[session.index];
+  // Claude prepares the next few cards in small batches (the first one small,
+  // so the first question comes quickly).
+  useEffect(() => {
+    if (!session || !aiActive) return;
+    const ahead = [];
+    for (const q of session.queue.slice(session.index, session.index + AHEAD)) {
+      if (!made.current.has(q.card.id) && !ahead.includes(q.card)) ahead.push(q.card);
+    }
+    if (!ahead.length) return;
+    // the service takes at most four ids per request
+    const first = session.index === 0 && made.current.size === 0 ? 2 : 4;
+    const batches = [ahead.slice(0, first)];
+    for (let i = first; i < ahead.length; i += 4) batches.push(ahead.slice(i, i + 4));
+    for (const batch of batches.filter((b) => b.length)) {
+      for (const c of batch) made.current.set(c.id, { status: 'pending' });
+      generate(endpoint, batch.map((c) => c.id))
+        .then((got) => {
+          for (const c of batch) {
+            made.current.set(c.id, got.has(c.id) ? { status: 'ok', data: got.get(c.id) } : { status: 'err' });
+          }
+          setAiNote('');
+        })
+        .catch((e) => {
+          for (const c of batch) made.current.set(c.id, { status: 'err' });
+          setAiNote(e.message || 'Claude neodpovedal.');
+        })
+        .finally(() => setAiTick((n) => n + 1));
+    }
+  });
+
+  // Deal the current card once its question is ready.
+  const entry = current && made.current.get(current.card.id);
+  const waiting = Boolean(current && !session.view && aiActive && (!entry || entry.status === 'pending'));
+  useEffect(() => {
+    if (!current || session.view || waiting) return;
+    const ok = entry?.status === 'ok' ? entry.data : null;
+    setSession((s) => (s && s.queue[s.index] === current && !s.view ? { ...s, view: makeView(current, aiActive ? ok : null) } : s));
+  });
+
+  const skipWait = useCallback(() => {
+    if (current) {
+      made.current.set(current.card.id, { status: 'err' });
+      setAiTick((n) => n + 1);
+    }
+  }, [current]);
+
+  // A card waits for Claude a few seconds at most (a sleeping service can
+  // take a minute to wake); then it is asked the local way.
+  useEffect(() => {
+    if (!waiting) return undefined;
+    const t = setTimeout(skipWait, 8000);
+    return () => clearTimeout(t);
+  }, [waiting, skipWait]);
+
+  // ---------------------------------------------------------- answering
+
+  // Put the answer in the box: move the card, pay or fine the social credit,
+  // play its jingle. A miss comes back once more at the end of the session.
+  const commit = useCallback((known, extra = {}) => {
+    const s = session;
+    if (!s?.view || s.committed || s.leaving) return;
+    const { card, retry } = s.queue[s.index];
+    const kind = s.view.kind;
     const prev = progress.cards[card.id];
     let box = prev?.b ?? 1;
+    const nextProgress = { ...progress };
     if (!retry) {
       box = known ? Math.min(5, (prev ? prev.b : 1) + 1) : 1;
-      const next = {
-        ...progress,
-        cards: { ...progress.cards, [card.id]: { b: box, d: addDays(today, INTERVAL[box]) } },
-        days: progress.days.includes(today) ? progress.days : [...progress.days.slice(-60), today],
-      };
-      save(next);
+      nextProgress.cards = { ...progress.cards, [card.id]: { b: box, d: addDays(today, INTERVAL[box]) } };
+      nextProgress.days = progress.days.includes(today) ? progress.days : [...progress.days.slice(-60), today];
       setBump(box);
+      setTimeout(() => setBump(null), 450);
     }
-    // a miss comes back once more at the end of this session
-    const queue = known ? session.queue : [...session.queue, { card, retry: true }];
-    const log = retry ? session.log : [...session.log, { id: card.id, known, box }];
-    setSession({ ...session, leaving: known ? 'up' : 'down' });
-    setTimeout(() => {
-      setSession((s) => s && { ...s, queue, log, index: s.index + 1, flipped: false, leaving: null });
-      setBump(null);
-    }, 280);
-  }, [session, progress, save, today]);
+    const streak = retry ? s.streak : known ? s.streak + 1 : 0;
+    const bonus = !retry && known && streak % 5 === 0 ? CREDIT.streak : 0;
+    const d = creditDelta(kind, known, retry) + bonus;
+    nextProgress.credit = progress.credit + d;
+    save(nextProgress);
+    if (progress.sound) play(known ? 'up' : 'down');
+    if (bonus || (known && !retry && (extra.result ?? s.result)?.full)) celebrate('small');
+    setSession({
+      ...s,
+      ...extra,
+      phase: 'checked',
+      committed: true,
+      known,
+      queue: known ? s.queue : [...s.queue, { card, retry: true, mode: 'choice' }],
+      log: retry ? s.log : [...s.log, { id: card.id, known, box, mode: kind, claude: s.view.source === 'claude' }],
+      streak,
+      best: Math.max(s.best, streak),
+      earned: s.earned + d,
+      flash: { d, bonus, n: (s.flash?.n ?? 0) + 1 },
+    });
+  }, [session, progress, save, today, celebrate]);
 
-  const flip = useCallback(() => {
-    setSession((s) => s && !s.leaving && { ...s, flipped: !s.flipped });
+  // Deal the next card.
+  const advance = useCallback(() => {
+    setSession((s) => (s && s.committed && !s.leaving ? { ...s, leaving: s.known ? 'up' : 'down' } : s));
+    setTimeout(() => {
+      setSession((s) => (s?.leaving ? {
+        ...s, index: s.index + 1, view: null, phase: 'ask', pick: null, typed: '', result: null, leaving: null, committed: false,
+      } : s));
+    }, 280);
   }, []);
+
+  const choose = useCallback((i) => {
+    if (!session?.view || session.view.kind !== 'choice' || session.phase !== 'ask') return;
+    const known = session.view.options[i].correct;
+    commit(known, { pick: i, result: { known } });
+  }, [session, commit]);
+
+  // A typed answer is checked first; the box only takes it once you agree
+  // with the verdict (or overrule it).
+  const submitTyped = useCallback(() => {
+    setSession((s) => {
+      if (!s?.view || s.view.kind !== 'type' || s.phase !== 'ask' || s.leaving) return s;
+      const typed = s.typed.trim();
+      const { card } = s.queue[s.index];
+      let result;
+      if (!typed) result = { known: false, empty: true };
+      else if (s.view.accepted) {
+        const known = matchShort(typed, s.view.accepted);
+        result = { known, suggested: known, full: known };
+      } else {
+        const r = scoreTyped(typed, card.a);
+        result = { known: r.known, suggested: r.known, score: r.score, hits: r.hits, full: r.total > 0 && r.score === 1 };
+      }
+      return { ...s, phase: 'checked', result };
+    });
+  }, []);
+
+  const finish = useCallback((known) => {
+    commit(known);
+    advance();
+  }, [commit, advance]);
+
+  // a clean session ends in confetti, a fanfare and a bonus
+  useEffect(() => {
+    if (session && !current && !session.partied && session.log.length && session.log.every((l) => l.known)) {
+      save({ ...progress, credit: progress.credit + CREDIT.perfect });
+      setSession((s) => ({ ...s, partied: true, earned: s.earned + CREDIT.perfect }));
+      if (progress.sound) play('big');
+      celebrate('big');
+    }
+  }, [session, current, celebrate, progress, save]);
+
+  useEffect(() => {
+    if (session?.view?.kind === 'type' && session.phase === 'ask') answerBox.current?.focus();
+    if (session?.phase === 'checked') nextButton.current?.focus({ preventScroll: true });
+  }, [session?.view, session?.phase]);
 
   useEffect(() => {
     if (!session) return undefined;
     const onKey = (e) => {
       if (e.metaKey || e.ctrlKey || e.altKey || e.target.closest?.('input, select, textarea')) return;
-      if (!current) { if (e.key === 'Escape' || e.key === 'Enter') setSession(null); return; }
-      if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (!session.flipped) flip(); }
-      else if (session.flipped && ['ArrowLeft', '1', 'j'].includes(e.key)) grade(false);
-      else if (session.flipped && ['ArrowRight', '2', 'k'].includes(e.key)) grade(true);
-      else if (e.key === 'Escape') setSession(null);
+      if (e.target.closest?.('button, a') && (e.key === 'Enter' || e.key === ' ')) return; // the button clicks itself
+      if (e.key === 'Escape') { setSession(null); return; }
+      if (!current) { if (e.key === 'Enter') setSession(null); return; }
+      const { view, phase } = session;
+      if (!view) return;
+      if (phase === 'ask' && view.kind === 'choice') {
+        const i = '1234'.indexOf(e.key) >= 0 ? '1234'.indexOf(e.key) : 'abcd'.indexOf(e.key.toLowerCase());
+        if (i >= 0 && e.key.length === 1) { e.preventDefault(); choose(i); }
+      } else if (phase === 'checked' && view.kind === 'choice') {
+        if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowRight') { e.preventDefault(); advance(); }
+      } else if (phase === 'checked') {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); finish(session.result.known); }
+        else if (e.key === 'ArrowLeft' && !session.result.empty) finish(false);
+        else if (e.key === 'ArrowRight' && !session.result.empty) finish(true);
+      }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [session, current, flip, grade]);
+  }, [session, current, choose, advance, finish]);
 
   const setSize = (size) => save({ ...progress, size });
+  const setMode = (mode) => save({ ...progress, mode });
   const pickSubject = (id) => { setSubject(id); save({ ...progress, subject: id }); };
+  const toggleTheme = (code) => {
+    const set = new Set(progress.selected);
+    if (set.has(code)) set.delete(code); else set.add(code);
+    save({ ...progress, selected: deck.themes.map((t) => t.code).filter((c) => set.has(c)) });
+  };
+  const toggleGroup = (codes, on) => {
+    const set = new Set(progress.selected);
+    for (const c of codes) if (on) set.add(c); else set.delete(c);
+    save({ ...progress, selected: deck.themes.map((t) => t.code).filter((c) => set.has(c)) });
+  };
   const reset = () => {
     if (window.confirm('Naozaj vysypať krabicu? Všetky kartičky sa vrátia do kôpky nových.')) save({ ...progress, cards: {}, days: [] });
   };
@@ -239,75 +510,242 @@ export default function Karticky() {
     const done = session.log.length;
     const total = session.queue.filter((q) => !q.retry).length;
     const counts = countBoxes(scopeCards, progress, today).boxes;
+    const { view, phase, result } = session;
+    const checked = phase === 'checked';
+    const target = checked ? (result.known ? up : 1) : null;
     main = (
       <div className={styles.session}>
         <div className={styles.sessionHead}>
           <button type="button" className={styles.linkish} onClick={() => setSession(null)}>← Krabica</button>
           <span className={styles.sessionLabel}>{session.label}</span>
-          <span className={styles.tally}>{Math.min(done + 1, total)} / {total}{current.retry && ' · ešte raz'}</span>
+          <span className={styles.tally}>
+            <button
+              type="button"
+              className={styles.soundBtn}
+              onClick={() => save({ ...progress, sound: !progress.sound })}
+              aria-pressed={progress.sound}
+              title={progress.sound ? 'Vypnúť zvuk' : 'Zapnúť zvuk'}
+            >
+              {progress.sound ? '🔊' : '🔇'}
+            </button>
+            <span className={clsx(styles.creditMini, progress.credit < 0 && styles.creditMiniBad)} title={rankOf(progress.credit)}>
+              {fmtCredit(progress.credit)} kreditu
+            </span>
+            {session.streak >= 3 && <span className={styles.streak} title="Správne za sebou">🔥 {session.streak}</span>}
+            {Math.min(done + 1, total)} / {total}{current.retry && ' · ešte raz'}
+          </span>
         </div>
         <div className={styles.progress}><span style={{ width: `${(done / total) * 100}%` }} /></div>
 
         <div className={styles.stage}>
-          <button
-            type="button"
+          {session.flash && (
+            <span
+              key={session.flash.n}
+              className={clsx(styles.flash, session.flash.d >= 0 ? styles.flashUp : styles.flashDown)}
+              aria-live="polite"
+            >
+              {fmtCredit(session.flash.d)} sociálny kredit
+              {session.flash.bonus > 0 && <small>séria +{session.flash.bonus}</small>}
+            </span>
+          )}
+          <div
             key={`${current.card.id}-${session.index}`}
-            className={clsx(styles.card, session.flipped && styles.flipped, session.leaving && styles[`leave_${session.leaving}`])}
-            onClick={flip}
-            aria-label={session.flipped ? 'Odpoveď' : 'Otázka – otoč kartičku'}
+            className={clsx(styles.card, session.leaving && styles[`leave_${session.leaving}`], checked && (result.known ? styles.cardHit : styles.cardMiss))}
           >
-            <span className={styles.face}>
-              <span className={styles.meta}>
+            <div className={styles.face}>
+              <div className={styles.meta}>
                 <span className={styles.code}>{theme.code}</span>
                 <span className={styles.metaTitle}>{theme.title}</span>
+                {view && (
+                  <span className={clsx(styles.kind, view.source === 'claude' && styles.kindClaude)}>
+                    {view.source === 'claude' && <span aria-hidden="true">✦ </span>}
+                    {view.kind === 'choice' ? 'ABCD' : 'písanie'}
+                  </span>
+                )}
                 <span className={styles.boxMark}>{box ? ROMAN[box] : 'nová'}</span>
-              </span>
-              <span className={styles.question} dangerouslySetInnerHTML={{ __html: current.card.q }} />
-              <span className={styles.hint}>medzerník alebo klik – otočiť</span>
-            </span>
-            <span className={clsx(styles.face, styles.back)} aria-live="polite">
-              <span className={styles.meta}>
-                <span className={styles.code}>{theme.code}</span>
-                <span className={styles.metaTitle} dangerouslySetInnerHTML={{ __html: current.card.q }} />
-              </span>
-              {session.flipped && <span className={styles.answer} dangerouslySetInnerHTML={{ __html: current.card.a }} />}
-            </span>
-          </button>
+              </div>
+
+              {!view ? (
+                <div className={styles.thinking} aria-live="polite">
+                  {waiting && (
+                    <>
+                      <span className={styles.dots} aria-hidden="true"><i /><i /><i /></span>
+                      Claude píše otázku…
+                      <button type="button" className={styles.linkish} onClick={skipWait}>nečakať</button>
+                    </>
+                  )}
+                </div>
+              ) : (
+                <>
+                  <div className={styles.question} dangerouslySetInnerHTML={{ __html: view.question }} />
+
+                  {view.kind === 'choice' && (
+                    <ol className={styles.options}>
+                      {view.options.map((o, i) => (
+                        <li key={i}>
+                          <button
+                            type="button"
+                            className={clsx(
+                              styles.option,
+                              checked && o.correct && styles.optionRight,
+                              checked && session.pick === i && !o.correct && styles.optionWrong,
+                              checked && !o.correct && session.pick !== i && styles.optionDim,
+                            )}
+                            onClick={() => choose(i)}
+                            disabled={checked}
+                          >
+                            <span className={styles.letter}>{LETTERS[i]}</span>
+                            <span className={styles.optionText} dangerouslySetInnerHTML={{ __html: o.html }} />
+                          </button>
+                        </li>
+                      ))}
+                    </ol>
+                  )}
+
+                  {view.kind === 'type' && (
+                    <div className={styles.typeArea}>
+                      <textarea
+                        ref={answerBox}
+                        className={styles.typed}
+                        rows={view.accepted ? 1 : 3}
+                        placeholder={view.accepted ? 'krátka odpoveď…' : 'napíš odpoveď vlastnými slovami…'}
+                        aria-label="Tvoja odpoveď"
+                        value={session.typed}
+                        readOnly={checked}
+                        onChange={(e) => setSession((x) => x && { ...x, typed: e.target.value })}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); submitTyped(); }
+                          else if (e.key === 'Escape') e.currentTarget.blur();
+                        }}
+                      />
+                      {!checked && (
+                        <div className={styles.typeActions}>
+                          <button type="button" className={styles.linkish} onClick={() => { setSession((x) => ({ ...x, typed: '' })); submitTyped(); }}>
+                            neviem
+                          </button>
+                          <button type="button" className={styles.checkBtn} onClick={submitTyped}>Skontrolovať ↵</button>
+                        </div>
+                      )}
+                    </div>
+                  )}
+
+                  {checked && (
+                    <div className={styles.feedback} aria-live="polite">
+                      <p className={clsx(styles.verdict, result.known ? styles.verdictHit : styles.verdictMiss)}>
+                        {view.kind === 'choice'
+                          ? (result.known ? 'Správne!' : 'Vedľa.')
+                          : result.empty
+                            ? 'Nevadí, tu je odpoveď.'
+                            : view.accepted
+                              ? (result.suggested ? 'Správne!' : 'Nesedí to.')
+                              : `${result.suggested ? 'Dobré' : 'Málo'} – trafil si ${Math.round(result.score * 100)} % kľúčových slov.`}
+                      </p>
+                      {view.accepted && (
+                        <p className={styles.accepted}>
+                          Správne: {view.accepted.map((a, i) => <b key={i}>{a}</b>)}
+                        </p>
+                      )}
+                      {view.explain && <p className={styles.explain} dangerouslySetInnerHTML={{ __html: view.explain }} />}
+                      {(view.kind === 'type' || view.source === 'claude') && (
+                        <div className={styles.reference}>
+                          <span className={styles.refLabel}>Z kartičky: <span dangerouslySetInnerHTML={{ __html: current.card.q }} /></span>
+                          <div
+                            className={styles.answer}
+                            dangerouslySetInnerHTML={{ __html: result.hits ? markAnswer(current.card.a, result.hits) : current.card.a }}
+                          />
+                        </div>
+                      )}
+                    </div>
+                  )}
+                </>
+              )}
+            </div>
+          </div>
         </div>
 
-        <div className={clsx(styles.grade, !session.flipped && styles.gradeHidden)}>
-          <button type="button" className={styles.miss} onClick={() => grade(false)} disabled={!session.flipped}>
-            <span>Neviem</span>
-            <small>{current.retry ? 'ešte raz' : '→ I · zajtra'}</small>
-          </button>
-          <Link className={styles.open} to={theme.route}>téma ↗</Link>
-          <button type="button" className={styles.hit} onClick={() => grade(true)} disabled={!session.flipped}>
-            <span>Viem</span>
-            <small>{current.retry ? 'späť do I' : `→ ${ROMAN[up]} · ${intervalLabel(up)}`}</small>
-          </button>
+        <div className={clsx(styles.grade, !checked && styles.gradeHidden)}>
+          {checked && view.kind === 'type' && !result.empty ? (
+            <>
+              <button
+                type="button"
+                className={clsx(styles.miss, !result.suggested && styles.suggest)}
+                onClick={() => finish(false)}
+                ref={result.suggested ? undefined : nextButton}
+              >
+                <span>{result.suggested ? 'Predsa neviem' : 'Neviem'}</span>
+                <small>{current.retry ? 'ešte raz' : '→ I · zajtra'}</small>
+              </button>
+              <Link className={styles.open} to={theme.route}>téma ↗</Link>
+              <button
+                type="button"
+                className={clsx(styles.hit, result.suggested && styles.suggest)}
+                onClick={() => finish(true)}
+                ref={result.suggested ? nextButton : undefined}
+              >
+                <span>{result.suggested ? 'Viem' : 'Mal som pravdu'}</span>
+                <small>{current.retry ? 'späť do I' : `→ ${ROMAN[up]} · ${intervalLabel(up)}`}</small>
+              </button>
+            </>
+          ) : (
+            <>
+              <span />
+              <Link className={styles.open} to={theme.route}>téma ↗</Link>
+              <button
+                type="button"
+                className={clsx(result?.known ? styles.hit : styles.miss, styles.suggest)}
+                onClick={view?.kind === 'choice' ? advance : () => finish(false)}
+                disabled={!checked}
+                ref={nextButton}
+              >
+                <span>Ďalej</span>
+                <small>
+                  {!checked ? '…' : result.known ? (current.retry ? 'späť do I' : `→ ${ROMAN[up]} · ${intervalLabel(up)}`) : current.retry ? 'ešte raz' : '→ I · zajtra'}
+                </small>
+              </button>
+            </>
+          )}
         </div>
-        <p className={styles.keys}><kbd>←</kbd> neviem · <kbd>Medzerník</kbd> otočiť · <kbd>→</kbd> viem · <kbd>Esc</kbd> koniec</p>
+        <p className={styles.keys}>
+          {view?.kind === 'choice' && phase === 'ask' && <><kbd>1</kbd>–<kbd>4</kbd> alebo <kbd>A</kbd>–<kbd>D</kbd> vybrať · </>}
+          {view?.kind === 'type' && phase === 'ask' && <><kbd>Enter</kbd> skontrolovať · <kbd>Shift+Enter</kbd> nový riadok · </>}
+          {checked && view.kind === 'type' && !result.empty && <><kbd>←</kbd> neviem · <kbd>→</kbd> viem · </>}
+          {checked && <><kbd>Enter</kbd> ďalej · </>}
+          <kbd>Esc</kbd> koniec
+        </p>
 
-        <Shelf counts={counts} total={scopeCards.length} highlight={session.flipped ? up : null} bump={bump} />
+        <Shelf counts={counts} total={scopeCards.length} highlight={target} bump={bump} />
       </div>
     );
   } else if (session) {
     const known = session.log.filter((l) => l.known).length;
-    const next = countBoxes(scopeCards, progress, addDays(today, 1)).due;
+    const perfect = session.log.length > 0 && known === session.log.length;
+    const by = (mode) => {
+      const l = session.log.filter((x) => x.mode === mode);
+      return l.length ? `${mode === 'choice' ? 'ABCD' : 'písanie'} ${l.filter((x) => x.known).length}/${l.length}` : null;
+    };
+    const fromClaude = session.log.filter((l) => l.claude).length;
+    const tomorrow = countBoxes(scopeCards, progress, addDays(today, 1)).due;
     const streak = streakOf(progress.days, today);
     main = (
       <div className={styles.summary}>
-        <h2>Hotovo.</h2>
+        <h2>{perfect ? 'Bez chyby!' : 'Hotovo.'}</h2>
+        <p className={clsx(styles.earned, session.earned >= 0 ? styles.flashUp : styles.flashDown)}>
+          {fmtCredit(session.earned)} sociálneho kreditu{perfect && ` (z toho +${CREDIT.perfect} za čisté kolo)`}
+        </p>
+        <CreditBadge credit={progress.credit} today={today} />
         <p className={styles.summaryLine}>
           {karticiek(session.log.length)} · {known} {plural(known, 'posunutá', 'posunuté', 'posunutých')} vyššie
           {streak > 1 && <> · {dni(streak)} za sebou</>}
+        </p>
+        <p className={styles.muted}>
+          {[by('choice'), by('type'), session.best >= 3 && `najdlhšia séria ${session.best}`, fromClaude && `✦ ${fromClaude} od Clauda`].filter(Boolean).join(' · ')}
         </p>
         <div className={styles.punch} aria-label="Priebeh opakovania">
           {session.log.map((l) => (
             <span key={l.id} className={l.known ? styles.punchHit : styles.punchMiss} title={l.known ? `→ ${ROMAN[l.box]}` : '→ I'} />
           ))}
         </div>
-        <p className={styles.muted}>Zajtra čaká {karticiek(next)}.</p>
+        <p className={styles.muted}>Zajtra čaká {karticiek(tomorrow)}.</p>
         <div className={styles.summaryActions}>
           <button type="button" className={styles.primary} onClick={() => setSession(null)}>Späť ku krabici</button>
         </div>
@@ -317,13 +755,21 @@ export default function Karticky() {
     const streak = streakOf(progress.days, today);
     const todayCount = Math.min(progress.size, stats.due + stats.fresh);
     const themes = deck.themes.filter((t) => subject === 'all' || t.subject === subject);
+    const picked = new Set(progress.selected);
+    const pickedReady = selectedCards.length && (() => {
+      const c = countBoxes(selectedCards, progress, today);
+      return c.due + c.fresh;
+    })();
     main = (
       <>
         <header className={styles.hero}>
+          <CreditBadge credit={progress.credit} today={today} />
           <h1>Leitnerova krabica</h1>
           <p>
-            Kontrolné otázky z maturitných tém ako kartičky. Čo vieš, ide o priehradku vyššie a vráti sa
-            neskôr; čo nevieš, padá späť do prvej. Pokrok sa ukladá len v tomto prehliadači.
+            Kontrolné otázky z maturitných tém ako kartičky. Odpovedáš výberom zo štyroch možností alebo
+            napíšeš odpoveď. Čo vieš, ide o priehradku vyššie a vráti sa neskôr; čo nevieš, padá späť do prvej.
+            Za každú odpoveď dostaneš alebo stratíš sociálny kredit (ABCD ±10, písanie +20/−15, séria a čisté
+            kolo bonus). Pokrok sa ukladá len v tomto prehliadači.
           </p>
         </header>
 
@@ -345,55 +791,98 @@ export default function Karticky() {
         <Shelf counts={stats.boxes} total={scopeCards.length} />
 
         <div className={styles.startRow}>
-          <button
-            type="button"
-            className={styles.primary}
-            disabled={!todayCount}
-            onClick={() => start(scopeCards, subject === 'all' ? 'Všetky predmety' : deck.subjects.find((s) => s.id === subject).label)}
-          >
-            {todayCount ? `Začať · ${karticiek(todayCount)}` : 'Na dnes je krabica prázdna'}
-          </button>
+          {selectedCards.length ? (
+            <button
+              type="button"
+              className={styles.primary}
+              onClick={() => start(selectedCards, progress.selected.length === 1
+                ? `${progress.selected[0]} – ${themeByCode.get(progress.selected[0]).title}`
+                : `Vybrané: ${progress.selected.join(', ')}`, { all: !pickedReady })}
+            >
+              Začať · {tem(progress.selected.length)} · {karticiek(Math.min(progress.size, pickedReady || selectedCards.length))}
+            </button>
+          ) : (
+            <button
+              type="button"
+              className={styles.primary}
+              disabled={!todayCount}
+              onClick={() => start(scopeCards, subject === 'all' ? 'Všetky predmety' : deck.subjects.find((s) => s.id === subject).label)}
+            >
+              {todayCount ? `Začať · ${karticiek(todayCount)}` : 'Na dnes je krabica prázdna'}
+            </button>
+          )}
           <label className={styles.size}>
             naraz
             <select value={progress.size} onChange={(e) => setSize(Number(e.target.value))}>
               {SIZES.map((n) => <option key={n} value={n}>{n}</option>)}
             </select>
           </label>
+          <span className={styles.modes} role="radiogroup" aria-label="Ako sa pýtať">
+            {MODES.map((m) => (
+              <button
+                type="button"
+                role="radio"
+                aria-checked={progress.mode === m.id}
+                key={m.id}
+                title={m.title}
+                className={clsx(styles.mode, progress.mode === m.id && styles.modeOn)}
+                onClick={() => setMode(m.id)}
+              >
+                {m.label}
+              </button>
+            ))}
+          </span>
           <span className={styles.muted}>
-            {stats.due} na opakovanie · {stats.fresh} nových{streak > 0 && ` · séria ${dni(streak)}`}
+            {selectedCards.length
+              ? <>vybrané témy · <button type="button" className={styles.linkish} onClick={() => save({ ...progress, selected: [] })}>zrušiť výber</button></>
+              : <>{stats.due} na opakovanie · {stats.fresh} nových{streak > 0 && ` · séria ${dni(streak)}`}</>}
           </span>
         </div>
 
-        {deck.subjects.filter((g) => subject === 'all' || g.id === subject).map((g) => (
-          <section key={g.id}>
-            {subject === 'all' && <h2 className={styles.group}>{g.label}</h2>}
-            <ol className={styles.themes}>
-              {themes.filter((t) => t.subject === g.id).map((t) => {
-                const cards = cardsByTheme.get(t.code);
-                const c = countBoxes(cards, progress, today);
-                const ready = c.due + c.fresh;
-                const mastered = c.boxes[5] === cards.length;
-                return (
-                  <li key={t.code}>
-                    <button
-                      type="button"
-                      className={styles.theme}
-                      onClick={() => start(cards, `${t.code} – ${t.title}`, { size: cards.length, all: !ready })}
-                      title={ready ? `Precvičiť ${karticiek(ready)}` : 'Nič nečaká – zopakovať všetko'}
-                    >
-                      <span className={styles.code}>{t.code}</span>
-                      <span className={styles.themeTitle}>{t.title}</span>
-                      <MiniBar counts={c.boxes} total={cards.length} />
-                      <span className={clsx(styles.themeDue, !ready && styles.muted)}>
-                        {mastered ? 'V' : ready || '✓'}
-                      </span>
-                    </button>
-                  </li>
-                );
-              })}
-            </ol>
-          </section>
-        ))}
+        {endpoint && <ClaudeSwitch on={claudeOn} onChange={switchClaude} note={claudeOn ? aiNote : ''} />}
+
+        {deck.subjects.filter((g) => subject === 'all' || g.id === subject).map((g) => {
+          const codes = themes.filter((t) => t.subject === g.id).map((t) => t.code);
+          const all = codes.every((c) => picked.has(c));
+          return (
+            <section key={g.id}>
+              <div className={styles.groupHead}>
+                <h2 className={styles.group}>{subject === 'all' ? g.label : 'Témy'}</h2>
+                <button type="button" className={styles.linkish} onClick={() => toggleGroup(codes, !all)}>
+                  {all ? 'zrušiť výber' : 'vybrať všetky'}
+                </button>
+              </div>
+              <ol className={styles.themes}>
+                {themes.filter((t) => t.subject === g.id).map((t) => {
+                  const cards = cardsByTheme.get(t.code);
+                  const c = countBoxes(cards, progress, today);
+                  const ready = c.due + c.fresh;
+                  const mastered = c.boxes[5] === cards.length;
+                  return (
+                    <li key={t.code} className={clsx(picked.has(t.code) && styles.themePicked)}>
+                      <label className={styles.pick} title="Pridať do výberu">
+                        <input type="checkbox" checked={picked.has(t.code)} onChange={() => toggleTheme(t.code)} aria-label={`Vybrať ${t.code}`} />
+                      </label>
+                      <button
+                        type="button"
+                        className={styles.theme}
+                        onClick={() => start(cards, `${t.code} – ${t.title}`, { size: cards.length, all: !ready })}
+                        title={ready ? `Precvičiť ${karticiek(ready)}` : 'Nič nečaká – zopakovať všetko'}
+                      >
+                        <span className={styles.code}>{t.code}</span>
+                        <span className={styles.themeTitle}>{t.title}</span>
+                        <MiniBar counts={c.boxes} total={cards.length} />
+                        <span className={clsx(styles.themeDue, !ready && styles.muted)}>
+                          {mastered ? 'V' : ready || '✓'}
+                        </span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ol>
+            </section>
+          );
+        })}
 
         <p className={styles.footer}>
           <button type="button" className={styles.linkish} onClick={reset}>Vysypať krabicu</button>
@@ -405,6 +894,7 @@ export default function Karticky() {
   return (
     <Layout title="Kartičky" description="Leitnerova krabica z kontrolných otázok maturitných tém">
       <main className={styles.page}>{main}</main>
+      <Confetti burst={party.burst} size={party.size} />
     </Layout>
   );
 }

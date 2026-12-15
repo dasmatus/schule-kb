@@ -1,0 +1,50 @@
+spin_manifest_version = 2
+
+[application]
+name = "karticky-claude"
+version = "0.1.0"
+description = "Claude's questions for the Leitner box (/karticky)"
+
+# Each variable is read from the environment as SPIN_VARIABLE_<NAME>,
+# e.g. SPIN_VARIABLE_ANTHROPIC_API_KEY. render.yaml sets them on Render.
+[variables]
+anthropic_api_key = { required = true, secret = true }
+# Origin of the Messages API (no path)
+anthropic_url = { default = "https://api.anthropic.com" }
+# Pages allowed to call this service (comma-separated, exact origins)
+allowed_origins = { default = "https://abitur.dasmat.us" }
+# The site that publishes /leitner-deck.json; cards not in it are refused
+deck_origin = { default = "https://abitur.dasmat.us" }
+model = { default = "claude-opus-5-5" }
+# cached question sets per card (per version of its text)
+variants = { default = "3" }
+# cards generated per day over all visitors; past it, cache only
+daily_limit = { default = "500" }
+# requests per client IP per minute
+per_minute = { default = "12" }
+# redis://host:port of the Key Value instance (cache and counters)
+redis_url = { required = true }
+
+[[trigger.http]]
+route = "/..."
+component = "karticky"
+
+[component.karticky]
+source = "target/wasm32-wasip2/release/karticky_claude.wasm"
+# The only places the component can reach: the API, the deck and Redis.
+allowed_outbound_hosts = ["{{ anthropic_url }}", "{{ deck_origin }}", "{{ redis_url }}"]
+
+[component.karticky.variables]
+anthropic_api_key = "{{ anthropic_api_key }}"
+anthropic_url = "{{ anthropic_url }}"
+allowed_origins = "{{ allowed_origins }}"
+deck_origin = "{{ deck_origin }}"
+model = "{{ model }}"
+variants = "{{ variants }}"
+daily_limit = "{{ daily_limit }}"
+per_minute = "{{ per_minute }}"
+redis_url = "{{ redis_url }}"
+
+[component.karticky.build]
+command = "cargo build --target wasm32-wasip2 --release"
+watch = ["src/**/*.rs", "Cargo.toml"]
