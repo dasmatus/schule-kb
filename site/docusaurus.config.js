@@ -19,6 +19,11 @@ export default {
   projectName: 'schule-kb',
   trailingSlash: false,
 
+  // The Leitner box's Claude questions come from site/worker (a Cloudflare
+  // Worker holding the API key); empty leaves them off. Set as the
+  // repository variable CLAUDE_ENDPOINT for the Pages build.
+  customFields: { claudeEndpoint: process.env.CLAUDE_ENDPOINT ?? '' },
+
   onBrokenLinks: 'warn',
   onBrokenAnchors: 'ignore',
 

@@ -23,6 +23,9 @@ const OUT_DOCS = path.join(SITE, 'docs');
 const OUT_ATT = path.join(SITE, 'static', 'attachments');
 const OUT_CANVAS = path.join(SITE, 'src', 'data', 'canvas');
 const OUT_DECK = path.join(SITE, 'src', 'data', 'leitner.json');
+// The same deck, served at /leitner-deck.json for site/worker, which writes
+// Claude's questions only for cards it finds there.
+const OUT_DECK_PUBLIC = path.join(SITE, 'static', 'leitner-deck.json');
 
 const REPO_URL =
   process.env.GITHUB_SERVER_URL && process.env.GITHUB_REPOSITORY
@@ -768,7 +771,9 @@ import data from '@site/src/data/canvas/${jsonName}';
 
 // ---------------------------------------------------------------- leitner deck
 
-fs.writeFileSync(OUT_DECK, JSON.stringify({ subjects: SUBJECTS.filter((s) => deckThemes.some((t) => t.subject === s.id)), themes: deckThemes, cards: deckCards }));
+const deckJson = JSON.stringify({ subjects: SUBJECTS.filter((s) => deckThemes.some((t) => t.subject === s.id)), themes: deckThemes, cards: deckCards });
+fs.writeFileSync(OUT_DECK, deckJson);
+fs.writeFileSync(OUT_DECK_PUBLIC, deckJson);
 
 const imgs = [...attachments.values()].filter((a) => a.published).length;
 console.log(`vault → docs: ${notes.size} notes, ${canvases.length} canvases, ${imgs} images, ${deckCards.length} cards (${VAULT})`);
