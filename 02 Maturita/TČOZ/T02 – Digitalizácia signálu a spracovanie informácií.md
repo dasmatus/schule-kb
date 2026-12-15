@@ -17,7 +17,7 @@ Signál je fyzikálna veličina, ktorá nesie informáciu, napríklad napätie, 
 - **Analógový signál** je spojitý v čase aj v amplitúde. Môže nadobúdať nekonečne veľa hodnôt a jeho rušenie sa so signálom často sčíta.
 - **Digitálny signál** používa diskrétne časové vzorky a konečný počet úrovní. Pri prenose možno úrovne obnoviť, preto je odolnejší voči postupnému šumu, ale vyžaduje prevodníky a vhodnú vzorkovaciu frekvenciu.
 - **Periodický signál** sa opakuje s periódou `T`, pričom frekvencia je `f = 1/T`; neperiodický signál túto pravidelnosť nemá.
-- **Spojitý a diskrétny čas** opisuje, či je hodnota definovaná v každom okamihu alebo iba v okamžitoch vzorkovania. Digitálny systém je zvyčajne diskrétny v čase i amplitúde.
+- **Spojitý a diskrétny čas** opisuje, či je hodnota definovaná v každom okamihu alebo iba v okamihoch vzorkovania. Digitálny systém je zvyčajne diskrétny v čase i amplitúde.
 - Signál môže byť jednosmerný alebo striedavý, základný (*baseband*) alebo modulovaný na nosnú frekvenciu.
 
 Pri digitalizácii musí byť vzorkovacia frekvencia podľa Nyquistovho pravidla aspoň dvojnásobkom najvyššej prenášanej frekvencie:

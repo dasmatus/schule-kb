@@ -14,7 +14,7 @@ tags:
 # L10 – Slovenský a svetový romantizmus
 
 > [!abstract] Zadanie
-> Slovenský a svetový romantizmus – typy hrdinov Chalupka – Mor ho!, Botto – Smrť Jánošikova, Kráľ – Zakliata panna vo Váhu a divný Janko, Sládkovič – Marína, A. S. Puškin – Kapitánova dcéra
+> Slovenský a svetový romantizmus – typy hrdinov Chalupka – Mor ho!, Botto – Smrť Jánošíkova, Kráľ – Zakliata panna vo Váhu a divný Janko, Sládkovič – Marína, A. S. Puškin – Kapitánova dcéra
 
 ## 1. Vymedzenie a kontext
 
@@ -53,7 +53,7 @@ Diela sú tie isté ako v predchádzajúcich témach o romantizme (Chalupka, Bot
 - **Literárny typ** – postava, ktorá popri individuálnych rysoch stelesňuje širšiu spoločenskú alebo psychologickú kategóriu (napr. byronský hrdina, zbojník-vykupiteľ, hrdina cti).
 - **Rozprávač** – v *[[Kapitánova dcéra|Kapitánovej dcére]]* rozprávanie v ich-forme (retrospektívne spomienky hlavného hrdinu), v *[[Smrť Jánošíkova|Smrti Jánošíkovej]]* a v *[[Mor ho!]]* er-forma s výrazným lyrickým podfarbením.
 - **Kompozícia** – chronologická (Chalupka), retrospektívna ([[Alexander Sergejevič Puškin|Puškin]]), rámcová, prelínajúca reálnu a snovú rovinu (Botto).
-- **Konflikt a jeho riešenie** – harmonický spôsob (zmierenie citu a povinnosti u [[Andrej Sládkovič|Sládkoviča]]) a neharmonický spôsob (tragická smrť hrdinu u [[Ján Botto|Bottu]], [[Samo Chalupka|Chalupku]]); v oboch prípadoch však hrdinova hodnota alebo idea v závere prevláda.
+- **Konflikt a jeho riešenie** – harmonický spôsob (zmierenie citu a povinnosti u [[Andrej Sládkovič|Sládkoviča]]) a neharmonický spôsob (tragická smrť hrdinu u [[Ján Botto|Botta]], [[Samo Chalupka|Chalupku]]); v oboch prípadoch však hrdinova hodnota alebo idea v závere prevláda.
 
 ## 6. Zhrnutie na ústnu odpoveď
 

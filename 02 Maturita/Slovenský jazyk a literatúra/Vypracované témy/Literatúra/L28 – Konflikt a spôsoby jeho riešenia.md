@@ -91,7 +91,7 @@ V odpovedi treba najprv rozlíšiť typy konfliktu podľa toho, kto proti komu s
 > [!question]- Ako je riešený konflikt v Drak sa vracia?
 > Harmonicky – Eva sa vnútorne zmieri a pochopí, že čakala na Šimona.
 
-> [!question]- Aké fázy prechádza konflikt v kompozícii?
+> [!question]- Akými fázami prechádza konflikt v kompozícii?
 > Expozícia, kolízia (zápletka), kríza, peripetia, rozuzlenie.
 
 > [!question]- Čo je protagonista a antagonista?

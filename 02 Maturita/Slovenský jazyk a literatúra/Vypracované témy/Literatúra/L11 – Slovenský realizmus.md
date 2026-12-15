@@ -14,7 +14,7 @@ tags:
 # L11 – Slovenský realizmus
 
 > [!abstract] Zadanie
-> Slovenský realizmus - znaky, predstavitelia, diela (Hviezdoslav, M. Kukučín – Kaď báčik z Chochoľova umrie, B. S. Timravy - Ťapákovci a J. G. Tajovský – Maco Mlieč,...)
+> Slovenský realizmus - znaky, predstavitelia, diela (Hviezdoslav, M. Kukučín – Keď báčik z Chochoľova umrie, B. S. Timravy - Ťapákovci a J. G. Tajovský – Maco Mlieč,...)
 
 ## 1. Vymedzenie a kontext
 
@@ -53,7 +53,7 @@ Slovenský realizmus sa vyvíja približne od 80. rokov 19. storočia do prvej s
 
 - **Literárny druh:** epika. **Žáner:** realistická humoristicko-satirická poviedka.
 - **Téma:** úpadok slovenského zemianstva a nástup triezvej dedinskej buržoázie.
-- **Dej:** chudobný zeman **Aduš Domanický** predá gazdovi **Ondrejovi Trávovi** neexistujúci jačmeň a vezme zaň zálohu. Keď má dlh vrátiť, stále ho odkladá vetou, že zaplatí, „až báčik z Chochoľova umrie" a on zdedí majetok – táto fráza sa stala názvom poviedky.
+- **Dej:** chudobný zeman **Aduš Domanický** predá gazdovi **Ondrejovi Trávovi** neexistujúci jačmeň a vezme zaň zálohu. Keď má dlh vrátiť, stále ho odkladá vetou, že zaplatí, „až báčik z Chochoľova umrie“ a on zdedí majetok – táto fráza sa stala názvom poviedky.
 - **Postavy:** Aduš Domanický je typom zemana na hospodárskom aj mravnom úpadku – lstivý, pasívny, no napokon sa spamätá a dlh vyrovná. Ondrej Tráva predstavuje rodiacu sa dedinskú buržoáziu – triezvy, pracovitý, jeho opak.
 - **Kompozícia:** chronologické rozprávanie, [[rozprávač]] v er-forme (mimo deja), dialógy prispôsobené charakterom postáv, kritika je vyjadrená humorom a [[irónia|iróniou]], nie priamym útokom.
 - **Hlavná myšlienka:** budúcnosť dediny patrí triezvej, pracovitej vrstve, nie zadlženému zemianstvu žijúcemu z minulosti; dielo napriek satire končí zmierlivo.

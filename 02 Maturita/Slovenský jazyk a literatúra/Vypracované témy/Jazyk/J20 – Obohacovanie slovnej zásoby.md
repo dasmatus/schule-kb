@@ -44,6 +44,9 @@ Slovná zásoba sa v slovenčine obohacuje predovšetkým týmito spôsobmi:
   - **značky a [[symbol|symboly]]** – ustálené skratky jednotiek a veličín (*km, kg, %*).
 - **Tvorenie viacslovných (ustálených) pomenovaní** – spojenia fungujúce ako jedna pomenovacia jednotka (*vysoká škola, žehliaca doska, materská škola*).
 
+> [!note] Upresnenie k predponovo-príponovému odvodzovaniu
+> Slovo *spolupracovník* je slovotvorne utvorené príponou *-ník* od slovesa *spolupracovať*, ide teda skôr o príponové odvodenie. Typickými príkladmi predponovo-príponového odvodzovania sú *pod + hor(a) + -ie → podhorie* alebo *bez + dom(ov) + -ec → bezdomovec*.
+
 **b) Preberanie slov z cudzích jazykov (prevzaté slová, výpožičky)**
 
 Slovenčina preberá slová z iných jazykov, keď v nej chýba vlastné pomenovanie nového javu. Podľa jazyka pôvodu ide napríklad o **grécizmy a latinizmy** (najmä v odbornej terminológii: *demokracia, filozofia*), **germanizmy** (*cech, šachta, farba*), **anglicizmy** (najmä v oblasti techniky a výpočtovej techniky: *softvér, e-mail, gril*) a slová z ďalších jazykov. Prevzaté slová prechádzajú rôznou mierou **zdomácnenia** – od úplného prispôsobenia slovenskému [[ortografia|pravopisu]] a skloňovaniu (*gril, džús*) až po slová ponechané v pôvodnej alebo čiastočne prispôsobenej podobe (*notebook, smartphone*).
@@ -61,7 +64,7 @@ Nová skutočnosť sa niekedy nepomenuje novým slovom, ale existujúce slovo z�
 - **vodovod** – skladanie: *voda* + *viesť/viedol*, spojené spájacou [[hláska|hláskou]] *-o-*.
 - **MŠ** (materská škola) – iniciálová skratka viacslovného pomenovania.
 - **Slovnaft** – skratkové slovo vzniknuté spojením častí slov *Slovenská* a *nafta*.
-- **notebook, smartphone** – prevzaté slová (anglicizmy) v technickej oblasti, len čiastočne zdomácnené (píšu sa a čiastočne aj vyslovujú v pôvodnej alebo pôvodnej blízkej podobe).
+- **notebook, smartphone** – prevzaté slová (anglicizmy) v technickej oblasti, len čiastočne zdomácnené (píšu sa a čiastočne aj vyslovujú v pôvodnej alebo jej blízkej podobe).
 - **gril** – prevzaté slovo z angličtiny (*grill*), úplne zdomácnené – prispôsobené slovenskému [[ortografia|pravopisu]] (píše sa foneticky) aj skloňovaniu.
 - **hlava rodiny** – [[metafora|metaforický]] prenos významu slova *hlava* (časť tela → najdôležitejší, riadiaci člen rodiny) na základe podobnosti funkcie.
 - **trieda tlieskala** – [[metonymia|metonymický]] prenos: pomenovanie priestoru/celku (*trieda*) sa použije namiesto pomenovania ľudí, ktorí sa v ňom nachádzajú.

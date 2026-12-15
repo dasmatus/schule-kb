@@ -26,6 +26,9 @@ V Slovenskej republike platobný styk upravujú najmä:
 - **zákon o bankách**,
 - **devízový zákon**.
 
+> [!note] Upresnenie k zákonu o platobnom styku
+> Zákon č. 510/2002 Z. z. o platobnom styku bol od roku 2009 nahradený **zákonom č. 492/2009 Z. z. o platobných službách**, ktorý dnes platobný styk upravuje (vrátane platobných kariet a elektronického bankovníctva).
+
 Účastníkmi [[Platobný styk|platobného styku]] sú:
 - **platiteľ** – ten, kto platí, má úbytok peňazí,
 - **príjemca** – ten, komu sa platí, má prírastok peňazí,

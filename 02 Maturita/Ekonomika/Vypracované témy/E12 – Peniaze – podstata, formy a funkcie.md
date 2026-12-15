@@ -37,6 +37,9 @@ tags:
 | **Drobné mince** | hotovostné platidlo popri bankovkách | centrálna banka |
 | **Depozitné (bankové) peniaze** | bezhotovostné peniaze – vklady na účtoch | vytvárajú obchodné banky vedením účtov klientov |
 
+> [!note] Upresnenie k emisii eura
+> Výlučné právo povoľovať vydávanie eurobankoviek má ECB, vydávajú ich však ECB aj národné centrálne banky eurozóny (u nás NBS). Objem euromincí schvaľuje ECB, vydávajú ich jednotlivé členské štáty – na Slovensku NBS, razí ich Mincovňa Kremnica.
+
 **Funkcie peňazí:**
 
 1. **sú prostriedkom výmeny** – sprostredkúvajú a uľahčujú výmenu tovarov a služieb; túto funkciu plnia hotovostné aj depozitné peniaze, pričom čím rozvinutejší je bankový systém, tým väčšia časť platieb prebieha bezhotovostne,

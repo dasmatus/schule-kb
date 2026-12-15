@@ -54,7 +54,7 @@ Keďže zadanie nemenuje jedno konkrétne dielo, ale skupinu autorov, rozoberaj�
 Literárny druh: [[epika]], forma: **[[novela]]**. Rozprávač je er-formový, no obmedzený na perspektívu hlavnej postavy. Obchodný cestujúci **Gregor Samsa** sa jedného rána prebudí premenený na obrovský hmyz. Rodina naň reaguje hanbou a postupným odmietaním, Gregor sa čoraz viac izoluje a napokon zomiera – rodina si následne s úľavou žije ďalej. Hlavná myšlienka: odcudzenie jednotlivca v modernej spoločnosti založenej na výkonnosti a úžitkovosti, strata identity, absurdita ľudskej existencie.
 
 **[[Edgar Allan Poe]] – Vraždy na ulici Morgue**
-Literárny druh: [[epika]], žáner: detektívna [[poviedka]] z roku 1841, považovaná za prvú modernú detektívku vôbec. Rozprávačom je anonymný priateľ detektíva C. Augusta Dupina (predchodca Watsonovského typu), rozprávanie je v 1. osobe. Dupin metódou logickej analýzy (tzv. ratiocinácie) vyrieši zdanlivo nemožnú vraždu v uzamknutej izbe – prekvapivým riešením je, že vrahom nie je človek. Hlavná myšlienka: triumf analytického rozumu nad chaosom a hrôzou zločinu.
+Literárny druh: [[epika]], žáner: detektívna [[poviedka]] z roku 1841, považovaná za prvú modernú detektívku vôbec. Rozprávačom je anonymný priateľ detektíva C. Augusta Dupina (predchodca watsonovského typu), rozprávanie je v 1. osobe. Dupin metódou logickej analýzy (tzv. ratiocinácie) vyrieši zdanlivo nemožnú vraždu v uzamknutej izbe – prekvapivým riešením je, že vrahom nie je človek. Hlavná myšlienka: triumf analytického rozumu nad chaosom a hrôzou zločinu.
 
 ## 5. Literárna teória k téme
 

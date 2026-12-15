@@ -35,8 +35,8 @@ Príjmy a výdavky ŠR úzko súvisia s **daňovou sústavou** – súhrnom dan�
 - **dotácie podnikateľským subjektom**,
 - **verejná spotreba obyvateľstva** – školstvo, kultúra,
 - **verejná spotreba štátu** – obrana, bezpečnosť, súdy,
-- **transféry domácnostiam** – nezamestnanecké dávky, dávky sociálnej starostlivosti,
-- **transféry obciam**.
+- **transfery domácnostiam** – dávky v nezamestnanosti, dávky sociálnej starostlivosti,
+- **transfery obciam**.
 
 **Rozpočtový proces má tri základné etapy:**
 
@@ -79,7 +79,7 @@ Rozpočet je teda **schodkový (deficitný)** o 1 500 000 000 €. Tento schodok
 ## 5. Zhrnutie na ústnu odpoveď
 
 - Štátny rozpočet = centralizovaný fond štátu, bilancia príjmov a výdavkov na rok.
-- Príjmy: dane (≈ 90 %), nedaňové príjmy, príjmy z úverov a predaja akcií. Výdavky: dotácie, verejná spotreba, transféry.
+- Príjmy: dane (≈ 90 %), nedaňové príjmy, príjmy z úverov a predaja akcií. Výdavky: dotácie, verejná spotreba, transfery.
 - Rozpočtový proces má tri etapy: návrh (MF SR) → plnenie a kontrola → záverečný účet (schvaľuje parlament).
 - Rozpočet ovplyvňuje hospodársky cyklus, nezamestnanosť, inflácia, daňové sadzby, demografia, dlhová služba.
 - Saldo ŠR = príjmy − výdavky; kladné = prebytok, záporné = schodok krytý dlhopismi alebo [[Úver|úverom]].

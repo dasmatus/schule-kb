@@ -14,7 +14,7 @@ tags:
 # E03 – Živnosti – druhy a podmienky
 
 > [!abstract] Zadanie
-> dokáže popísať druhy živností adokáže uviesť podmienky nevyhnutné pre ich prevádzkovanie
+> dokáže popísať druhy živností a dokáže uviesť podmienky nevyhnutné pre ich prevádzkovanie
 
 ## 1. Vymedzenie pojmu
 
@@ -59,7 +59,7 @@ Téma nemá číselný výpočet, dôležitý je **postup vzniku živnostenskéh
 5. **Zápis do živnostenského registra** – vedie ho živnostenský úrad prostredníctvom informačného systému živnostenského podnikania.
 
 > [!info] Overené
-> Cvičebnica uvádza lehotu na vydanie osvedčenia 5 pracovných dní, no aktuálne znenie **§ 47 ods. 1 zákona č. 455/1991 Zb. o živnostenskom podnikaní** (naposledy overené 9/2026 na [slov-lex.sk](https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1991/455/)) znie: „vydá osvedčenie o živnostenskom oprávnení najneskôr do troch pracovných dní odo dňa, keď mu ohlásenie živnosti a výpis z registra trestov boli doručené." Platí teda **3 pracovné dni** – v texte vyššie a v zhrnutí je použitá táto aktuálna hodnota. Keďže sa aj tento zákon priebežne novelizuje, presné aktuálne znenie § 47 si pred maturitou over znova na slov-lex.sk.
+> Cvičebnica uvádza lehotu na vydanie osvedčenia 5 pracovných dní, no aktuálne znenie **§ 47 ods. 1 zákona č. 455/1991 Zb. o živnostenskom podnikaní** (naposledy overené 9/2026 na [slov-lex.sk](https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1991/455/)) znie: „vydá osvedčenie o živnostenskom oprávnení najneskôr do troch pracovných dní odo dňa, keď mu ohlásenie živnosti a výpis z registra trestov boli doručené.“ Platí teda **3 pracovné dni** – v texte vyššie a v zhrnutí je použitá táto aktuálna hodnota. Keďže sa aj tento zákon priebežne novelizuje, presné aktuálne znenie § 47 si pred maturitou over znova na slov-lex.sk.
 
 Ohlásenie je možné podať aj prostredníctvom **jednotného kontaktného miesta (JKM)**, ktoré zároveň zabezpečí registráciu podnikateľa na daňovom úrade, v Sociálnej poisťovni a v zdravotnej poisťovni, takže žiadateľ nemusí obiehať jednotlivé úrady samostatne.
 
@@ -77,6 +77,13 @@ Ohlásenie je možné podať aj prostredníctvom **jednotného kontaktného mies
 
 - Ak chce vykonávať **montáž, opravu a údržbu elektrických zariadení**, ide o **remeselnú živnosť** – odbornú spôsobilosť preukáže maturitným vysvedčením v elektrotechnickom odbore (prípadne v kombinácii s praxou), keďže táto činnosť patrí medzi remeslá vyžadujúce vyučenie v odbore.
 - Ak chce namiesto toho poskytovať **počítačové služby** (napr. inštalácia softvéru, správa sietí, IT podpora pre malé firmy), ide o **voľnú živnosť** – na jej prevádzkovanie stačí splniť len všeobecné podmienky (18 rokov, spôsobilosť na právne úkony, bezúhonnosť), odborná spôsobilosť sa formálne nevyžaduje.
+
+> [!note] Upresnenie k elektrikárskej živnosti
+> Montáž, opravy a údržba **vyhradených technických zariadení elektrických**
+> (napr. elektroinštalácie v budovách) patria medzi **viazané živnosti**:
+> okrem vzdelania treba aj osvedčenie podľa vyhlášky č. 508/2009 Z. z.
+> Za remeselnú živnosť sa dá považovať len práca na zariadeniach, ktoré
+> vyhradené nie sú.
 
 V oboch prípadoch musí najprv ohlásiť živnosť miestne príslušnému živnostenskému úradu podľa svojho bydliska a počkať na vydanie osvedčenia o živnostenskom oprávnení.
 

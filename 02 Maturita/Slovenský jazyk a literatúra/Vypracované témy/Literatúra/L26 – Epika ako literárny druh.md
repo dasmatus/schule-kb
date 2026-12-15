@@ -50,7 +50,7 @@ Spoločné znaky oboch foriem:
 | Žáner | Dielo | Autor |
 | --- | --- | --- |
 | epos | Ilias, Odysea | Homér |
-| zemiansky epos | Ežo Vlkolínsky, Gábor Vlkolinský | P. O. Hviezdoslav |
+| zemiansky epos | Ežo Vlkolinský, Gábor Vlkolinský | P. O. Hviezdoslav |
 | lyrickoepická skladba | Hájnikova žena | P. O. Hviezdoslav |
 | lyrickoepická skladba (9 spevov s predspevom) | Smrť Jánošíkova | J. Botto |
 | balada | Zakliata panna vo Váhu a divný Janko | J. Kráľ |
@@ -76,14 +76,14 @@ Na tomto diele je vidieť, ako sa v modernej próze rozprávač neobmedzuje na s
 
 ## 5. Literárna teória k téme
 
-- **Literárne druhy:** [[lyrika]] (city a nálady bez nevyhnutného deja), epika (rozprávanie deja [[rozprávač|rozprávačom]]), [[05 Pojmy/Pojmy/dráma]] (dej predvádzaný priamo postavami formou dialógu, určený na javiskové stvárnenie).
+- **Literárne druhy:** [[lyrika]] (city a nálady bez nevyhnutného deja), epika (rozprávanie deja [[rozprávač|rozprávačom]]), [[05 Pojmy/Pojmy/dráma|dráma]] (dej predvádzaný priamo postavami formou dialógu, určený na javiskové stvárnenie).
 - **Fabula a sujet:** fabula je chronologický sled udalostí tak, ako sa skutočne stali; sujet je poradie, v akom ich text podáva čitateľovi (napr. retrospektíva alebo rámcová [[kompozícia]] – rozprávanie v rozprávaní, ako v diele *[[Drak sa vracia]]*, kde je celý príbeh rámcovaný rozprávaním starej mamy vnukovi).
 - **Veršový systém** (dôležitý pri veršovanej epike):
   - **sylabický** – meria sa počet [[slabika|slabík]] vo verši,
   - **sylabotonický** – pravidelné striedanie prízvučných a neprízvučných [[slabika|slabík]] (stopy),
   - **tonický** – rozhoduje počet prízvučných slabík,
   - **[[veršový systém|voľný verš]]** – bez pravidelného rytmu aj rýmu.
-- **Rým:** združený (aabb), striedavý (abab), obkročný (abba), prerývaný (nepravidelne sa striedajúci rýmovaný a nerýmovaný verš) – typický najmä pre baladu.
+- **Rým:** združený (aabb), striedavý (abab), obkročný (abba), prerývaný (abcb – rýmovaný verš sa strieda s nerýmovaným) – typický najmä pre baladu.
 - **Prívlastok ([[epiteton]])** – v [[epos|epose]] sa opakovane viaže na tú istú postavu (tzv. stály [[epiteton]], napr. „rýchlonohý Achilles“), zdôrazňuje jej charakteristickú vlastnosť.
 
 ## 6. Zhrnutie na ústnu odpoveď

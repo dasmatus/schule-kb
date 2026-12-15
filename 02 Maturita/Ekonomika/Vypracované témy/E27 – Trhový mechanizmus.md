@@ -48,7 +48,7 @@ Téma je pojmová, nie výpočtová. Princíp trhového mechanizmu sa dá znázo
 - Ak je cena vyššia ako rovnovážna → ponuka prevyšuje dopyt → vzniká **prebytok** tovaru → tlak na zníženie ceny.
 - Ak je cena nižšia ako rovnovážna → dopyt prevyšuje ponuku → vzniká **nedostatok** tovaru → tlak na zvýšenie ceny.
 
-Tento samoregulačný proces (bez zásahu štátu) je jadrom trhového mechanizmu – trh sa sám „ladí" smerom k rovnováhe.
+Tento samoregulačný proces (bez zásahu štátu) je jadrom trhového mechanizmu – trh sa sám „ladí“ smerom k rovnováhe.
 
 ## 4. Príklad z praxe
 

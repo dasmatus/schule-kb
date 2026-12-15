@@ -55,6 +55,9 @@ Keďže základnou funkciou podniku je podnikateľská činnosť, nazýva sa aj 
 | Podľa formy vlastníctva | štátne, súkromné, zmiešané |
 | Podľa právnej formy | podnik jednotlivca, obchodné spoločnosti (napr. s. r. o., a. s.), družstvá |
 
+> [!note] Upresnenie k veľkosti podnikov
+> Hranice 50 / 500 zamestnancov pochádzajú zo školského zdroja. Platná definícia EÚ (odporúčanie 2003/361/ES), ktorú používa aj SR, rozlišuje mikropodnik (do 9 zamestnancov), malý (10 – 49), stredný (50 – 249) a veľký podnik (250 a viac), a to spolu s limitmi ročného obratu alebo bilančnej sumy; firma s 80 zamestnancami je aj podľa nej stredná.
+
 Okrem ekonomickej samostatnosti a právnej subjektivity sa v odbornej literatúre niekedy uvádza aj tretí súvisiaci znak – **majetková samostatnosť**, teda skutočnosť, že podnik disponuje vlastným, presne vymedzeným [[Majetok|majetkom]] oddeleným od súkromného [[Majetok|majetku]] svojich vlastníkov. Práve od tohto oddelenia sa odvíja aj rozsah zodpovednosti podniku za jeho záväzky.
 
 ## 3. Postup / vzorce / výpočet

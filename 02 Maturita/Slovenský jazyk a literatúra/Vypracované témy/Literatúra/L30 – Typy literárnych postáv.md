@@ -62,7 +62,7 @@ Ako príklad typu **„človek – milión“** poslúži [[román]] **[[Jozef M
 
 ## 6. Zhrnutie na ústnu odpoveď
 
-Pri odpovedi je najúčinnejšie prejsť literárne obdobia chronologicky a pri každom pomenovať jeho typického hrdinu: klasicizmus – typizovaná postava, romantizmus – buričský výnimočný hrdina, realizmus – typický predstaviteľ spoločenskej vrstvy, naturizmus – tajomná postava spätá s prírodou, medzivojnová próza – „človek – milión“ a kolektívna postava, socialistická literatúra – kladný hrdina proti majetníckej postave. Rozbor [[Jozef Mak|Jozefa Maka]] ako „človeka – milión“ dobre ukazuje, ako môže byť individuálna postava zároveň nositeľom širšieho symbolického významu.
+Pri odpovedi je najúčinnejšie prejsť literárne obdobia chronologicky a pri každom pomenovať jeho typického hrdinu: klasicizmus – typizovaná postava, romantizmus – buričský výnimočný hrdina, realizmus – typický predstaviteľ spoločenskej vrstvy, naturizmus – tajomná postava spätá s prírodou, medzivojnová próza – „človek – milión“ a kolektívna postava, socialistická literatúra – kladný hrdina proti majetníckej postave. Rozbor [[Jozef Mak|Jozefa Maka]] ako „človeka – milióna“ dobre ukazuje, ako môže byť individuálna postava zároveň nositeľom širšieho symbolického významu.
 
 ## Súvisiace poznámky
 

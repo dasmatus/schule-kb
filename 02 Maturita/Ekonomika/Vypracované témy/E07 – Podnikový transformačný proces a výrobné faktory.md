@@ -20,6 +20,9 @@ tags:
 
 **[[Podnik]]** je samostatný ekonomicko-právny subjekt, ktorý pomocou výrobných faktorov vyrába výrobky alebo poskytuje služby s cieľom uspokojiť potreby zákazníkov a dosiahnuť zisk. Podľa Obchodného zákonníka je podnik súborom **hmotných, osobných a nehmotných zložiek podnikania** – práve tieto zložky (fyzický kapitál, kvalifikácia pracovníkov, obchodné meno a povesť firmy) vstupujú do výrobného procesu.
 
+> [!note] Upresnenie k pojmu podnik
+> Aktuálne znenie Obchodného zákonníka (§ 5) po novele z roku 2019 používa namiesto pojmu „podnik“ pojem „obchodný závod“ (skrátene „závod“); jeho vymedzenie ako súboru hmotných, osobných a nehmotných zložiek podnikania zostalo rovnaké.
+
 **Podnikový transformačný (výrobný) proces** je súbor činností, ktorými podnik premieňa vstupy – výrobné faktory – na výstupy, teda hotové výrobky a služby, ktoré ponúka na [[Trh|trhu]]. Schematicky:
 
 **vstupy (výrobné faktory) → transformácia (výroba) → výstupy (výrobky, služby) → odbyt**

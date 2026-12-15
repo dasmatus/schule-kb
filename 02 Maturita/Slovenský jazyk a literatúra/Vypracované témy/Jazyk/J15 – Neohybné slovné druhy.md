@@ -18,7 +18,7 @@ tags:
 
 ## 1. Definícia a vymedzenie
 
-**Neohybné slovné druhy** sú tie slovné druhy, ktoré **nemenia svoj tvar** – nesklonujú sa ani sa nečasujú. Bez ohľadu na vetnú funkciu majú vždy jeden nemenný tvar. Patria sem: **príslovky, predložky, spojky, častice a citoslovcia**. Spolu s ohybnými slovnými druhmi tvoria kompletnú sústavu desiatich [[slovný druh|slovných druhov]] slovenčiny.
+**Neohybné slovné druhy** sú tie slovné druhy, ktoré **nemenia svoj tvar** – neskloňujú sa ani sa nečasujú. Bez ohľadu na vetnú funkciu majú vždy jeden nemenný tvar. Patria sem: **príslovky, predložky, spojky, častice a citoslovcia**. Spolu s ohybnými slovnými druhmi tvoria kompletnú sústavu desiatich [[slovný druh|slovných druhov]] slovenčiny.
 
 ## 2. Znaky a vlastnosti
 

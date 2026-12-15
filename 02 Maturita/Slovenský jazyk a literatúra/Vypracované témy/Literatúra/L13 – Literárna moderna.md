@@ -14,7 +14,7 @@ tags:
 # L13 – Literárna moderna
 
 > [!abstract] Zadanie
-> Literárna moderna – smery autori a ich diela. Baudelaire, Krasko
+> Literárna moderna – smery, autori a ich diela. Baudelaire, Krasko
 
 ## 1. Vymedzenie a kontext
 
@@ -23,7 +23,7 @@ tags:
 ## 2. Smery literárnej moderny a ich znaky
 
 - **[[Symbolizmus]]** – skutočnosť sa nevyjadruje priamo, ale prostredníctvom **[[symbol|symbolu]]** (mnohovýznamového obrazu), dôraz na hudobnosť verša, náladovosť a tajomnosť výpovede.
-- **[[Dekadencia]]** – pocit životného úpadku a znudenosti (tzv. **spleen**), únik od reality do sna či chorobnej krásy, hľadanie krásy v škaredom a zakázanom, motív „prekliateho básnika".
+- **[[Dekadencia]]** – pocit životného úpadku a znudenosti (tzv. **spleen**), únik od reality do sna či chorobnej krásy, hľadanie krásy v škaredom a zakázanom, motív „prekliateho básnika“.
 - **[[Impresionizmus]]** – zachytenie prchavého okamihu, dojmu a nálady, dôraz na farebnosť a zmyslovosť [[opis|opisu]].
 
 Tieto tri prúdy sa v tvorbe jednotlivých autorov spravidla prelínajú a netvoria oddelené, presne vymedzené školy.
@@ -37,7 +37,7 @@ Tieto tri prúdy sa v tvorbe jednotlivých autorov spravidla prelínajú a netvo
 ## 4. Rozbor kľúčového diela – Ivan Krasko: Nox et solitudo
 
 - **Literárny druh:** [[lyrika]]. **Žáner:** básnická zbierka (debut, 1909).
-- Latinský názov v preklade znamená „Noc a samota" – tieto dva pojmy zhŕňajú základné motívy nielen zbierky, ale celej Kraskovej tvorby.
+- Latinský názov v preklade znamená „Noc a samota“ – tieto dva pojmy zhŕňajú základné motívy nielen zbierky, ale celej Kraskovej tvorby.
 - **Kompozícia:** 27 básní (v neskorších vydaniach ustálených na 28), väčšina bola pred knižným vydaním uverejnená časopisecky.
 - **Témy a motívy:** samota, sklamaná láska, citové vyznania a rezignácia (*Aminke*, *Pieseň*), pochybnosti a neistota moderného človeka strácajúceho pevné hodnoty (*Solitudo*, *Poznanie*, *Jehovah*); popri prevažujúcej osobnej lyrike sa objavujú aj náznaky národného motívu.
 - **Básnické prostriedky:** symbol namiesto priameho pomenovania (noc a tma ako symboly neistoty a osamelosti), uvoľnenejší verš, hudobnosť a náladovosť, zámerná nejasnosť a [[polysémia|mnohovýznamovosť]] výpovede typická pre symbolizmus.

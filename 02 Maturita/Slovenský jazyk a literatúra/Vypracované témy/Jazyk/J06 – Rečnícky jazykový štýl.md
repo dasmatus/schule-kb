@@ -22,7 +22,7 @@ Rečnícky (rétorický) štýl je funkčný [[jazykový štýl]], ktorý sa upl
 
 Základnou funkciou [[rečnícky štýl|rečníckeho štýlu]] je funkcia ovplyvňovacia (presvedčovacia, agitačná), spolu s funkciou informačnou a pri slávnostných príležitostiach aj estetickou. Prejav je svojou podstatou monologický, no počíta s prítomnosťou a reakciou poslucháčov – ide o bezprostredný, situačne viazaný typ komunikácie.
 
-**Rečníctvo ([[rétorika]])** je náuka o umení hovoriť presvedčivo, logicky a zaujímavo. Pochádza z antiky: sofisti, Sokrates (dialóg), Platón, Aristoteles (spis *Rétorika*), Demostenes (*Filipiky* proti Filipovi Macedónskemu) a Cicero (*O rečníkovi*). Heslo pre rečníka: *Rem tene, verba sequentur* (Cato) – drž sa veci a slová prídu samy.
+**Rečníctvo ([[rétorika]])** je náuka o umení hovoriť presvedčivo, logicky a zaujímavo. Pochádza z antiky: sofisti, Sokrates (dialóg), Platón, Aristoteles (spis *Rétorika*), Démosthenes (*Filipiky* proti Filipovi Macedónskemu) a Cicero (*O rečníkovi*). Heslo pre rečníka: *Rem tene, verba sequentur* (Cato) – drž sa veci a slová prídu samy.
 
 ## 2. Znaky a vlastnosti
 
@@ -109,6 +109,9 @@ Rozbor:
 - Chyby prednesu: defektné pauzy (floskuly, barličky), zbytočne opakované oslovenie, nevhodné tempo, slabý hlas, nesprávna melódia otázok, nespisovná výslovnosť, monotónne čítanie textu, neprimeraná dĺžka, nevhodný výzor.
 - Chyby vo vetnej stavbe: [[anakolút]] (veta začatá jednou konštrukciou a dokončená inou), [[zeugma]] (*Uznávam a súhlasím s vašimi pripomienkami* → *Uznávam vaše pripomienky a súhlasím s nimi*) a kríženie väzieb slov s podobným významom. Chybou sú aj bohemizmy, napr. *Jedná sa o…* → *Ide o…*, *zahájiť* → *začať*.
 - Faux pas: nesprávne vyslovené meno, nepripravenosť na situáciu, neupravený zovňajšok.
+
+> [!note] Upresnenie k slovesu zahájiť
+> Podľa Krátkeho slovníka slovenského jazyka je sloveso *zahájiť* spisovné (napr. *zahájiť schôdzu*), nejde teda o bohemizmus; v bežnom prejave je však neutrálnejšie *začať, otvoriť*. Bohemizmom je *jedná sa o* (správne *ide o*).
 
 ## 6. Zhrnutie na ústnu odpoveď
 

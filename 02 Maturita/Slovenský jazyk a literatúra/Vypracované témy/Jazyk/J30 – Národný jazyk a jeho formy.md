@@ -43,7 +43,7 @@ Bližšie k jednotlivým formám:
 - **Spisovná forma (spisovný jazyk)** – kultivovaná, nadnárečová, kodifikovaná podoba jazyka; má svoju **písanú** aj **hovorenú (hovorovú)** podobu; je záväzná pre úradnú, vedeckú, publicistickú a umeleckú komunikáciu.
 - **Štandardná forma** – podoba jazyka, akou vzdelaní používatelia bežne hovoria v neformálnych, no kultivovaných situáciách; obsahuje aj javy, ktoré ešte nie sú súčasťou záväznej [[kodifikácia|kodifikácie]], no sú spoločensky akceptované (mierne uvoľnenejšia výslovnosť, isté hovorové výrazy); je to medzistupeň medzi prísnou spisovnou normou a bežnou hovorenou rečou.
 - **Subštandardná forma** – útvary na hranici alebo mimo [[spisovný jazyk|spisovného jazyka]], ktoré sa v bežnej komunikácii používajú namiesto spisovných prostriedkov: bežná mestská hovorená reč (napr. tzv. bratislavský interdialekt), **slang** (skupinový, napr. študentský, počítačový), **argot** (reč uzavretých, často okrajových skupín). Tieto útvary neplnia reprezentatívnu funkciu [[národný jazyk|národného jazyka]] a chýba im záväzná [[kodifikácia]].
-- **Nárečia** – teritoriálne obmedzené útvary národného jazyka na Slovensku sa tradične delia na **západoslovenské**, **stredoslovenské** a **východoslovenské**, pričom v rámci nich existujú ďalšie miestne (lokálne) a prechodné nárečia. Nárečia majú vlastný, ustálený hláskoslovný, tvaroslovný a slovníkový systém a nie sú „nesprávnou" slovenčinou, ale plnohodnotnou súčasťou národného jazyka.
+- **Nárečia** – teritoriálne obmedzené útvary národného jazyka na Slovensku sa tradične delia na **západoslovenské**, **stredoslovenské** a **východoslovenské**, pričom v rámci nich existujú ďalšie miestne (lokálne) a prechodné nárečia. Nárečia majú vlastný, ustálený hláskoslovný, tvaroslovný a slovníkový systém a nie sú „nesprávnou“ slovenčinou, ale plnohodnotnou súčasťou národného jazyka.
 
 ## 4. Príklady a rozbor ukážky
 
@@ -60,8 +60,8 @@ Na tomto rade vidno, že **spisovná** forma je jediná plne kodifikovaná a jed
 
 - Zamieňanie pojmov **národný jazyk** a **spisovný jazyk** – národný jazyk je širší pojem, spisovná forma je len jeho jedna (aj keď najprestížnejšia) zložka.
 - Stotožňovanie **štandardnej** a **spisovnej** formy – štandardná forma je voľnejšia, nie je plne kodifikovaná, hoci sa jej blíži.
-- Chápanie nárečí ako „nesprávnej" alebo „pokazenej" slovenčiny – nárečia majú vlastný jazykový systém a historicky spisovnému jazyku predchádzajú.
-- Miešanie [[subštandard|subštandardu]] (slang, argot, bežná mestská reč) s hovorovou podobou [[spisovný jazyk|spisovného jazyka]] – hovorová spisovná reč rešpektuje spisovnú normu, subštandard ju vedome alebo bezvedomky porušuje.
+- Chápanie nárečí ako „nesprávnej“ alebo „pokazenej“ slovenčiny – nárečia majú vlastný jazykový systém a historicky spisovnému jazyku predchádzajú.
+- Miešanie [[subštandard|subštandardu]] (slang, argot, bežná mestská reč) s hovorovou podobou [[spisovný jazyk|spisovného jazyka]] – hovorová spisovná reč rešpektuje spisovnú normu, subštandard ju vedome alebo nevedomky porušuje.
 
 ## 6. Zhrnutie na ústnu odpoveď
 

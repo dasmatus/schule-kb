@@ -39,7 +39,7 @@ Oblasti, v ktorých sa [[ortografia]] najčastejšie uplatňuje a kde vznikajú 
 - **[[rytmické krátenie]]** – po dlhej slabike nemôže nasledovať ďalšia dlhá [[slabika]] (s výnimkami);
 - **interpunkcia** – čiarka vo vetách s viacnásobným vetným členom, v súvetí, pri vsuvke, oslovení a prístavku;
 - **zdvojené spoluhlásky** – na rozhraní kmeňa a prípony, ak sa stretnú dve rovnaké spoluhlásky (napr. kameň + -ný → kamenný);
-- **delenie slov na konci riadku** – rozlišovanie slabičných a neslabičných predpôn;
+- **delenie slov na konci riadka** – rozlišovanie slabičných a neslabičných predpôn;
 - **písanie predložiek a predpôn s-/so- a z-/zo-**.
 
 ## 4. Príklady a rozbor ukážky

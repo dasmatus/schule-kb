@@ -63,7 +63,7 @@ Pre výpočet ceny jednej dátovej dvojzásuvky sa preto použije **nákladová 
 | Rámček pre 2 moduly (inštalačný systém) | 1 ks | 4,20 €/ks | 4,20 € |
 | Podomietková krabica (KU68) | 1 ks | 1,80 €/ks | 1,80 € |
 | Kábel UTP Cat6 (2× cca 5 m k rozvádzaču) | 10 m | 0,35 €/m | 3,50 € |
-| Krycí kryt zásuvky | 1 ks | 2,50 €/ks | 2,50 € |
+| Kryt zásuvky | 1 ks | 2,50 €/ks | 2,50 € |
 | Drobný spojovací materiál (úchytky, popisné štítky) | – | – | 1,00 € |
 | **Materiál spolu** | | | **20,00 €** |
 
@@ -73,7 +73,7 @@ Pre výpočet ceny jednej dátovej dvojzásuvky sa preto použije **nákladová 
 > Hodinová sadzba montéra je trhová (kalkulovaná) cena práce konkrétnej firmy – zákon určuje len jej dolnú hranicu, teda minimálnu mzdu (zákon č. 663/2007 Z. z.). Na skúške dodaj, že do ceny práce patria okrem mzdy aj **odvody zamestnávateľa** za zamestnanca.
 > V príklade sa preto počíta s ilustratívnou sadzbou 15 €/hod.; reálny rád veľkosti si prípadne over v platových prieskumoch na profesia.sk/platy.sk.
 
-Predpokladaný čas práce (vŕtanie/uloženie krabice, zapojenie 2 konektorov podľa normy T568B, osadenie rámčeka a krytu, zameranie testerom): **1 hodina**.
+Predpokladaný čas práce (vŕtanie/uloženie krabice, zapojenie 2 konektorov podľa normy T568B, osadenie rámčeka a krytu, premeranie testerom): **1 hodina**.
 
 Priama mzda montáže = 1 hod × 15,00 €/hod = **15,00 €**
 

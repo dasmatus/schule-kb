@@ -20,7 +20,7 @@ tags:
 
 Slovenský klasicizmus sa vyvíja na prelome 18. a 19. storočia (približne od 80. rokov 18. storočia po 30. roky 19. storočia) v úzkom prepojení s národným obrodením. Slováci v tomto období nemali vlastný štát ani jednotný spisovný jazyk, preto hlavnou úlohou vzdelancov bolo dokázať, že slovenčina je samostatný jazyk hodný literatúry, a vytvoriť pre ňu záväznú normu. [[Klasicizmus]] ako európsky umelecký smer (napodobňovanie antických vzorov, prevaha rozumu nad citom, normatívna poetika) sa u nás spojil s osvietenským racionalizmom a s národnobuditeľským programom – vzdelávaním ľudu, zveľaďovaním jazyka a písaním diel, ktoré mali dokázať kultúrnu vyspelosť Slovákov.
 
-Kľúčovou udalosťou obdobia je zápas o kodifikáciu [[spisovný jazyk|spisovného jazyka]]. Keďže Slováci boli rozdelení konfesionálne, vznikli dva paralelné pokusy: **[[Anton Bernolák|bernolákovčina]]** (na katolíckej strane) a **bibličtina**, teda staršia biblická čeština (na evanjelickej strane). K zjednoteniu [[spisovný jazyk|spisovného jazyka]] dôjde až neskôr, v štúrovskej dobe (1843).
+Kľúčovou udalosťou obdobia je zápas o kodifikáciu [[spisovný jazyk|spisovného jazyka]]. Keďže Slováci boli rozdelení konfesionálne, vznikli dva paralelné pokusy: **[[Anton Bernolák|bernolákovčina]]** (na katolíckej strane) a **bibličtina**, teda staršia biblická čeština (na evanjelickej strane). K zjednoteniu [[spisovný jazyk|spisovného jazyka]] dôjde až neskôr, v štúrovskej dobe (kodifikácia štúrovčiny 1843, spoločná norma katolíkov aj evanjelikov 1851).
 
 ## 2. Znaky slovenského klasicizmu
 
@@ -48,7 +48,7 @@ Kľúčovou udalosťou obdobia je zápas o kodifikáciu [[spisovný jazyk|spisov
 
 - **Literárny druh:** [[lyrika]] (skladba budovaná ako cyklus [[sonet|sonetov]]).
 - **Žáner:** rozsiahla básnická skladba – sonetový cyklus so žalospevným (elegickým) vyznením.
-- **Vznik:** prvé vydanie z roku 1824 obsahovalo Predspev (písaný elegickými distichami) a tri spevy – Sála, Labe, Dunaj; v rozšírenom vydaní z roku 1832 pribudli ďalšie dva spevy – Léthe a Acheron. Spevy sú symbolicky pomenované podľa riek slovanského sveta a antického podsvetia.
+- **Vznik:** prvé vydanie z roku 1824 obsahovalo Predspev (písaný elegickými distichami) a tri spevy – Sála; Labe, Rén, Vltava; Dunaj; v rozšírenom vydaní z roku 1832 pribudli ďalšie dva spevy – Léthe a Acheron. Spevy sú symbolicky pomenované podľa riek slovanského sveta a antického podsvetia.
 - **Téma:** žiaľ nad úpadkom a rozdrobenosťou slovanských národov, spojený s milostným príbehom básnika a Míny (skutočnej Kollárovej lásky Frederiky Schmidtovej). Osobná láska sa v skladbe prelína s láskou k celému Slovanstvu – stratená, nedosiahnuteľná Mína je [[symbol|symbolom]] stratenej slovanskej slávy a jednoty.
 - **Kompozícia:** Predspev opisuje pustý kraj Polabských Slovanov ako obraz zániku slovanských kmeňov; nasledujúce spevy sú cestou [[rozprávač|rozprávača]] slovanským svetom (analogicky k [[Dante Alighieri|Danteho]] *Božskej komédii*) – od minulosti cez prítomnosť až po podsvetie, kde sú súdení utláčatelia aj dobrodinci Slovanstva.
 - **Hlavná myšlienka:** výzva k slovanskej vzájomnosti a jednote ako ceste k záchrane a budúcej sláve slovanských národov; osobný cit sa tu podriaďuje väčšej, celonárodnej myšlienke.

@@ -73,7 +73,7 @@ Pri sínusovom AC majú reaktancie veľkosti
 - `X_L = 2πfL` — s frekvenciou rastie,
 - `X_C = 1/(2πfC)` — s frekvenciou klesá.
 
-V sériovom RLC obvode možno impedanciu zapísať `Z = R + j(X_L - X_C)`. Rezonancia nastane približne pri `f₀ = 1/(2π√(LC))`, keď sa induktívna a kapacitná reaktancia vyrušia. V riadiacej elektronike 3D tlačiarne sa R, L a C uplatňujú vo vykurovaní, filtrovaní napájania, motoroch a potláčaní rušenia.
+V sériovom RLC obvode možno impedanciu zapísať `Z = R + j(X_L - X_C)`. Rezonancia nastane približne pri `f₀ = 1/(2π√(LC))`, keď sa induktívna a kapacitná reaktancia vyrušia. V riadiacej elektronike 3D tlačiarne sa R, L a C uplatňujú v ohreve, filtrovaní napájania, motoroch a potláčaní rušenia.
 
 ## Technológie 3D tlače a materiály
 

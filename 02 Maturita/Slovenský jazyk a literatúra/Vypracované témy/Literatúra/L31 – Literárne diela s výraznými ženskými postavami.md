@@ -63,7 +63,7 @@ Spoločným znakom väčšiny týchto postáv je, že **nemajú v rukách vlastn
   - **priama** – [[rozprávač]] alebo iná postava opíše vlastnosti výslovne;
   - **nepriama** – vlastnosti postavy vyplývajú z jej konania, reči, výzoru a vzťahu k iným postavám.
 - **Kontrastná dvojica postáv** ako kompozičný prostriedok – autor stavia dve ženské postavy oproti sebe, aby vynikla morálna otázka diela (Maruša × Jula v [[Jozef Mak|Jozefovi Makovi]]: fyzická krása s morálnym úpadkom × telesný nedostatok s vnútornou krásou).
-- **Postava ako [[symbol]]** – žena môže v diele reprezentovať širší celok (Eva Hlavajová = [[symbol]] trpiaceho slovenského ľudu, nie len jednotlivkyňa).
+- **Postava ako [[symbol]]** – žena môže v diele reprezentovať širší celok (Eva Hlavajová = [[symbol]] trpiaceho slovenského ľudu, nielen jednotlivkyňa).
 - **Rozprávač** – v [[Živý bič|Živom biči]] er-forma (rozprávanie v 3. osobe), ktorá umožňuje nazrieť do vnútra viacerých postáv vrátane Evy.
 
 ## 6. Zhrnutie na ústnu odpoveď

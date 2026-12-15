@@ -39,7 +39,7 @@ interface Port-channel1
  switchport trunk allowed vlan 10,20
 ```
 
-`mode active` používa LACP; `PAgP` je vendorovo špecifická alternatíva. Členovia musia mať zhodný typ portu, rýchlosť, duplex, native a povolené VLAN. Overujeme `show etherchannel summary` a `show interfaces port-channel`.
+`mode active` používa LACP; `PAgP` je vendorovo špecifická alternatíva. Členské porty musia mať zhodný typ portu, rýchlosť, duplex, native a povolené VLAN. Overujeme `show etherchannel summary` a `show interfaces port-channel`.
 
 ## Subneting VLSM
 

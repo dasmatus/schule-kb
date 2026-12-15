@@ -44,7 +44,7 @@ Zadanie požaduje navrhnúť hardvér pre tri typy úloh, z ktorých vyplývajú
 - **úprava fotografií a videa** – vyššie nároky na **procesor (CPU)**, **operačnú pamäť (RAM)** a rýchle **úložisko (SSD)**, pri strihu videa pomáha aj výkonnejšia grafická karta (hardvérová akcelerácia),
 - **hranie nenáročných počítačových hier** – vyžaduje samostatnú (dedikovanú) **grafickú kartu** aspoň nižšej strednej triedy, keďže integrovaná grafika procesora by na plynulý chod hier nestačila.
 
-Z týchto požiadaviek vychádza návrh vyváženej zostavy strednej triedy (nie hráčsky „high-end", ale ani základný kancelársky počítač).
+Z týchto požiadaviek vychádza návrh vyváženej zostavy strednej triedy (nie hráčsky „high-end“, ale ani základný kancelársky počítač).
 
 Náklady na dodávku hardvéru sa z pohľadu firmy (napr. IT firmy alebo e-shopu s komponentmi, ktorá zostavu zákazníkovi dodáva a montuje) delia na:
 
@@ -88,7 +88,7 @@ Zákazník by za takto navrhnutú a zostavenú počítačovú zostavu zaplatil p
 
 ## 4. Príklad z praxe
 
-Uvedený postup zodpovedá bežnej praxi malej **IT firmy alebo e-shopu s komponentmi**, ktorý zostavuje počítače na mieru podľa požiadaviek zákazníka. Zákazník príde s požiadavkou „chcem počítač na sledovanie filmov, úpravu fotiek z dovolenky, strih videa z dronu a občas si zahrať menej náročnú hru" – predajca na základe toho navrhne konkrétnu zostavu komponentov (ako v tabuľke vyššie), vypočíta jej obstarávaciu cenu, pripočíta si prácu za zostavenie a otestovanie, réžiu prevádzky a primeraný zisk, a takto stanovenú cenu (s DPH) ponúkne zákazníkovi ako konečnú cenu zostavy.
+Uvedený postup zodpovedá bežnej praxi malej **IT firmy alebo e-shopu s komponentmi**, ktorý zostavuje počítače na mieru podľa požiadaviek zákazníka. Zákazník príde s požiadavkou „chcem počítač na sledovanie filmov, úpravu fotiek z dovolenky, strih videa z dronu a občas si zahrať menej náročnú hru“ – predajca na základe toho navrhne konkrétnu zostavu komponentov (ako v tabuľke vyššie), vypočíta jej obstarávaciu cenu, pripočíta si prácu za zostavenie a otestovanie, réžiu prevádzky a primeraný zisk, a takto stanovenú cenu (s DPH) ponúkne zákazníkovi ako konečnú cenu zostavy.
 
 Firma pritom musí sledovať aj **ceny [[Konkurencia|konkurencie]]** (iné e-shopy s podobnou konfiguráciou) – ak by bola jej cena podstatne vyššia ako u [[Konkurencia|konkurencie]] pri porovnateľnom výkone, riskuje stratu zákazníka; ak by bola príliš nízka, mohla by nedostatočne pokryť svoje náklady a neprimerane znížiť zisk.
 
@@ -120,7 +120,7 @@ Firma pritom musí sledovať aj **ceny [[Konkurencia|konkurencie]]** (iné e-sho
 > Na plynulé hry a akceleráciu strihu videa nemá dostatočný výkon.
 
 > [!question]- Vypočítaj cenu zostavy z materiálu 600 €.
-> + mzda 30 € = 630 €; réžia 15 % = 94,50 € → 724,50 €; zisk 10 % = 72,45 € →
+> Materiál 600 € + mzda 30 € = 630 €; réžia 15 % = 94,50 € → 724,50 €; zisk 10 % = 72,45 € →
 > 796,95 € bez DPH; DPH 23 % → 980,25 €.
 
 > [!question]- Akú metódu tvorby ceny si použil?

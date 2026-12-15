@@ -52,11 +52,11 @@ Súbežne sa v próze i poézii presadzuje **expresionizmus** – umelecký smer
 ## 5. Literárna teória k téme
 
 - **Epika a žáner:** vojnový (protivojnový) román – rozsiahla epická próza s jednou hlavnou dejovou líniou a kolektívnym hrdinom (skupina vojakov).
-- **Rozprávač – ich-forma vs. er-forma:** ich-forma (rozprávanie v 1. osobe) je typická pre autobiografickú prózu stratenej generácie – rozprávač je zároveň účastníkom deja, čo zvyšuje autentickosť a emocionálnu naliehavosť; er-forma (3. osoba, vševediaci rozprávač) dielo nepoužíva.
+- **Rozprávač – ich-forma vs. er-forma:** ich-forma (rozprávanie v 1. osobe) je typická pre autobiografickú prózu stratenej generácie – rozprávač je zároveň účastníkom deja, čo zvyšuje autentickosť a emocionálnu naliehavosť; er-forma (3. osoba, vševediaci rozprávač) sa v diele objaví iba v krátkom závere, ktorý oznamuje Paulovu smrť.
 - **Sujet a fabula:** fabula je chronologický sled udalostí (od narukovania po smrť), sujet je spôsob, akým ich autor usporiadal v texte (vrátane retrospektívnych spomienok na školu).
 - **Kompozícia:** chronologická s prvkami retrospektívy.
 - **Umelecké prostriedky expresionizmu:** hyperbola ([[hyperbola|zveličenie]] hrôzy), kontrast (fráza vs. realita), expresívna lexika (citovo silne zafarbené slová).
-- **Motív a [[symbol]]:** motív je opakujúci sa významový prvok (napr. motív straty mladosti, motív mlčania medzi vojakmi a civilistami); [[symbol]] je znak s prenesným významom presahujúcim doslovný text – tu samotný názov [[román|románu]].
+- **Motív a [[symbol]]:** motív je opakujúci sa významový prvok (napr. motív straty mladosti, motív mlčania medzi vojakmi a civilistami); [[symbol]] je znak s preneseným významom presahujúcim doslovný text – tu samotný názov [[román|románu]].
 
 ## 6. Zhrnutie na ústnu odpoveď
 

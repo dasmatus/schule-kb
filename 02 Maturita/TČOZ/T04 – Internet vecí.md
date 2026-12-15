@@ -24,7 +24,7 @@ Bezpečnosť, identita zariadenia, aktualizácie a správa kľúčov prechádzaj
 
 Typické IoT zariadenie obsahuje:
 
-- mikrokontrolér alebo jednodeskový počítač,
+- mikrokontrolér alebo jednodoskový počítač,
 - digitálne snímače a analógové snímače s A/D prevodníkom,
 - akčné členy, napríklad relé, LED, ventil alebo motor,
 - GPIO piny, PWM, komunikačné rozhrania UART, I²C alebo SPI,
@@ -72,7 +72,7 @@ Zvolí sa najbližšia vhodná normalizovaná hodnota a overí sa jeho výkonov�
 
 | Platforma | Čo to je | Typické použitie |
 | --- | --- | --- |
-| **Arduino** (Uno, Nano) | mikrokontrolér bez OS, program v C/C++ | snímače, riadenie motorov, výuka |
+| **Arduino** (Uno, Nano) | mikrokontrolér bez OS, program v C/C++ | snímače, riadenie motorov, výučba |
 | **ESP32 / ESP8266** | mikrokontrolér s Wi-Fi (ESP32 aj Bluetooth) | lacné sieťové IoT zariadenia |
 | **Raspberry Pi** | jednodoskový počítač s Linuxom | brána, server, kamera, dashboard |
 
@@ -140,7 +140,7 @@ Kontrola: **1. KZ** v uzle `60 mA = 30 mA + 30 mA`, **2. KZ** v slučke
 
 ## Krátka ústna odpoveď
 
-IoT spája senzory, mikrokontrolér, komunikačnú sieť, bránu alebo cloud a používateľskú aplikáciu. Hardvér tvoria snímače, akčné členy, GPIO/ADC/PWM, pamäť, komunikácia a napájanie; softvér tvorí firmware, API, MQTT/HTTP, broker, databáza a dashboard. Pri návrhu používam Ohmov zákon a výkonové vzťahy a pri zložitejších obvodoch Kirchhoffove zákony. Dôležitá je aj autentifikácia, šifrovanie a bezpečná aktualizácia.
+IoT spája senzory, mikrokontrolér, komunikačnú sieť, bránu alebo cloud a používateľskú aplikáciu. Hardvér tvoria snímače, akčné členy, GPIO/ADC/PWM, pamäť, komunikácia a napájanie; softvér tvoria firmware, API, MQTT/HTTP, broker, databáza a dashboard. Pri návrhu používam Ohmov zákon a výkonové vzťahy a pri zložitejších obvodoch Kirchhoffove zákony. Dôležitá je aj autentifikácia, šifrovanie a bezpečná aktualizácia.
 
 Hardvér Arduina obsahuje mikrokontrolér, digitálne a analógové piny, napájanie a rozhrania UART/I2C/SPI. API je rozhranie, cez ktoré aplikácie komunikujú; IoT softvér spracúva dáta, vizualizuje ich a riadi zariadenie. Pri návrhu treba riešiť aktualizácie, silné heslá, šifrovanie a minimálne oprávnenia.
 

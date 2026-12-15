@@ -39,6 +39,9 @@ Slová sa z hľadiska vzťahu k jazykovej norme delia na:
 - **spisovné** – patria do kodifikovanej podoby jazyka, sú celonárodne platné a záväzné pre verejný prejav, sú zaznamenané v kodifikačných príručkách,
 - **nespisovné** – stoja mimo spisovnej normy: nárečové (dialektizmy), slangové, argotické, hovorové (na hranici spisovnosti) a vulgárne slová.
 
+> [!note] Upresnenie k hovorovým slovám
+> Podľa kodifikácie (Krátky slovník slovenského jazyka, kvalifikátor *hovor.*) patria hovorové slová ako *fotka* či *chalan* do spisovnej slovnej zásoby – do jej hovorovej vrstvy. Nespisovné sú až slangové, argotické, nárečové a subštandardné slová.
+
 Prenášanie významu pri viacvýznamových slovách prebieha dvoma základnými spôsobmi – **[[metafora|metaforou]]** a **[[metonymia|metonymiou]]**.
 
 ## 3. Útvary / druhy / kategórie

@@ -79,7 +79,7 @@ Príklady antoným podľa typu: *teplý – studený* (kontrárne, existuje *vla
 - **Zamieňanie homonymie a [[polysémia|polysémie]]** – vždy si overiť, či medzi významami existuje logická súvislosť.
 - **Nesprávne rozlíšenie kontrárnych a kontradiktórnych antoným** – kontrárne pripúšťajú strednú možnosť (stupňovateľnosť), kontradiktórne nie.
 - **Nerešpektovanie štylistickej príslušnosti synoným** – použitie hovorového alebo slangového slova v oficiálnom/odbornom texte namiesto neutrálneho alebo knižného ekvivalentu, a naopak neprirodzené pôsobenie knižného slova v bežnom rozhovore.
-- **Zamieňanie homofónov a homografov** – homofóny znejú rovnako, ale píšu sa inak; homografy sa píšu rovnako, ale vyslovujú sa inak (napr. rozdielna dĺžka alebo miesto prízvuku).
+- **Zamieňanie homofónov a homografov** – homofóny znejú rovnako, ale píšu sa inak; homografy sa píšu rovnako, ale vyslovujú sa inak (v slovenčine sú zriedkavé, keďže dĺžka sa v písme vyznačuje dĺžňom a prízvuk je stály na prvej slabike).
 
 ## 6. Zhrnutie na ústnu odpoveď
 

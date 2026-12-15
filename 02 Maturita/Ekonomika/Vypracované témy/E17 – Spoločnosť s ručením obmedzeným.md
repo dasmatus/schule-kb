@@ -14,7 +14,7 @@ tags:
 # E17 – Spoločnosť s ručením obmedzeným
 
 > [!abstract] Zadanie
-> dokáže uviesť základné znaky S.R.O., výhody a nevýhody
+> dokáže uviesť základné znaky s. r. o., výhody a nevýhody
 
 ## 1. Vymedzenie pojmu
 

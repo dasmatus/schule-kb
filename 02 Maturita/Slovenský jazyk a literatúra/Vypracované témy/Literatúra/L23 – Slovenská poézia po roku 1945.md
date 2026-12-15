@@ -14,7 +14,7 @@ tags:
 # L23 – Slovenská poézia po roku 1945
 
 > [!abstract] Zadanie
-> Slovenská poézia po r. 1945 –J. Kostra, M. Rúfus, M. Válek, J. Urban, D. Hevier, Feldek....
+> Slovenská poézia po r. 1945 – J. Kostra, M. Rúfus, M. Válek, J. Urban, D. Hevier, Feldek....
 
 ## 1. Vymedzenie a kontext
 
@@ -23,7 +23,7 @@ Slovenská poézia po roku 1945 prechádza podobnými zlomami ako próza: obdobi
 ## 2. Znaky jednotlivých vývinových tendencií
 
 **Poézia [[Schematizmus|schematizmu]] (okolo 1948 – 1956)**
-- oslavná, budovateľská tematika, jednoduchý veršový tvar, zrozumiteľnosť pre široké publiky,
+- oslavná, budovateľská tematika, jednoduchý veršový tvar, zrozumiteľnosť pre široké publikum,
 - niektorí básnici staršej generácie (napr. [[Ján Kostra]]) sa v tomto období prispôsobili dobovej objednávke, no zároveň si podržali aj polohu civilnej, prírodnej a milostnej lyriky.
 
 **Poézia „trnavskej skupiny" a senzualizmus (koniec 50. – 60. roky)**

@@ -14,7 +14,7 @@ tags:
 # L09 – Slovenský romantizmus
 
 > [!abstract] Zadanie
-> Slovenský romantizmus – znaky, témy, žánre, riešenia konfliktu a postoj k spoločnosti a národu. Štúr, J. Matúška, Chalupka – Mor ho!, Botto – Smrť Jánošikova, Kráľ – Zakliata panna vo Váhu a divný Janko, Sládkovič – Marína ...
+> Slovenský romantizmus – znaky, témy, žánre, riešenia konfliktu a postoj k spoločnosti a národu. Štúr, J. Matúška, Chalupka – Mor ho!, Botto – Smrť Jánošíkova, Kráľ – Zakliata panna vo Váhu a divný Janko, Sládkovič – Marína ...
 
 ## 1. Vymedzenie a kontext
 
@@ -57,7 +57,7 @@ Kľúčovým činom obdobia je Štúrova **[[kodifikácia]] spisovnej slovenčin
 - **Balada** – lyricko-epický žáner s tragickým alebo pochmúrnym dejom, dialogizáciou, gradáciou a často s tajomnými či nadprirodzenými prvkami (Kráľova *[[Zakliata panna vo Váhu a divný Janko]]*).
 - **Lyricko-epická skladba (veľbáseň)** – rozsiahlejší žáner spájajúci dej s výrazným subjektívnym, citovým vyjadrením [[rozprávač|rozprávača]] (Sládkovičova *[[Marína]]*, [[Ján Botto|Bottova]] *[[Smrť Jánošíkova]]*).
 - **Sylabický verš** – [[veršový systém]] založený na rovnakom počte [[slabika|slabík]] vo verši; štúrovci ním podľa vzoru ľudovej piesne nahradili umelú časomieru klasicistov, preto sa označuje aj ako štúrovský [[veršový systém]]. Sylabotonický verš (pravidelné striedanie prízvučných a neprízvučných [[slabika|slabík]]) sa v slovenskej poézii presadil až neskôr, s [[Pavol Országh Hviezdoslav|Hviezdoslavom]].
-- **Apoteóza** – umelecké [[hyperbola|zveličenie]]/oslávenie hrdinu do nadľudskej, takmer nesmrteľnej roviny (Jánošík u Bottu).
+- **Apoteóza** – umelecké [[hyperbola|zveličenie]]/oslávenie hrdinu do nadľudskej, takmer nesmrteľnej roviny (Jánošík u Botta).
 - **Štúrovská škola/generácia** – pojem pre básnikov a spisovateľov okolo Ľudovíta Štúra v 40.–60. rokoch 19. storočia.
 
 ## 6. Zhrnutie na ústnu odpoveď

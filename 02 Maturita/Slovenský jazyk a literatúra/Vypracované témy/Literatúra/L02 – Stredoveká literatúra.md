@@ -14,7 +14,7 @@ tags:
 # L02 – Stredoveká literatúra
 
 > [!abstract] Zadanie
-> Stredoveká literatúra – znaky, žánre (legenda, rytiersky epos...); Staroslovienska literatúra;. Moravsko-panónske legendy, Proglas. Cyrilo-metodská tradícia
+> Stredoveká literatúra – znaky, žánre (legenda, rytiersky epos...); Staroslovienska literatúra; Moravsko-panónske legendy, Proglas. Cyrilo-metodská tradícia
 
 ## 1. Vymedzenie a kontext
 

@@ -14,7 +14,7 @@ tags:
 # E21 – Pracovný pomer a pracovná zmluva
 
 > [!abstract] Zadanie
-> dokáže vysvetliť formy vzniku pracovného pomeru adokáže popísať základné náležitosti pracovnej zmluvy
+> dokáže vysvetliť formy vzniku pracovného pomeru a dokáže popísať základné náležitosti pracovnej zmluvy
 
 ## 1. Vymedzenie pojmu
 
@@ -55,7 +55,7 @@ Pracovná zmluva musí byť uzatvorená **písomne**, pričom jedno jej vyhotove
 
 ## 3. Postup / vzorce / výpočet
 
-Táto téma je právno-teoretická, jej „výpočtovou" zložkou je dĺžka **výpovednej doby** podľa Zákonníka práce – tá plynie od prvého dňa kalendárneho mesiaca nasledujúceho po doručení výpovede.
+Táto téma je právno-teoretická, jej „výpočtovou“ zložkou je dĺžka **výpovednej doby** podľa Zákonníka práce – tá plynie od prvého dňa kalendárneho mesiaca nasledujúceho po doručení výpovede.
 
 | Kto dáva výpoveď | Podmienka | Dĺžka výpovednej doby |
 | --- | --- | --- |

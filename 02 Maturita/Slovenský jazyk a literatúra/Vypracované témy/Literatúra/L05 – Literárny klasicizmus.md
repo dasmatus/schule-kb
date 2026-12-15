@@ -14,7 +14,7 @@ tags:
 # L05 – Literárny klasicizmus
 
 > [!abstract] Zadanie
-> Literárny klasicizmus – znaky, predstavitelia, lit. diela – Moliére - Lakomec
+> Literárny klasicizmus – znaky, predstavitelia, lit. diela – Molière - Lakomec
 
 ## 1. Vymedzenie a kontext
 

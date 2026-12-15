@@ -18,7 +18,7 @@ tags:
 
 ## 1. Vymedzenie a kontext
 
-Slovenská [[05 Pojmy/Pojmy/dráma]] po roku 1945 sa vyvíja v dvoch smeroch, ktoré zadanie priamo naznačuje: na jednej strane **vážna, morálno-filozofická [[05 Pojmy/Pojmy/dráma]]** ([[Peter Karvaš]], [[Ivan Bukovčan]]), ktorá sa vyrovnáva s otázkami vojny, moci a osobnej zodpovednosti; na druhej strane **ľudová, satirická a autorská (kabaretná) dráma** ([[Stanislav Štepka]], dvojica [[Milan Lasica a Július Satinský]]), ktorá cez humor a nadsázku reflektuje spoločnosť a jej pomery. Rovnako ako v próze a poézii, aj dráma prechádza obdobím [[Schematizmus|schematizmu]], uvoľnenia v 60. rokoch a normalizácie po roku 1968.
+Slovenská [[05 Pojmy/Pojmy/dráma|dráma]] po roku 1945 sa vyvíja v dvoch smeroch, ktoré zadanie priamo naznačuje: na jednej strane **vážna, morálno-filozofická [[05 Pojmy/Pojmy/dráma|dráma]]** ([[Peter Karvaš]], [[Ivan Bukovčan]]), ktorá sa vyrovnáva s otázkami vojny, moci a osobnej zodpovednosti; na druhej strane **ľudová, satirická a autorská (kabaretná) dráma** ([[Stanislav Štepka]], dvojica [[Milan Lasica a Július Satinský]]), ktorá cez humor a nadsázku reflektuje spoločnosť a jej pomery. Rovnako ako v próze a poézii, aj dráma prechádza obdobím [[Schematizmus|schematizmu]], uvoľnenia v 60. rokoch a normalizácie po roku 1968.
 
 ## 2. Znaky slovenskej drámy po roku 1945
 
@@ -64,7 +64,7 @@ Zadanie priamo menuje hru **[[Kým kohút nezaspieva]]** Ivana [[Ivan Bukovčan|
 - **Dráma** – literárny druh určený primárne na javiskové stvárnenie, budovaný na dialógu a konaní postáv bez sprostredkúvajúceho [[rozprávač|rozprávača]].
 - **Žánre drámy** – **[[tragédia]]** (vážny konflikt s nezvratným, tragickým vyústením), **[[komédia]]** ([[komédia|veselohra]] so šťastným koncom, zosmiešňujúca ľudské nedostatky), **činohra** (vážna dráma zo súčasného alebo blízkeho života bez tragickej nevyhnutnosti), **tragikomédia** (spojenie vážnych a komických prvkov).
 - **Kompozícia drámy** – klasické členenie na **expozíciu** (uvedenie postáv a situácie), **kolíziu** (nastolenie [[konflikt|konfliktu]]), **krízu** a **peripetiu** (vyhrotenie a zvrat) a **katastrofu/rozuzlenie** (vyriešenie [[konflikt|konfliktu]]). V [[Kým kohút nezaspieva]] je toto členenie zhustené do komornej, takmer jednoliatej dejovej línie.
-- **Dialóg a monológ** – dialóg je rozhovor dvoch a viacerých postáv, monológ je súvislá reč jednej postavy (napr. vnútorný monológ postavy pred rozhodnutím); v dráme sú hlavným nositeľom deja aj [[charakteristika|charakteristiky]] postáv.
+- **Dialóg a monológ** – dialóg je rozhovor dvoch alebo viacerých postáv, monológ je súvislá reč jednej postavy (napr. vnútorný monológ postavy pred rozhodnutím); v dráme sú hlavným nositeľom deja aj [[charakteristika|charakteristiky]] postáv.
 - **Scénická poznámka (réžijná poznámka)** – autorský text mimo dialógov, ktorý určuje javiskové stvárnenie (priestor, pohyb, gestá postáv).
 - **Kabaret / estráda ako hybridný žáner** – útvar na pomedzí drámy, poézie a zábavného programu, ktorý namiesto uzavretého príbehu stavia na krátkych scénach, slovnej hre a priamom kontakte s publikom (typické pre tvorbu Lasicu a Satinského).
 

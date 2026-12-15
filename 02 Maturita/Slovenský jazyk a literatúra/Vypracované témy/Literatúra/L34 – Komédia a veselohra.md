@@ -45,11 +45,11 @@ Komédia je jeden z dvoch základných žánrov drámy popri tragédii; vznikla 
 
 ## 4. Rozbor kľúčového diela – Statky-zmätky (J. G. Tajovský)
 
-- **Literárny druh:** [[05 Pojmy/Pojmy/dráma]]. **Žáner:** hra zo života dedinského ľudu – nadväzuje na tradíciu ľudovej veselohry (dedinské prostredie, zvyky, spevy), no svojím vyústením má bližšie k sociálnej dráme. **Obdobie:** [[Realizmus|slovenský realizmus]].
+- **Literárny druh:** [[05 Pojmy/Pojmy/dráma|dráma]]. **Žáner:** hra zo života dedinského ľudu – nadväzuje na tradíciu ľudovej veselohry (dedinské prostredie, zvyky, spevy), no svojím vyústením má bližšie k sociálnej dráme. **Obdobie:** [[Realizmus|slovenský realizmus]].
 - **Téma:** bezdetní a majetní Palčíkovci sľúbia svoj statok Ďurovi Ľavkovi a Zuzke Kamenskej, ak sa zoberú a budú u nich gazdovať – sľub však nesplnia a mladé manželstvo uzavreté pre majetok sa rozpadne.
 - **Zdroj komiky:** komika vyrastá z dedinských figúrok, ich reči, hašterenia a zvykov (pytačky, svadba, spevy); prevažuje však [[satira|satirický]], kritický pohľad na to, ako majetok riadi rozhodovanie postáv.
 - **Hlavná myšlienka:** šťastie nie je v majetku, ale vo vzťahoch a v láske – honba za statkom zničí životy dvoch mladých ľudí; podobnú myšlienku (majetok ničí rodinné vzťahy) rozvíja aj próza *[[Dva bratia]]* ([[Peter Jilemnický|P. Jilemnický]]).
-- **Rozuzlenie:** zmierlivý koniec typický pre veselohru sa nekoná – Ďuro sa k Zuzke správa zle a vráti sa k svojej bývalej milej Bete, Palčík ho napokon vyženie z domu a Zuzka mu síce odpustí, no späť sa k nemu nevráti. Práve preto sa dielo častejšie označuje ako realistická sociálna [[05 Pojmy/Pojmy/dráma]] než ako veselohra.
+- **Rozuzlenie:** zmierlivý koniec typický pre veselohru sa nekoná – Ďuro sa k Zuzke správa zle a vráti sa k svojej bývalej milej Bete, Palčík ho napokon vyženie z domu a Zuzka mu síce odpustí, no späť sa k nemu nevráti. Práve preto sa dielo častejšie označuje ako realistická sociálna [[05 Pojmy/Pojmy/dráma|dráma]] než ako veselohra.
 
 ## 5. Literárna teória k téme
 
@@ -58,11 +58,11 @@ Komédia je jeden z dvoch základných žánrov drámy popri tragédii; vznikla 
   - **[[tragédia]]** – vážny, neriešiteľný [[konflikt]], tragický koniec (spravidla smrť hlavnej postavy);
   - **komédia / veselohra** – konflikt riešený s humorom, šťastný alebo zmierlivý koniec;
   - **dráma v užšom zmysle (činohra)** – vážna téma, ktorá však nemusí končiť tragicky.
-- **Kompozičné jednotky drámy:** **dejstvo** (akt, väčší kompozičný celok), **výstup** (scéna, časť dejstva vymedzená príchodom alebo odchodom postavy), **replika** (jedna promluva postavy), **dialóg** a **monológ**, **scénická poznámka** (autorský pokyn k réžii, kulisám či pohybu postáv, nevyslovuje sa na javisku).
+- **Kompozičné jednotky drámy:** **dejstvo** (akt, väčší kompozičný celok), **výstup** (scéna, časť dejstva vymedzená príchodom alebo odchodom postavy), **replika** (jeden prehovor postavy), **dialóg** a **monológ**, **scénická poznámka** (autorský pokyn k réžii, kulisám či pohybu postáv, nevyslovuje sa na javisku).
 - **Pojmy komiky:**
   - **[[irónia]]** – vyjadrenie opaku toho, čo sa skutočne myslí;
   - **satira** – kritický, útočný výsmech spoločenských alebo ľudských nedostatkov;
-  - **[[paródia]]** – zosmiešňujúce napodobenenie iného diela, štýlu alebo žánru;
+  - **[[paródia]]** – zosmiešňujúce napodobnenie iného diela, štýlu alebo žánru;
   - **hyperbola** – [[hyperbola|zveličenie]] použité na komický alebo výrazový účinok.
 
 ## 6. Zhrnutie na ústnu odpoveď

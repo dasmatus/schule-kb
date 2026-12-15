@@ -56,7 +56,7 @@ Zásahy štátu do trhu sa priamo dotýkajú aj IT a elektrotechnického odboru:
 - **Nariadenia/normy** – firma vyrábajúca alebo montujúca elektrické zariadenia (napr. dátové rozvody, elektroinštalácie) musí dodržiavať technické normy a vyhlášky (napr. požiadavky na odbornú spôsobilosť elektrotechnikov), ktoré štát stanovuje v záujme ochrany zdravia a bezpečnosti pri práci.
 - **Externality** – výrobca elektroniky, ktorý pri výrobe produkuje elektroodpad alebo znečisťuje životné prostredie, je povinný podľa zákona odvádzať poplatky do systému spätného zberu elektroodpadu (rozšírená zodpovednosť výrobcu) – ide o typický nástroj štátu na riešenie negatívnej externality.
 - **Podpora/subvencie** – štát alebo Európska únia môžu formou grantov a dotácií podporovať IT firmy pri zavádzaní inovácií, digitalizácii alebo vzdelávaní zamestnancov (napr. rekvalifikačné kurzy programovania), čím pôsobia na trh práce v IT sektore.
-- **Ochrana konkurencie** – ak by sa jeden veľký výrobca hardvéru pokúsil zneužiť dominantné postavenie na trhu (napr. dohodou o cenách s [[Konkurencia|konkurenciou]]), zasiahne **Protimonopolný úrad SR**, ktorý chráni funkčnosť [[Trhový mechanizmus|trhového mechanizmu]].
+- **Ochrana konkurencie** – ak by sa jeden veľký výrobca hardvéru pokúsil zneužiť dominantné postavenie na trhu alebo sa dohodnúť na cenách s [[Konkurencia|konkurenciou]] (kartel), zasiahne **Protimonopolný úrad SR**, ktorý chráni funkčnosť [[Trhový mechanizmus|trhového mechanizmu]].
 
 ## 5. Zhrnutie na ústnu odpoveď
 
