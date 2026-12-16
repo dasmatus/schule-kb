@@ -5,8 +5,9 @@
 // backlinks, simple Dataview TABLE/LIST queries and .canvas mind maps.
 // Callouts and ==highlights== are rendered by plugins/remark-obsidian.mjs.
 //
-// The maturita themes' self-test callouts also become the Leitner deck
-// (src/data/leitner.json, played at /karticky by src/pages/karticky.jsx).
+// The maturita themes' self-test callouts and the lesson notes' questions and
+// definitions also become the Leitner deck (src/data/leitner.json, played at
+// /karticky by src/pages/karticky.jsx).
 //
 // Output (all gitignored): docs/, static/attachments/, src/data/canvas/,
 // src/data/leitner.json
@@ -16,6 +17,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
 import { slug as headingSlug } from 'github-slugger';
+import katex from 'katex';
 
 const SITE = path.resolve(import.meta.dirname, '..');
 const VAULT = path.resolve(process.env.VAULT_DIR ?? path.join(SITE, '..'));
@@ -23,9 +25,6 @@ const OUT_DOCS = path.join(SITE, 'docs');
 const OUT_ATT = path.join(SITE, 'static', 'attachments');
 const OUT_CANVAS = path.join(SITE, 'src', 'data', 'canvas');
 const OUT_DECK = path.join(SITE, 'src', 'data', 'leitner.json');
-// The same deck, served at /leitner-deck.json for site/worker, which writes
-// Claude's questions only for cards it finds there.
-const OUT_DECK_PUBLIC = path.join(SITE, 'static', 'leitner-deck.json');
 
 const REPO_URL =
   process.env.GITHUB_SERVER_URL && process.env.GITHUB_REPOSITORY
@@ -513,17 +512,54 @@ function propertiesCallout(note) {
 
 // ---------------------------------------------------------------- flashcards
 
-// A maturita theme is a note in "02 Maturita" named like "E07 – …"; its
-// "> [!question]- Otázka" callouts (answer on the following "> " lines) are
-// the cards. Ids hash the question, so editing an answer keeps the progress.
+// The deck has a card set ("theme") per note:
+// - a maturita theme, a note in "02 Maturita" named like "E07 – …": its
+//   "> [!question]- Otázka" callouts (answer on the following "> " lines);
+// - a lesson note in "01 Predmety" (NetAcad's CCNA notes are a subject of
+//   their own): its question callouts, its "- **term** – definition" lines,
+//   and when it has neither, its short list sections ("what do you know
+//   about …").
+// Ids hash the question, so editing an answer keeps the progress. Every card
+// remembers the heading above it, so the page can link to the exact place in
+// the note that says why the answer is what it is.
 const SUBJECTS = [
   { id: 'E', label: 'Ekonomika' },
   { id: 'T', label: 'TČOZ' },
   { id: 'J', label: 'Slovenčina – jazyk' },
   { id: 'L', label: 'Slovenčina – literatúra' },
+  { id: 'S', label: 'Slovenčina – hodiny' },
+  { id: 'A', label: 'Angličtina' },
+  { id: 'N', label: 'Nemčina' },
+  { id: 'I', label: 'Informačné a sieťové technológie' },
+  { id: 'C', label: 'NetAcad (CCNA)' },
+  { id: 'R', label: 'Elektrotechnické merania' },
+  { id: 'M', label: 'Matematika' },
+  { id: 'F', label: 'Fyzika' },
+  { id: 'O', label: 'Občianska náuka' },
+  { id: 'P', label: 'Programovanie' },
 ];
-const THEME_RE = /^([ETJL])(\d{2}) – (.+)$/;
+const THEME_RE = /^([ETJLA])(\d{2}) – (.+)$/;
+const PREDMETY = {
+  'Ekonomika': 'E',
+  'Anglický jazyk': 'A',
+  'Nemecký jazyk': 'N',
+  'Slovenský jazyk a literatúra': 'S',
+  'Informačné a sieťové technológie': 'I',
+  'Elektrotechnické merania': 'R',
+  'Matematika': 'M',
+  'Fyzika': 'F',
+  'Občianska náuka': 'O',
+  'Programovanie': 'P',
+};
 const QUESTION_RE = /^>[ \t]*\[!(?:question|help|faq)\][-+]?[ \t]*(.*)$/i;
+const HEADING_RE = /^(#{2,4})\s+(.+?)\s*#*\s*$/;
+// "- **ACL** = …", "- **ACL** – …", "- **ACL:** …"
+const DEF_RE = /^(\s*)[-*+]\s+\*\*([^*]{1,60}?)\*\*\s*(?:=|–|—|:|\s-)\s*(\S.{10,})$/;
+const DEF_COLON_RE = /^(\s*)[-*+]\s+\*\*([^*]{1,60}?):\*\*\s*(\S.{10,})$/;
+// the same without bold, as a converted .docx leaves it: "- Ontológia – veda o bytí"
+const PLAIN_DEF_RE = /^(\s*)(?:[-*+]|\d{1,2}[.)])\s+([^\s–—=:][^–—=:]{0,40}?)\s+[–—]\s+(\S.{4,})$/;
+const NOT_A_TERM = /^(inhalt|quelle|fokus|zdroj|poznámka|príklad|pozor|tip|úloha|otázka|odpoveď|výsledok|riešenie|note|example|source)\b/i;
+const SKIP_SECTION = /^(súvisiace|zdroje?|zadani[ea]|úlohy|riešeni[ea]|obsah|formát|poznámky|odkazy|kontrolné otázky|literatúra|related|sources?)\b/i;
 
 function fnv1a(s) {
   let h = 0x811c9dc5;
@@ -533,7 +569,17 @@ function fnv1a(s) {
 
 // Card text is our own vault, but it is still escaped: only this tiny subset
 // of markdown turns into HTML (wikilinks become their label).
+// $…$ and $$…$$ become KaTeX's HTML (its stylesheet is loaded site-wide).
 function cardInline(s) {
+  const math = [];
+  s = s.replace(/\$\$([^$]+)\$\$|(?<![\\\w$])\$([^$\s](?:[^$]*[^$\s])?)\$(?![\w$])/g, (all, display, inline) => {
+    math.push(katex.renderToString(display ?? inline, { displayMode: display != null, throwOnError: false, output: 'html' }));
+    return `\u0000${math.length - 1}\u0000`;
+  });
+  return cardMarkup(s).replace(/\u0000(\d+)\u0000/g, (all, i) => math[i]);
+}
+
+function cardMarkup(s) {
   return escHtml(
     s.replace(/!?\[\[([^\]]+)\]\]/g, (all, inner) => {
       const { file, heading, label } = parseLinkInner(inner);
@@ -581,34 +627,133 @@ function cardBlocks(lines) {
   return out.join('');
 }
 
+// Heading text as Docusaurus shows it (the anchor is built from that).
+function headingText(h) {
+  return h
+    .replace(/!?\[\[([^\]]+)\]\]/g, (all, inner) => parseLinkInner(inner).label || parseLinkInner(inner).file)
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/[*_`=]/g, '')
+    .trim();
+}
+
+function predmetOf(rel) {
+  const parts = rel.split('/');
+  if (parts[0] !== '01 Predmety' || parts.length < 3) return null;
+  const base = path.basename(rel, '.md');
+  if (base === parts[parts.length - 2]) return null; // a folder's index note
+  if (parts[1] === 'Informačné a sieťové technológie' && parts.length > 3) {
+    if (parts[2].startsWith('CCNA')) return 'C';
+    if (parts[2] === 'TČOZ') return 'T';
+  }
+  return PREDMETY[parts[1]] ?? null;
+}
+
+const askTerm = {
+  A: (t) => `What does <strong>${t}</strong> mean?`,
+  N: (t) => `Was bedeutet <strong>${t}</strong>?`,
+  default: (t) => `Čo znamená <strong>${t}</strong>?`,
+};
+const askWhen = {
+  A: (t) => `What happened in <strong>${t}</strong>?`,
+  N: (t) => `Was geschah <strong>${t}</strong>?`,
+  default: (t) => `Čo sa stalo <strong>${t}</strong>?`,
+};
+const askSection = {
+  A: (t) => `What do you know about <strong>${t}</strong>?`,
+  N: (t) => `Was weißt du über <strong>${t}</strong>?`,
+  default: (t) => `Čo vieš o téme <strong>${t}</strong>?`,
+};
+
+// Cards of one note: [{ key, q (html), a (html), h (heading) }]
+function noteCards(note, subject, lesson) {
+  const lines = splitFences(note.body).map((c) => (c.type === 'text' ? c.text : '')).join('\n').split('\n');
+  const out = [];
+  const seen = new Set();
+  const add = (key, q, a, h) => {
+    if (seen.has(key)) return;
+    seen.add(key);
+    out.push({ key, q, a, h });
+  };
+  let heading = '';
+  const sections = []; // { h, lines } for the fallback
+  for (let i = 0; i < lines.length; i++) {
+    const hm = lines[i].match(HEADING_RE);
+    if (hm) {
+      heading = headingText(hm[2]);
+      sections.push({ h: heading, lines: [] });
+      continue;
+    }
+    sections.at(-1)?.lines.push(lines[i]);
+    const q = lines[i].match(QUESTION_RE);
+    if (q) {
+      if (!q[1].trim()) continue;
+      const answer = [];
+      while (i + 1 < lines.length && /^>/.test(lines[i + 1])) answer.push(lines[++i].replace(/^>[ \t]?/, ''));
+      if (answer.some((l) => l.trim())) add(q[1].trim().toLowerCase(), cardInline(q[1].trim()), cardBlocks(answer), heading);
+      continue;
+    }
+    if (!lesson || SKIP_SECTION.test(heading)) continue;
+    const line = lines[i].replace(/\*{4}/g, ''); // "**E****nergie**", as a converted .docx splits bold
+    const plain = line.replace(/\*+/g, '').match(PLAIN_DEF_RE);
+    const d = line.match(DEF_RE) || line.match(DEF_COLON_RE) || (plain?.[3].length <= 120 ? plain : null);
+    if (!d) continue;
+    const term = d[2].replace(/^pojem\s+/i, '').replace(/[:\s]+$/, '').trim();
+    if (term.length < 2 || !/\p{L}/u.test(term) || term.split(/\s+/).length > 4 || NOT_A_TERM.test(term)) continue;
+    if (/\[|\$|^\d+\.\s/.test(term) || (term.match(/\(/g) ?? []).length !== (term.match(/\)/g) ?? []).length) continue;
+    const answer = [d[3].replace(/[,;]\s*$/, '')];
+    const indent = d[1].length;
+    while (i + 1 < lines.length && answer.length < 7) {
+      const sub = lines[i + 1].match(/^(\s*)[-*+]\s+(.*)$/);
+      if (!sub || sub[1].length <= indent) break;
+      answer.push(`- ${sub[2]}`);
+      i++;
+    }
+    if (answer.length > 1) answer[0] += ':';
+    const ask = /\b(1[5-9]|20)\d{2}\b/.test(term) ? askWhen[subject] ?? askWhen.default : askTerm[subject] ?? askTerm.default;
+    add(`def:${term.toLowerCase()}`, ask(cardInline(term)), cardBlocks(answer.length > 1 ? [answer[0], '', ...answer.slice(1)] : answer), heading);
+  }
+  if (!lesson || out.length) return out;
+  // nothing to ask yet: the note's short list sections, as "what do you know about …"
+  for (const sec of sections) {
+    if (!sec.h || SKIP_SECTION.test(sec.h)) continue;
+    const body = sec.lines.filter((l) => l.trim());
+    const items = body.filter((l) => /^\s*[-*+]\s+\S/.test(l));
+    if (items.length < 2 || items.length > 10 || body.length > items.length + 2) continue;
+    if (body.some((l) => /^\s*\||^\s*[-*+]\s+\[[ x]\]/.test(l))) continue; // tables, checklists
+    const ask = askSection[subject] ?? askSection.default;
+    add(`sec:${sec.h.toLowerCase()}`, ask(escHtml(sec.h)), cardBlocks(items.map((l) => l.trim().replace(/\*\*/g, ''))), sec.h);
+  }
+  return out;
+}
+
 const deckThemes = [];
 const deckCards = [];
 const cardsByNote = new Map();
 for (const note of notes.values()) {
   const m = note.rel.startsWith('02 Maturita/') && note.base.match(THEME_RE);
-  if (!m) continue;
-  const code = m[1] + m[2];
-  const lines = splitFences(note.body).map((c) => (c.type === 'text' ? c.text : '')).join('\n').split('\n');
-  const seen = new Set();
-  let count = 0;
-  for (let i = 0; i < lines.length; i++) {
-    const q = lines[i].match(QUESTION_RE);
-    if (!q || !q[1].trim()) continue;
-    const answer = [];
-    while (i + 1 < lines.length && /^>/.test(lines[i + 1])) answer.push(lines[++i].replace(/^>[ \t]?/, ''));
-    if (!answer.some((l) => l.trim())) continue;
-    let id = `${code}-${fnv1a(q[1].trim().toLowerCase())}`;
-    while (seen.has(id)) id += '+';
-    seen.add(id);
-    deckCards.push({ id, t: code, q: cardInline(q[1].trim()), a: cardBlocks(answer) });
-    count++;
+  const lessonSubject = !m && predmetOf(note.rel);
+  if (!m && !lessonSubject) continue;
+  const subject = m ? m[1] : lessonSubject;
+  // a lesson's code is a hash of its path; tag is what the card shows instead
+  const code = m ? m[1] + m[2] : `${subject}-${fnv1a(note.rel).toUpperCase()}`;
+  const tag = m ? code : (note.base.match(/^([A-Z]{1,5} ?\d{1,2})\b/)?.[1] ?? subject);
+  const cards = noteCards(note, subject, !m);
+  if (!cards.length) continue;
+  const ids = new Set();
+  for (const c of cards) {
+    let id = `${code}-${fnv1a(c.key)}`;
+    while (ids.has(id)) id += '+';
+    ids.add(id);
+    const card = { id, t: code, q: c.q, a: c.a };
+    if (c.h) card.w = [c.h, headingAnchor(c.h)];
+    deckCards.push(card);
   }
-  if (!count) continue;
-  cardsByNote.set(note, { code, count });
-  deckThemes.push({ code, subject: m[1], title: m[3], route: note.route });
+  cardsByNote.set(note, { code, count: cards.length });
+  deckThemes.push({ code, tag, subject, title: m ? m[3] : note.base, route: note.route, order: `${m ? 0 : 1}/${note.rel}` });
 }
 const subjectOrder = new Map(SUBJECTS.map((s, i) => [s.id, i]));
-deckThemes.sort((a, b) => subjectOrder.get(a.subject) - subjectOrder.get(b.subject) || collator.compare(a.code, b.code));
+deckThemes.sort((a, b) => subjectOrder.get(a.subject) - subjectOrder.get(b.subject) || collator.compare(a.order, b.order));
+for (const t of deckThemes) delete t.order;
 const themeOrder = new Map(deckThemes.map((t, i) => [t.code, i]));
 deckCards.sort((a, b) => themeOrder.get(a.t) - themeOrder.get(b.t)); // stable: keeps question order
 
@@ -773,7 +918,6 @@ import data from '@site/src/data/canvas/${jsonName}';
 
 const deckJson = JSON.stringify({ subjects: SUBJECTS.filter((s) => deckThemes.some((t) => t.subject === s.id)), themes: deckThemes, cards: deckCards });
 fs.writeFileSync(OUT_DECK, deckJson);
-fs.writeFileSync(OUT_DECK_PUBLIC, deckJson);
 
 const imgs = [...attachments.values()].filter((a) => a.published).length;
 console.log(`vault → docs: ${notes.size} notes, ${canvases.length} canvases, ${imgs} images, ${deckCards.length} cards (${VAULT})`);
