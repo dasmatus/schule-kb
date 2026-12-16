@@ -144,3 +144,50 @@ export function pickMode(pref, box) {
   if (box === 2) return Math.random() < 0.5 ? 'choice' : 'type';
   return 'type';
 }
+
+// Cards from several subjects are dealt mixed, not one subject after another.
+// The share each subject gets: one card from each in turn (in a random order of
+// subjects, a random card each time), so a small subject is not drowned by
+// NetAcad's two thousand.
+export function roundRobin(items, keyOf) {
+  const groups = new Map();
+  for (const it of shuffle(items)) {
+    const k = keyOf(it);
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(it);
+  }
+  const lists = shuffle(Array.from(groups.values()));
+  const out = [];
+  for (let i = 0; out.length < items.length; i++) {
+    for (const g of lists) if (i < g.length) out.push(g[i]);
+  }
+  return out;
+}
+
+// The order they are asked in: random, but never two cards of one subject in a
+// row while another subject still has cards left. Each step draws a subject
+// with odds by how many cards it has left; one holding more than half of what
+// is left goes now, or it would end up in a clump at the end.
+export function spread(items, keyOf) {
+  const groups = new Map();
+  for (const it of shuffle(items)) {
+    const k = keyOf(it);
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(it);
+  }
+  const out = [];
+  let last;
+  for (let left = items.length; left > 0; left--) {
+    const live = Array.from(groups).filter(([, g]) => g.length);
+    const open = live.filter(([k]) => k !== last);
+    const pool = open.length ? open : live;
+    let pick = pool.find(([, g]) => g.length * 2 > left);
+    if (!pick) {
+      let r = Math.random() * pool.reduce((n, [, g]) => n + g.length, 0);
+      pick = pool.find(([, g]) => (r -= g.length) < 0) ?? pool[pool.length - 1];
+    }
+    last = pick[0];
+    out.push(pick[1].pop());
+  }
+  return out;
+}
