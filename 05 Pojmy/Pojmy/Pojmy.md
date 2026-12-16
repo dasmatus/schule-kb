@@ -4,12 +4,12 @@ typ: "rozcestník"
 tags:
   - rozcestník
   - pojem
-aktualizované: 2026-12-10
+aktualizované: 2026-12-16
 ---
 
 # 🔑 Pojmy
 
-> [!abstract] 244 položiek
+> [!abstract] 250 položiek
 
 ## TČOZ – IST
 
@@ -53,6 +53,7 @@ aktualizované: 2026-12-10
 | [[CDN]] | — |
 | [[Cenová politika]] | — |
 | [[charakteristika]] | — |
+| [[cyrilika]] | jazyk a písmo |
 | [[Cievka]] | — |
 | [[CPU socket]] | — |
 | [[Databáza]] | — |
@@ -61,6 +62,7 @@ aktualizované: 2026-12-10
 | [[Daň z pridanej hodnoty]] | — |
 | [[DDR SDRAM]] | — |
 | [[diskusný príspevok]] | — |
+| [[diakritika]] | jazyk a písmo |
 | [[Dlhodobý majetok]] | — |
 | [[dolorizmus]] | — |
 | [[05 Pojmy/Pojmy/dráma|dráma]] | — |
@@ -96,6 +98,7 @@ aktualizované: 2026-12-10
 | [[HDD]] | — |
 | [[hexameter]] | — |
 | [[hláska]] | — |
+| [[hlaholika]] | jazyk a písmo |
 | [[homonymum]] | — |
 | [[Hospodársky cyklus]] | — |
 | [[hovorový štýl]] | — |
@@ -132,6 +135,7 @@ aktualizované: 2026-12-10
 | [[Lineárna záťaž]] | — |
 | [[litotes]] | — |
 | [[LRU]] | — |
+| [[latinka]] | jazyk a písmo |
 | [[lyrika]] | — |
 | [[Lízing]] | — |
 | [[M.2]] | — |
@@ -172,6 +176,7 @@ aktualizované: 2026-12-10
 | [[PCIe slot]] | — |
 | [[PDU]] | — |
 | [[perifráza]] | — |
+| [[písmo]] | jazyk a písmo |
 | [[Permutácie]] | matematika |
 | [[personifikácia]] | — |
 | [[Peňažný trh]] | — |
@@ -219,6 +224,7 @@ aktualizované: 2026-12-10
 | [[spodobovanie]] | — |
 | [[Spoločnosť s ručením obmedzeným]] | — |
 | [[SSD]] | — |
+| [[staroslovienčina]] | jazyk a písmo |
 | [[subštandard]] | — |
 | [[Switch]] | — |
 | [[symbol]] | — |
@@ -264,4 +270,4 @@ aktualizované: 2026-12-10
 | [[životopis]] | — |
 
 > [!info] Naposledy aktualizované
-> 2026-12-10 — Poznámky o diskusnom príspevku – obsah a kritériá písania
+> 2026-12-16 — Poznámky o jazyku a písme – vývin písma, hlaholika, cyrilika, latinka, predspisovné obdobie

@@ -3,7 +3,7 @@ title: "Pojmy"
 typ: "rozcestník"
 tags:
   - rozcestník
-aktualizované: 2026-12-10
+aktualizované: 2026-12-16
 ---
 
 # 🔑 Pojmy
@@ -16,7 +16,7 @@ aktualizované: 2026-12-10
 - ✍️ [[Autori]] — 77 položiek
 - 📕 [[Diela]] — 69 položiek
 - 🌊 [[Smery a obdobia]] — 31 položiek
-- 🔑 [[Pojmy]] — 244 položiek
+- 🔑 [[Pojmy]] — 250 položiek
 
 > [!info] Naposledy aktualizované
-> 2026-12-10 — Poznámky o diskusnom príspevku – obsah a kritériá písania
+> 2026-12-16 — Poznámky o jazyku a písme – vývin písma, hlaholika, cyrilika, latinka, predspisovné obdobie

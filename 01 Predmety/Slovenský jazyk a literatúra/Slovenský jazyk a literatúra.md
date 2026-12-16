@@ -7,7 +7,7 @@ maturitný: "áno – EČ, PFIČ, ÚFIČ"
 tags:
   - rozcestník
   - predmet
-aktualizované: 2026-12-10
+aktualizované: 2026-12-16
 ---
 
 # 📖 Slovenský jazyk a literatúra
@@ -72,4 +72,4 @@ aktualizované: 2026-12-10
 - [[SJL – pravidlá a hodnotenie 2026-2027]] — *organizačné*
 
 > [!info] Naposledy aktualizované
-> 2026-12-10 — Poznámky o diskusnom príspevku – obsah a kritériá písania
+> 2026-12-16 — Poznámky o jazyku a písme – vývin písma, hlaholika, cyrilika, latinka, predspisovné obdobie

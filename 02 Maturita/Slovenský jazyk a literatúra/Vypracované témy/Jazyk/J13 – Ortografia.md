@@ -60,7 +60,7 @@ Oblasti, v ktorých sa [[ortografia]] najčastejšie uplatňuje a kde vznikajú 
 - **vynechaná čiarka** pred podraďovacími spojkami a vzťažnými zámenami uvádzajúcimi vedľajšiu vetu (že, aby, ktorý, keď, aj keď, hoci);
 - **nadbytočná čiarka pred jednoduchým „a"** v zlučovacom pomere (čiarka sa pred „a" nepíše, ak spája dva rovnocenné [[vetný člen|vetné členy]] alebo vety v zlučovacom pomere – „Prišiel a sadol si.");
 - **nesprávne veľké/malé písmená** v názvoch inštitúcií a sviatkov (napr. *Slovenská republika* – veľké písmená v oficiálnom názve, ale *slovenský jazyk* – malé písmeno pri prídavnom mene odvodenom od národnosti);
-- **chýbajúca diakritika** (mäkčeň, dĺžeň) pri rýchlom písaní, čo mení význam slova (*sud* – *súd*);
+- **chýbajúca [[diakritika]]** (mäkčeň, dĺžeň) pri rýchlom písaní, čo mení význam slova (*sud* – *súd*);
 - **chyby v rytmickom krátení** pri skloňovaní prídavných mien a v tvaroch, kde po dlhej slabike nesprávne nasleduje ďalšia dlhá.
 
 ## 6. Zhrnutie na ústnu odpoveď
