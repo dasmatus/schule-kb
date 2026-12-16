@@ -22,12 +22,14 @@ tags:
 > [!info] Obdobie
 > staroslovienska literatúra (9. storočie, Veľká Morava)
 
-Konštantín (mníšskym menom Cyril) bol byzantský učenec a misionár, ktorý spolu s bratom Metodom prišiel roku 863 na Veľkú Moravu a zostavil hlaholiku, prvé slovanské písmo. Pripisuje sa mu autorstvo [[Proglas|Proglasu]], predspevu k prekladu evanjelia, považovaného za prvú pôvodnú slovanskú báseň. Spolu s Metodom položil základy staroslovienskej literatúry a cyrilo-metodskej tradície.
+Konštantín (mníšskym menom Cyril) bol byzantský učenec a misionár, ktorý spolu s bratom Metodom prišiel roku 863 na Veľkú Moravu a zostavil [[hlaholika|hlaholiku]], prvé slovanské [[písmo]], na zápis [[staroslovienčina|staroslovienčiny]]. Pripisuje sa mu autorstvo [[Proglas|Proglasu]], predspevu k prekladu evanjelia, považovaného za prvú pôvodnú slovanskú báseň. Spolu s Metodom položil základy staroslovienskej literatúry a cyrilo-metodskej tradície.
 
 ## Súvisí
 
 - [[Proglas]]
 - [[Moravsko-panónske legendy]]
+- [[hlaholika]]
+- [[staroslovienčina]]
 
 ## Kde sa to spomína
 

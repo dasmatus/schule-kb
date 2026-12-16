@@ -34,6 +34,8 @@ Popri týchto dvoch pojmoch sa uvádza aj **rečová schopnosť (langage)** – 
 | abstraktný (existuje ako norma v kolektívnom vedomí) | konkrétna, fyzicky realizovaná (zvuková vlna, písmo) |
 | skúma sa ako celok (fonetika, morfológia, syntax slovenčiny) | skúma sa napr. idiolekt, výslovnosť konkrétneho človeka |
 
+Jazyk existuje v dvoch podobách: **hovorenej** (zvukovej), ktorá je primárna – staršia, osvojuje si ju každé dieťa a používa ju každé jazykové spoločenstvo – a **písanej**, ktorá je sekundárna, vznikla neskôr a mnohé jazyky sveta ju dodnes nemajú. [[písmo|Písmo]] zachytáva reč trvalo, umožňuje ju prenášať v čase a priestore, a preto je jeho vznik považovaný za hranicu medzi pravekom a dejinami.
+
 Rozlišuje sa aj **fylogenéza** – vývin jazyka v dejinách celého ľudstva (vznik reči ako druhového javu) a **ontogenéza** – vývin reči a jazyka u jednotlivého človeka od narodenia (osvojovanie si materinského jazyka v detstve).
 
 ## 3. Útvary / druhy / kategórie
@@ -75,6 +77,27 @@ Slovanská vetva sa delí na tri skupiny:
 
 **Slovenčina** teda patrí do **indoeurópskej jazykovej rodiny → slovanskej vetvy → západoslovanskej skupiny**.
 
+### Vývin písma
+
+Pred písmom si ľudia pomáhali **predpísmovými prostriedkami** – jaskynnými kresbami, vrubmi na paliciach (vrubovky) alebo uzlami na šnúrach (kipu u Inkov). Samotné [[písmo]] prešlo vývinom od znakov, ktoré zobrazujú veci, k znakom, ktoré zachytávajú zvuky reči:
+
+| Typ písma | Čo vyjadruje jeden znak | Príklady |
+| --- | --- | --- |
+| **obrázkové (piktografické)** | vec, ako vyzerá (kreslený obrázok) | najstaršie sumerské a egyptské záznamy |
+| **pojmové (ideografické, logografické)** | pojem alebo celé slovo | egyptské hieroglyfy, sumerské klinové písmo (Mezopotámia, okolo 3200 pred n. l.), čínske znaky |
+| **slabičné (sylabické)** | slabiku | japonská kana, mykénske lineárne písmo B |
+| **hláskové (fonematické, abecedné)** | jednu [[hláska|hlásku]] | fénické písmo (len spoluhlásky), grécka abeceda, [[latinka]], [[cyrilika]] |
+
+Rozhodujúci krok urobili **Feničania** (okolo 11. stor. pred n. l.): ich písmo malo asi 22 znakov len pre spoluhlásky. **Gréci** (okolo 8. stor. pred n. l.) k nim doplnili znaky pre samohlásky – vznikla prvá úplná **abeceda** (názov z prvých písmen *alfa – beta*). Z gréckeho písma sa cez etruské vyvinula **[[latinka]]** a neskôr z neho vychádzala aj **[[cyrilika]]**.
+
+**Písma Slovanov:**
+
+- **[[hlaholika]]** – prvé slovanské písmo, zostavil ho [[Konštantín (Cyril)|Konštantín]] pre veľkomoravskú misiu (863) na zápis **[[staroslovienčina|staroslovienčiny]]**; okrúhla (bulharská) a hranatá (chorvátska) podoba,
+- **[[cyrilika]] (azbuka)** – vznikla koncom 9. stor. v Bulharsku medzi Metodovými žiakmi, na základe gréckej majuskuly a znakov z hlaholiky; dnes ju majú východní Slovania, Bulhari, Macedónci a Srbi,
+- **[[latinka]]** – západní Slovania a Chorváti, Slovinci; šírila sa so západným (rímskym) kresťanstvom. Na našom území sa presadila po vyhnaní Metodových žiakov (886), keď staroslovienčinu nahradila latinčina.
+
+Latinka nemala znaky pre slovanské hlásky (č, š, ž, ň...), preto sa najprv zapisovali **spřežkami** – skupinami písmen (*cz* = č, *sz* = š). Spis *De orthographia Bohemica* pripisovaný **Jánovi Husovi** (zač. 15. stor.) zaviedol **[[diakritika|diakritický pravopis]]** – znamienka nad písmenami (z bodky vznikol neskôr mäkčeň, z čiarky dĺžeň). Na tento pravopis nadväzuje aj slovenčina: jej abeceda má **46 písmen** vrátane dvojznakov *ch, dz, dž* a štyroch diakritických znamienok – mäkčeňa, dĺžňa, vokáňa (ô) a dvoch bodiek (ä).
+
 ## 4. Príklady a rozbor ukážky
 
 Rozdiel medzi jazykom a rečou možno ukázať na jednej vete, ktorú vysloví viacero ľudí: veta *„Dnes je pekné počasie.“* je súčasťou **jazyka** – existuje ako gramaticky správna, systémová možnosť slovenčiny nezávisle od toho, kto ju vysloví. Keď ju však vysloví konkrétny človek (napr. so stredoslovenskou výslovnosťou, s vlastným tempom a farbou hlasu), ide už o **reč** – jedinečnú, konkrétnu realizáciu tejto vetnej štruktúry.
@@ -87,6 +110,13 @@ Príbuznosť slovanských jazykov (spoločný pôvod v rámci jednej jazykovej r
 | dom | dům | dom |
 | mať | mít | mieć |
 
+To isté slovo zapísané tromi slovanskými písmami ukazuje, že písmo a jazyk sú dve rozličné veci – jazyk sa dá zapísať viacerými písmami (srbčina sa dodnes píše cyrilikou aj latinkou):
+
+| [[latinka]] (slovenčina) | [[cyrilika]] (ruština) | [[hlaholika]] (staroslovienčina) |
+| --- | --- | --- |
+| slovo | слово | ⱄⰾⱁⰲⱁ |
+| voda | вода | ⰲⱁⰴⰰ |
+
 Podobnosť koreňov slov *voda – voda – woda* alebo *dom – dům – dom* nie je náhoda, ale dôsledok spoločného praslovanského pôvodu – dokladá príbuznosť slovenčiny, češtiny a poľštiny (takéto slová sú však spoločné všetkým slovanským jazykom, porov. rus. *voda, dom*, preto samy osebe nedokazujú práve západoslovanskú skupinu).
 
 ## 5. Časté chyby a na čo si dať pozor
@@ -95,15 +125,21 @@ Podobnosť koreňov slov *voda – voda – woda* alebo *dom – dům – dom* n
 - Zamieňanie **genealogickej** klasifikácie (podľa pôvodu/príbuznosti) s **typologickou** klasifikáciou (podľa vnútornej stavby jazyka) – jazyky môžu patriť do rovnakej jazykovej rodiny, no líšiť sa typologicky, a naopak.
 - Nesprávne zaradenie slovenčiny mimo západoslovanskej skupiny alebo zamieňanie so skupinou južnoslovanskou/východoslovanskou.
 - Prezentovanie teórií vzniku jazyka ako dokázaných faktov – ide o hypotézy, ktoré sa navzájom dopĺňajú, nie o overenú históriu.
+- Zamieňanie **jazyka** a **[[písmo|písma]]** – písmo je len spôsob zápisu; ten istý jazyk možno zapísať rôznymi písmami (srbčina: cyrilika aj latinka) a to isté písmo slúži mnohým jazykom (latinka).
+- Tvrdenie, že **Konštantín (Cyril) vytvoril cyriliku** – zostavil **[[hlaholika|hlaholiku]]**; cyrilika vznikla až neskôr v Bulharsku a nesie jeho meno len na jeho počesť.
+- Zamieňanie **[[staroslovienčina|staroslovienčiny]]** (jazyk) s **hlaholikou** (písmo) a tvrdenie, že staroslovienčina bola stará slovenčina – vychádzala z macedónsko-bulharského nárečia okolia Solúna.
+- Zamieňanie **hlásky** a **písmena** – hláska je zvuková jednotka, písmeno grafická (*chlieb*: 4 hlásky, 5 písmen, lebo *ch* je jedno písmeno a *ie* dvojhláska).
 
 ## 6. Zhrnutie na ústnu odpoveď
 
-Jazyk (langue) je abstraktný, spoločenský znakový systém, reč (parole) je jeho konkrétna, individuálna realizácia – rozlíšenie pochádza od F. de Saussura. Vznik jazyka vysvetľuje viacero neoveriteľných teórií (božská, onomatopoická, citoslovcová, dohodová, pracovná). Jazyky sveta sa klasifikujú geneticky (jazykové rodiny – indoeurópska, uralská, semitská a i.) aj typologicky (izolačné, aglutinačné, flektívne, polysyntetické). Slovenčina patrí do indoeurópskej rodiny, slovanskej vetvy, západoslovanskej skupiny.
+Jazyk (langue) je abstraktný, spoločenský znakový systém, reč (parole) je jeho konkrétna, individuálna realizácia – rozlíšenie pochádza od F. de Saussura. Vznik jazyka vysvetľuje viacero neoveriteľných teórií (božská, onomatopoická, citoslovcová, dohodová, pracovná). Jazyky sveta sa klasifikujú geneticky (jazykové rodiny – indoeurópska, uralská, semitská a i.) aj typologicky (izolačné, aglutinačné, flektívne, polysyntetické). Slovenčina patrí do indoeurópskej rodiny, slovanskej vetvy, západoslovanskej skupiny. Hovorená podoba jazyka je primárna, písaná sekundárna; písmo sa vyvíjalo od obrázkového cez pojmové (hieroglyfy, klinové písmo) a slabičné k hláskovému (fénické → grécka abeceda → latinka, cyrilika). Prvým slovanským písmom bola hlaholika (Konštantín, 863), z ktorej a z gréčtiny vznikla cyrilika; slovenčina píše latinkou s diakritikou, ktorú do češtiny zaviedol Husov pravopis.
 
 ## Súvisiace poznámky
 
 - [[J28 – Vývin slovenského jazyka v spisovnom období]]
 - [[J30 – Národný jazyk a jeho formy]]
+- [[J13 – Ortografia]]
+- [[L02 – Stredoveká literatúra]]
 
 ## Kontrolné otázky
 
@@ -132,3 +168,30 @@ Jazyk (langue) je abstraktný, spoločenský znakový systém, reč (parole) je 
 > [!question]- Vymenuj východoslovanské a južnoslovanské jazyky.
 > Východné: ruština, ukrajinčina, bieloruština. Južné: bulharčina,
 > macedónčina, srbčina, chorvátčina, slovinčina, bosniančina, čiernohorčina.
+
+> [!question]- Aký je rozdiel medzi hovorenou a písanou podobou jazyka?
+> Hovorená je primárna (staršia, osvojuje si ju každé dieťa), písaná sekundárna
+> (vznikla neskôr, zachytáva reč trvalo, niektoré jazyky ju nemajú).
+
+> [!question]- Aké vývinové typy písma poznáš?
+> Obrázkové (piktografické), pojmové (ideografické – hieroglyfy, klinové písmo,
+> čínske znaky), slabičné (japonská kana), hláskové (fénické, grécke, latinka).
+
+> [!question]- Kto vytvoril prvú úplnú abecedu?
+> Gréci (okolo 8. stor. pred n. l.) – k fénickému spoluhláskovému písmu
+> doplnili samohlásky.
+
+> [!question]- Aké písma používajú Slovania?
+> Hlaholiku (najstaršie, Konštantín, 863), cyriliku (koniec 9. stor., Bulharsko;
+> východní a časť južných Slovanov) a latinku (západní Slovania, Chorváti, Slovinci).
+
+> [!question]- Vytvoril Konštantín (Cyril) cyriliku?
+> Nie – zostavil hlaholiku; cyrilika vznikla neskôr medzi Metodovými žiakmi
+> v Bulharsku a je pomenovaná na jeho počesť.
+
+> [!question]- Odkiaľ pochádza diakritika v slovenčine?
+> Zo spisu De orthographia Bohemica pripisovaného J. Husovi (zač. 15. stor.),
+> ktorý nahradil spřežky (cz, sz) znamienkami nad písmenami.
+
+> [!question]- Koľko písmen má slovenská abeceda a aké diakritické znamienka?
+> 46 písmen (vrátane ch, dz, dž); mäkčeň, dĺžeň, vokáň (ô), dve bodky (ä).
