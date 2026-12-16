@@ -521,8 +521,9 @@ const SUBJECTS = [
   { id: 'T', label: 'TČOZ' },
   { id: 'J', label: 'Slovenčina – jazyk' },
   { id: 'L', label: 'Slovenčina – literatúra' },
+  { id: 'A', label: 'Angličtina' },
 ];
-const THEME_RE = /^([ETJL])(\d{2}) – (.+)$/;
+const THEME_RE = /^([ETJLA])(\d{2}) – (.+)$/;
 const QUESTION_RE = /^>[ \t]*\[!(?:question|help|faq)\][-+]?[ \t]*(.*)$/i;
 
 function fnv1a(s) {

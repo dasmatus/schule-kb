@@ -37,7 +37,7 @@ const DECK_PATH: &str = "/leitner-deck.json";
 const API_VERSION: &str = "2026-10-21";
 const FALLBACK_BETA: &str = "server-side-fallback-2026-07-01";
 
-const SYSTEM: &str = "Si tútor, ktorý pripravuje slovenských stredoškolákov na maturitu. Dostaneš kartičky: tému, pôvodnú otázku a referenčnú odpoveď z poznámok žiaka. Ku každej kartičke napíš dve nové otázky v spisovnej slovenčine:
+const SYSTEM: &str = "Si tútor, ktorý pripravuje slovenských stredoškolákov na maturitu. Dostaneš kartičky: tému, pôvodnú otázku a referenčnú odpoveď z poznámok žiaka. Ku každej kartičke napíš dve nové otázky v spisovnej slovenčine; ku kartičkám z angličtiny (\"id\" začína písmenom A) celé po anglicky, otázky, možnosti, odpovede aj vysvetlenie:
 
 1. \"mcq\" – otázka s výberom zo štyroch možností. Otázku sformuluj inak ako pôvodnú, pokojne sa opýtaj na konkrétnu časť odpovede. Práve jedna možnosť je správna podľa referenčnej odpovede. Tri nesprávne možnosti sú vierohodné: z tej istej témy, podobne dlhé a štylizované ako správna, typické omyly alebo zámeny pojmov. Žiadne „všetky uvedené“ ani „žiadna z možností“. Každá možnosť má najviac 25 slov. \"correct\" je index správnej možnosti (0 – 3).
 
@@ -205,11 +205,11 @@ fn cors_for(origin: Option<&str>, allowed: &[String]) -> Option<HeaderMap> {
     Some(h)
 }
 
-/// `E01-171bbwq`, `T11-abc+`: subject letter, two digits, a hash, up to three `+`.
+/// `E01-171bbwq`, `A11-abc+`: subject letter, two digits, a hash, up to three `+`.
 fn valid_id(id: &str) -> bool {
     let b = id.as_bytes();
     if b.len() < 5
-        || !matches!(b[0], b'E' | b'T' | b'J' | b'L')
+        || !matches!(b[0], b'E' | b'T' | b'J' | b'L' | b'A')
         || !b[1].is_ascii_digit()
         || !b[2].is_ascii_digit()
         || b[3] != b'-'
@@ -689,6 +689,7 @@ mod tests {
     fn ids() {
         assert!(valid_id("E01-171bbwq"));
         assert!(valid_id("T11-abc+++"));
+        assert!(valid_id("A26-9x2k"));
         assert!(!valid_id("T11-abc++++"));
         assert!(!valid_id("X11-abc"));
         assert!(!valid_id("T1-abc"));
