@@ -1,9 +1,12 @@
-// Leitnerova krabica: the maturita themes' self-test questions as index cards.
+// Leitnerova krabica: the maturita themes' self-test questions and the lesson
+// notes' questions and definitions (NetAcad's CCNA notes included) as index
+// cards.
 // Cards climb five compartments (I–V) when you answer them and fall back to I
 // when you don't; compartment n comes back after INTERVAL[n] days. A card is
-// asked either as ABCD or as a typed answer (src/components/Karticky/quiz.js);
-// with the visitor's own API key Claude writes those questions on the fly
-// (claude.js, through site/worker). Answers pay or cost social credit
+// asked either as ABCD or as a typed answer (src/components/Karticky/quiz.js),
+// and once answered it shows why: the place in the note the answer comes from
+// and, for a wrong pick, the question that pick answers. Answers pay or cost
+// social credit
 // (credit.js) with a jingle (sound.js). Progress lives in this browser only
 // (localStorage).
 // Deck: scripts/build-vault.mjs.
@@ -11,16 +14,14 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import clsx from 'clsx';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import deck from '@site/src/data/leitner.json';
 import Confetti from '@site/src/components/Karticky/Confetti';
-import { generate, loadClaudeOn, saveClaudeOn, wake } from '@site/src/components/Karticky/claude';
 import {
   CREDIT, delta as creditDelta, fmtCredit, nextMaturita, rankOf,
 } from '@site/src/components/Karticky/credit';
 import { play } from '@site/src/components/Karticky/sound';
 import {
-  distractors, escHtml, markAnswer, matchShort, pickMode, scoreTyped, shuffle,
+  distractors, markAnswer, pickMode, scoreTyped, shuffle,
 } from '@site/src/components/Karticky/quiz';
 import styles from './karticky.module.css';
 
@@ -35,9 +36,11 @@ const MODES = [
   { id: 'type', label: 'Písanie', title: 'Vždy napíšeš odpoveď' },
 ];
 const LETTERS = ['A', 'B', 'C', 'D'];
-const AHEAD = 6; // cards Claude prepares ahead of the one you are on
 
 const themeByCode = new Map(deck.themes.map((t) => [t.code, t]));
+const subjectOf = new Map(deck.themes.map((t) => [t.code, t.subject]));
+// a maturita theme is "E07 – Title"; a lesson note's title carries its own tag
+const themeLabel = (t) => (t.tag === t.code ? `${t.code} – ${t.title}` : t.title);
 const cardsByTheme = new Map();
 for (const c of deck.cards) cardsByTheme.set(c.t, [...(cardsByTheme.get(c.t) ?? []), c]);
 
@@ -114,43 +117,21 @@ function countBoxes(cards, progress, today) {
   return { boxes, due, fresh: boxes[0] };
 }
 
-// What is on the card right now: the question, and either four options or
-// the things a typed answer is checked against. Claude's version when it
-// made one, the local one otherwise.
-function makeView(item, made) {
+// What is on the card right now: the question, and either four options (each
+// remembers the card it came from, to say why it is wrong) or a box to type in.
+function makeView(item) {
   const { card } = item;
   if (item.mode === 'choice') {
-    if (made) {
-      const { mcq } = made;
-      return {
-        kind: 'choice',
-        source: 'claude',
-        question: escHtml(mcq.question),
-        options: shuffle(mcq.options.map((t, i) => ({ html: escHtml(t), correct: i === mcq.correct }))),
-        explain: escHtml(mcq.explanation),
-      };
-    }
-    const wrong = distractors(card, deck.cards);
+    const wrong = distractors(card, deck.cards, subjectOf);
     if (wrong.length === 3) {
       return {
         kind: 'choice',
-        source: 'local',
         question: card.q,
-        options: shuffle([{ html: card.a, correct: true }, ...wrong.map((c) => ({ html: c.a, correct: false }))]),
+        options: shuffle([{ html: card.a, correct: true, from: card }, ...wrong.map((c) => ({ html: c.a, correct: false, from: c }))]),
       };
     }
   }
-  if (made) {
-    const { short } = made;
-    return {
-      kind: 'type',
-      source: 'claude',
-      question: escHtml(short.question),
-      accepted: short.answers.filter((a) => a.trim()),
-      explain: escHtml(short.explanation),
-    };
-  }
-  return { kind: 'type', source: 'local', question: card.q };
+  return { kind: 'type', question: card.q };
 }
 
 // ------------------------------------------------------------ pieces
@@ -196,18 +177,31 @@ function MiniBar({ counts, total }) {
   );
 }
 
-function ClaudeSwitch({ on, onChange, note }) {
+// Why the answer is what it is: the section of the note it comes from, and
+// for a wrong pick, the question that pick actually answers.
+function Why({ card, view, pick }) {
+  const theme = themeByCode.get(card.t);
+  const picked = view.kind === 'choice' && pick != null && !view.options[pick].correct && view.options[pick].from;
+  const pickedTheme = picked && themeByCode.get(picked.t);
+  const where = (c, t) => `${t.route}${c.w?.[1] ?? ''}`;
   return (
-    <div className={styles.claude}>
-      <label className={styles.claudeToggle}>
-        <input type="checkbox" role="switch" checked={on} onChange={(e) => onChange(e.target.checked)} />
-        <span className={styles.spark} aria-hidden="true">✦</span>
-        <span>
-          <b>Otázky od Clauda</b>
-          <small>Claude ku každej kartičke napíše novú otázku so štyrmi možnosťami a krátku otázku na písanie, len z odpovede na kartičke.</small>
-        </span>
-      </label>
-      {note && <p className={styles.claudeNote}>{note}</p>}
+    <div className={styles.why}>
+      <span className={styles.whyLabel}>Prečo</span>
+      {picked && (
+        <p className={styles.whyWrong}>
+          <b>{LETTERS[pick]}</b> je odpoveď na inú otázku:{' '}
+          <Link to={where(picked, pickedTheme)}>
+            <span dangerouslySetInnerHTML={{ __html: picked.q }} />
+          </Link>
+          {' '}<small>({themeLabel(pickedTheme)}{picked.w && ` › ${picked.w[0]}`})</small>
+        </p>
+      )}
+      <p className={styles.whySource}>
+        Odpoveď stojí v poznámke{' '}
+        <Link to={where(card, theme)}>
+          {themeLabel(theme)}{card.w && <> › <b>{card.w[0]}</b></>} ↗
+        </Link>
+      </p>
     </div>
   );
 }
@@ -236,11 +230,6 @@ export default function Karticky() {
   const [subject, setSubject] = useState('all');
   const [session, setSession] = useState(null);
   const [bump, setBump] = useState(null);
-  const endpoint = useDocusaurusContext().siteConfig.customFields?.claudeEndpoint || '';
-  const [claudeOn, setClaudeOn] = useState(true);
-  const [aiNote, setAiNote] = useState('');
-  const [, setAiTick] = useState(0);
-  const made = useRef(new Map()); // cardId -> { status: 'pending' | 'ok' | 'err', data }
   const [party, setParty] = useState({ burst: 0, size: 'big' });
   const today = dayKey();
   const startedFromUrl = useRef(false);
@@ -251,7 +240,6 @@ export default function Karticky() {
     const p = loadProgress();
     setProgress(p);
     setSubject(p.subject);
-    setClaudeOn(loadClaudeOn());
   }, []);
 
   const save = useCallback((next) => {
@@ -259,18 +247,10 @@ export default function Karticky() {
     try { localStorage.setItem(STORE, JSON.stringify(next)); } catch { /* private mode */ }
   }, []);
 
-  const switchClaude = useCallback((on) => {
-    setClaudeOn(on);
-    saveClaudeOn(on);
-    setAiNote('');
-  }, []);
-
-  const aiActive = Boolean(endpoint && claudeOn);
-  useEffect(() => { if (aiActive) wake(endpoint); }, [aiActive, endpoint]);
   const celebrate = useCallback((size) => setParty((p) => ({ burst: p.burst + 1, size })), []);
 
   const scopeCards = useMemo(
-    () => (subject === 'all' ? deck.cards : deck.cards.filter((c) => c.t[0] === subject)),
+    () => (subject === 'all' ? deck.cards : deck.cards.filter((c) => subjectOf.get(c.t) === subject)),
     [subject],
   );
   const stats = useMemo(() => progress && countBoxes(scopeCards, progress, today), [scopeCards, progress, today]);
@@ -296,68 +276,20 @@ export default function Karticky() {
     if (!progress || startedFromUrl.current) return;
     startedFromUrl.current = true;
     const code = new URLSearchParams(window.location.search).get('tema');
-    const theme = code && themeByCode.get(code.toUpperCase());
+    const theme = code && (themeByCode.get(code) ?? themeByCode.get(code.toUpperCase()));
     if (!theme) return;
     const cards = cardsByTheme.get(theme.code);
     const { due, fresh } = countBoxes(cards, progress, today);
-    start(cards, `${theme.code} – ${theme.title}`, { size: cards.length, all: due + fresh === 0 });
+    start(cards, themeLabel(theme), { size: cards.length, all: due + fresh === 0 });
   }, [progress, start, today]);
 
   const current = session && session.queue[session.index];
 
-  // Claude prepares the next few cards in small batches (the first one small,
-  // so the first question comes quickly).
+  // Deal the current card.
   useEffect(() => {
-    if (!session || !aiActive) return;
-    const ahead = [];
-    for (const q of session.queue.slice(session.index, session.index + AHEAD)) {
-      if (!made.current.has(q.card.id) && !ahead.includes(q.card)) ahead.push(q.card);
-    }
-    if (!ahead.length) return;
-    // the service takes at most four ids per request
-    const first = session.index === 0 && made.current.size === 0 ? 2 : 4;
-    const batches = [ahead.slice(0, first)];
-    for (let i = first; i < ahead.length; i += 4) batches.push(ahead.slice(i, i + 4));
-    for (const batch of batches.filter((b) => b.length)) {
-      for (const c of batch) made.current.set(c.id, { status: 'pending' });
-      generate(endpoint, batch.map((c) => c.id))
-        .then((got) => {
-          for (const c of batch) {
-            made.current.set(c.id, got.has(c.id) ? { status: 'ok', data: got.get(c.id) } : { status: 'err' });
-          }
-          setAiNote('');
-        })
-        .catch((e) => {
-          for (const c of batch) made.current.set(c.id, { status: 'err' });
-          setAiNote(e.message || 'Claude neodpovedal.');
-        })
-        .finally(() => setAiTick((n) => n + 1));
-    }
+    if (!current || session.view) return;
+    setSession((s) => (s && s.queue[s.index] === current && !s.view ? { ...s, view: makeView(current) } : s));
   });
-
-  // Deal the current card once its question is ready.
-  const entry = current && made.current.get(current.card.id);
-  const waiting = Boolean(current && !session.view && aiActive && (!entry || entry.status === 'pending'));
-  useEffect(() => {
-    if (!current || session.view || waiting) return;
-    const ok = entry?.status === 'ok' ? entry.data : null;
-    setSession((s) => (s && s.queue[s.index] === current && !s.view ? { ...s, view: makeView(current, aiActive ? ok : null) } : s));
-  });
-
-  const skipWait = useCallback(() => {
-    if (current) {
-      made.current.set(current.card.id, { status: 'err' });
-      setAiTick((n) => n + 1);
-    }
-  }, [current]);
-
-  // A card waits for Claude a few seconds at most (a sleeping service can
-  // take a minute to wake); then it is asked the local way.
-  useEffect(() => {
-    if (!waiting) return undefined;
-    const t = setTimeout(skipWait, 8000);
-    return () => clearTimeout(t);
-  }, [waiting, skipWait]);
 
   // ---------------------------------------------------------- answering
 
@@ -392,7 +324,7 @@ export default function Karticky() {
       committed: true,
       known,
       queue: known ? s.queue : [...s.queue, { card, retry: true, mode: 'choice' }],
-      log: retry ? s.log : [...s.log, { id: card.id, known, box, mode: kind, claude: s.view.source === 'claude' }],
+      log: retry ? s.log : [...s.log, { id: card.id, known, box, mode: kind }],
       streak,
       best: Math.max(s.best, streak),
       earned: s.earned + d,
@@ -425,10 +357,7 @@ export default function Karticky() {
       const { card } = s.queue[s.index];
       let result;
       if (!typed) result = { known: false, empty: true };
-      else if (s.view.accepted) {
-        const known = matchShort(typed, s.view.accepted);
-        result = { known, suggested: known, full: known };
-      } else {
+      else {
         const r = scoreTyped(typed, card.a);
         result = { known: r.known, suggested: r.known, score: r.score, hits: r.hits, full: r.total > 0 && r.score === 1 };
       }
@@ -554,27 +483,14 @@ export default function Karticky() {
           >
             <div className={styles.face}>
               <div className={styles.meta}>
-                <span className={styles.code}>{theme.code}</span>
+                <span className={styles.code}>{theme.tag}</span>
                 <span className={styles.metaTitle}>{theme.title}</span>
-                {view && (
-                  <span className={clsx(styles.kind, view.source === 'claude' && styles.kindClaude)}>
-                    {view.source === 'claude' && <span aria-hidden="true">✦ </span>}
-                    {view.kind === 'choice' ? 'ABCD' : 'písanie'}
-                  </span>
-                )}
+                {view && <span className={styles.kind}>{view.kind === 'choice' ? 'ABCD' : 'písanie'}</span>}
                 <span className={styles.boxMark}>{box ? ROMAN[box] : 'nová'}</span>
               </div>
 
               {!view ? (
-                <div className={styles.thinking} aria-live="polite">
-                  {waiting && (
-                    <>
-                      <span className={styles.dots} aria-hidden="true"><i /><i /><i /></span>
-                      Claude píše otázku…
-                      <button type="button" className={styles.linkish} onClick={skipWait}>nečakať</button>
-                    </>
-                  )}
-                </div>
+                <div className={styles.thinking} />
               ) : (
                 <>
                   <div className={styles.question} dangerouslySetInnerHTML={{ __html: view.question }} />
@@ -636,25 +552,17 @@ export default function Karticky() {
                           ? (result.known ? 'Správne!' : 'Vedľa.')
                           : result.empty
                             ? 'Nevadí, tu je odpoveď.'
-                            : view.accepted
-                              ? (result.suggested ? 'Správne!' : 'Nesedí to.')
-                              : `${result.suggested ? 'Dobré' : 'Málo'} – trafil si ${Math.round(result.score * 100)} % kľúčových slov.`}
+                            : `${result.suggested ? 'Dobré' : 'Málo'} – trafil si ${Math.round(result.score * 100)} % kľúčových slov.`}
                       </p>
-                      {view.accepted && (
-                        <p className={styles.accepted}>
-                          Správne: {view.accepted.map((a, i) => <b key={i}>{a}</b>)}
-                        </p>
-                      )}
-                      {view.explain && <p className={styles.explain} dangerouslySetInnerHTML={{ __html: view.explain }} />}
-                      {(view.kind === 'type' || view.source === 'claude') && (
+                      {view.kind === 'type' && (
                         <div className={styles.reference}>
-                          <span className={styles.refLabel}>Z kartičky: <span dangerouslySetInnerHTML={{ __html: current.card.q }} /></span>
                           <div
                             className={styles.answer}
                             dangerouslySetInnerHTML={{ __html: result.hits ? markAnswer(current.card.a, result.hits) : current.card.a }}
                           />
                         </div>
                       )}
+                      <Why card={current.card} view={view} pick={session.pick} />
                     </div>
                   )}
                 </>
@@ -723,7 +631,6 @@ export default function Karticky() {
       const l = session.log.filter((x) => x.mode === mode);
       return l.length ? `${mode === 'choice' ? 'ABCD' : 'písanie'} ${l.filter((x) => x.known).length}/${l.length}` : null;
     };
-    const fromClaude = session.log.filter((l) => l.claude).length;
     const tomorrow = countBoxes(scopeCards, progress, addDays(today, 1)).due;
     const streak = streakOf(progress.days, today);
     main = (
@@ -738,7 +645,7 @@ export default function Karticky() {
           {streak > 1 && <> · {dni(streak)} za sebou</>}
         </p>
         <p className={styles.muted}>
-          {[by('choice'), by('type'), session.best >= 3 && `najdlhšia séria ${session.best}`, fromClaude && `✦ ${fromClaude} od Clauda`].filter(Boolean).join(' · ')}
+          {[by('choice'), by('type'), session.best >= 3 && `najdlhšia séria ${session.best}`].filter(Boolean).join(' · ')}
         </p>
         <div className={styles.punch} aria-label="Priebeh opakovania">
           {session.log.map((l) => (
@@ -766,8 +673,9 @@ export default function Karticky() {
           <CreditBadge credit={progress.credit} today={today} />
           <h1>Leitnerova krabica</h1>
           <p>
-            Kontrolné otázky z maturitných tém ako kartičky. Odpovedáš výberom zo štyroch možností alebo
-            napíšeš odpoveď. Čo vieš, ide o priehradku vyššie a vráti sa neskôr; čo nevieš, padá späť do prvej.
+            Kontrolné otázky z maturitných tém a otázky a pojmy z poznámok zo všetkých predmetov (aj NetAcad) ako
+            kartičky. Odpovedáš výberom zo štyroch možností alebo napíšeš odpoveď; po odpovedi uvidíš, prečo je to
+            tak a kde to stojí v poznámkach. Čo vieš, ide o priehradku vyššie a vráti sa neskôr; čo nevieš, padá späť do prvej.
             Za každú odpoveď dostaneš alebo stratíš sociálny kredit (ABCD ±10, písanie +20/−15, séria a čisté
             kolo bonus). Pokrok sa ukladá len v tomto prehliadači.
           </p>
@@ -796,8 +704,8 @@ export default function Karticky() {
               type="button"
               className={styles.primary}
               onClick={() => start(selectedCards, progress.selected.length === 1
-                ? `${progress.selected[0]} – ${themeByCode.get(progress.selected[0]).title}`
-                : `Vybrané: ${progress.selected.join(', ')}`, { all: !pickedReady })}
+                ? themeLabel(themeByCode.get(progress.selected[0]))
+                : `Vybrané: ${progress.selected.map((c) => themeByCode.get(c).tag).join(', ')}`, { all: !pickedReady })}
             >
               Začať · {tem(progress.selected.length)} · {karticiek(Math.min(progress.size, pickedReady || selectedCards.length))}
             </button>
@@ -839,8 +747,6 @@ export default function Karticky() {
           </span>
         </div>
 
-        {endpoint && <ClaudeSwitch on={claudeOn} onChange={switchClaude} note={claudeOn ? aiNote : ''} />}
-
         {deck.subjects.filter((g) => subject === 'all' || g.id === subject).map((g) => {
           const codes = themes.filter((t) => t.subject === g.id).map((t) => t.code);
           const all = codes.every((c) => picked.has(c));
@@ -861,15 +767,15 @@ export default function Karticky() {
                   return (
                     <li key={t.code} className={clsx(picked.has(t.code) && styles.themePicked)}>
                       <label className={styles.pick} title="Pridať do výberu">
-                        <input type="checkbox" checked={picked.has(t.code)} onChange={() => toggleTheme(t.code)} aria-label={`Vybrať ${t.code}`} />
+                        <input type="checkbox" checked={picked.has(t.code)} onChange={() => toggleTheme(t.code)} aria-label={`Vybrať ${themeLabel(t)}`} />
                       </label>
                       <button
                         type="button"
                         className={styles.theme}
-                        onClick={() => start(cards, `${t.code} – ${t.title}`, { size: cards.length, all: !ready })}
+                        onClick={() => start(cards, themeLabel(t), { size: cards.length, all: !ready })}
                         title={ready ? `Precvičiť ${karticiek(ready)}` : 'Nič nečaká – zopakovať všetko'}
                       >
-                        <span className={styles.code}>{t.code}</span>
+                        <span className={styles.code}>{t.tag}</span>
                         <span className={styles.themeTitle}>{t.title}</span>
                         <MiniBar counts={c.boxes} total={cards.length} />
                         <span className={clsx(styles.themeDue, !ready && styles.muted)}>
@@ -892,7 +798,7 @@ export default function Karticky() {
   }
 
   return (
-    <Layout title="Kartičky" description="Leitnerova krabica z kontrolných otázok maturitných tém">
+    <Layout title="Kartičky" description="Leitnerova krabica z kontrolných otázok maturitných tém a poznámok zo všetkých predmetov">
       <main className={styles.page}>{main}</main>
       <Confetti burst={party.burst} size={party.size} />
     </Layout>

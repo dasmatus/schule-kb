@@ -1,6 +1,6 @@
 // Turning a Leitner card into a question you answer: ABCD built from the
 // other cards' answers, and a typed answer checked against the card's key
-// words. Pure functions, no React; the page and the Claude client share them.
+// words. Pure functions, no React.
 
 const STOP = new Set([
   'alebo', 'ako', 'aj', 'ale', 'ani', 'ak', 'ktory', 'ktora', 'ktore', 'ktori', 'ktoreho', 'ktorom', 'ktorym',
@@ -71,20 +71,6 @@ function within1(a, b) {
   return edits + (a.length - i) + (b.length - j) <= 1;
 }
 
-export function editDistance(a, b) {
-  const row = Array.from({ length: b.length + 1 }, (_, j) => j);
-  for (let i = 1; i <= a.length; i++) {
-    let prev = row[0];
-    row[0] = i;
-    for (let j = 1; j <= b.length; j++) {
-      const tmp = row[j];
-      row[j] = Math.min(row[j] + 1, row[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1));
-      prev = tmp;
-    }
-  }
-  return row[b.length];
-}
-
 // How much of the card's answer the typed text covers: the share of the
 // answer's key words that turn up in it (a typo per word is forgiven).
 export function scoreTyped(typed, answerHtml) {
@@ -111,18 +97,6 @@ export function markAnswer(html, hits) {
   });
 }
 
-// A short typed answer against the accepted ones Claude listed.
-export function matchShort(typed, accepted) {
-  const t = fold(typed).replace(NONWORD, ' ').trim();
-  if (!t) return false;
-  return accepted.some((a) => {
-    const w = fold(a).replace(NONWORD, ' ').trim();
-    if (!w) return false;
-    if (t === w || ` ${t} `.includes(` ${w} `)) return true;
-    return editDistance(t, w) <= Math.max(1, Math.floor(w.length / 6));
-  });
-}
-
 export function shuffle(a) {
   const r = [...a];
   for (let i = r.length - 1; i > 0; i--) {
@@ -142,12 +116,13 @@ const cardKeywords = (c) => {
 // the ones sharing most words with the right answer first (same theme counts
 // extra), picked at random from the closest eight so a card is not always
 // asked with the same three.
-export function distractors(card, allCards) {
+export function distractors(card, allCards, subjectOf) {
+  const subject = subjectOf.get(card.t);
   const mine = cardKeywords(card);
   const seen = new Set([plainText(card.a)]);
   const ranked = [];
   for (const c of allCards) {
-    if (c.id === card.id || c.t[0] !== card.t[0]) continue;
+    if (c.id === card.id || subjectOf.get(c.t) !== subject) continue;
     const text = plainText(c.a);
     if (seen.has(text)) continue;
     seen.add(text);
