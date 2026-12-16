@@ -9,6 +9,7 @@ export const CREDIT = {
   retry: { hit: 5, miss: -5 }, // a missed card coming back in the same session
   streak: 25, // every fifth right answer in a row
   perfect: 50, // a session with no miss
+  daily: 30, // once a day, for going through the téma dňa
 };
 
 export function delta(kind, known, retry) {

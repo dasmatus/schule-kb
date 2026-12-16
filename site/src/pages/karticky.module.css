@@ -61,6 +61,110 @@
   margin-bottom: 1.75rem;
 }
 
+/* ---------- téma dňa ---------- */
+
+.daily {
+  position: relative;
+  margin: 0 0 1.75rem;
+  padding: 1rem 1.2rem 0.9rem 1.6rem;
+  background:
+    repeating-linear-gradient(transparent 0 1.55rem, var(--rule) 1.55rem calc(1.55rem + 1px)),
+    var(--paper);
+  border: 1px solid var(--paper-edge);
+  border-radius: 10px;
+  box-shadow: 0 1px 0 rgb(0 0 0 / 0.04), 0 10px 24px -18px rgb(0 0 0 / 0.5);
+  color: var(--ink);
+}
+.daily::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0.85rem;
+  width: 1px;
+  background: var(--margin-rule);
+}
+.dailyHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+.dailyKicker {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.dailyBonus,
+.dailyStamp {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.dailyBonus {
+  color: var(--hit);
+  border: 1px solid color-mix(in srgb, var(--hit) 55%, transparent);
+}
+.dailyStamp {
+  color: var(--ifm-color-white);
+  background: var(--hit);
+}
+.dailyTitle {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(1.3rem, 3.2vw, 1.65rem);
+  line-height: 1.25;
+  margin: 0.35rem 0 0.2rem;
+}
+.dailyTitle .code {
+  vertical-align: 0.2em;
+  margin-right: 0.3rem;
+}
+.dailyMeta {
+  margin: 0 0 0.6rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+.daily .mini {
+  display: flex;
+  max-width: 16rem;
+}
+.dailyActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.2rem;
+  margin: 0.9rem 0 0.4rem;
+}
+.dailyDone .primary {
+  background: var(--ifm-color-emphasis-200);
+  color: var(--ifm-color-emphasis-900);
+  box-shadow: none;
+}
+.dailyDone .primary:hover:not(:disabled) {
+  background: var(--ifm-color-emphasis-300);
+}
+.dailyList summary {
+  cursor: pointer;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  width: fit-content;
+}
+.dailyList summary:hover {
+  color: var(--ifm-color-primary);
+}
+.dailyList ol {
+  margin: 0.5rem 0 0.2rem;
+  padding-left: 1.4rem;
+  font-family: var(--serif);
+  line-height: 1.55rem;
+}
+.dailyList li + li {
+  margin-top: 0;
+}
+
 .subjects {
   display: flex;
   flex-wrap: wrap;
@@ -768,6 +872,14 @@
 .optionText ul,
 .optionText ol {
   padding-left: 1.1rem;
+}
+
+/* a word of the option's own question, hidden until answered (mask.js) */
+.optionText :global(.kw-mask) {
+  padding: 0 0.35em;
+  border-radius: 3px;
+  color: var(--ink-soft);
+  background: color-mix(in srgb, var(--ink-soft) 16%, transparent);
 }
 
 .optionRight {
