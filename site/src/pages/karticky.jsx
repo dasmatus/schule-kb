@@ -23,6 +23,7 @@ import { play } from '@site/src/components/Karticky/sound';
 import {
   distractors, markAnswer, pickMode, scoreTyped, shuffle,
 } from '@site/src/components/Karticky/quiz';
+import { maskOption, sharedTerms } from '@site/src/components/Karticky/mask';
 import styles from './karticky.module.css';
 
 const STORE = 'schule-kb:leitner:v1';
@@ -118,7 +119,10 @@ function countBoxes(cards, progress, today) {
 }
 
 // What is on the card right now: the question, and either four options (each
-// remembers the card it came from, to say why it is wrong) or a box to type in.
+// remembers the card it came from, to say why it is wrong, and is shown with
+// its question's terms hidden until answered) or a box to type in. A card with
+// no three close wrong answers is typed even in ABCD mode.
+const option = (c, correct) => ({ html: c.a, masked: maskOption(c.a, sharedTerms(c)), correct, from: c });
 function makeView(item) {
   const { card } = item;
   if (item.mode === 'choice') {
@@ -127,7 +131,7 @@ function makeView(item) {
       return {
         kind: 'choice',
         question: card.q,
-        options: shuffle([{ html: card.a, correct: true, from: card }, ...wrong.map((c) => ({ html: c.a, correct: false, from: c }))]),
+        options: shuffle([option(card, true), ...wrong.map((c) => option(c, false))]),
       };
     }
   }
@@ -493,7 +497,8 @@ export default function Karticky() {
                 <div className={styles.thinking} />
               ) : (
                 <>
-                  <div className={styles.question} dangerouslySetInnerHTML={{ __html: view.question }} />
+                  {/* one inline box: in the flex row, bare text and <strong> would each be an item and lose the spaces between them */}
+                  <div className={styles.question}><span dangerouslySetInnerHTML={{ __html: view.question }} /></div>
 
                   {view.kind === 'choice' && (
                     <ol className={styles.options}>
@@ -511,7 +516,7 @@ export default function Karticky() {
                             disabled={checked}
                           >
                             <span className={styles.letter}>{LETTERS[i]}</span>
-                            <span className={styles.optionText} dangerouslySetInnerHTML={{ __html: o.html }} />
+                            <span className={styles.optionText} dangerouslySetInnerHTML={{ __html: checked ? o.html : o.masked }} />
                           </button>
                         </li>
                       ))}

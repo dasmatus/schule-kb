@@ -1,6 +1,6 @@
 // Turning a Leitner card into a question you answer: ABCD built from the
-// other cards' answers, and a typed answer checked against the card's key
-// words. Pure functions, no React.
+// other cards' answers (their question's terms hidden by mask.js), and a
+// typed answer checked against the card's key words. Pure functions, no React.
 
 const STOP = new Set([
   'alebo', 'ako', 'aj', 'ale', 'ani', 'ak', 'ktory', 'ktora', 'ktore', 'ktori', 'ktoreho', 'ktorom', 'ktorym',
@@ -85,15 +85,21 @@ export function scoreTyped(typed, answerHtml) {
   return { score, hits, total: want.size, known: score >= 0.5 };
 }
 
+// Rewrites the words in an HTML string's text, leaving tags and entities alone.
+export function mapWords(html, fn) {
+  return html.replace(/(<[^>]+>)|([^<]+)/g, (m, tag, text) => tag ?? text.replace(TOKEN, (w) => (w.startsWith('&') ? w : fn(w))));
+}
+
+// The stem a word is compared by, or null for a word that is not a key word.
+export const termOf = (w) => (isKeyword(w) ? stem(fold(w)) : null);
+
 // The answer with the key words you typed marked green and the ones you
 // missed underlined.
 export function markAnswer(html, hits) {
-  return html.replace(/(<[^>]+>)|([^<]+)/g, (m, tag, text) => {
-    if (tag) return tag;
-    return text.replace(TOKEN, (w) => {
-      if (w.startsWith('&') || !isKeyword(w)) return w;
-      return hits.has(stem(fold(w))) ? `<span class="kw-hit">${w}</span>` : `<span class="kw-miss">${w}</span>`;
-    });
+  return mapWords(html, (w) => {
+    const k = termOf(w);
+    if (!k) return w;
+    return hits.has(k) ? `<span class="kw-hit">${w}</span>` : `<span class="kw-miss">${w}</span>`;
   });
 }
 
@@ -111,14 +117,48 @@ const cardKeywords = (c) => {
   if (!kwCache.has(c.id)) kwCache.set(c.id, keywords(plainText(c.a)));
   return kwCache.get(c.id);
 };
+// What a card is about: the key words of its answer and its question.
+const topicCache = new Map();
+const cardTopic = (c) => {
+  // Array.from, not spreads: see scoreTyped.
+  if (!topicCache.has(c.id)) topicCache.set(c.id, new Set(Array.from(cardKeywords(c)).concat(Array.from(keywords(plainText(c.q))))));
+  return topicCache.get(c.id);
+};
+
+// How telling a key word is in a subject: log(cards / cards using it). A word
+// on every other card ("hodnota", "dlhodobý") says little; one on three cards
+// ("forfaiting") says a lot. Five-letter stems also join unrelated words
+// ("faktory", "faktoring"), and the weight keeps such a pair from counting much.
+const weightCache = new WeakMap();
+function subjectWeights(allCards, subjectOf, subject) {
+  if (!weightCache.has(allCards)) weightCache.set(allCards, new Map());
+  const bySubject = weightCache.get(allCards);
+  if (!bySubject.has(subject)) {
+    const cards = allCards.filter((c) => subjectOf.get(c.t) === subject);
+    const df = new Map();
+    for (const c of cards) for (const k of cardTopic(c)) df.set(k, (df.get(k) ?? 0) + 1);
+    bySubject.set(subject, new Map(Array.from(df, ([k, n]) => [k, Math.log(cards.length / n)])));
+  }
+  return bySubject.get(subject);
+}
+
+// Below this a card has no three answers close enough to pass for its own:
+// the others are about something else and the right one stands out, so the
+// card is asked typed instead. 0.05 sends about a sixth of the deck to typing.
+export const MIN_SIMILARITY = 0.05;
+const SAME_THEME = 0.03;
 
 // Three wrong answers for a card: other cards' answers from the same subject,
-// the ones sharing most words with the right answer first (same theme counts
-// extra), picked at random from the closest eight so a card is not always
-// asked with the same three.
+// ranked by the weighted share of key words they have in common with the
+// card's question and answer (same theme counts extra), picked at random from
+// the closest eight so a card is not always asked with the same three. None
+// when fewer than three reach MIN_SIMILARITY.
 export function distractors(card, allCards, subjectOf) {
   const subject = subjectOf.get(card.t);
-  const mine = cardKeywords(card);
+  const weight = subjectWeights(allCards, subjectOf, subject);
+  const mine = cardTopic(card);
+  let mineTotal = 0;
+  for (const k of mine) mineTotal += weight.get(k);
   const seen = new Set([plainText(card.a)]);
   const ranked = [];
   for (const c of allCards) {
@@ -126,13 +166,17 @@ export function distractors(card, allCards, subjectOf) {
     const text = plainText(c.a);
     if (seen.has(text)) continue;
     seen.add(text);
-    const theirs = cardKeywords(c);
     let shared = 0;
-    for (const k of theirs) if (mine.has(k)) shared++;
-    const sim = shared / Math.max(1, mine.size + theirs.size - shared) + (c.t === card.t ? 0.15 : 0);
-    ranked.push({ c, sim });
+    let union = mineTotal;
+    for (const k of cardKeywords(c)) {
+      if (mine.has(k)) shared += weight.get(k);
+      else union += weight.get(k);
+    }
+    const sim = union ? shared / union : 0;
+    if (sim >= MIN_SIMILARITY) ranked.push({ c, rank: sim + (c.t === card.t ? SAME_THEME : 0) });
   }
-  ranked.sort((a, b) => b.sim - a.sim);
+  if (ranked.length < 3) return [];
+  ranked.sort((a, b) => b.rank - a.rank);
   return shuffle(ranked.slice(0, 8)).slice(0, 3).map((r) => r.c);
 }
 
