@@ -770,6 +770,14 @@
   padding-left: 1.1rem;
 }
 
+/* a word of the option's own question, hidden until answered (mask.js) */
+.optionText :global(.kw-mask) {
+  padding: 0 0.35em;
+  border-radius: 3px;
+  color: var(--ink-soft);
+  background: color-mix(in srgb, var(--ink-soft) 16%, transparent);
+}
+
 .optionRight {
   border-color: var(--hit);
   background: color-mix(in srgb, var(--hit) 12%, var(--paper));
