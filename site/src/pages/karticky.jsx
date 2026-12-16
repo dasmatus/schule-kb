@@ -7,8 +7,9 @@
 // and once answered it shows why: the place in the note the answer comes from
 // and, for a wrong pick, the question that pick answers. Answers pay or cost
 // social credit
-// (credit.js) with a jingle (sound.js). Progress lives in this browser only
-// (localStorage).
+// (credit.js) with a jingle (sound.js). Every day one maturita theme is the
+// téma dňa (daily.js): its questions as one round, worth a bonus once a day.
+// Progress lives in this browser only (localStorage).
 // Deck: scripts/build-vault.mjs.
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import clsx from 'clsx';
@@ -19,6 +20,7 @@ import Confetti from '@site/src/components/Karticky/Confetti';
 import {
   CREDIT, delta as creditDelta, fmtCredit, nextMaturita, rankOf,
 } from '@site/src/components/Karticky/credit';
+import { dailyCode, prettyDay } from '@site/src/components/Karticky/daily';
 import { play } from '@site/src/components/Karticky/sound';
 import {
   distractors, markAnswer, pickMode, scoreTyped, shuffle,
@@ -64,7 +66,9 @@ function intervalLabel(box) {
 }
 
 function loadProgress() {
-  const base = { cards: {}, days: [], size: 20, subject: 'all', mode: 'mix', selected: [], credit: 0, sound: true };
+  const base = {
+    cards: {}, days: [], size: 20, subject: 'all', mode: 'mix', selected: [], credit: 0, sound: true, dailyDone: '',
+  };
   try {
     const p = JSON.parse(localStorage.getItem(STORE));
     if (p && typeof p.cards === 'object') {
@@ -75,6 +79,7 @@ function loadProgress() {
         selected: Array.isArray(p.selected) ? p.selected.filter((c) => cardsByTheme.has(c)) : [],
         credit: Number.isFinite(p.credit) ? p.credit : 0,
         sound: p.sound !== false,
+        dailyDone: typeof p.dailyDone === 'string' ? p.dailyDone : '',
       };
     }
   } catch { /* fall through */ }
@@ -227,6 +232,45 @@ function CreditBadge({ credit, today, compact = false }) {
   );
 }
 
+// Today's theme: what it is, how far along its cards are, its questions
+// (folded), and a button that asks all of them.
+function DailyTheme({ theme, cards, progress, today, onStart }) {
+  const c = countBoxes(cards, progress, today);
+  const done = progress.dailyDone === today;
+  const subject = deck.subjects.find((s) => s.id === theme.subject);
+  return (
+    <section className={clsx(styles.daily, done && styles.dailyDone)} aria-labelledby="tema-dna">
+      <div className={styles.dailyHead}>
+        <span className={styles.dailyKicker} id="tema-dna">Téma dňa · {prettyDay(today)}</span>
+        {done
+          ? <span className={styles.dailyStamp}>✓ dnes hotovo</span>
+          : <span className={styles.dailyBonus}>+{CREDIT.daily} kreditu</span>}
+      </div>
+      <h2 className={styles.dailyTitle}>
+        <span className={styles.code}>{theme.code}</span> {theme.title}
+      </h2>
+      <p className={styles.dailyMeta}>
+        {subject?.label} · {karticiek(cards.length)}
+        {c.fresh > 0 && ` · ${c.fresh} ${plural(c.fresh, 'nová', 'nové', 'nových')}`}
+        {c.boxes[5] === cards.length && ' · všetky v priehradke V'}
+      </p>
+      <MiniBar counts={c.boxes} total={cards.length} />
+      <div className={styles.dailyActions}>
+        <button type="button" className={styles.primary} onClick={onStart}>
+          {done ? 'Zopakovať otázky' : 'Otázky z témy dňa'} · {cards.length}
+        </button>
+        <Link className={styles.linkish} to={theme.route}>Prečítať tému ↗</Link>
+      </div>
+      <details className={styles.dailyList}>
+        <summary>Zobraziť otázky</summary>
+        <ol>
+          {cards.map((card) => <li key={card.id} dangerouslySetInnerHTML={{ __html: card.q }} />)}
+        </ol>
+      </details>
+    </section>
+  );
+}
+
 // ------------------------------------------------------------ page
 
 export default function Karticky() {
@@ -236,6 +280,11 @@ export default function Karticky() {
   const [bump, setBump] = useState(null);
   const [party, setParty] = useState({ burst: 0, size: 'big' });
   const today = dayKey();
+  const daily = useMemo(() => {
+    // maturita themes only: a lesson note is not a "téma"
+    const code = dailyCode(deck.themes.filter((t) => t.tag === t.code).map((t) => t.code), today);
+    return code ? { theme: themeByCode.get(code), cards: cardsByTheme.get(code) } : null;
+  }, [today]);
   const startedFromUrl = useRef(false);
   const answerBox = useRef(null);
   const nextButton = useRef(null);
@@ -270,22 +319,29 @@ export default function Karticky() {
     if (!queue.length) return;
     setSession({
       queue, index: 0, view: null, phase: 'ask', pick: null, typed: '', result: null,
-      log: [], label, leaving: null, streak: 0, best: 0, partied: false, committed: false, earned: 0, flash: null,
+      log: [], label, leaving: null, streak: 0, best: 0, closed: false, committed: false, earned: 0, flash: null,
+      daily: Boolean(opts?.daily), dailyBonus: false,
     });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [progress, today]);
 
-  // /karticky?tema=E07 (the link under every theme's questions) starts that theme
+  const startDaily = useCallback(() => {
+    if (daily) start(daily.cards, `Téma dňa · ${themeLabel(daily.theme)}`, { size: daily.cards.length, all: true, daily: true });
+  }, [daily, start]);
+
+  // /karticky?tema=E07 (the link under every theme's questions) starts that
+  // theme, /karticky?tema=dnes the téma dňa
   useEffect(() => {
     if (!progress || startedFromUrl.current) return;
     startedFromUrl.current = true;
     const code = new URLSearchParams(window.location.search).get('tema');
+    if (code?.toLowerCase() === 'dnes') { startDaily(); return; }
     const theme = code && (themeByCode.get(code) ?? themeByCode.get(code.toUpperCase()));
     if (!theme) return;
     const cards = cardsByTheme.get(theme.code);
     const { due, fresh } = countBoxes(cards, progress, today);
     start(cards, themeLabel(theme), { size: cards.length, all: due + fresh === 0 });
-  }, [progress, start, today]);
+  }, [progress, start, startDaily, today]);
 
   const current = session && session.queue[session.index];
 
@@ -374,15 +430,20 @@ export default function Karticky() {
     advance();
   }, [commit, advance]);
 
-  // a clean session ends in confetti, a fanfare and a bonus
+  // The end of a session: a clean one pays a bonus with confetti and a
+  // fanfare, the first téma dňa round of the day pays its own.
   useEffect(() => {
-    if (session && !current && !session.partied && session.log.length && session.log.every((l) => l.known)) {
-      save({ ...progress, credit: progress.credit + CREDIT.perfect });
-      setSession((s) => ({ ...s, partied: true, earned: s.earned + CREDIT.perfect }));
-      if (progress.sound) play('big');
-      celebrate('big');
+    if (!session || current || session.closed || !session.log.length) return;
+    const perfect = session.log.every((l) => l.known);
+    const dailyBonus = session.daily && progress.dailyDone !== today;
+    const bonus = (perfect ? CREDIT.perfect : 0) + (dailyBonus ? CREDIT.daily : 0);
+    save({ ...progress, credit: progress.credit + bonus, dailyDone: dailyBonus ? today : progress.dailyDone });
+    setSession((s) => ({ ...s, closed: true, dailyBonus, earned: s.earned + bonus }));
+    if (perfect || dailyBonus) {
+      if (progress.sound) play(perfect ? 'big' : 'up');
+      celebrate(perfect ? 'big' : 'small');
     }
-  }, [session, current, celebrate, progress, save]);
+  }, [session, current, celebrate, progress, save, today]);
 
   useEffect(() => {
     if (session?.view?.kind === 'type' && session.phase === 'ask') answerBox.current?.focus();
@@ -642,7 +703,11 @@ export default function Karticky() {
       <div className={styles.summary}>
         <h2>{perfect ? 'Bez chyby!' : 'Hotovo.'}</h2>
         <p className={clsx(styles.earned, session.earned >= 0 ? styles.flashUp : styles.flashDown)}>
-          {fmtCredit(session.earned)} sociálneho kreditu{perfect && ` (z toho +${CREDIT.perfect} za čisté kolo)`}
+          {fmtCredit(session.earned)} sociálneho kreditu
+          {(perfect || session.dailyBonus) && ` (z toho ${[
+            perfect && `+${CREDIT.perfect} za čisté kolo`,
+            session.dailyBonus && `+${CREDIT.daily} za tému dňa`,
+          ].filter(Boolean).join(', ')})`}
         </p>
         <CreditBadge credit={progress.credit} today={today} />
         <p className={styles.summaryLine}>
@@ -685,6 +750,8 @@ export default function Karticky() {
             kolo bonus). Pokrok sa ukladá len v tomto prehliadači.
           </p>
         </header>
+
+        {daily && <DailyTheme theme={daily.theme} cards={daily.cards} progress={progress} today={today} onStart={startDaily} />}
 
         <div className={styles.subjects} role="tablist" aria-label="Predmet">
           {[{ id: 'all', label: 'Všetko' }, ...deck.subjects].map((s) => (
