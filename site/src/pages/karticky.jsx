@@ -23,7 +23,7 @@ import {
 import { dailyCode, prettyDay } from '@site/src/components/Karticky/daily';
 import { play } from '@site/src/components/Karticky/sound';
 import {
-  distractors, markAnswer, pickMode, scoreTyped, shuffle,
+  distractors, markAnswer, pickMode, roundRobin, scoreTyped, shuffle, spread,
 } from '@site/src/components/Karticky/quiz';
 import { maskOption, sharedTerms } from '@site/src/components/Karticky/mask';
 import styles from './karticky.module.css';
@@ -96,6 +96,9 @@ function streakOf(days, today) {
 
 // Due cards first (lowest compartment first, shuffled within it), then new
 // ones in the order of the themes. Each card is dealt as ABCD or typed.
+// Cards from more than one subject are mixed hard instead: every subject gets
+// its turn in each compartment and among the new cards, and the dealt cards
+// are asked so that no two of one subject come in a row while another is left.
 function buildSession(cards, progress, today, size, { all = false } = {}) {
   const due = [];
   const fresh = [];
@@ -104,8 +107,12 @@ function buildSession(cards, progress, today, size, { all = false } = {}) {
     if (!s) fresh.push(c);
     else if (all || s.d <= today) due.push(c);
   }
-  const byBox = BOXES.flatMap((b) => shuffle(due.filter((c) => progress.cards[c.id].b === b)));
-  return [...byBox, ...fresh].slice(0, size).map((c) => ({
+  const subjectOfCard = (c) => subjectOf.get(c.t);
+  const mixed = new Set(cards.map(subjectOfCard)).size > 1;
+  const order = mixed ? (list) => roundRobin(list, subjectOfCard) : shuffle;
+  const byBox = BOXES.flatMap((b) => order(due.filter((c) => progress.cards[c.id].b === b)));
+  const dealt = [...byBox, ...(mixed ? order(fresh) : fresh)].slice(0, size);
+  return (mixed ? spread(dealt, subjectOfCard) : dealt).map((c) => ({
     card: c,
     retry: false,
     mode: pickMode(progress.mode, progress.cards[c.id]?.b ?? 0),
