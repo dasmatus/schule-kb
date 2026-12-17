@@ -7,7 +7,7 @@ ročník_teraz: "IV.IST"
 tags:
   - rozcestník
   - domov
-aktualizované: 2026-12-16
+aktualizované: 2026-12-17
 ---
 
 # 🎓 Školský trezor — III.IST
@@ -79,4 +79,4 @@ aktualizované: 2026-12-16
 > z merania, `tag:#rozbor-diela` rozbory literárnych diel.
 
 > [!info] Naposledy aktualizované
-> 2026-12-16 — Poznámky o jazyku a písme – vývin písma, hlaholika, cyrilika, latinka, predspisovné obdobie
+> 2026-12-17 — Poznámky z hodiny SJL 16. 12.: jazyk, vývin písma, slovenčina a čeština, skupiny nárečí

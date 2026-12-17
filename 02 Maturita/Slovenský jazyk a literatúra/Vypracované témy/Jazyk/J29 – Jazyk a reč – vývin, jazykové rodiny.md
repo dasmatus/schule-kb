@@ -15,8 +15,14 @@ tags:
 
 > [!abstract] Zadanie
 > Jazyk a reč – vývin; jazykové rodiny
+>
+> Na hodine 16. 12. 2026 učiteľka zdôraznila: **definícia jazyka** a **rozdiel
+> medzi slovenčinou a češtinou** – pozri
+> [[Jazyk, vývin písma a slovenské nárečia]].
 
 ## 1. Definícia a vymedzenie
+
+**Jazyk je sústava znakov a pravidiel, pomocou ktorých sa ľudia dorozumievajú a vyjadrujú svoje myšlienky, pocity a skúsenosti.**
 
 **Jazyk** a **reč** sú dva úzko súvisiace, ale odlišné pojmy. Toto rozlíšenie (tzv. dichotómiu **langue – parole**) zaviedol švajčiarsky jazykovedec **Ferdinand de Saussure**, zakladateľ modernej štrukturálnej lingvistiky.
 
@@ -75,7 +81,9 @@ Slovanská vetva sa delí na tri skupiny:
 | východoslovanská | ruština, ukrajinčina, bieloruština |
 | južnoslovanská | bulharčina, macedónčina, srbčina, chorvátčina, slovinčina, bosniančina, čiernohorčina |
 
-**Slovenčina** teda patrí do **indoeurópskej jazykovej rodiny → slovanskej vetvy → západoslovanskej skupiny**.
+**Slovenčina** teda patrí do **indoeurópskej jazykovej rodiny → slovanskej vetvy → západoslovanskej skupiny**. Vývinovo: **indoeurópsky prajazyk** (rekonštruovaný spoločný predok, z ktorého pochádza napr. aj nemčina, perzština či hindčina) **→ praslovančina** (spoločný predok slovanských jazykov) **→ západoslovanská vetva → slovenčina**.
+
+**Slovenčina a čeština** sú najbližšie príbuzné a navzájom zrozumiteľné, líšia sa však hláskami a pravopisom: slovenčina má dvojhlásky *ia, ie, iu, ô*, písmená *ä, ĺ, ŕ* a **rytmický zákon** (*krásny*), čeština má *ě, ř, ů*, dvojhlásku *ou* (*kůň, mouka* – slov. *kôň, múka*), nepozná rytmický zákon (*krásný*) a má 7 pádov vrátane vokatívu (*Petře!*).
 
 ### Vývin písma
 
@@ -88,12 +96,14 @@ Pred písmom si ľudia pomáhali **predpísmovými prostriedkami** – jaskynný
 | **slabičné (sylabické)** | slabiku | japonská kana, mykénske lineárne písmo B |
 | **hláskové (fonematické, abecedné)** | jednu [[hláska|hlásku]] | fénické písmo (len spoluhlásky), grécka abeceda, [[latinka]], [[cyrilika]] |
 
+Sumerské **klinové písmo** vzniklo v južnej **Mezopotámii** (medzi riekami Tigris a Eufrat, dnešný Irak) – znaky sa vtláčali do hlinených tabuliek. **Egyptské hieroglyfy** a klinové písmo boli **dva samostatné systémy**; niektoré hieroglyfy označovali slovo, iné hlásku alebo skupinu hlások.
+
 Rozhodujúci krok urobili **Feničania** (okolo 11. stor. pred n. l.): ich písmo malo asi 22 znakov len pre spoluhlásky. **Gréci** (okolo 8. stor. pred n. l.) k nim doplnili znaky pre samohlásky – vznikla prvá úplná **abeceda** (názov z prvých písmen *alfa – beta*). Z gréckeho písma sa cez etruské vyvinula **[[latinka]]** a neskôr z neho vychádzala aj **[[cyrilika]]**.
 
 **Písma Slovanov:**
 
 - **[[hlaholika]]** – prvé slovanské písmo, zostavil ho [[Konštantín (Cyril)|Konštantín]] pre veľkomoravskú misiu (863) na zápis **[[staroslovienčina|staroslovienčiny]]**; okrúhla (bulharská) a hranatá (chorvátska) podoba,
-- **[[cyrilika]] (azbuka)** – vznikla koncom 9. stor. v Bulharsku medzi Metodovými žiakmi, na základe gréckej majuskuly a znakov z hlaholiky; dnes ju majú východní Slovania, Bulhari, Macedónci a Srbi,
+- **[[cyrilika]]** – vznikla koncom 9. stor. v Bulharsku medzi Metodovými žiakmi, na základe gréckej majuskuly a znakov z hlaholiky; dnes ju majú východní Slovania, Bulhari, Macedónci a Srbi; **azbuka** je jej ruská podoba,
 - **[[latinka]]** – západní Slovania a Chorváti, Slovinci; šírila sa so západným (rímskym) kresťanstvom. Na našom území sa presadila po vyhnaní Metodových žiakov (886), keď staroslovienčinu nahradila latinčina.
 
 Latinka nemala znaky pre slovanské hlásky (č, š, ž, ň...), preto sa najprv zapisovali **spřežkami** – skupinami písmen (*cz* = č, *sz* = š). Spis *De orthographia Bohemica* pripisovaný **Jánovi Husovi** (zač. 15. stor.) zaviedol **[[diakritika|diakritický pravopis]]** – znamienka nad písmenami (z bodky vznikol neskôr mäkčeň, z čiarky dĺžeň). Na tento pravopis nadväzuje aj slovenčina: jej abeceda má **46 písmen** vrátane dvojznakov *ch, dz, dž* a štyroch diakritických znamienok – mäkčeňa, dĺžňa, vokáňa (ô) a dvoch bodiek (ä).
@@ -136,12 +146,21 @@ Jazyk (langue) je abstraktný, spoločenský znakový systém, reč (parole) je 
 
 ## Súvisiace poznámky
 
+- [[Jazyk, vývin písma a slovenské nárečia]] — poznámky z hodiny 16. 12. 2026
 - [[J28 – Vývin slovenského jazyka v spisovnom období]]
 - [[J30 – Národný jazyk a jeho formy]]
 - [[J13 – Ortografia]]
 - [[L02 – Stredoveká literatúra]]
 
 ## Kontrolné otázky
+
+> [!question]- Ako znie definícia jazyka?
+> Jazyk je sústava znakov a pravidiel, pomocou ktorých sa ľudia dorozumievajú
+> a vyjadrujú svoje myšlienky, pocity a skúsenosti.
+
+> [!question]- V čom sa líši slovenčina od češtiny?
+> SJ má dvojhlásky ia, ie, iu, ô, písmená ä, ĺ, ŕ a rytmický zákon (krásny);
+> ČJ má ě, ř, ů, dvojhlásku ou, nemá rytmický zákon (krásný) a má vokatív.
 
 > [!question]- Aký je rozdiel medzi jazykom a rečou?
 > Jazyk (langue) je abstraktný spoločenský znakový systém; reč (parole) jeho
@@ -176,6 +195,9 @@ Jazyk (langue) je abstraktný, spoločenský znakový systém, reč (parole) je 
 > [!question]- Aké vývinové typy písma poznáš?
 > Obrázkové (piktografické), pojmové (ideografické – hieroglyfy, klinové písmo,
 > čínske znaky), slabičné (japonská kana), hláskové (fénické, grécke, latinka).
+
+> [!question]- Ako sa vyvinula latinka?
+> Fénické písmo → grécke → etruské → latinka → slovenská abeceda.
 
 > [!question]- Kto vytvoril prvú úplnú abecedu?
 > Gréci (okolo 8. stor. pred n. l.) – k fénickému spoluhláskovému písmu

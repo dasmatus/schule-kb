@@ -45,6 +45,14 @@ Bližšie k jednotlivým formám:
 - **Subštandardná forma** – útvary na hranici alebo mimo [[spisovný jazyk|spisovného jazyka]], ktoré sa v bežnej komunikácii používajú namiesto spisovných prostriedkov: bežná mestská hovorená reč (napr. tzv. bratislavský interdialekt), **slang** (skupinový, napr. študentský, počítačový), **argot** (reč uzavretých, často okrajových skupín). Tieto útvary neplnia reprezentatívnu funkciu [[národný jazyk|národného jazyka]] a chýba im záväzná [[kodifikácia]].
 - **Nárečia** – teritoriálne obmedzené útvary národného jazyka na Slovensku sa tradične delia na **západoslovenské**, **stredoslovenské** a **východoslovenské**, pričom v rámci nich existujú ďalšie miestne (lokálne) a prechodné nárečia. Nárečia majú vlastný, ustálený hláskoslovný, tvaroslovný a slovníkový systém a nie sú „nesprávnou“ slovenčinou, ale plnohodnotnou súčasťou národného jazyka.
 
+| Skupina nárečí | Príklady |
+| --- | --- |
+| **západoslovenská** | záhorské, trnavské (ďalej napr. nitrianske, trenčianske) |
+| **stredoslovenská** | oravské, liptovské, turčianske, zvolenské, tekovské, hontianske, novohradské, gemerské |
+| **východoslovenská** | spišské, šarišské, abovské, zemplínske, užské, sotácke |
+
+Na skúšaní padá otázka *„Ktoré nárečia patria do jednotlivých skupín?“* – pozri [[Jazyk, vývin písma a slovenské nárečia]].
+
 ## 4. Príklady a rozbor ukážky
 
 Porovnanie tej istej výpovede vo viacerých formách:
@@ -91,6 +99,11 @@ Národný jazyk zahŕňa všetky podoby jazyka národa – spisovnú, štandardn
 
 > [!question]- Ako sa delia slovenské nárečia?
 > Západoslovenské, stredoslovenské, východoslovenské (a lokálne, prechodné).
+
+> [!question]- Ktoré nárečia patria do jednotlivých skupín?
+> Západoslovenské: záhorské, trnavské. Stredoslovenské: oravské, liptovské,
+> turčianske, zvolenské, tekovské, hontianske, novohradské, gemerské.
+> Východoslovenské: spišské, šarišské, abovské, zemplínske, užské, sotácke.
 
 > [!question]- Sú nárečia „nesprávna“ slovenčina?
 > Nie, majú vlastný ustálený systém a sú plnohodnotnou súčasťou národného jazyka.

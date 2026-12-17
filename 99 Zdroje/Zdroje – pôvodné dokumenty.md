@@ -6,7 +6,7 @@ ročník_teraz: "IV.IST"
 tags:
   - referencia
   - zdroje
-aktualizované: 2026-12-03
+aktualizované: 2026-12-17
 ---
 
 # 📦 Zdroje — pôvodné dokumenty
@@ -16,10 +16,11 @@ aktualizované: 2026-12-03
 > poznámka v trezore odkazuje na svoj originál. Priečinky `docx/`, `pdf/`
 > a `ppt/` sa iba presunuli sem (záznam o presune je v `_presun.tsv`).
 
-## Prevedené na poznámky (125)
+## Prevedené na poznámky (126)
 
 | Pôvodný súbor | Poznámka |
 | --- | --- |
+| `16.12.26_IV.IST.docx` | [[Jazyk, vývin písma a slovenské nárečia]] |
 | `17.4.26III.IST.docx` | [[Drak sa vracia – rozbor diela]] |
 | `2.3.26.III.IST.docx` | [[Výklad vs. úvaha]] |
 | `27.2.26 III.IST.docx` | [[Náučný štýl a logické postupy]] |
