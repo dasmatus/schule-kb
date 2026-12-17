@@ -9,7 +9,7 @@ const STOP = new Set([
   'napriklad', 'medzi', 'pred', 'pod', 'nad', 'cez', 'bez', 'pri', 'pre', 'pomocou', 'vsetky', 'vsetko', 'vsetci',
   'kazdy', 'kazda', 'kazde', 'iny', 'ina', 'ine', 'ini', 'sama', 'samo', 'sami', 'byva', 'bola', 'bolo', 'boli',
   'bude', 'budu', 'nieco', 'niekto', 'nema', 'maju', 'mame', 'svoj', 'svoje', 'svoju', 'svojho', 'jedna', 'jeden',
-  'jedno', 'dalsi', 'dalsie', 'velmi', 'viac', 'menej', 'casto', 'najma', 'hlavne', 'vacsinou', 'zvycajne',
+  'jedno', 'nimi', 'nami', 'vami', 'nich', 'dalsi', 'dalsie', 'velmi', 'viac', 'menej', 'casto', 'najma', 'hlavne', 'vacsinou', 'zvycajne',
   'their', 'with', 'from', 'that', 'this', 'which', 'have', 'into',
 ]);
 
@@ -51,7 +51,7 @@ function isKeyword(raw) {
 
 export function keywords(text) {
   const out = new Set();
-  for (const w of text.match(WORD) ?? []) if (isKeyword(w)) out.add(stem(fold(w)));
+  for (const w of text.normalize('NFC').match(WORD) ?? []) if (isKeyword(w)) out.add(stem(fold(w)));
   return out;
 }
 
@@ -71,17 +71,37 @@ function within1(a, b) {
   return edits + (a.length - i) + (b.length - j) <= 1;
 }
 
+// Text in parentheses only gives examples, "Vodiče (kovy, sklo)", so its
+// words are not asked for: typed, they still turn green; left out, they cost
+// nothing. Brackets that never close keep the rest of the text inside.
+function dropAsides(text) {
+  let depth = 0;
+  let out = '';
+  for (const ch of text) {
+    if (ch === '(') depth++;
+    else if (ch === ')') depth = Math.max(0, depth - 1);
+    else if (!depth) out += ch;
+  }
+  return out;
+}
+
 // How much of the card's answer the typed text covers: the share of the
-// answer's key words that turn up in it (a typo per word is forgiven).
+// answer's key words (outside parentheses) that turn up in it. A typo per word
+// is forgiven, and so are missing diacritics: both sides are folded.
 export function scoreTyped(typed, answerHtml) {
-  const want = keywords(plainText(answerHtml));
+  const plain = plainText(answerHtml);
+  const all = keywords(plain);
+  const asked = keywords(dropAsides(plain));
+  const want = asked.size ? asked : all;
+  // fold before splitting: a dead key can leave a loose accent that would cut the word.
   // Array.from, not a spread: the site's Babel compiles [...set] loosely to [].concat(set).
-  const have = Array.from(new Set((typed.match(WORD) ?? []).map((w) => stem(fold(w)))));
+  const have = Array.from(new Set((fold(typed).match(WORD) ?? []).map(stem)));
   const hits = new Set();
-  for (const k of want) {
+  for (const k of all) {
     if (have.some((t) => t === k || (k.length >= 5 && t.length >= 4 && within1(t, k)))) hits.add(k);
   }
-  const score = want.size ? hits.size / want.size : 0;
+  const got = Array.from(want).filter((k) => hits.has(k)).length;
+  const score = want.size ? got / want.size : 0;
   return { score, hits, total: want.size, known: score >= 0.5 };
 }
 
@@ -94,13 +114,18 @@ export function mapWords(html, fn) {
 export const termOf = (w) => (isKeyword(w) ? stem(fold(w)) : null);
 
 // The answer with the key words you typed marked green and the ones you
-// missed underlined.
+// missed underlined; a missed word in parentheses is left plain (see dropAsides).
+const MARKED = new RegExp(`&[#\\w]+;|[()]|[${L}]+`, 'g');
 export function markAnswer(html, hits) {
-  return mapWords(html, (w) => {
-    const k = termOf(w);
+  let depth = 0;
+  return html.replace(/(<[^>]+>)|([^<]+)/g, (m, tag, text) => tag ?? text.replace(MARKED, (w) => {
+    if (w === '(') depth++;
+    else if (w === ')') depth = Math.max(0, depth - 1);
+    const k = w.startsWith('&') ? null : termOf(w);
     if (!k) return w;
-    return hits.has(k) ? `<span class="kw-hit">${w}</span>` : `<span class="kw-miss">${w}</span>`;
-  });
+    if (hits.has(k)) return `<span class="kw-hit">${w}</span>`;
+    return depth ? w : `<span class="kw-miss">${w}</span>`;
+  }));
 }
 
 export function shuffle(a) {
