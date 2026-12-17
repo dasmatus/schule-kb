@@ -55,6 +55,7 @@ export function keywords(text) {
   return out;
 }
 
+// One edit apart: a letter added, dropped or changed, or two neighbours swapped.
 function within1(a, b) {
   if (a === b) return true;
   if (Math.abs(a.length - b.length) > 1) return false;
@@ -66,9 +67,46 @@ function within1(a, b) {
     if (++edits > 1) return false;
     if (a.length > b.length) i++;
     else if (b.length > a.length) j++;
+    else if (a[i] === b[j + 1] && a[i + 1] === b[j]) { i += 2; j += 2; }
     else { i++; j++; }
   }
   return edits + (a.length - i) + (b.length - j) <= 1;
+}
+
+// Slovak case endings (folded), longest first. A typed word counts when its
+// root, the word without one of these, is the answer word's root: "vodičov"
+// is "Vodiče" (vodic), but "protokol" is not "protón", though both start "proto".
+const ENDINGS = [
+  'iach', 'ovia', 'ami', 'ach', 'ich', 'ych', 'imi', 'ymi', 'ovi', 'eho', 'emu', 'ieho', 'iemu',
+  'ou', 'om', 'ov', 'mi', 'ej', 'ia', 'ie', 'iu', 'ii', 'im', 'ym', 'a', 'e', 'i', 'y', 'o', 'u',
+].sort((x, y) => y.length - x.length);
+function root(folded) {
+  if (/\d/.test(folded)) return folded;
+  const end = ENDINGS.find((e) => folded.endsWith(e) && folded.length - e.length >= 3);
+  return end ? folded.slice(0, -end.length) : folded;
+}
+
+// A typo (one edit, see within1) is forgiven only on a root of six letters or
+// more: on five, one letter is often another word, "vodic" and "vodiv"
+// (vodiče, vodivé). Numbers get none: a typo in one is another number.
+function rootsMatch(typedRoot, answerRoot) {
+  if (typedRoot === answerRoot) return true;
+  if (/\d/.test(answerRoot) || answerRoot.length < 6 || typedRoot.length < 5) return false;
+  return within1(typedRoot, answerRoot);
+}
+
+// Each key word's stem with the roots of the words it came from: the stem
+// names the word (marking, ABCD), the roots decide what typed text hits it.
+function keywordRoots(text) {
+  const out = new Map();
+  for (const w of text.normalize('NFC').match(WORD) ?? []) {
+    if (!isKeyword(w)) continue;
+    const f = fold(w);
+    const k = stem(f);
+    if (!out.has(k)) out.set(k, new Set());
+    out.get(k).add(root(f));
+  }
+  return out;
 }
 
 // Text in parentheses only gives examples, "Vodiče (kovy, sklo)", so its
@@ -87,18 +125,18 @@ function dropAsides(text) {
 
 // How much of the card's answer the typed text covers: the share of the
 // answer's key words (outside parentheses) that turn up in it. A typo per word
-// is forgiven, and so are missing diacritics: both sides are folded.
+// (see rootsMatch) is forgiven, and so are missing diacritics: both sides are folded.
 export function scoreTyped(typed, answerHtml) {
   const plain = plainText(answerHtml);
-  const all = keywords(plain);
+  const all = keywordRoots(plain);
   const asked = keywords(dropAsides(plain));
-  const want = asked.size ? asked : all;
+  const want = asked.size ? asked : new Set(all.keys());
   // fold before splitting: a dead key can leave a loose accent that would cut the word.
   // Array.from, not a spread: the site's Babel compiles [...set] loosely to [].concat(set).
-  const have = Array.from(new Set((fold(typed).match(WORD) ?? []).map(stem)));
+  const typedRoots = Array.from(new Set((fold(typed).match(WORD) ?? []).map(root)));
   const hits = new Set();
-  for (const k of all) {
-    if (have.some((t) => t === k || (k.length >= 5 && t.length >= 4 && within1(t, k)))) hits.add(k);
+  for (const [k, roots] of all) {
+    if (Array.from(roots).some((r) => typedRoots.some((t) => rootsMatch(t, r)))) hits.add(k);
   }
   const got = Array.from(want).filter((k) => hits.has(k)).length;
   const score = want.size ? got / want.size : 0;
