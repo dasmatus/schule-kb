@@ -7,7 +7,7 @@ maturitný: "áno – EČ, PFIČ, ÚFIČ"
 tags:
   - rozcestník
   - predmet
-aktualizované: 2026-12-16
+aktualizované: 2026-12-17
 ---
 
 # 📖 Slovenský jazyk a literatúra
@@ -25,6 +25,7 @@ aktualizované: 2026-12-16
 - [[Zvuková rovina jazyka – prezentácia]] — *prezentácia*
 - [[Vyrazove prostriedky]] — *poznámky*
 - [[Modifikácia vetnej skladby, súvetie (priraďovacie, podraďovacie)]] — *poznámky*
+- [[Jazyk, vývin písma a slovenské nárečia]] — *poznámky* · 2026-12-16
 
 ## Literatúra
 
@@ -72,4 +73,4 @@ aktualizované: 2026-12-16
 - [[SJL – pravidlá a hodnotenie 2026-2027]] — *organizačné*
 
 > [!info] Naposledy aktualizované
-> 2026-12-16 — Poznámky o jazyku a písme – vývin písma, hlaholika, cyrilika, latinka, predspisovné obdobie
+> 2026-12-17 — Poznámky z hodiny 16. 12.: definícia jazyka, druhy písma, pôvod slovenčiny, slovenčina a čeština, skupiny nárečí
