@@ -55,6 +55,7 @@ export function keywords(text) {
   return out;
 }
 
+// One edit apart: a letter added, dropped or changed, or two neighbours swapped.
 function within1(a, b) {
   if (a === b) return true;
   if (Math.abs(a.length - b.length) > 1) return false;
@@ -66,9 +67,36 @@ function within1(a, b) {
     if (++edits > 1) return false;
     if (a.length > b.length) i++;
     else if (b.length > a.length) j++;
+    else if (a[i] === b[j + 1] && a[i + 1] === b[j]) { i += 2; j += 2; }
     else { i++; j++; }
   }
   return edits + (a.length - i) + (b.length - j) <= 1;
+}
+
+// A typo is checked on a word's first six letters, not on the five-letter
+// stem: one edit on five letters let "vodice" pass for "vodivosť". The typed
+// word is cut one letter shorter or longer too, so a dropped letter still fits.
+const TYPO_SPAN = 6;
+function typoOf(typedWord, form) {
+  if (typedWord.length < 4) return false;
+  for (const n of [form.length - 1, form.length, form.length + 1]) {
+    if (within1(typedWord.slice(0, n), form)) return true;
+  }
+  return false;
+}
+
+// Each key word's stem with the beginnings (six letters, folded) of the words
+// it came from, for typoOf.
+function keywordForms(text) {
+  const out = new Map();
+  for (const w of text.normalize('NFC').match(WORD) ?? []) {
+    if (!isKeyword(w)) continue;
+    const f = fold(w);
+    const k = stem(f);
+    if (!out.has(k)) out.set(k, new Set());
+    out.get(k).add(f.slice(0, TYPO_SPAN));
+  }
+  return out;
 }
 
 // Text in parentheses only gives examples, "Vodiče (kovy, sklo)", so its
@@ -87,18 +115,21 @@ function dropAsides(text) {
 
 // How much of the card's answer the typed text covers: the share of the
 // answer's key words (outside parentheses) that turn up in it. A typo per word
-// is forgiven, and so are missing diacritics: both sides are folded.
+// (see typoOf) is forgiven, and so are missing diacritics: both sides are folded.
 export function scoreTyped(typed, answerHtml) {
   const plain = plainText(answerHtml);
-  const all = keywords(plain);
+  const all = keywordForms(plain);
   const asked = keywords(dropAsides(plain));
-  const want = asked.size ? asked : all;
+  const want = asked.size ? asked : new Set(all.keys());
   // fold before splitting: a dead key can leave a loose accent that would cut the word.
   // Array.from, not a spread: the site's Babel compiles [...set] loosely to [].concat(set).
-  const have = Array.from(new Set((fold(typed).match(WORD) ?? []).map(stem)));
+  const words = Array.from(new Set(fold(typed).match(WORD) ?? []));
+  const stems = new Set(words.map(stem));
   const hits = new Set();
-  for (const k of all) {
-    if (have.some((t) => t === k || (k.length >= 5 && t.length >= 4 && within1(t, k)))) hits.add(k);
+  for (const [k, forms] of all) {
+    // A number with a typo is another number, and a short word has no room for one.
+    const typo = k.length >= 5 && !/\d/.test(k) && Array.from(forms).some((f) => words.some((t) => typoOf(t, f)));
+    if (stems.has(k) || typo) hits.add(k);
   }
   const got = Array.from(want).filter((k) => hits.has(k)).length;
   const score = want.size ? got / want.size : 0;
