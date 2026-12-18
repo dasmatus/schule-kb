@@ -80,7 +80,7 @@ const ENDINGS = [
   'iach', 'ovia', 'ami', 'ach', 'ich', 'ych', 'imi', 'ymi', 'ovi', 'eho', 'emu', 'ieho', 'iemu',
   'ou', 'om', 'ov', 'mi', 'ej', 'ia', 'ie', 'iu', 'ii', 'im', 'ym', 'a', 'e', 'i', 'y', 'o', 'u',
 ].sort((x, y) => y.length - x.length);
-function root(folded) {
+export function root(folded) {
   if (/\d/.test(folded)) return folded;
   const end = ENDINGS.find((e) => folded.endsWith(e) && folded.length - e.length >= 3);
   return end ? folded.slice(0, -end.length) : folded;
@@ -97,7 +97,7 @@ function rootsMatch(typedRoot, answerRoot) {
 
 // Each key word's stem with the roots of the words it came from: the stem
 // names the word (marking, ABCD), the roots decide what typed text hits it.
-function keywordRoots(text) {
+export function keywordRoots(text) {
   const out = new Map();
   for (const w of text.normalize('NFC').match(WORD) ?? []) {
     if (!isKeyword(w)) continue;
@@ -126,7 +126,9 @@ function dropAsides(text) {
 // How much of the card's answer the typed text covers: the share of the
 // answer's key words (outside parentheses) that turn up in it. A typo per word
 // (see rootsMatch) is forgiven, and so are missing diacritics: both sides are folded.
-export function scoreTyped(typed, answerHtml) {
+// sameMeaning(typedRoot, answerRoot), from synonyms.js, also lets a word of
+// the same meaning count; those key words are in near as well as in hits.
+export function scoreTyped(typed, answerHtml, sameMeaning = () => false) {
   const plain = plainText(answerHtml);
   const all = keywordRoots(plain);
   const asked = keywords(dropAsides(plain));
@@ -135,12 +137,19 @@ export function scoreTyped(typed, answerHtml) {
   // Array.from, not a spread: the site's Babel compiles [...set] loosely to [].concat(set).
   const typedRoots = Array.from(new Set((fold(typed).match(WORD) ?? []).map(root)));
   const hits = new Set();
+  const near = new Set();
   for (const [k, roots] of all) {
-    if (Array.from(roots).some((r) => typedRoots.some((t) => rootsMatch(t, r)))) hits.add(k);
+    const rs = Array.from(roots);
+    if (rs.some((r) => typedRoots.some((t) => rootsMatch(t, r)))) hits.add(k);
+    else if (rs.some((r) => typedRoots.some((t) => sameMeaning(t, r)))) {
+      hits.add(k);
+      near.add(k);
+    }
   }
   const got = Array.from(want).filter((k) => hits.has(k)).length;
   const score = want.size ? got / want.size : 0;
-  return { score, hits, total: want.size, known: score >= 0.5 };
+  const synonyms = Array.from(want).filter((k) => near.has(k)).length;
+  return { score, hits, near, synonyms, total: want.size, known: score >= 0.5 };
 }
 
 // Rewrites the words in an HTML string's text, leaving tags and entities alone.
@@ -151,16 +160,18 @@ export function mapWords(html, fn) {
 // The stem a word is compared by, or null for a word that is not a key word.
 export const termOf = (w) => (isKeyword(w) ? stem(fold(w)) : null);
 
-// The answer with the key words you typed marked green and the ones you
-// missed underlined; a missed word in parentheses is left plain (see dropAsides).
+// The answer with the key words you typed marked green (dashed when you
+// typed a synonym, see near in scoreTyped) and the ones you missed
+// underlined; a missed word in parentheses is left plain (see dropAsides).
 const MARKED = new RegExp(`&[#\\w]+;|[()]|[${L}]+`, 'g');
-export function markAnswer(html, hits) {
+export function markAnswer(html, hits, near = new Set()) {
   let depth = 0;
   return html.replace(/(<[^>]+>)|([^<]+)/g, (m, tag, text) => tag ?? text.replace(MARKED, (w) => {
     if (w === '(') depth++;
     else if (w === ')') depth = Math.max(0, depth - 1);
     const k = w.startsWith('&') ? null : termOf(w);
     if (!k) return w;
+    if (near.has(k)) return `<span class="kw-hit kw-near" title="synonymum">${w}</span>`;
     if (hits.has(k)) return `<span class="kw-hit">${w}</span>`;
     return depth ? w : `<span class="kw-miss">${w}</span>`;
   }));

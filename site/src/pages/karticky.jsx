@@ -16,6 +16,7 @@ import clsx from 'clsx';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import deck from '@site/src/data/leitner.json';
+import synonymGroups from '@site/src/data/synonyms.json';
 import Confetti from '@site/src/components/Karticky/Confetti';
 import {
   CREDIT, delta as creditDelta, fmtCredit, nextMaturita, rankOf,
@@ -26,7 +27,10 @@ import {
   distractors, markAnswer, pickMode, roundRobin, scoreTyped, shuffle, spread,
 } from '@site/src/components/Karticky/quiz';
 import { maskOption, sharedTerms } from '@site/src/components/Karticky/mask';
+import { synonymLookup } from '@site/src/components/Karticky/synonyms';
 import styles from './karticky.module.css';
+
+const sameMeaning = synonymLookup(synonymGroups);
 
 const STORE = 'schule-kb:leitner:v1';
 const BOXES = [1, 2, 3, 4, 5];
@@ -425,8 +429,11 @@ export default function Karticky() {
       let result;
       if (!typed) result = { known: false, empty: true };
       else {
-        const r = scoreTyped(typed, card.a);
-        result = { known: r.known, suggested: r.known, score: r.score, hits: r.hits, full: r.total > 0 && r.score === 1 };
+        const r = scoreTyped(typed, card.a, sameMeaning);
+        result = {
+          known: r.known, suggested: r.known, score: r.score, hits: r.hits, near: r.near, synonyms: r.synonyms,
+          full: r.total > 0 && r.score === 1,
+        };
       }
       return { ...s, phase: 'checked', result };
     });
@@ -625,13 +632,14 @@ export default function Karticky() {
                           ? (result.known ? 'Správne!' : 'Vedľa.')
                           : result.empty
                             ? 'Nevadí, tu je odpoveď.'
-                            : `${result.suggested ? 'Dobré' : 'Málo'} – trafil si ${Math.round(result.score * 100)} % kľúčových slov.`}
+                            : `${result.suggested ? 'Dobré' : 'Málo'} – trafil si ${Math.round(result.score * 100)} % kľúčových slov${
+                              result.synonyms ? ` (${result.synonyms} ${result.synonyms === 1 ? 'synonymom' : 'synonymami'})` : ''}.`}
                       </p>
                       {view.kind === 'type' && (
                         <div className={styles.reference}>
                           <div
                             className={styles.answer}
-                            dangerouslySetInnerHTML={{ __html: result.hits ? markAnswer(current.card.a, result.hits) : current.card.a }}
+                            dangerouslySetInnerHTML={{ __html: result.hits ? markAnswer(current.card.a, result.hits, result.near) : current.card.a }}
                           />
                         </div>
                       )}

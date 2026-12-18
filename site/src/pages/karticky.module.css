@@ -1066,6 +1066,11 @@
   background: color-mix(in srgb, var(--hit) 22%, transparent);
 }
 
+.answer :global(.kw-near) {
+  border-bottom: 1px dashed var(--hit);
+  border-radius: 3px 3px 0 0;
+}
+
 .answer :global(.kw-miss) {
   text-decoration: underline dotted color-mix(in srgb, var(--miss) 70%, transparent);
   text-underline-offset: 3px;

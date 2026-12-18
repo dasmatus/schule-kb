@@ -10,7 +10,7 @@
 // /karticky by src/pages/karticky.jsx).
 //
 // Output (all gitignored): docs/, static/attachments/, src/data/canvas/,
-// src/data/leitner.json
+// src/data/leitner.json, src/data/synonyms.json
 
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -18,6 +18,7 @@ import path from 'node:path';
 import yaml from 'js-yaml';
 import { slug as headingSlug } from 'github-slugger';
 import katex from 'katex';
+import { buildSynonyms } from './build-synonyms.mjs';
 
 const SITE = path.resolve(import.meta.dirname, '..');
 const VAULT = path.resolve(process.env.VAULT_DIR ?? path.join(SITE, '..'));
@@ -25,6 +26,7 @@ const OUT_DOCS = path.join(SITE, 'docs');
 const OUT_ATT = path.join(SITE, 'static', 'attachments');
 const OUT_CANVAS = path.join(SITE, 'src', 'data', 'canvas');
 const OUT_DECK = path.join(SITE, 'src', 'data', 'leitner.json');
+const OUT_SYNONYMS = path.join(SITE, 'src', 'data', 'synonyms.json');
 
 const REPO_URL =
   process.env.GITHUB_SERVER_URL && process.env.GITHUB_REPOSITORY
@@ -918,6 +920,8 @@ import data from '@site/src/data/canvas/${jsonName}';
 
 const deckJson = JSON.stringify({ subjects: SUBJECTS.filter((s) => deckThemes.some((t) => t.subject === s.id)), themes: deckThemes, cards: deckCards });
 fs.writeFileSync(OUT_DECK, deckJson);
+const synonyms = buildSynonyms(deckCards, VAULT);
+fs.writeFileSync(OUT_SYNONYMS, JSON.stringify(synonyms));
 
 const imgs = [...attachments.values()].filter((a) => a.published).length;
-console.log(`vault → docs: ${notes.size} notes, ${canvases.length} canvases, ${imgs} images, ${deckCards.length} cards (${VAULT})`);
+console.log(`vault → docs: ${notes.size} notes, ${canvases.length} canvases, ${imgs} images, ${deckCards.length} cards, ${synonyms.length} synonym groups (${VAULT})`);
