@@ -149,6 +149,92 @@ interface g0/1
 
 V Packet Traceri smeruje napr. **3560/3650**; switch 2960 je len L2.
 
+## Doplnené z osnov
+
+### Vnorené cykly
+
+Vnorený cyklus je cyklus v tele iného cyklu. Vnútorný cyklus prebehne celý pri **každej** iterácii vonkajšieho, takže telo sa vykoná `n · m`-krát.
+
+```csharp
+for (int r = 1; r <= 3; r++)            // vonkajší – riadky
+{
+    for (int s = 1; s <= 4; s++)        // vnútorný – stĺpce
+        Console.Write($"{r * s,4}");
+    Console.WriteLine();
+}
+//    1   2   3   4
+//    2   4   6   8
+//    3   6   9  12
+```
+
+`break` vo vnútornom cykle ukončí **iba vnútorný** cyklus. Na opustenie oboch sa použije príznak (bool) alebo sa cykly dajú do metódy a ukončia cez `return`:
+
+```csharp
+bool najdene = false;
+for (int i = 0; i < 10 && !najdene; i++)
+    for (int j = 0; j < 10; j++)
+        if (i * j == 42) { Console.WriteLine($"{i}·{j}"); najdene = true; break; }   // 6·7
+```
+
+Typické použitie: prechod 2D poľa (riadky × stĺpce), tabuľky, kreslenie obrazcov z hviezdičiek, triedenie (bubble sort).
+
+### Metódy smerovania medzi VLAN
+
+Každá VLAN je samostatná broadcastová doména a samostatná IP podsieť, preto hostitelia z rôznych VLAN sa bez zariadenia L3 nedohovoria. Inter-VLAN routing sa robí tromi spôsobmi:
+
+| Metóda | Ako funguje | Výhody | Nevýhody |
+| --- | --- | --- | --- |
+| legacy (klasická) | router má pre každú VLAN samostatné fyzické rozhranie pripojené do access portu | jednoduchá | veľa portov a káblov, neškáluje |
+| router-on-a-stick | jeden trunk do routera, pre každú VLAN subrozhranie s 802.1Q | stačí jeden port routera | jedna linka je úzke hrdlo, smeruje softvér routera |
+| L3 switch (MLS) so SVI | `ip routing` + `interface vlan X` na prepínači | najrýchlejšia (hardvér), škálovateľná | drahšie zariadenie |
+
+Router-on-a-stick pre porovnanie:
+
+```text
+interface g0/0
+ no shutdown
+interface g0/0.10
+ encapsulation dot1Q 10
+ ip address 192.168.10.1 255.255.255.0
+interface g0/0.20
+ encapsulation dot1Q 20
+ ip address 192.168.20.1 255.255.255.0
+! na prepínači port k routeru: switchport mode trunk
+```
+
+### Overenie a typické chyby na MLS
+
+```text
+show vlan brief                      ! existujú VLAN, sú porty v správnej VLAN?
+show interfaces trunk                ! je trunk aktívny a povoľuje VLAN?
+show ip interface brief              ! sú SVI up/up a majú správnu IP?
+show ip route                        ! sú siete VLAN ako C (connected)?
+show running-config | include ip routing
+```
+
+Typické chyby:
+
+- chýba `ip routing` – prepínač medzi VLAN nesmeruje (SVI vlastnej VLAN pingnem, inú VLAN nie),
+- VLAN nie je vytvorená alebo v nej nie je aktívny port – SVI je `down`,
+- SVI má `shutdown`,
+- PC má zlú predvolenú bránu – musí to byť IP SVI jeho VLAN,
+- port je v zlej VLAN alebo trunk danú VLAN nepovoľuje.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ Vytvárať a vyhodnocovať relačné a logické výrazy — *Relačné a logické operátory* · Programovanie, 1. r.
+- ✅ Používať a správne štruktúrovať `if – else` a ternárny operátor — *Riadiace príkazy v C#* · Programovanie, 1. a 4. r.
+- ✅ Používať príkaz `switch` na viacnásobné vetvenie — *Riadiace príkazy v C#* · Programovanie, 1. a 3. r.
+- ✅ Správne použiť cykly `while`, `do while` a `for` — *Cykly v C#* · Programovanie, 3.–4. r.
+- ✅ Použiť `foreach` na prechod všetkými prvkami kolekcie — *Cykly v C#* · Programovanie, 3. r.
+- ✅ Ukončiť alebo prerušiť iteráciu príkazmi `break` a `continue` — *Cykly v C#* · Programovanie, 1. r.
+- ➕ Vnárať cykly do seba — *Vnorené cykly* · Programovanie, 1. r.
+- ➕ Vysvetliť potrebu komunikácie medzi VLAN a porovnať metódy Inter-VLAN routingu — *Metódy smerovania medzi VLAN* · Sieťové technológie, 3. r.
+- ✅ Implementovať Inter-VLAN routing na multilayer switchi — *MLS – funkcia a konfigurácia* · Odborná prax [CSI], 3. r.
+- ➕ Overiť a diagnostikovať chyby VLAN, trunkov a smerovania medzi VLAN — *Overenie a typické chyby na MLS* · Sieťové technológie, 3. r.
+
 ## Krátka ústna odpoveď
 
 Relačné operátory porovnávajú hodnoty a logické operátory tvoria zložené podmienky. `if/else` vetví program, `switch` vyberá z pevných možností a `for`, `while`, `do-while` a `foreach` opakujú kód; cyklus musí mať ukončenie. MLS je multilayer switch, ktorý prepína na L2 a smeruje medzi VLAN pomocou SVI a `ip routing`. Konkrétna konfigurácia závisí od výrobcu.
@@ -190,3 +276,19 @@ Relačné operátory porovnávajú hodnoty a logické operátory tvoria zložen�
 
 > [!question]- Čo je routovaný port?
 > Fyzický port L3 switcha s `no switchport`, ktorý má IP adresu ako port routera.
+
+> [!question]- Koľkokrát sa vykoná telo vnoreného cyklu?
+> Vnútorný cyklus prebehne celý pri každej iterácii vonkajšieho, teda n · m-krát
+> (vonkajší 3×, vnútorný 4× → 12×).
+
+> [!question]- Čo ukončí break vo vnorenom cykle?
+> Len vnútorný cyklus. Na opustenie oboch treba príznak v podmienke vonkajšieho
+> cyklu alebo `return` z metódy.
+
+> [!question]- Aké metódy Inter-VLAN routingu poznáš?
+> Legacy (fyzické rozhranie routera pre každú VLAN), router-on-a-stick (trunk
+> a subrozhrania s `encapsulation dot1Q`) a L3 switch so SVI a `ip routing`.
+
+> [!question]- Prečo nefunguje komunikácia medzi VLAN na L3 switchi?
+> Chýba `ip routing`, VLAN neexistuje alebo nemá aktívny port (SVI down), SVI má
+> `shutdown`, PC má zlú bránu alebo trunk VLAN nepovoľuje.

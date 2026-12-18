@@ -290,21 +290,21 @@ v trezore nie sú. Povinná DÚ z 7. 9. je v [[Definičný obor a inverzná funk
 ## Učebné osnovy IST (14) – 18. 12. 2026
 
 Učebné osnovy odborných predmetov odboru 2561 M zo ŠkVP platného od
-1. 9. 2026 (stiahnuté z EduPage). Prehľad je v [[Učebné osnovy IST]].
+1. 9. 2026 (stiahnuté z EduPage). Z osnov sa preberá len to, čo patrí k maturite.
 
 | Súbor | Poznámka |
 | --- | --- |
-| `10_Odborny_anglicky_jazyk_UO_OAJ_IST.pdf` | [[UO – Odborný anglický jazyk]] |
-| `11_Elektrotechnicka_sposobilost_UO_ELS_IST.pdf` | [[UO – Elektrotechnická spôsobilosť]] |
-| `12_Technicke_kreslenie_UO_TCK_IST.pdf` | [[UO – Technické kreslenie]] |
-| `13_Elektrotechnika_UO_ELK_IST.pdf` | [[UO – Elektrotechnika]] |
-| `14_Elektronika_UO_ELE_IST.pdf` | [[UO – Elektronika]] |
-| `15_PC_architektura_UO_PAY_IST.pdf` | [[UO – PC architektúra]] |
-| `16_Ekonomika_UO_EKN_IST.pdf` | [[UO – Ekonomika]] |
-| `17_Robotika_UO_ROB_IST.pdf` | [[UO – Robotika]] |
-| `18_Financna_gramotnost_UO_FIG_IST.pdf` | [[UO – Finančná gramotnosť]] |
-| `19_Sietove_technologie_UO_SIE_IST.pdf` | [[UO – Sieťové technológie]] |
-| `20_Elektrotechnicke_merania_UO_ELM_IST.pdf` | [[UO – Elektrotechnické merania]] |
-| `21_Programovanie_UO_PRO_IST.pdf` | [[UO – Programovanie]] |
-| `22_Rocnikovy_projekt_UO_RPJ_IST.pdf` | [[UO – Ročníkový projekt]] |
-| `23_Odborna_prax_UO_PRX_IST.pdf` | [[UO – Odborná prax]] |
+| `10_Odborny_anglicky_jazyk_UO_OAJ_IST.pdf` | [[Požiadavky z učebných osnov]] |
+| `11_Elektrotechnicka_sposobilost_UO_ELS_IST.pdf` | [[Požiadavky z učebných osnov]] |
+| `12_Technicke_kreslenie_UO_TCK_IST.pdf` | [[Požiadavky z učebných osnov]] |
+| `13_Elektrotechnika_UO_ELK_IST.pdf` | [[Požiadavky z učebných osnov]] |
+| `14_Elektronika_UO_ELE_IST.pdf` | [[Požiadavky z učebných osnov]] |
+| `15_PC_architektura_UO_PAY_IST.pdf` | [[Požiadavky z učebných osnov]] |
+| `16_Ekonomika_UO_EKN_IST.pdf` | [[Požiadavky z učebných osnov]] |
+| `17_Robotika_UO_ROB_IST.pdf` | [[Požiadavky z učebných osnov]] |
+| `18_Financna_gramotnost_UO_FIG_IST.pdf` | [[Požiadavky z učebných osnov]] |
+| `19_Sietove_technologie_UO_SIE_IST.pdf` | [[Požiadavky z učebných osnov]] |
+| `20_Elektrotechnicke_merania_UO_ELM_IST.pdf` | [[Požiadavky z učebných osnov]] |
+| `21_Programovanie_UO_PRO_IST.pdf` | [[Požiadavky z učebných osnov]] |
+| `22_Rocnikovy_projekt_UO_RPJ_IST.pdf` | [[PČOZ – maturitný projekt]] |
+| `23_Odborna_prax_UO_PRX_IST.pdf` | [[Požiadavky z učebných osnov]] |

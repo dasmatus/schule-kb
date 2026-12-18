@@ -21,11 +21,6 @@ aktualizované: 2026-11-26
 
 - [[Skúšanie 1 – domáca úloha]] — *zadanie* · 22. 10. 2026, 16 + 6 bodov
 
-## Učebné osnovy
-
-- [[UO – Programovanie]] — *učebné osnovy* · čo sa učí v 1. – 4. ročníku
-- [[UO – Ročníkový projekt]] — *učebné osnovy* · 4. ročník, pravidlá projektu
-
 ## Súvisiace
 
 - [[Programovanie – TČOZ]] — maturitný prehľad

@@ -14,11 +14,6 @@ tags:
 > [!info] Maturita
 > možná súčasť odbornej zložky
 
-## Učebné osnovy
-
-- [[UO – Elektrotechnické merania]] — *učebné osnovy* · 3. ročník
-- [[UO – Elektrotechnika]] · [[UO – Elektronika]] · [[UO – Elektrotechnická spôsobilosť]] — príbuzné predmety
-
 ## Poznámky
 
 - [[Elektronika a obvody – TČOZ]] — *maturitný prehľad*

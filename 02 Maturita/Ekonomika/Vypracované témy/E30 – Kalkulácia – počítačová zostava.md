@@ -92,6 +92,74 @@ Uvedený postup zodpovedá bežnej praxi malej **IT firmy alebo e-shopu s kompon
 
 Firma pritom musí sledovať aj **ceny [[Konkurencia|konkurencie]]** (iné e-shopy s podobnou konfiguráciou) – ak by bola jej cena podstatne vyššia ako u [[Konkurencia|konkurencie]] pri porovnateľnom výkone, riskuje stratu zákazníka; ak by bola príliš nízka, mohla by nedostatočne pokryť svoje náklady a neprimerane znížiť zisk.
 
+## Doplnené z osnov
+
+### Ako sa určí percento réžie (réžijná prirážka)
+
+Réžiu nemožno priradiť ku konkrétnej zostave priamo (nájom predajne sa platí, aj keď sa žiadna zostava nepredá). Preto sa na zákazky **rozpočíta** pomocou rozvrhovej základne – najčastejšie priamych nákladov alebo priamych miezd:
+
+**Réžijná prirážka (%) = réžijné náklady za obdobie : rozvrhová základňa za obdobie × 100**
+
+*Príklad (modelové čísla za mesiac):*
+
+| Réžijný náklad | Suma |
+|---|---|
+| nájom predajne a dielne | 900 € |
+| energie | 300 € |
+| účtovníctvo a administratíva | 600 € |
+| odpisy náradia a meracích prístrojov | 150 € |
+| internet, softvér | 150 € |
+| **Réžia spolu** | **2 100 €** |
+
+Priame náklady (materiál + priame mzdy) všetkých zákaziek za mesiac = 14 000 €.
+
+Réžijná prirážka = 2 100 : 14 000 × 100 = **15 %** – presne toto percento sa použilo v kalkulácii vyššie (630 € × 0,15 = 94,50 €).
+
+- **výrobná (prevádzková) réžia** – súvisí s dielňou (náradie, energia dielne, odpisy prístrojov),
+- **správna réžia** – súvisí s riadením firmy (vedenie, účtovníctvo, kancelária).
+
+Réžia je prevažne **fixný náklad** – keď firma predá menej zákaziek, rovnaká réžia sa rozpočíta na menej zostáv a réžia na jednu zostavu rastie.
+
+### DPH v kalkulácii: platiteľ a neplatiteľ DPH
+
+Ceny komponentov v e-shopoch sú zvyčajne **s DPH**. Ako s nimi počítať, závisí od toho, či je firma platiteľ DPH:
+
+| | Platiteľ DPH | Neplatiteľ DPH |
+|---|---|---|
+| Nákup materiálu | DPH na vstupe si **odpočíta** → materiál v kalkulácii **bez DPH** | DPH si odpočítať nemôže → DPH je jeho **náklad**, materiál počíta **s DPH** |
+| Predaj | k cene bez DPH **pripočíta 23 %** (sadzba 2026) a DPH odvedie štátu | DPH **nepripočítava** |
+
+*Príklad (rovnaká zostava, rovnaké percentá):*
+
+- **Platiteľ** (výpočet v časti 3): materiál 600 € bez DPH → cena pre zákazníka **980,25 €** s DPH. Štátu odvedie DPH na výstupe 183,30 € − DPH na vstupe 600 × 0,23 = 138 € → **45,30 €**.
+- **Neplatiteľ:** materiál 600 × 1,23 = 738 € + mzda 30 € = 768 €; réžia 15 % = 115,20 € → vlastné náklady 883,20 €; zisk 10 % = 88,32 € → **cena 971,52 €** (bez pripočítania DPH).
+
+Pre zákazníka – súkromnú osobu – je cena podobná. Firma, ktorá je sama platiteľom DPH, však od platiteľa môže DPH z faktúry odpočítať, kým od neplatiteľa nie.
+
+### Kedy je zákazka zisková a kedy stratová
+
+Firma dosahuje na zákazke **zisk**, ak je **cena bez DPH vyššia ako vlastné náklady výkonu** (tu 724,50 €), a **stratu**, ak je nižšia. DPH sa do porovnania nezapočítava – platiteľ ju len odvádza.
+
+*Príklad:* Konkurencia ponúka podobnú zostavu za nižšiu cenu a firma zvažuje, za koľko ju môže predať:
+
+| Cena s DPH | Cena bez DPH (cena : 1,23) | Výsledok (cena bez DPH − 724,50 €) |
+|---|---|---|
+| 980,25 € | 796,95 € | **zisk 72,45 €** |
+| 900,00 € | 731,71 € | **zisk 7,21 €** |
+| 880,00 € | 715,45 € | **strata 9,05 €** |
+
+Pod 891,14 € s DPH (= 724,50 × 1,23) by firma predávala pod vlastnými nákladmi. Ak chce byť lacnejšia, musí **znížiť náklady** – lacnejší dodávateľ komponentov, rýchlejšia montáž, nižšia réžia na kus vďaka väčšiemu počtu zákaziek.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ objasniť podstatu nákladov – priamy materiál, priame mzdy, réžia — *1. Vymedzenie pojmu*, *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ✅ zostaviť kalkuláciu ceny podľa kalkulačného vzorca so ziskovou prirážkou a DPH — *3. Postup / vzorce / výpočet* · Ekonomika, 3. r.
+- ➕ vysvetliť, ako sa nepriame náklady (réžia) rozpočítajú na výkon — *Ako sa určí percento réžie (réžijná prirážka)* · Ekonomika, 3. r.
+- ➕ správne zahrnúť DPH do kalkulácie (platiteľ a neplatiteľ DPH) — *DPH v kalkulácii: platiteľ a neplatiteľ DPH* · Ekonomika, 3. r.
+- ➕ vysvetliť, kedy podnik dosahuje zisk a kedy stratu, a ako znížiť náklady — *Kedy je zákazka zisková a kedy stratová* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 - Kalkulácia ceny hardvérovej zostavy postupuje podľa kalkulačného vzorca: priamy materiál + priame mzdy + réžia = vlastné náklady výkonu; k nim sa pripočíta zisk (predajná cena bez DPH) a napokon DPH (predajná cena s DPH).
@@ -128,3 +196,15 @@ Firma pritom musí sledovať aj **ceny [[Konkurencia|konkurencie]]** (iné e-sho
 
 > [!question]- Čo patrí do priamej mzdy pri dodávke zostavy?
 > Práca technika – montáž, inštalácia OS a ovládačov, test.
+
+> [!question]- Ako sa vypočíta réžijná prirážka?
+> Réžijné náklady za obdobie : rozvrhová základňa (napr. priame náklady) ×
+> 100. Napr. 2 100 € : 14 000 € = 15 %.
+
+> [!question]- Ako sa líši kalkulácia platiteľa a neplatiteľa DPH?
+> Platiteľ počíta materiál bez DPH (odpočíta si ju) a k cene pripočíta 23 %.
+> Neplatiteľ má DPH z nákupu ako náklad a k cene DPH nepripočítava.
+
+> [!question]- Pri akej cene by firma predávala zostavu so stratou?
+> Ak je cena bez DPH nižšia ako vlastné náklady 724,50 €, teda pod asi 891 € s
+> DPH. Napr. pri 880 € s DPH je strata 9,05 €.

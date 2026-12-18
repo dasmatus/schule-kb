@@ -60,6 +60,35 @@ Postupnosť pri platbe za tovar tak vždy zahŕňa tri kroky: peniaze vystupujú
 
 E-shop predávajúci počítačové komponenty ([[Základná doska|základné dosky]], [[Grafická karta|grafické karty]], procesory) v praxi využíva všetky tri funkcie peňazí súčasne. Ceny tovaru sú vyjadrené v eurách – peniaze tu plnia funkciu **zúčtovacej jednotky**. Zákazník môže zaplatiť viacerými spôsobmi: kartou alebo bankovým prevodom (**depozitné, bezhotovostné peniaze**), prípadne pri osobnom odbere v hotovosti (**hotovostné peniaze** – bankovky a mince). Prijaté platby e-shop eviduje na svojom bankovom účte a časť z nich ponechá ako rezervu na nákup ďalšieho tovaru – tu peniaze plnia funkciu **nositeľa hodnoty**, pretože firma odkladá kúpnu silu na neskoršie použitie. Keďže väčšina platieb v internetovom obchode prebieha bezhotovostne cez platobnú bránu napojenú na banku, ukazuje to na praktickom príklade, že rozvinutý bankový systém posúva ťažisko platobného styku od hotovosti k depozitným peniazom.
 
+## Doplnené z osnov
+
+### Mena a menové systémy
+
+- **Mena** je peňažná sústava štátu alebo menovej únie určená zákonom: peňažná jednotka (euro = 100 centov), platidlá (bankovky a mince), inštitúcia, ktorá ich vydáva, a pravidlá obehu.
+- **Slovensko:** slovenská koruna od roku 1993, **euro od 1. 1. 2009** (konverzný kurz 30,1260 Sk za 1 €). Sme členom **menovej únie (eurozóny)** – menovú politiku robí Európska centrálna banka spolu s národnými centrálnymi bankami (Eurosystém, u nás NBS).
+- **Menové systémy v histórii:**
+    - **kovové** – bimetalizmus a monometalizmus; **zlatý štandard** (19. stor. – 1. svetová vojna): bankovky kryté zlatom a zameniteľné zaň,
+    - **brettonwoodský systém** (1944 – začiatok 70. rokov): americký dolár zameniteľný za zlato (35 USD za uncu), ostatné meny pevným kurzom k doláru; vtedy vznikol Medzinárodný menový fond,
+    - **dnešný systém nekrytých peňazí** – peniaze nie sú kryté zlatom, ich hodnota stojí na dôvere a na menovej politike centrálnej banky; kurzy hlavných mien sú pohyblivé (plávajúce).
+- **Výmenný kurz** je cena jednej meny vyjadrená v inej mene. **Devízy** sú bezhotovostné prostriedky v cudzej mene, **valuty** cudzia hotovosť. Ak euro voči doláru posilní, dovoz z USA (napr. grafické karty) zlacnie.
+
+### Peniaze, práca, bohatstvo a chudoba
+
+- **Peniaze sú prostriedok, nie cieľ** – slúžia na zabezpečenie potrieb jednotlivca a rodiny (bývanie, jedlo, vzdelanie, zdravie).
+- **Hodnota vecí je výsledkom práce** – v cene výrobku je práca, materiál a kapitál, ktoré sa naň vynaložili; mzda je odmena za vynaloženú prácu. Peniaze na účte sú teda „uložená práca“ a preto má zmysel s nimi hospodáriť.
+- **Bohatstvo** nie je len vysoký príjem, ale **majetok mínus dlhy**. Vzniká z práce, podnikania, výnosov z majetku (úroky, nájom, dividendy) alebo dedením.
+- **Chudoba** je nedostatok prostriedkov na základné potreby. Absolútna – chýba jedlo či bývanie; relatívna – výrazne nižšia životná úroveň ako v okolí (v EÚ je hranicou rizika chudoby 60 % mediánu disponibilného príjmu). Príčiny: nezamestnanosť, nízka kvalifikácia, choroba, predlženie, zlé finančné rozhodnutia.
+- **Etické súvislosti:** majetok má byť nadobudnutý poctivo; cez dane a sociálny systém sa časť bohatstva prerozdeľuje (solidarita); v rodine je dôležité hospodáriť, neprepadnúť dlhovej pasci a viesť deti k hodnote práce a peňazí.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ vysvetliť podstatu a funkcie peňazí — *2. Členenie a charakteristika* · Ekonomika, 3. r. · Finančná gramotnosť, 2. r.
+- ➕ objasniť podstatu meny a menových systémov — *Mena a menové systémy* · Finančná gramotnosť, 2. r.
+- ➕ objasniť funkciu peňazí pri zabezpečení potrieb a hodnotu vecí ako výsledok práce — *Peniaze, práca, bohatstvo a chudoba* · Finančná gramotnosť, 2. r.
+- ➕ posúdiť etické súvislosti bohatstva a chudoby v rodinnom a celospoločenskom kontexte — *Peniaze, práca, bohatstvo a chudoba* · Finančná gramotnosť, 2. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 Pri odpovedi je vhodné postupovať chronologicky: najprv vysvetliť podstatu peňazí ako všeobecného výmenného prostriedku, potom prejsť vývojové formy od naturálnej výmeny cez tovarové peniaze a drahé kovy až po papierové peniaze, a napokon opísať tri súčasné formy (bankovky, mince, depozitné peniaze) a tri funkcie peňazí (prostriedok výmeny, zúčtovacia jednotka, nositeľ hodnôt). Užitočné je na každú formu aj funkciu uviesť konkrétny príklad z bežného života, napríklad platbu v e-shope.
@@ -97,3 +126,18 @@ Pri odpovedi je vhodné postupovať chronologicky: najprv vysvetliť podstatu pe
 > [!question]- Kto reguluje množstvo peňazí v obehu?
 > Centrálna banka (v eurozóne ECB) – úrokovými sadzbami a povinnými minimálnymi
 > rezervami.
+
+> [!question]- Čo je mena a akú menu má Slovensko?
+> Peňažná sústava štátu alebo menovej únie: jednotka, platidlá, emisná
+> inštitúcia, pravidlá obehu. Slovensko má euro od 1. 1. 2009 (predtým
+> slovenská koruna), menovú politiku robí ECB s NBS.
+
+> [!question]- Ako sa vyvíjali menové systémy?
+> Kovové (bimetalizmus, monometalizmus, zlatý štandard) → brettonwoodský
+> systém (dolár zameniteľný za zlato, pevné kurzy k doláru) → dnešné nekryté
+> peniaze s pohyblivými kurzami.
+
+> [!question]- Ako súvisí hodnota vecí s prácou a čo je bohatstvo a chudoba?
+> V cene výrobku je vynaložená práca, mzda je odmena za prácu. Bohatstvo =
+> majetok mínus dlhy; chudoba = nedostatok na základné potreby (absolútna,
+> relatívna – v EÚ pod 60 % mediánu príjmu).

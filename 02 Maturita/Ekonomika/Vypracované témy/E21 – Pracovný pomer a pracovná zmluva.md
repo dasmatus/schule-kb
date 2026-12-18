@@ -72,6 +72,53 @@ IT firma vyvíjajúca softvér prijíma na pozíciu junior programátora čerstv
 
 Ak by firma o dva roky neskôr rušila celé oddelenie kvôli útlmu projektu a musela by so zamestnancom skončiť pracovný pomer výpoveďou z organizačných dôvodov, musela by mu poskytnúť výpovednú dobu **najmenej 2 mesiace** (pracovný pomer trval menej ako 5 rokov), počas ktorej zamestnanec naďalej dostáva mzdu a môže si hľadať nové zamestnanie.
 
+## Doplnené z osnov
+
+### Základné pojmy pracovného práva
+
+| Pojem | Význam | Príklad |
+|---|---|---|
+| **Práca** | cieľavedomá činnosť človeka, ktorou vytvára hodnoty alebo poskytuje služby; v pracovnom práve ide o prácu za odmenu | navrhnúť a zapojiť sieť |
+| **Povolanie** | súbor pracovných činností, na ktoré má človek kvalifikáciu (vzdelanie, prax); človek ho má, aj keď práve nepracuje | elektrotechnik, programátor, sieťový technik |
+| **Zamestnanie** | činnosť, ktorou si človek zarába na živobytie – najčastejšie v pracovnom pomere u zamestnávateľa | servisný technik v IT firme |
+| **Pracovné miesto** | konkrétna pozícia u zamestnávateľa s určenou náplňou práce, miestom a podmienkami; môže byť obsadené alebo voľné | „junior správca siete, pobočka Bratislava“ |
+| **Zamestnanec** | **fyzická osoba**, ktorá vykonáva závislú prácu pre zamestnávateľa; spôsobilosť má od 15 rokov, deň nástupu však nesmie byť pred skončením povinnej školskej dochádzky | absolvent SPŠE |
+| **Zamestnávateľ** | **fyzická alebo právnická osoba**, ktorá zamestnáva aspoň jednu fyzickú osobu v pracovnoprávnom vzťahu | živnostník s jedným pomocníkom (FO), IT firma s. r. o. (PO) |
+
+**Fyzická osoba** je človek. **Právnická osoba** je útvar vytvorený podľa zákona (napr. s. r. o., a. s., obec, škola), ktorý koná prostredníctvom svojho štatutárneho orgánu – pracovnú zmluvu za firmu podpisuje napr. konateľ.
+
+Príklad na rozlíšenie: Peter je **povolaním** elektrotechnik, jeho **zamestnaním** je práca servisného technika v pracovnom pomere v s. r. o. (**zamestnávateľ** – PO), jeho **pracovné miesto** je „technik údržby dátových sietí“ v dielni v Trnave.
+
+### Povinnosti zamestnávateľa a zamestnanca po vzniku pracovného pomeru
+
+**Zamestnávateľ je povinný najmä:**
+
+- pri nástupe **oboznámiť zamestnanca** s pracovným poriadkom, kolektívnou zmluvou, predpismi BOZP a s jeho právami a povinnosťami,
+- **prideľovať prácu** podľa pracovnej zmluvy a vytvárať podmienky na jej výkon (pracovisko, náradie, ochranné pomôcky),
+- **platiť mzdu** v dohodnutých výplatných termínoch (mzda je splatná pozadu za mesačné obdobie, najneskôr v nasledujúcom mesiaci),
+- **zabezpečiť bezpečnosť a ochranu zdravia pri práci**,
+- **prihlásiť zamestnanca** do Sociálnej poisťovne a oznámiť ho zdravotnej poisťovni (do Sociálnej poisťovne pred vznikom pracovného pomeru), z mzdy odvádzať poistné a preddavky na daň,
+- viesť evidenciu pracovného času a pri skončení pracovného pomeru vydať **potvrdenie o zamestnaní** a pracovný posudok, ak oň zamestnanec požiada.
+
+**Zamestnanec je povinný najmä:**
+
+- pracovať **svedomito a riadne** podľa pokynov nadriadených,
+- **využívať pracovný čas** na prácu a dodržiavať pracovnú disciplínu,
+- dodržiavať predpisy **BOZP** a ostatné predpisy vzťahujúce sa na jeho prácu,
+- **riadne hospodáriť** s prostriedkami zamestnávateľa a chrániť jeho majetok,
+- **zachovávať mlčanlivosť** o skutočnostiach, ktoré sa dozvedel pri práci a ktoré sa nesmú prezradiť (obchodné tajomstvo, osobné údaje klientov),
+- nevykonávať popri zamestnaní **zárobkovú činnosť zhodnú s predmetom činnosti zamestnávateľa** bez jeho predchádzajúceho písomného súhlasu.
+
+Porušenie povinností zamestnancom je porušením pracovnej disciplíny – podľa závažnosti môže viesť k výpovedi alebo k okamžitému skončeniu pracovného pomeru. Porušenie povinností zamestnávateľom (napr. nevyplatenie mzdy) môže riešiť inšpektorát práce alebo súd; pri nevyplatení mzdy môže zamestnanec za podmienok zákona pracovný pomer okamžite skončiť.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ vymenovať základné náležitosti pracovnej zmluvy — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ➕ vysvetliť základné pojmy pracovného práva – práca, povolanie, zamestnanie, pracovné miesto, fyzická a právnická osoba — *Základné pojmy pracovného práva* · Ekonomika, 3. r. a Finančná gramotnosť, 2. r. (ciele ročníka)
+- ➕ charakterizovať základné povinnosti zamestnávateľa a zamestnanca po vzniku pracovného pomeru — *Povinnosti zamestnávateľa a zamestnanca po vzniku pracovného pomeru* · Ekonomika, 3. r. a Finančná gramotnosť, 2. r. (ciele ročníka)
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 - Pracovný pomer upravuje **Zákonník práce**; vzniká medzi zamestnancom a zamestnávateľom na základe závislej práce za mzdu.
@@ -112,3 +159,22 @@ Ak by firma o dva roky neskôr rušila celé oddelenie kvôli útlmu projektu a 
 
 > [!question]- Aké dohody o prácach mimo pracovného pomeru poznáš?
 > Dohoda o vykonaní práce, o pracovnej činnosti, o brigádnickej práci študentov.
+
+> [!question]- Aký je rozdiel medzi povolaním, zamestnaním a pracovným miestom?
+> Povolanie – na čo má človek kvalifikáciu (elektrotechnik). Zamestnanie –
+> činnosť, ktorou si zarába (technik v s. r. o.). Pracovné miesto – konkrétna
+> pozícia u zamestnávateľa s náplňou práce.
+
+> [!question]- Kto môže byť zamestnancom a kto zamestnávateľom?
+> Zamestnanec je fyzická osoba (od 15 rokov, nie pred skončením povinnej
+> školskej dochádzky). Zamestnávateľ je FO alebo PO, ktorá zamestnáva aspoň
+> jednu fyzickú osobu.
+
+> [!question]- Aké povinnosti má zamestnávateľ po vzniku pracovného pomeru?
+> Oboznámiť s predpismi a BOZP, prideľovať prácu, platiť mzdu, zabezpečiť BOZP,
+> prihlásiť do Sociálnej a zdravotnej poisťovne a odvádzať poistné a daň.
+
+> [!question]- Aké povinnosti má zamestnanec?
+> Pracovať svedomito, využívať pracovný čas, dodržiavať disciplínu a BOZP,
+> chrániť majetok zamestnávateľa, mlčanlivosť, bez súhlasu nepodnikať v tom
+> istom odbore.

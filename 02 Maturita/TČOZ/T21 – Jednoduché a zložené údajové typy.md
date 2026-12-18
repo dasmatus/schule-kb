@@ -138,6 +138,165 @@ ipv6 route ::/0 2001:db8:acad:ff::2
 Kontrola: `show ip interface brief` aj `show ipv6 interface brief`,
 `ping` a `ping ipv6`.
 
+## Doplnené z osnov
+
+### Reťazec ako pole znakov
+
+Reťazec je postupnosť znakov a ku každému znaku sa pristupuje indexom `0` až `Length − 1`. V C# je `string` nemenný: `s[0] = 'X'` je chyba prekladu, na úpravu sa reťazec prevedie na pole znakov.
+
+```csharp
+string slovo = "Packet Tracer";
+int samohlasky = 0;
+foreach (char c in slovo.ToLower())
+    if ("aeiouy".Contains(c)) samohlasky++;      // 4
+
+char[] znaky = slovo.ToCharArray();             // reťazec → pole znakov
+Array.Reverse(znaky);
+string obratene = new string(znaky);            // "recarT tekcaP"
+```
+
+Znak je v pamäti číslo (kód Unicode): `(int)'A'` = 65, `(char)66` = `'B'`, `'7' - '0'` = 7. Užitočné metódy: `char.IsDigit(c)`, `char.IsLetter(c)`, `char.ToUpper(c)`.
+
+V C++ je klasický reťazec pole `char` ukončené nulovým znakom `'\0'`:
+
+```cpp
+char meno[] = "Ahoj";                  // 5 bajtov: 'A','h','o','j','\0'
+for (int i = 0; meno[i] != '\0'; i++)  // prechod až po ukončovací znak
+    cout << meno[i];
+// strlen(meno) == 4 (<cstring>); pohodlnejší je std::string s; s[0], s.length()
+```
+
+### Vyhľadávanie v poli – hodnota, maximum, minimum
+
+Pole sa napĺňa a prechádza cyklom `for` cez indexy `0` až `Length − 1`.
+
+```csharp
+int[] t = new int[5];
+Random rnd = new Random();
+for (int i = 0; i < t.Length; i++)
+    t[i] = rnd.Next(-10, 41);                  // teploty -10 až 40
+
+// lineárne vyhľadanie konkrétnej hodnoty
+int hladane = 25, index = -1;                  // -1 = nenašlo sa
+for (int i = 0; i < t.Length; i++)
+    if (t[i] == hladane) { index = i; break; }
+
+// maximum a minimum – začína sa PRVÝM prvkom, nie nulou
+int max = t[0], min = t[0], iMax = 0;
+for (int i = 1; i < t.Length; i++)
+{
+    if (t[i] > max) { max = t[i]; iMax = i; }
+    if (t[i] < min) min = t[i];
+}
+```
+
+Keby `max` začínal nulou, pri samých záporných hodnotách by bol výsledok zlý. Lineárne vyhľadávanie má zložitosť O(n), v zoradenom poli je rýchlejšie binárne O(log n). Hotové metódy: `Array.IndexOf(t, 25)`, `Array.Sort(t)`, s `using System.Linq;` aj `t.Max()`, `t.Min()`, `t.Sum()`.
+
+### Statické a dynamické údajové typy, alokácia pamäte
+
+- **Statický** zložený typ má veľkosť známu pri preklade a počas behu sa nemení, napríklad C++ `int a[10];` (na zásobníku, uvoľní sa sám na konci bloku).
+- **Dynamický** typ dostáva pamäť počas behu z **voľného úložiska (haldy)** a jeho veľkosť sa môže určiť alebo meniť až za behu programu.
+
+V C++ (2. ročník, „polia vo voľnom úložisku“) sa pamäť alokuje a uvoľňuje ručne:
+
+```cpp
+int n;
+cin >> n;
+int *p = new int[n];     // alokácia n prvkov na halde, p je ukazovateľ
+p[0] = 5;
+delete[] p;              // uvoľnenie – bez neho vzniká únik pamäte (memory leak)
+p = nullptr;
+```
+
+V C# `new` tiež alokuje na halde, ale pamäť uvoľňuje **garbage collector (GC)**: priebežne hľadá objekty, na ktoré už nevedie žiadna referencia, a ich pamäť uvoľní. Programátor nepíše `delete`. Pole v C# má po vytvorení pevnú dĺžku (zvoliť ju možno za behu, `new int[n]`); dynamicky rastú kolekcie `List<T>` (v C++ `vector`). `Array.Resize(ref a, 10)` vytvorí nové pole a prvky skopíruje.
+
+| | statické pole | dynamické pole / kolekcia |
+| --- | --- | --- |
+| veľkosť | určená pri preklade | za behu, môže rásť |
+| pamäť | zásobník / dátová oblasť | halda (voľné úložisko) |
+| uvoľnenie | automaticky | C++ `delete[]`, C# garbage collector |
+| príklad | `int a[10];` | `new int[n]`, `vector<int>`, `List<int>` |
+
+### Štruktúra (struct)
+
+Štruktúra je zložený typ, ktorý zoskupí viac pomenovaných položiek **rôznych** typov (pole má prvky rovnakého typu).
+
+```csharp
+struct Bod
+{
+    public int X, Y;
+    public Bod(int x, int y) { X = x; Y = y; }
+    public double Vzdialenost() => Math.Sqrt(X * X + Y * Y);
+}
+
+Bod a = new Bod(3, 4);
+Bod b = a;          // skopírujú sa HODNOTY
+b.X = 10;           // a.X ostáva 3
+Console.WriteLine(a.Vzdialenost());   // 5
+```
+
+| | `struct` | `class` |
+| --- | --- | --- |
+| druh typu | hodnotový | referenčný |
+| uloženie | hodnota priamo v premennej | objekt na halde, premenná drží odkaz |
+| priradenie | kópia hodnôt | kópia odkazu (oba ukazujú na ten istý objekt) |
+| dedičnosť | nie | áno |
+| použitie | malé údaje (bod, farba, dátum) | väčšie objekty so správaním |
+
+V C++ je `struct` takmer to isté ako `class`, len členy sú predvolene verejné.
+
+### Kontajnery STL v C++ (vector)
+
+Štandardná knižnica šablón (STL) má hotové kontajnery. `vector` je dynamické pole, ktoré samo rastie.
+
+```cpp
+#include <vector>
+#include <algorithm>
+vector<int> v;                  // prázdny vektor
+v.push_back(10);                // pridanie na koniec
+v.push_back(30);
+v.insert(v.begin() + 1, 20);    // {10, 20, 30}
+cout << v.size() << " " << v[0] << " " << v.at(2);   // 3 10 30; at() kontroluje hranice
+v.pop_back();                   // odstráni posledný → {10, 20}
+for (int x : v) cout << x << " ";
+sort(v.begin(), v.end());
+int m = *max_element(v.begin(), v.end());
+```
+
+Ďalšie kontajnery: sekvenčné `list` (obojsmerný zoznam), `deque`; asociatívne `set` (jedinečné, zoradené prvky) a `map` (kľúč → hodnota, zoradené podľa kľúča); adaptéry `stack` (LIFO) a `queue` (FIFO). V C# zodpovedá `vector` → `List<T>`, `map` → `Dictionary<K,V>` (resp. `SortedDictionary`), `stack`/`queue` → `Stack<T>`/`Queue<T>`.
+
+### Potreba IPv6, koexistencia a adresy GUA a LLA
+
+- IPv4 má 32 bitov, teda asi 4,3 miliardy adries, a voľné adresy sa minuli; NAT je len obchádzka, ktorá narúša priamu komunikáciu koncových zariadení. IPv6 má 128 bitov (asi 3,4·10³⁸ adries).
+- Koexistencia IPv4 a IPv6: **dual stack** (oba protokoly naraz, preferované riešenie), **tunelovanie** (IPv6 paket zapuzdrený v IPv4 cez IPv4 sieť), **preklad** (NAT64 – IPv6 hostiteľ komunikuje s IPv4 hostiteľom).
+
+| | GUA | LLA |
+| --- | --- | --- |
+| prefix | `2000::/3` (začína 2 alebo 3) | `fe80::/10` |
+| dosah | smerovateľná v internete | len lokálna linka, router ju nepreposiela |
+| povinná | nie | áno, má ju každé IPv6 rozhranie |
+| vznik | ručne, SLAAC, stavový DHCPv6 | automaticky (EUI-64 / náhodne) alebo ručne |
+| použitie | bežná komunikácia | Neighbor Discovery, predvolená brána, susedstvá smerovacích protokolov |
+
+Na PC v dual stacku sa nastaví IPv4 adresa, maska a brána a k tomu IPv6 GUA, prefix /64 a ako brána link-local adresa routera (napr. `fe80::1`).
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ Charakterizovať a deklarovať základné údajové typy — *Jednoduché typy v C#* · Programovanie, 1. a 3. r.
+- ✅ Deklarovať reťazce a používať metódy na prácu s reťazcami — *Reťazce v C#* · Programovanie, 3.–4. r.
+- ➕ Pracovať s reťazcom ako s poľom znakov — *Reťazec ako pole znakov* · Programovanie, 1. a 4. r.
+- ✅ Charakterizovať pole, odlíšiť ho od obyčajnej premennej, deklarovať ho, vytvoriť a naplniť — *Klasické pole*, *Pole v pamäti* · Programovanie, 1. r.
+- ➕ Vyhľadať v poli konkrétnu hodnotu, maximum a minimum — *Vyhľadávanie v poli – hodnota, maximum, minimum* · Programovanie, 1.–2. r.
+- ➕ Vysvetliť rozdiel medzi statickými a dynamickými údajovými typmi, alokáciu a uvoľnenie pamäte a garbage collector — *Statické a dynamické údajové typy, alokácia pamäte* · Programovanie, 2.–4. r.
+- ➕ Deklarovať a používať štruktúry — *Štruktúra (struct)* · Programovanie, 3. r.
+- ✅ Vytvárať a používať generické kolekcie — *Kolekcie v C#* · Programovanie, 3. r.
+- ➕ Pracovať s kontajnerom `vector` a poznať ďalšie kontajnery — *Kontajnery STL v C++ (vector)* · Programovanie, 2. r.
+- ✅ Poznať úložiská údajov a vhodne ich voliť — *Úložiská údajov, kolekcie a kontajnery* · Programovanie, 4. r.
+- ✅ Nakonfigurovať IPv4 a IPv6 adresu na rozhraní (dual stack) — *Dual Stack na routeri Cisco* · Sieťové technológie, 2. r.
+- ➕ Zdôvodniť potrebu IPv6 a porovnať GUA a LLA — *Potreba IPv6, koexistencia a adresy GUA a LLA* · Sieťové technológie, 2. r.
+
 ## Krátka ústna odpoveď
 
 Jednoduché typy uchovávajú jednu hodnotu, reťazec je postupnosť znakov a klasické pole je súvislý blok rovnakých prvkov s indexom od nuly. Pri vytvorení poľa sa rezervuje súvislá pamäť a treba kontrolovať hranice. Kolekcie zahŕňajú zoznam, množinu, mapu, front a zásobník; úložisko môže byť pamäť, súbor alebo databáza. Dual Stack znamená súčasnú prevádzku IPv4 a IPv6.
@@ -179,3 +338,32 @@ Jednoduché typy uchovávajú jednu hodnotu, reťazec je postupnosť znakov a kl
 > [!question]- Čo je Dual Stack?
 > Súčasná prevádzka IPv4 a IPv6 na tom istom zariadení a rozhraní – postupný
 > prechod na IPv6.
+
+> [!question]- Ako pracuješ s reťazcom ako s poľom znakov?
+> Znak čítam indexom `s[i]` alebo `foreach (char c in s)`. V C# je string
+> nemenný, preto ho na úpravu prevediem `ToCharArray()` a späť `new string(pole)`.
+> V C++ je reťazec pole `char` ukončené znakom `'\0'`.
+
+> [!question]- Ako nájdeš maximum v poli?
+> `max = t[0]`, potom cyklom od indexu 1 porovnávam `if (t[i] > max) max = t[i];`.
+> Začínam prvým prvkom, nie nulou, aby to fungovalo aj pre záporné čísla.
+
+> [!question]- Aký je rozdiel medzi statickým a dynamickým poľom?
+> Statické má veľkosť pri preklade a uvoľní sa samo. Dynamické dostane pamäť za
+> behu z haldy (`new`); v C++ ho uvoľní `delete[]`, v C# garbage collector.
+
+> [!question]- Čo robí garbage collector?
+> Automaticky uvoľňuje pamäť objektov na halde, na ktoré už nevedie žiadna
+> referencia; programátor v C# nepíše delete.
+
+> [!question]- Aký je rozdiel medzi struct a class v C#?
+> struct je hodnotový typ – priradením sa skopírujú hodnoty, nededí sa. class je
+> referenčný – priradením sa skopíruje odkaz na ten istý objekt na halde.
+
+> [!question]- Čo je vector v C++?
+> Kontajner STL – dynamické pole, ktoré samo rastie: `push_back`, `pop_back`,
+> `size`, `at`, `insert`. Zodpovedá `List<T>` v C#.
+
+> [!question]- Aký je rozdiel medzi GUA a LLA?
+> GUA (2000::/3) je smerovateľná v internete. LLA (fe80::/10) platí len na
+> linke, má ju povinne každé IPv6 rozhranie a router ju používa ako bránu.

@@ -75,6 +75,30 @@ Téma nemá číselný výpočet, podstatný je **postup zostavenia marketingove
 
 Ak by takýto e-shop doteraz predával iba komponenty pre stolné počítače na slovenskom trhu a rozhodol sa **rozšíriť sortiment o notebooky a herné príslušenstvo** (nový výrobok na existujúcom trhu), ide o **stratégiu diferenciácie výrobkov** – vyžaduje si prieskum, akým notebookom dávajú slovenskí zákazníci prednosť, a investíciu do propagácie novej kategórie. Ak by naopak so svojím súčasným sortimentom začal predávať aj na českom trhu, ide o **stratégiu rozšírenia trhu**.
 
+## Doplnené z osnov
+
+### Reklama a jej vplyv na spotrebiteľa
+
+**Reklama** je platená, neosobná forma propagácie. Má zákazníka **informovať** (nový výrobok), **presvedčiť** (prečo práve tento) a **pripomenúť** (udržať značku v pamäti). Pôsobí podľa modelu **AIDA**: upúta pozornosť (*attention*) → vzbudí záujem (*interest*) → vyvolá túžbu (*desire*) → privedie k nákupu (*action*).
+
+Bežné techniky, ktoré má spotrebiteľ rozpoznať:
+
+- emócie a známe osobnosti či influenceri namiesto faktov o výrobku,
+- cenové triky – 9,99 € namiesto 10 €, „akcia“, prečiarknutá cena (pri zľave musí obchodník podľa pravidiel EÚ uviesť aj najnižšiu cenu za posledných 30 dní),
+- časový tlak – „len dnes“, „posledné kusy“,
+- cielená reklama na internete podľa toho, čo človek predtým hľadal.
+
+Reklama **nesmie byť klamlivá** ani skrytá; upravuje ju zákon o reklame (č. 147/2001 Z. z.) a nekalé obchodné praktiky zakazuje zákon o ochrane spotrebiteľa.
+
+**Spotrebiteľské zručnosti pri nákupe:** odlíšiť potrebu od túžby vyvolanej reklamou, porovnať ceny viacerých predajcov (porovnávače, jednotková cena za kg či liter), počítať s celkovou cenou vrátane dopravy, čítať recenzie z viacerých zdrojov, nenechať sa tlačiť časom a poznať svoje práva (pri nákupe cez internet odstúpenie od zmluvy do 14 dní).
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ vysvetliť úlohu marketingu v podniku — *1. Vymedzenie pojmu* · Ekonomika, 3. r.
+- ➕ uplatniť spotrebiteľské zručnosti pri rozhodovaní o nákupe (vplyv reklamy na spotrebiteľa) — *Reklama a jej vplyv na spotrebiteľa* · Finančná gramotnosť, 2. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 - Marketing = podnikateľské myslenie orientované na trh a zákazníka.
@@ -116,3 +140,12 @@ Ak by takýto e-shop doteraz predával iba komponenty pre stolné počítače na
 > [!question]- Opíš postup zostavenia marketingovej stratégie.
 > Prieskum trhu → segmentácia → targeting → positioning → marketingový mix →
 > realizácia a kontrola.
+
+> [!question]- Ako pôsobí reklama na spotrebiteľa?
+> Informuje, presviedča, pripomína. Model AIDA: pozornosť → záujem → túžba →
+> nákup. Využíva emócie, osobnosti, cenové triky a časový tlak.
+
+> [!question]- Ako sa bránim vplyvu reklamy pri nákupe?
+> Odlíšim potrebu od túžby, porovnám ceny a celkovú cenu s dopravou, čítam
+> recenzie z viacerých zdrojov, nekupujem pod tlakom, poznám právo odstúpiť
+> od kúpy cez internet do 14 dní.

@@ -150,6 +150,90 @@ int vlan = UrciVlan("10.20.0.5");   // volanie s argumentom → 20
 VypisPort(3, vlan);
 ```
 
+## Doplnené z osnov
+
+### Topológie na linkovej vrstve
+
+**Fyzická topológia** opisuje skutočné zapojenie káblov a zariadení, **logická topológia** to, ako sa rámce prenášajú medzi uzlami. Linková vrstva podľa logickej topológie volí spôsob riadenia prístupu k médiu.
+
+| Topológia | Kde | Vlastnosti |
+| --- | --- | --- |
+| **point-to-point** | WAN linka medzi dvoma routermi | len dva uzly, rámec nemusí riešiť, kto je príjemca |
+| **hub-and-spoke** | WAN, pobočky k centrále | centrálny uzol; jeho výpadok odreže pobočky |
+| **mesh** (úplná/čiastočná) | WAN, chrbtica siete | viac ciest, vysoká dostupnosť, drahá |
+| **hviezda** (rozšírená hviezda) | dnešný Ethernet so switchom | ľahko sa rozširuje a diagnostikuje, závisí od stredového switcha |
+| **zbernica** (bus) | starý koaxiálny Ethernet | jedno zdieľané médium, kolízie |
+| **kruh** (ring) | Token Ring, FDDI | rámec ide od uzla k uzlu, riadený prístup tokenom |
+
+**Duplex:** pri **half-duplex** vysiela naraz len jedna strana, preto treba riadiť prístup (súperenie – CSMA/CD, CSMA/CA, alebo riadený prístup – token). Pri **full-duplex** vysielajú obe strany súčasne a riadenie prístupu nie je potrebné. Oba konce linky musia mať rovnaký duplex, inak vzniká *duplex mismatch* (kolízie a straty rámcov).
+
+### Štruktúra MAC adresy
+
+MAC adresa má **48 bitov = 6 B** a zapisuje sa ako **12 hexadecimálnych číslic** (1 hex číslica = 4 bity):
+
+```text
+00-60-2F-3A-07-BC     Windows
+00:60:2f:3a:07:bc     Linux
+0060.2f3a.07bc        Cisco IOS
+└─OUI──┘└─číslo─┘
+```
+
+- prvé **3 B = OUI** (*Organizationally Unique Identifier*) – IEEE ho pridelí výrobcovi,
+- posledné **3 B** – číslo rozhrania, ktoré výrobca pridelí tak, aby bolo v rámci OUI jedinečné,
+- adresa je výrobcom zapísaná v sieťovej karte (*burned-in address*, BIA); OS ju vie softvérovo zmeniť.
+
+Najnižší bit prvého bajtu (**I/G**) určuje typ: `0` = unicast, `1` = multicast/broadcast. Napr. `00` = `0000 0000` → unicast, `01:00:5E…` → multicast, `FF:FF:FF:FF:FF:FF` (všetky bity 1) → broadcast. Druhý najnižší bit (**U/L**) hovorí, či je adresa globálne pridelená (`0`) alebo lokálne spravovaná (`1`).
+
+### Deklarácia, prototyp a preťaženie metód
+
+V C++ musí byť funkcia známa pred volaním. Ak je jej telo až za `main()`, pred `main()` sa napíše **prototyp** (deklarácia bez tela):
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int obsah(int a, int b);              // prototyp – deklarácia
+
+int main() {
+    cout << obsah(3, 4) << endl;      // volanie → 12
+}
+
+int obsah(int a, int b) {             // definícia
+    return a * b;
+}
+```
+
+**Preťaženie** (*overloading*) = viac funkcií alebo metód s **rovnakým názvom**, ale **rôznym počtom alebo typom parametrov**. Prekladač vyberie verziu podľa argumentov. Líšiť sa len návratovým typom nestačí.
+
+```csharp
+static int Sucet(int a, int b) => a + b;
+static int Sucet(int a, int b, int c) => a + b + c;
+static double Sucet(double a, double b) => a + b;
+
+Sucet(2, 3);        // int verzia → 5
+Sucet(2, 3, 4);     // tri parametre → 9
+Sucet(2.5, 1.5);    // double verzia → 4 (typ double)
+```
+
+V C# prototypy nie sú potrebné, metóda môže byť v triede kdekoľvek.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ Zdôvodniť potrebu linkovej vrstvy a jej protokolov — *Switch a linková vrstva* · Sieťové technológie, 1. r.
+- ✅ Popísať a vysvetliť rámec ako formát dát — *Ethernetový rámec* · Sieťové technológie, 1. r.
+- ➕ Vymenovať a popísať topológie — *Topológie na linkovej vrstve* · Sieťové technológie, 1. r.
+- ➕ Definovať a vysvetliť štruktúru MAC adresy — *Štruktúra MAC adresy* · Sieťové technológie, 1. r.
+- ✅ Vysvetliť tvorbu MAC tabuľky na switchi a riešiť príklady — *Ako sa switch učí – príklad* · Sieťové technológie, 1. r.
+- ✅ Vysvetliť spôsoby posielania dát na linkovej vrstve (forwarding, filtering, flooding, store-and-forward, cut-through) — *Spôsoby preposielania rámcov* · Sieťové technológie, 3. r.
+- ✅ Rozlíšiť kolíznu a broadcastovú doménu, zdôvodniť použitie switchov — *Kolízne a broadcastové domény* · Sieťové technológie, 3. r.
+- ✅ Opísať spôsoby prístupu k médiu — *Prístup na spoločné médium* · PC architektúra, 2. r.
+- ✅ Vysvetliť význam VLAN v prepínanej sieti — *Datalinková vrstva a VLAN* · Sieťové technológie, 3. r.
+- ✅ Vysvetliť redundanciu a slučky pri zapojení viacerých switchov — *STP podrobnejšie* · Sieťové technológie, 3. r.
+- ✅ Deklarovať, definovať a volať vlastné metódy s návratovou hodnotou aj bez nej — *Metóda v C#* · Programovanie, 3. r.
+- ➕ Používať prototyp funkcie a preťažovanie — *Deklarácia, prototyp a preťaženie metód* · Programovanie, 1. r.
+
 ## Krátka ústna odpoveď
 
 Linková vrstva prenáša rámce, používa MAC adresy a FCS. Switch sa učí zdrojové MAC do CAM tabuľky a známy unicast pošle na konkrétny port, kým broadcast a neznámy unicast zaplaví v rámci VLAN. Ethernet historicky používal CSMA/CD, Wi-Fi CSMA/CA. VLAN a trunk s 802.1Q oddeľujú broadcastové domény, STP rieši slučky medzi switchmi. Metóda je funkcia patriaca triede a môže mať parametre aj návratovú hodnotu.
@@ -189,3 +273,19 @@ Linková vrstva prenáša rámce, používa MAC adresy a FCS. Switch sa učí zd
 > [!question]- Čo je metóda a čím sa líši metóda typu void?
 > Pomenovaný blok kódu v triede, môže mať parametre. Metóda `void` nevracia
 > hodnotu, ostatné vracajú výsledok cez `return`.
+
+> [!question]- Z čoho sa skladá MAC adresa?
+> 48 bitov (6 B), zápis 12 hex číslic. Prvé 3 B sú OUI – identifikátor výrobcu
+> pridelený IEEE, posledné 3 B je číslo rozhrania od výrobcu.
+
+> [!question]- Ako z MAC adresy spoznáš unicast a multicast?
+> Podľa najnižšieho bitu prvého bajtu (I/G): 0 = unicast, 1 = multicast alebo
+> broadcast. Broadcast je `FF:FF:FF:FF:FF:FF`.
+
+> [!question]- Aké topológie poznáš a čím sa líši fyzická a logická topológia?
+> Fyzická = skutočné zapojenie, logická = ako idú rámce. Point-to-point,
+> hub-and-spoke, mesh, hviezda, zbernica, kruh.
+
+> [!question]- Čo je preťaženie metódy a čo je prototyp funkcie?
+> Preťaženie: rovnaký názov, iný počet alebo typ parametrov, prekladač vyberie
+> podľa argumentov. Prototyp (C++): deklarácia funkcie bez tela pred jej volaním.

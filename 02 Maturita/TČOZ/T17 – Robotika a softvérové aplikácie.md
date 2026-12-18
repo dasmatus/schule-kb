@@ -149,6 +149,139 @@ Na ľubovoľnú polohu **a** natočenie nástroja v priestore treba **6 stupňov
 sériové číslo, verzia IOS), zálohy konfigurácií a **denník zmien**. Nástroje:
 Packet Tracer, draw.io, Visio, NetBox.
 
+## Doplnené z osnov
+
+### Mikropočítač a mikrokontrolér
+
+**Mikropočítač** je malý počítač postavený na mikroprocesore. **Mikrokontrolér** (MCU) je **jednočipový mikropočítač** – na jednom čipe má všetko potrebné na riadenie zariadenia:
+
+```text
+┌──────────────── mikrokontrolér ────────────────┐
+│ CPU │ flash (program) │ SRAM (dáta) │ EEPROM    │
+│ časovače, PWM │ A/D prevodník │ UART, I2C, SPI │
+│ vstupno-výstupné porty (piny)                  │
+└────────────────────────────────────────────────┘
+```
+
+- Architektúra je väčšinou **harvardská** – program je vo flash, premenné v SRAM, po oddelených zberniciach. AVR (ATmega328P v Arduine Uno) je 8-bitový RISC.
+- Oproti procesoru v PC nepotrebuje externú RAM ani disk, má malú spotrebu a reaguje v reálnom čase, ale má malý výkon a pamäť (Uno: 32 KB flash, 2 KB SRAM).
+- **Druhy:** Arduino Uno/Nano (ATmega328P), Arduino Mega (ATmega2560), ESP32 a ESP8266 (s Wi-Fi), Raspberry Pi Pico (RP2040), micro:bit, doska mCore robota mBot (založená na ATmega328P). Raspberry Pi (nie Pico) je jednodoskový počítač s Linuxom, nie mikrokontrolér.
+
+### Grafické programovanie – mBlock a mBot
+
+**mBlock** (Makeblock) je blokové prostredie založené na Scratchi. Program sa skladá z farebných blokov ako puzzle, takže sa nedajú urobiť syntaktické chyby; mBlock vie k blokom zobraziť aj ekvivalentný kód (Arduino C, Python). Program môže bežať v **živom režime** (riadený z PC cez kábel alebo Bluetooth) alebo sa **nahrá** do robota a beží samostatne.
+
+**mBot** je vzdelávací 2WD robot: doska mCore, dva DC motory, ultrazvukový snímač vzdialenosti, snímač čiary, RGB LED, bzučiak, IR prijímač, tlačidlo a snímač svetla.
+
+Príklad programu (bloky prepísané do textu):
+
+```text
+keď sa mBot spustí
+opakuj stále
+    ak  vzdialenosť ultrazvuku < 15 cm
+        otoč doľava rýchlosťou 50 % na 0,5 s
+    inak
+        choď dopredu rýchlosťou 50 %
+```
+
+Podobne sa graficky programujú roboty ROBOBLOQ v prostredí MyQode.
+
+### Riadenie DC motorov a podvozku 2WD/4WD
+
+**PWM** (pulzne šírková modulácia) je obdĺžnikový signál so stálou frekvenciou, ktorému sa mení **strieda** (*duty cycle*):
+
+$$D = \frac{t_{on}}{T} \cdot 100\ \%, \qquad U_{str} = D \cdot U_{max}$$
+
+Pri 5 V a striede 60 % je stredné napätie 3 V a motor sa točí pomalšie. Arduino: `analogWrite(pin, 153)` – hodnota 0–255, teda 153/255 = 60 % (frekvencia asi 490 Hz). Na Une len piny `~3, 5, 6, 9, 10, 11`.
+
+Motor sa nepripája priamo na pin (max. 20–40 mA), ale cez **H-mostík** (napr. L298N): vstupy IN1/IN2 určujú **smer** (prepólovaním motora), vstup EN dostáva PWM a určuje **rýchlosť**.
+
+| Pohyb 2WD (diferenciálny) | Ľavý motor | Pravý motor |
+| --- | --- | --- |
+| dopredu | dopredu | dopredu, rovnako rýchlo |
+| zatáčanie doprava | rýchlejšie | pomalšie |
+| otáčanie na mieste | dopredu | dozadu |
+
+Pri **4WD** sa obe kolesá na jednej strane riadia spolu (*skid steering*), robot má lepšiu trakciu, ale pri otáčaní kolesá šmýkajú. **Kráčajúci** robot sa riadi postupnosťou uhlov serv v nohách (krokový cyklus).
+
+```cpp
+const int ENA = 5, IN1 = 7, IN2 = 8;     // ľavý motor
+const int ENB = 6, IN3 = 9, IN4 = 10;    // pravý motor
+const int TRIG = 12, ECHO = 11;          // HC-SR04
+
+void motor(int en, int a, int b, int rychlost) {   // -255 až 255
+  digitalWrite(a, rychlost > 0);
+  digitalWrite(b, rychlost < 0);
+  analogWrite(en, abs(rychlost));
+}
+
+long vzdialenostCm() {
+  digitalWrite(TRIG, HIGH); delayMicroseconds(10); digitalWrite(TRIG, LOW);
+  return pulseIn(ECHO, HIGH) / 58;       // čas v µs / 58 ≈ cm
+}
+
+void setup() {
+  int vystupy[] = {ENA, IN1, IN2, ENB, IN3, IN4, TRIG};
+  for (int p : vystupy) pinMode(p, OUTPUT);
+  pinMode(ECHO, INPUT);
+}
+
+void loop() {                            // obchádzanie prekážok
+  if (vzdialenostCm() < 20) {
+    motor(ENA, IN1, IN2, -150);          // otoč sa na mieste
+    motor(ENB, IN3, IN4, 150);
+    delay(300);
+  } else {
+    motor(ENA, IN1, IN2, 180);           // choď rovno
+    motor(ENB, IN3, IN4, 180);
+  }
+}
+```
+
+Ultrazvukový snímač meria čas ozveny: zvuk ide tam aj späť rýchlosťou asi 343 m/s, preto $d = \frac{t \cdot 0{,}0343}{2}$ cm (t v µs), čo je približne $t / 58$.
+
+**Sledovanie čiary** s dvoma IR snímačmi: oba na podklade → rovno; ľavý snímač vidí čiaru → zatoč doľava (spomaľ ľavý motor); pravý vidí čiaru → zatoč doprava.
+
+### Rozdelenie, generácie a zákony robotiky
+
+**Rozdelenie podľa použitia:**
+
+- **priemyselné** – zváranie, lakovanie, montáž, paletizácia; pracujú za oplotením,
+- **kolaboratívne** (coboty) – pracujú vedľa človeka, pri kontakte sa zastavia,
+- **servisné** – zdravotnícke, upratovacie, logistické, v domácnosti,
+- **mobilné** – kolesové, pásové, kráčajúce, lietajúce (drony), podvodné; humanoidné.
+
+**Generácie robotov:**
+
+1. **programovateľné** – opakujú naučený pohyb, okolie nevnímajú,
+2. **adaptívne (senzorické)** – snímačmi vnímajú okolie a prispôsobia sa mu,
+3. **inteligentné (kognitívne)** – rozpoznávajú, rozhodujú a učia sa pomocou umelej inteligencie.
+
+**Zákony robotiky** (Isaac Asimov):
+
+1. Robot nesmie ublížiť človeku ani svojou nečinnosťou dopustiť, aby mu bolo ublížené.
+2. Robot musí poslúchnuť príkaz človeka, ak nie je v rozpore s prvým zákonom.
+3. Robot musí chrániť sám seba, ak to nie je v rozpore s prvým alebo druhým zákonom.
+
+**Výhody robotov:** presnosť a opakovateľnosť, nepretržitá prevádzka, práca v nebezpečnom prostredí. **Nevýhody:** vysoká počiatočná investícia (robot, periférie, programovanie, bezpečnostné oplotenie), údržba, nižšia flexibilita pri zmene výroby.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ➕ Vysvetliť pojem mikropočítač, jeho architektúru a druhy — *Mikropočítač a mikrokontrolér* · Odborná prax (SOA), 2. r.
+- ✅ Opísať Arduino, jeho časti, štruktúru a príkazy programu v Arduino IDE — *Arduino a jeho časti* · Odborná prax (SOA), 2. r.
+- ➕ Popísať štruktúru a príkazy grafického programu mBlock (mBot) — *Grafické programovanie – mBlock a mBot* · Odborná prax (SOA), 2. r.
+- ✅ Riadiť servomotory — *Motory v robotike* · Odborná prax (SOA), 2. r.
+- ➕ Riadiť jednosmerné motory napätím a PWM a navrhnúť riadenie 2WD a 4WD robota — *Riadenie DC motorov a podvozku 2WD/4WD* · Odborná prax (SOA), 2. r.
+- ✅ Definovať robot, robotiku a manipulátor — *Robot a manipulátor* · Robotika, 3. r.
+- ➕ Opísať rozdelenie a generácie robotov, zákony robotiky, výhody a nevýhody — *Rozdelenie, generácie a zákony robotiky* · Robotika, 3. r.
+- ✅ Definovať kinematiku, stupne voľnosti, posuvné a rotačné kĺby a súradnicové systémy — *Typy kinematických štruktúr* · Robotika, 3. r.
+- ✅ Vysvetliť doprednú a inverznú kinematiku — *Robot a manipulátor* · Robotika, 3. r.
+- ✅ Opísať technické vybavenie robota (senzory, akčné členy) — *Senzory robota* · Robotika, 3. r.
+- ✅ Vysvetliť typy podvozkov mobilných robotov — *Typy podvozkov* · Robotika, 4. r.
+- ✅ Navrhnúť a zdokumentovať sieť — *Sieťová dokumentácia – adresná tabuľka* · Sieťové technológie, 3. r.
+
 ## Krátka ústna odpoveď
 
 Arduino je platforma s mikrokontrolérom, USB, napájaním, digitálnymi a analógovými pinmi, PWM a IDE; program používa `setup()` a opakovaný `loop()`. Servomotor vďaka PWM a spätnej väzbe nastavuje uhol. Robot je programovateľný stroj a manipulátor jeho kinematická časť s článkami, kĺbmi a efektorom. Podvozok môže byť kolesový, pásový, omnidirekcionálny alebo kráčajúci. Sieťová dokumentácia obsahuje fyzickú a logickú schému, adresy, porty, konfigurácie a zmeny.
@@ -190,3 +323,28 @@ Arduino je platforma s mikrokontrolérom, USB, napájaním, digitálnymi a anal�
 > [!question]- Čo obsahuje sieťová dokumentácia?
 > Fyzickú a logickú topológiu, adresnú tabuľku, VLAN plán, mapu portov,
 > inventár zariadení, konfigurácie a ich zálohy, denník zmien.
+
+> [!question]- Čo je mikrokontrolér a čím sa líši od procesora v PC?
+> Jednočipový mikropočítač: CPU, flash, SRAM, EEPROM, časovače, A/D prevodník a
+> porty na jednom čipe. Nepotrebuje externú RAM ani disk, má malú spotrebu, ale
+> malý výkon.
+
+> [!question]- Čo je mBlock a mBot?
+> mBlock je blokové prostredie (Scratch) na programovanie robotov, vie zobraziť
+> aj kód. mBot je 2WD robot s doskou mCore, ultrazvukom, snímačom čiary a LED.
+
+> [!question]- Ako sa riadi rýchlosť a smer DC motora?
+> Rýchlosť striedou PWM (`analogWrite` 0–255, U = D · Umax), smer H-mostíkom
+> (IN1/IN2 prepólujú motor). Motor sa nepripája priamo na pin.
+
+> [!question]- Ako sa otáča 2WD robot na mieste?
+> Jedno koleso ide dopredu a druhé dozadu (diferenciálny podvozok); pri
+> zatáčaní sa točia rôznou rýchlosťou.
+
+> [!question]- Aké generácie robotov poznáš?
+> 1. programovateľné (opakujú pohyb), 2. adaptívne so snímačmi, 3. inteligentné
+> s umelou inteligenciou.
+
+> [!question]- Ako znejú zákony robotiky?
+> Robot neublíži človeku; poslúchne človeka, ak to neodporuje 1. zákonu; chráni
+> sám seba, ak to neodporuje 1. a 2. zákonu.

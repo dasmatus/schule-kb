@@ -114,6 +114,64 @@ Cena s DPH = 48,30 € × 1,23 = **59,41 €**
 
 IT firma zaoberajúca sa štruktúrovanou kabelážou pripravuje **cenovú ponuku** pre klienta, ktorý si pri rekonštrukcii kancelárií objednáva **50 dátových dvojzásuviek**. Firma najprv vypočíta náklady a cenu na jednu zásuvku vyššie uvedeným postupom, následne ju vynásobí počtom zásuviek a **zohľadní úsporu z rozsahu** – pri väčšom množstve klesá jednotková réžia (hromadný nákup materiálu, jedna cesta na stavbu pre celú zákazku namiesto 50 samostatných výjazdov). Zároveň si firma overí ceny konkurenčných montážnych firiem v regióne (metóda podľa [[Konkurencia|konkurencie]]), aby ponuka nebola ani stratová, ani nekonkurencieschopná. Výsledná jednotková cena v ponuke tak môže byť nižšia než 59,41 € práve vďaka rozpočítaniu réžie na väčší počet zásuviek.
 
+## Doplnené z osnov
+
+### Cena práce montéra: mzda a odvody zamestnávateľa
+
+Hodinová sadzba v kalkulácii musí pokryť **všetky náklady firmy na prácu**, nielen hrubú mzdu:
+
+**Náklady na prácu = hrubá mzda + odvody zamestnávateľa** (sociálne a zdravotné poistenie platené zamestnávateľom)
+
+**Náklad na 1 produktívnu hodinu = mesačné náklady na prácu : počet produktívnych hodín za mesiac**
+
+*Príklad (sadzby poistného k roku 2025, zamestnávateľ 36,20 % – pozri E22):*
+
+- hrubá mesačná mzda montéra: 1 400 €,
+- odvody zamestnávateľa: 1 400 × 0,362 = 506,80 € → náklady na prácu **1 906,80 €**,
+- produktívne hodiny za mesiac: asi 140 (z približne 168 hodín fondu sa odpočíta dovolenka, presuny medzi zákazníkmi, školenia),
+- náklad na hodinu = 1 906,80 : 140 = **13,62 €/h**.
+
+Sadzba 15 €/h v kalkulácii vyššie teda pokrýva náklady na prácu s malou rezervou (asi 10 %). Keby firma počítala len s hrubou mzdou (1 400 : 140 = 10 €/h), podhodnotila by cenu montáže a mohla by byť na zákazke v strate. Mzda nesmie klesnúť pod zákonnú minimálnu mzdu, ktorá sa každoročne mení.
+
+### Prirážka a marža – rozdiel vo výpočte
+
+Zisk sa do ceny dá započítať dvoma spôsobmi – a nie je to to isté:
+
+| | Prirážka | Marža (zrážka) |
+|---|---|---|
+| Z čoho sa počíta percento | z **vlastných nákladov** (zdola) | z **predajnej ceny** (zhora) |
+| Vzorec | cena = náklady × (1 + p) | cena = náklady : (1 − m) |
+| Použitie | kalkulácia výrobcu a montážnej firmy | obchod, porovnanie ziskovosti |
+
+*Príklad s vlastnými nákladmi 42,00 €:*
+
+- **prirážka 15 %**: cena = 42,00 × 1,15 = **48,30 €**, zisk 6,30 €. Zisk tvorí 6,30 : 48,30 = **13,04 % ceny** – marža je teda menšia ako prirážka,
+- **marža 15 %**: cena = 42,00 : 0,85 = **49,41 €**, zisk 7,41 € (= 15 % z 49,41 €).
+
+Na skúške treba povedať, či ide o prirážku k nákladom, alebo maržu z ceny – pri rovnakom percente vychádza iná cena.
+
+### Spätný výpočet DPH z ceny s DPH
+
+Zákazník často pozná len **cenu s DPH**. DPH a cenu bez DPH z nej vypočítame takto (sadzba 23 %, rok 2026):
+
+- **cena bez DPH = cena s DPH : 1,23**
+- **DPH = cena s DPH × 23 : 123**
+
+*Príklad:* 59,41 € × 23 : 123 = **11,11 €** DPH; cena bez DPH = 59,41 − 11,11 = **48,30 €**, čo sa zhoduje s kalkuláciou.
+
+Pozor na častú chybu: DPH **nie je** 23 % z ceny s DPH (59,41 × 0,23 = 13,66 € je nesprávne), lebo 23 % sa počíta zo základu – z ceny bez DPH.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ objasniť podstatu nákladov – priame a nepriame (réžia) — *1. Vymedzenie pojmu*, *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ✅ vypočítať cenu materiálu, montáže a konečnú cenu kalkulačným vzorcom so ziskom a DPH — *3. Postup / vzorce / výpočet* · Ekonomika, 3. r.
+- ✅ vysvetliť, kedy podnik dosahuje zisk a kedy stratu (náklady ako dolná hranica ceny) — *1. Vymedzenie pojmu* · Ekonomika, 3. r.
+- ➕ vyčísliť náklady na prácu – mzda a odvody zamestnávateľa — *Cena práce montéra: mzda a odvody zamestnávateľa* · Ekonomika, 3. r.
+- ➕ rozlíšiť prirážku a maržu pri započítaní zisku do ceny — *Prirážka a marža – rozdiel vo výpočte* · Ekonomika, 3. r.
+- ➕ vypočítať DPH a cenu bez DPH z ceny s DPH — *Spätný výpočet DPH z ceny s DPH* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 - Kalkulácia ceny montáže = **materiál (priamy) + priama mzda + réžia = vlastné náklady**, k nim sa pripočíta **zisková prirážka** a **DPH**.
@@ -151,3 +209,14 @@ IT firma zaoberajúca sa štruktúrovanou kabelážou pripravuje **cenovú ponuk
 
 > [!question]- Čo tvorí dolnú hranicu ceny?
 > Vlastné náklady – pod nimi by firma bola na zákazke v strate.
+
+> [!question]- Prečo nestačí v kalkulácii počítať len s hrubou mzdou montéra?
+> Zamestnávateľ platí aj svoje odvody (36,20 % v roku 2025). Pri hrubej mzde
+> 1 400 € a 140 produktívnych hodinách stojí hodina práce 13,62 €, nie 10 €.
+
+> [!question]- Aký je rozdiel medzi prirážkou a maržou?
+> Prirážka sa počíta z nákladov (42 × 1,15 = 48,30 €), marža z predajnej ceny
+> (42 : 0,85 = 49,41 €). Pri rovnakom percente vychádza iná cena.
+
+> [!question]- Ako vypočítaš DPH z ceny 59,41 € s DPH?
+> 59,41 × 23 : 123 = 11,11 €; cena bez DPH 48,30 €. Nie 59,41 × 0,23.

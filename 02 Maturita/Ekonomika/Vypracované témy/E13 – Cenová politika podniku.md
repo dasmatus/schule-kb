@@ -68,6 +68,34 @@ Firma tak stále predáva nad minimálnou (nákladovou) cenou 395 €/ks, zákaz
 
 E-shop s počítačovými komponentmi kombinuje viacero metód a nástrojov kontraktačnej politiky súčasne. Základnú cenu [[Grafická karta|grafických kariet]] či procesorov stanovuje najskôr **podľa nákladov** (nákupná cena od distribútora, náklady na sklad a dopravu), následne ju upraví **podľa [[Konkurencia|konkurencie]]** – pravidelne porovnáva ceny rovnakého modelu u iných predajcov a drží sa tesne pod alebo na úrovni ich cien, aby neprišiel o zákazníkov. Pri produktoch s vysokým dopytom (napríklad pri uvedení novej generácie [[Grafická karta|grafických kariet]]) môže dočasne zvýšiť cenu podľa **dopytu**. Zo skupiny ďalších obchodných podmienok e-shop bežne ponúka **[[Rabat|množstvový rabat]]** firmám, ktoré nakupujú viac kusov naraz (napr. montážne firmy skladajúce zostavy pre školy), **platobnú zľavu** za platbu vopred bankovým prevodom namiesto dobierky a **dodaciu podmienku** v podobe práva na vrátenie nepoškodeného tovaru do 14 dní. Ak zákazník potrebuje drahšie vybavenie a nemá hotovosť k dispozícii, môže využiť **spotrebiteľský úver** ponúkaný v spolupráci s [[Banka|bankou]] priamo v procese objednávky – ide o formu financovania dopytu.
 
+## Doplnené z osnov
+
+### Kúpa na splátky očami zákazníka
+
+Financovanie dopytu (spotrebiteľský úver, splátkový predaj) podniku zvyšuje predaj; zákazník však musí vedieť, koľko ho to stojí.
+
+- **Akontácia** – časť ceny zaplatená hneď, **splátky** – istina plus úrok, **poplatky** – za spracovanie, poistenie.
+- **RPMN** (ročná percentuálna miera nákladov) vyjadruje **všetky náklady úveru** (úroky aj poplatky) ako ročné percento; veriteľ ju musí uviesť podľa zákona č. 129/2010 Z. z. o spotrebiteľských úveroch. Ponuky sa porovnávajú podľa **RPMN a celkovej splatnej sumy**, nie podľa výšky mesačnej splátky.
+- Od zmluvy o spotrebiteľskom úvere možno **do 14 dní odstúpiť** bez udania dôvodu.
+- Nebankové spoločnosti požičiavajú ľahšie, ale spravidla drahšie.
+
+| | Prínosy | Náklady a riziká |
+|---|---|---|
+| Zákazník | vec má hneď, výdavok si rozloží | preplatí cenu, viaže sa na roky, riziko, že nebude vládať splácať |
+| Predajca | vyšší predaj drahších výrobkov | províziu alebo poplatok platí splátkovej spoločnosti |
+
+*Príklad:* notebook stojí v hotovosti **1 200 €**.
+- Ponuka A: akontácia 10 % (120 €) + 12 × 95 € = 120 + 1 140 = **1 260 €** → preplatí 60 €.
+- Ponuka B „0 % úrok“: 12 × 100 € + poplatok za spracovanie 49 € = **1 249 €** → preplatí 49 €.
+
+Aj „nulový úrok“ teda nemusí byť zadarmo – rozhoduje celková suma a RPMN.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ➕ získať informácie o spotrebných úveroch a identifikovať ich náklady a prínosy (financovanie dopytu z pohľadu zákazníka) — *Kúpa na splátky očami zákazníka* · Finančná gramotnosť, 2. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 Pri odpovedi je potrebné najprv zaradiť cenovú politiku do kontraktačnej politiky [[Podnik|podniku]] a odlíšiť ju od politiky ďalších obchodných podmienok. Pri cenovej politike treba vedieť vymenovať a vysvetliť tri metódy tvorby ceny (náklady, dopyt, konkurencia) vrátane výpočtu minimálnej ceny analytickou metódou na konkrétnom príklade. Pri ďalších obchodných podmienkach je kľúčové vymenovať štyri druhy rabatov a vysvetliť rozdiel medzi dodacími a platobnými podmienkami a formami financovania dopytu (dodávateľský úver, faktoring, lízing).
@@ -107,3 +135,13 @@ Pri odpovedi je potrebné najprv zaradiť cenovú politiku do kontraktačnej pol
 
 > [!question]- Vypočítaj cenu so 15 % prirážkou a 5 % rabatom z nákladov 395 €.
 > 395 × 1,15 = 454,25 €; po rabate 454,25 × 0,95 = 431,54 €.
+
+> [!question]- Čo je RPMN a prečo je dôležitá?
+> Ročná percentuálna miera nákladov – všetky náklady úveru (úroky aj poplatky)
+> v % za rok. Veriteľ ju musí uviesť; ponuky sa porovnávajú podľa RPMN a
+> celkovej splatnej sumy, nie podľa splátky.
+
+> [!question]- Ako porovnáš dve ponuky na kúpu na splátky?
+> Spočítam celkovú sumu (akontácia + splátky + poplatky) a porovnám s cenou v
+> hotovosti a RPMN. Napr. 120 + 12 × 95 = 1 260 € oproti 12 × 100 + 49 =
+> 1 249 €.

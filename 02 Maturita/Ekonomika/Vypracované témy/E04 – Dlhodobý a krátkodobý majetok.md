@@ -65,6 +65,37 @@ Zaradenie konkrétneho majetku sa posudzuje podľa dvoch kritérií súčasne �
 
 Tento rozdiel je dôležitý aj pre financovanie – podľa **zlatého bilančného pravidla** sa neobežný (dlhodobý) majetok má financovať dlhodobým kapitálom (napr. vlastným imaním alebo dlhodobým [[Úver|úverom]] na výrobnú halu), zatiaľ čo obežný (krátkodobý) majetok krátkodobým kapitálom (napr. krátkodobým [[Úver|úverom]] na nákup súčiastok).
 
+## Doplnené z osnov
+
+### Kolobeh krátkodobého (obežného) majetku
+
+Krátkodobý majetok v podniku neustále **obieha** a mení svoju podobu:
+
+**peniaze → zásoby materiálu → nedokončená výroba → hotové výrobky → pohľadávky → peniaze**
+
+Firma vyrábajúca PC: z účtu zaplatí procesory a dosky (zásoby), technik ich zmontuje (nedokončená výroba), hotová zostava ide na sklad (výrobky), predá ju e-shopu na faktúru (pohľadávka) a po zaplatení má na účte opäť peniaze – zvyčajne viac, ako vložila. Čím rýchlejšie kolobeh prebehne, tým menej kapitálu má podnik viazaného v zásobách a pohľadávkach.
+
+$$\text{Počet obrátok} = \frac{\text{tržby za rok}}{\text{priemerný stav zásob}} \qquad \text{Doba obratu (dni)} = \frac{360}{\text{počet obrátok}}$$
+
+*Príklad:* tržby 360 000 € za rok, priemerný stav zásob 30 000 € → 12 obrátok za rok, doba obratu 360 : 12 = **30 dní**.
+
+### Evidencia majetku – inventúra a inventarizácia
+
+- **Inventarizácia** – celý proces: zistiť skutočný stav majetku a záväzkov, porovnať ho so stavom v účtovníctve a vyriešiť rozdiely. Povinnosť ju robiť ukladá zákon č. 431/2002 Z. z. o účtovníctve, najmä ku dňu zostavenia účtovnej závierky; mimoriadne aj pri krádeži, živelnej pohrome alebo zmene hmotne zodpovednej osoby.
+- **Inventúra** – časť inventarizácie, samotné zistenie skutočného stavu:
+    - **fyzická** – spočítanie, zváženie, zmeranie (zásoby, stroje, počítače, hotovosť v pokladnici),
+    - **dokladová** – podľa dokladov, kde sa nedá nič spočítať (pohľadávky, záväzky, peniaze na účte).
+- Výsledkom je **inventúrny súpis**. Rozdiely: **manko** (chýbajú zásoby), **schodok** (chýbajú peniaze alebo ceniny), **prebytok** (je viac, ako je v účtovníctve).
+- **Význam:** účtovníctvo zobrazuje skutočnosť (pravdivá účtovná závierka), odhalí krádeže, poškodený či zastaraný majetok a kontroluje hmotne zodpovedných zamestnancov.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ charakterizovať dlhodobý a krátkodobý majetok podniku — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ➕ vysvetliť kolobeh krátkodobého majetku podniku — *Kolobeh krátkodobého (obežného) majetku* · Ekonomika, 3. r.
+- ➕ vysvetliť význam inventúry a inventarizácie majetku pre podnik — *Evidencia majetku – inventúra a inventarizácia* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 - [[Majetok]] podniku sa z časového hľadiska delí na **dlhodobý** (pôsobí > 1 rok, opotrebúva sa postupne) a **krátkodobý** (pôsobí do 1 roka, spotrebúva sa naraz).
@@ -105,3 +136,17 @@ Tento rozdiel je dôležitý aj pre financovanie – podľa **zlatého bilančn�
 > [!question]- Čo hovorí zlaté bilančné pravidlo?
 > Dlhodobý majetok sa financuje dlhodobým kapitálom, krátkodobý majetok
 > krátkodobým kapitálom.
+
+> [!question]- Opíš kolobeh krátkodobého majetku.
+> Peniaze → zásoby → nedokončená výroba → hotové výrobky → pohľadávky →
+> peniaze. Doba obratu = 360 / (tržby : priemerný stav zásob); čím kratšia,
+> tým menej viazaného kapitálu.
+
+> [!question]- Aký je rozdiel medzi inventúrou a inventarizáciou?
+> Inventarizácia = zistenie skutočného stavu, porovnanie s účtovníctvom a
+> vyriešenie rozdielov. Inventúra je jej časť – fyzická (spočítanie) alebo
+> dokladová (pohľadávky, účty).
+
+> [!question]- Čo je manko, schodok a prebytok?
+> Manko – chýbajú zásoby. Schodok – chýbajú peniaze alebo ceniny. Prebytok –
+> skutočný stav je vyšší ako účtovný.

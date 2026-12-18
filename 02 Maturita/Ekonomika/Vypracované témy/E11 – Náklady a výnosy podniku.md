@@ -85,6 +85,15 @@ Podnik vyrábajúci elektronické komponenty pre automobilový priemysel (naprí
 
 Na strane [[Výnosy|výnosov]] tvoria hlavnú položku **tržby za vlastné výkony** – predaj hotových komponentov výrobcom áut alebo ich subdodávateľom (tzv. OEM tržby). Ak podnik súčasne predá aj prebytočný materiál alebo vyradené stroje, ide o **iné výnosy z hospodárskej činnosti**. Vedenie podniku priebežne porovnáva vývoj nákladov a výnosov, aby vedelo, či sa výroba danej súčiastky stále oplatí – ak by variabilné náklady prevýšili predajnú cenu, výroba by bola bezprostredne stratová bez ohľadu na objem.
 
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ objasniť podstatu nákladov a spôsoby ich znižovania v podniku — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ✅ vysvetliť podstatu výnosov a možnosti ich zvyšovania — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ✅ vysvetliť, kedy podnik dosahuje zisk a kedy stratu — *1. Vymedzenie pojmu* · Ekonomika, 3. r.
+- ✅ vypočítať výsledok hospodárenia podniku — *3. Postup / vzorce / výpočet* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 Pri odpovedi treba najprv presne vymedziť náklady (spotreba výrobných faktorov v peniazoch) a výnosy (výkony v peniazoch) a odlíšiť pohľad podniku ako celku od vnútropodnikového pohľadu. Potom uviesť členenie nákladov – druhové (prvotné/druhotné), podľa objemu výroby (fixné/variabilné) a kalkulačné (priame/nepriame) – a obdobne členenie výnosov. Kľúčové je vedieť odvodiť a použiť vzorec pre [[Nulový bod|kritický objem výroby]] a vypočítať hospodársky výsledok ako rozdiel výnosov a nákladov, ideálne na konkrétnom číselnom príklade z výroby elektronických komponentov.

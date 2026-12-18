@@ -14,11 +14,6 @@ tags:
 > [!info] Maturita
 > áno – súčasť odbornej zložky
 
-## Učebné osnovy
-
-- [[UO – Ekonomika]] — *učebné osnovy* · 3. ročník
-- [[UO – Finančná gramotnosť]] — *učebné osnovy* · 2. ročník
-
 ## Poznámky
 
 - [[Banková sústava]] — *poznámky*

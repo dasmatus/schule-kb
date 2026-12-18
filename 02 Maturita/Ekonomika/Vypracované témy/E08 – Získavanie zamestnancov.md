@@ -68,6 +68,47 @@ IT firma potrebuje obsadiť pozíciu **správcu siete**. Manažment zvažuje dve
 
 Firma sa napokon rozhodne kombinovať oba postupy – najprv ponúkne miesto interne, a ak sa nenájde vhodný kandidát, osloví trh práce cez inzerciu a odporúčania súčasných zamestnancov.
 
+## Doplnené z osnov
+
+### Funkcie personálneho manažmentu
+
+- **plánovanie ľudských zdrojov** – koľko a akých ľudí bude podnik potrebovať,
+- **analýza a opis pracovných miest** – čo sa na mieste robí a aké požiadavky má spĺňať pracovník,
+- **získavanie a výber** zamestnancov (táto téma),
+- **prijímanie a adaptácia** – pracovná zmluva, zaškolenie, zaradenie nováčika do kolektívu,
+- **hodnotenie pracovného výkonu** – podklad pre odmeny, povýšenie aj prepustenie,
+- **vzdelávanie a rozvoj** – kurzy, certifikáty, plánovanie kariéry,
+- **odmeňovanie** – mzdy, prémie, benefity,
+- **pracovné vzťahy a starostlivosť** – BOZP, pracovné podmienky, komunikácia s odbormi,
+- **uvoľňovanie zamestnancov** – výpoveď, dohoda, odchod do dôchodku,
+- **personálna evidencia** – osobné údaje zamestnancov chránené podľa GDPR.
+
+### Príprava uchádzača na prijímací pohovor
+
+1. **Dokumenty** – štruktúrovaný životopis (napr. vo formáte Europass), motivačný list, vysvedčenie, certifikáty (napr. Cisco), odkaz na projekty.
+2. **Zistiť si informácie o firme** – čo robí, aké má produkty, prečo chcem pracovať práve tam.
+3. **Pripraviť si odpovede** na typické otázky – prečo sa hlásim, silné a slabé stránky, skúsenosti (prax, ročníkový projekt), kde sa vidím o pár rokov.
+4. **Pripraviť si vlastné otázky** – náplň práce, zaškolenie, pracovný čas, mzda a benefity.
+5. **Pri IT pozíciách** počítať s praktickou úlohou alebo testom (napr. nakonfigurovať sieť, opraviť chybu v kóde).
+6. **Na pohovore** – prísť načas, primerane oblečený, pozerať do očí, odpovedať pravdivo a konkrétne; pri online pohovore vyskúšať techniku vopred.
+
+Zamestnávateľ sa podľa Zákonníka práce nesmie pýtať napr. na tehotenstvo, rodinné pomery, náboženstvo či politickú príslušnosť.
+
+### Hľadanie práce na Slovensku a v EÚ
+
+- **Slovensko:** pracovné portály, úrady práce, sociálnych vecí a rodiny, personálne agentúry, burzy práce, odporúčania.
+- **EÚ:** občan EÚ môže pracovať v inom členskom štáte **bez pracovného povolenia** (voľný pohyb pracovníkov); ponuky z celej EÚ zhromažďuje portál **EURES**. Výhodou sú často vyššie mzdy, nevýhodou vyššie životné náklady, jazyková bariéra, uznávanie kvalifikácie a život ďaleko od rodiny. Poistenie sa spravidla platí v štáte, kde človek pracuje.
+- Na ponuku trhu práce treba reagovať **ďalším vzdelávaním** – jazyky, odborné certifikáty, celoživotné vzdelávanie.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ vymenovať základné náležitosti pracovnej zmluvy — *3. Postup / vzorce / výpočet* · Ekonomika, 3. r.
+- ➕ vysvetliť hlavné funkcie personálneho manažmentu — *Funkcie personálneho manažmentu* · Ekonomika, 3. r.
+- ➕ vypracovať osobnú prípravu na prijímací pohovor — *Príprava uchádzača na prijímací pohovor* · Ekonomika, 3. r.
+- ➕ porovnať profesijnú ponuku na slovenskom a európskom trhu práce a reagovať na ňu ďalším vzdelávaním — *Hľadanie práce na Slovensku a v EÚ* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 Získavanie zamestnancov využíva dva zdroje – interný (lacnejší, rýchlejší, ale s obmedzeným výberom) a externý (drahší, pomalší, ale s prístupom k novým nápadom a skúsenostiam) – a viacero metód, od klasickej inzercie cez internetové portály a headhunting až po odporúčania a personálny lízing. Výber zdroja a metódy závisí od typu pozície, rozpočtu a časovej tiesne podniku. Proces vrcholí uzatvorením písomnej [[Pracovná zmluva|pracovnej zmluvy]] s podstatnými náležitosťami podľa Zákonníka práce.
@@ -107,3 +148,17 @@ Získavanie zamestnancov využíva dva zdroje – interný (lacnejší, rýchlej
 > [!question]- Aké podstatné náležitosti má pracovná zmluva?
 > Druh práce, miesto výkonu práce, deň nástupu, mzdové podmienky. Skúšobná
 > doba max. 3 mesiace (vedúci max. 6).
+
+> [!question]- Aké sú hlavné funkcie personálneho manažmentu?
+> Plánovanie ľudských zdrojov, analýza miest, získavanie a výber, adaptácia,
+> hodnotenie, vzdelávanie, odmeňovanie, pracovné vzťahy, uvoľňovanie,
+> personálna evidencia.
+
+> [!question]- Ako sa pripravíš na prijímací pohovor?
+> Životopis a motivačný list, informácie o firme, odpovede na typické otázky,
+> vlastné otázky (náplň, mzda), pri IT praktická úloha; prísť načas a
+> odpovedať konkrétne.
+
+> [!question]- Za akých podmienok môžem pracovať v inom štáte EÚ?
+> Bez pracovného povolenia (voľný pohyb pracovníkov); ponuky na portáli EURES.
+> Treba zvážiť mzdu proti životným nákladom, jazyk a uznanie kvalifikácie.

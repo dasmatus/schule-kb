@@ -67,6 +67,30 @@ Qzisk = (15 000 € + 6 000 €) : 240 € = 21 000 € : 240 € = 87,5 → fir
 
 Vyššie uvedený výpočet je príkladom priamo z odboru – firma skladajúca a predávajúca **PC zostavy na mieru**. Manažment na základe nulového bodu vie, že pod hranicou 63 predaných zostáv mesačne je výroba stratová, a pomocou rozšíreného vzorca si dokáže **naplánovať výrobný a predajný cieľ** (88 ks), ktorý zabezpečí požadovaný mesačný zisk 6 000 €. Rovnaký postup použije napríklad aj firma montujúca dátové zásuvky alebo káblové rozvody – stanoví si fixné náklady (nájom dielne, [[Mzda|mzdy]] technikov), variabilné náklady na jednu zákazku (materiál, cestovné) a cenu zákazky, a z toho odvodí, koľko zákaziek mesačne potrebuje zrealizovať.
 
+## Doplnené z osnov
+
+### Ciele podniku
+
+- **Hlavný cieľ** podniku v trhovej ekonomike je dlhodobo dosahovať **zisk** a zvyšovať hodnotu podniku pre vlastníkov. Plánovaný zisk z tejto témy je jeho merateľnou podobou.
+- **Ďalšie ekonomické ciele:** rast tržieb a trhového podielu, **likvidita** (platobná schopnosť), **rentabilita**, nízke náklady, prežitie a stabilita firmy.
+- **Technické ciele:** kvalita, inovácie, nové výrobky.
+- **Sociálne a spoločenské ciele:** zamestnanosť a spokojnosť zamestnancov, ochrana životného prostredia, spoločenská zodpovednosť (CSR).
+- Ciele sa môžu **dostať do rozporu** (vyššie mzdy alebo ekologickejšia výroba proti zisku) – vedenie medzi nimi hľadá rovnováhu. Neziskové organizácie zisk ako cieľ nemajú.
+
+**Rentabilita** ukazuje, ako efektívne podnik zisk dosahuje:
+
+$$\text{Rentabilita tržieb} = \frac{\text{zisk}}{\text{tržby}} \times 100\ \%$$
+
+*Príklad z výpočtu vyššie:* pri 88 zostavách je zisk 6 120 € a tržby 54 560 € → rentabilita tržieb = 6 120 : 54 560 × 100 ≈ **11,2 %** (z každého eura tržieb zostane asi 11 centov zisku).
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ vysvetliť, kedy podnik dosahuje zisk a kedy stratu — *1. Vymedzenie pojmu* · Ekonomika, 3. r.
+- ✅ vypočítať výsledok hospodárenia podniku — *3. Postup / vzorce / výpočet* · Ekonomika, 3. r.
+- ➕ uviesť ciele podniku — *Ciele podniku* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 Nulový bod je objem výroby, pri ktorom sa výnosy rovnajú nákladom; vypočíta sa ako podiel fixných nákladov a rozdielu medzi cenou a variabilnými nákladmi na jednotku. Ak chce podnik dosiahnuť konkrétny plánovaný zisk, k fixným nákladom v čitateli pripočíta požadovaný zisk. Na príklade výroby PC zostáv (FN 15 000 €, cena 620 €, VN 380 €/ks) som vypočítal nulový bod 63 ks a objem potrebný na dosiahnutie [[Zisk|zisku]] 6 000 € vo výške 88 ks mesačne.
@@ -101,3 +125,11 @@ Nulový bod je objem výroby, pri ktorom sa výnosy rovnajú nákladom; vypočí
 
 > [!question]- Prečo sa necelý kus zaokrúhľuje nahor?
 > Pri zaokrúhlení nadol by výnosy ešte nepokryli náklady a podnik by bol v strate.
+
+> [!question]- Aké ciele má podnik?
+> Hlavný: dlhodobý zisk a rast hodnoty podniku. Ďalšie: rast tržieb a podielu
+> na trhu, likvidita, rentabilita, kvalita a inovácie, spokojní zamestnanci,
+> ochrana prostredia. Ciele môžu byť v rozpore.
+
+> [!question]- Ako vypočítaš rentabilitu tržieb?
+> Zisk : tržby × 100 %. Napr. 6 120 € : 54 560 € ≈ 11,2 %.

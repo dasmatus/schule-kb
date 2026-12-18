@@ -83,6 +83,58 @@ Výrobca počítačových zostáv sa v priebehu roka stretáva so všetkými seg
 - na **poistnom trhu** si uzatvára poistenie skladu s komponentmi proti požiaru a krádeži,
 - na **devízovom trhu** nakupuje procesory a pamäte od zahraničného dodávateľa v amerických dolároch, a preto potrebuje zabezpečiť sa proti pohybu kurzu EUR/USD.
 
+## Doplnené z osnov
+
+### Kolektívne investovanie
+
+**Princíp:** veľa drobných investorov vloží peniaze do spoločného **podielového fondu**. Fond spravuje **správcovská spoločnosť** (potrebuje povolenie NBS a podlieha jej dohľadu), ktorá za peniaze nakupuje cenné papiere a iné aktíva podľa stratégie fondu. Investor za svoj vklad dostane **podielové listy** – cenné papiere, ktoré vyjadrujú jeho podiel na majetku fondu.
+
+**Hodnota podielového listu = čistá hodnota majetku fondu (majetok − záväzky) : počet vydaných podielových listov**
+
+| Výhody | Nevýhody |
+|---|---|
+| **diverzifikácia** – aj s malou sumou investor vlastní kúsok mnohých firiem a dlhopisov | **poplatky** (vstupný, za správu, niekedy výstupný) znižujú výnos |
+| **odborná správa** – o nákupoch rozhodujú profesionáli | výnos **nie je zaručený**, hodnota môže klesnúť |
+| **dostupnosť** – dá sa investovať pravidelne aj malé sumy (napr. 50 € mesačne) | podielové listy **nie sú vklady** – nechráni ich Fond ochrany vkladov |
+| **likvidita** – podielové listy otvoreného fondu sa dajú predať späť | investor neovplyvní, do čoho fond investuje |
+
+Majetok fondu je **oddelený** od majetku správcovskej spoločnosti a uložený u depozitára – ak by správcovská spoločnosť skrachovala, majetok fondu patrí podielnikom.
+
+**Druhy fondov** podľa toho, do čoho investujú: **peňažného trhu** (nízke riziko a výnos), **dlhopisové**, **akciové** (vyšší očakávaný výnos aj riziko, na dlhý horizont), **zmiešané**, **nehnuteľnostné**, **indexové** (kopírujú burzový index; obchodované na burze ako ETF). Kolektívnym investovaním sú aj **dôchodkové fondy** v II. pilieri (dôchodkové správcovské spoločnosti) a III. pilieri (doplnkové dôchodkové spoločnosti).
+
+*Príklad (modelové čísla):* Fond má majetok 12 mil. € a záväzky 0,5 mil. €, vydal 10 mil. podielových listov → hodnota podielového listu = 11,5 mil. : 10 mil. = **1,15 €**. Investor vloží 1 000 €, vstupný poplatok 2 % (20 €) → za 980 € dostane 980 : 1,15 = **852,17 podielových listov**. Za rok hodnota podielového listu stúpne o 6 % na 1,219 € → investícia má hodnotu 852,17 × 1,219 = **1 038,80 €**. Čistý výnos po poplatku je asi **3,9 %**, nie 6 %.
+
+### Sporenie a investovanie: výnos, riziko, likvidita
+
+- **Sporenie** = odkladanie časti príjmu na bezpečné miesto (bežný a sporiaci účet, termínovaný vklad, stavebné sporenie). Význam: **finančná rezerva** na nečakané výdavky (odporúča sa na niekoľko mesiacov výdavkov) a peniaze na krátkodobé ciele. Výnos je nízky, často nižší ako inflácia.
+- **Investovanie** = vloženie peňazí do aktív, ktoré môžu priniesť vyšší výnos (akcie, dlhopisy, podielové fondy, nehnuteľnosti, drahé kovy) – za cenu vyššieho rizika; slúži na **budovanie majetku** a dlhodobé ciele (bývanie, dôchodok).
+
+**Investičný trojuholník:** každá investícia sa hodnotí podľa **výnosu**, **rizika** a **likvidity** (ako rýchlo sa dá bez straty premeniť na peniaze). Všetky tri naraz v najlepšej miere mať nemožno – vyšší výnos znamená vyššie riziko alebo nižšiu likviditu.
+
+| Nástroj | Výnos | Riziko | Likvidita |
+|---|---|---|---|
+| vklad v banke | nízky (úrok) | nízke, chránený FOV do 100 000 € | vysoká (termínovaný nižšia) |
+| dlhopis | stredný (kupón) | závisí od emitenta (štát < firma) | stredná |
+| akcia | vysoký očakávaný (dividenda + rast kurzu) | vysoké, kurz kolíše | podľa trhu, väčšinou dobrá |
+| podielový fond | podľa typu fondu | podľa typu, znížené diverzifikáciou | dobrá |
+| nehnuteľnosť | stredný (nájom + rast ceny) | stredné | nízka |
+
+**Výnos akcie (%) = (dividenda + (predajná cena − kúpna cena)) : kúpna cena × 100**
+
+*Príklad:* Akcia kúpená za 50 €, dividenda 2 €, predaná za 55 € → (2 + 5) : 50 × 100 = **14 %**. Dlhopis s menovitou hodnotou 1 000 € a kupónom 4 % prináša **40 € ročne** a na konci splatnosti vrátenie 1 000 €.
+
+**Zásady budovania vlastného portfólia:** najprv rezerva, potom investície; **diverzifikovať** (nie všetko do jednej akcie ani jedného typu aktív); investovať na **dlhý horizont** a pravidelne; neinvestovať požičané peniaze; poznať poplatky; investovať len cez subjekty s povolením NBS.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ vysvetliť podstatu finančného trhu — *1. Vymedzenie pojmu* · Ekonomika, 3. r.
+- ✅ charakterizovať základnú ekonomickú funkciu finančného trhu a úlohu finančných sprostredkovateľov — *1. Vymedzenie pojmu*, *2. Členenie a charakteristika* · Ekonomika, 3. r. a Finančná gramotnosť, 2. r.
+- ✅ popísať segmenty finančného trhu — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ➕ vysvetliť využitie kolektívneho investovania — *Kolektívne investovanie* · Ekonomika, 3. r. a Finančná gramotnosť, 2. r.
+- ➕ popísať možnosti a význam sporenia, možnosti investovania a budovania majetku — *Sporenie a investovanie: výnos, riziko, likvidita* · Finančná gramotnosť, 2. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 - Finančný trh = miesto stretu dopytu a ponuky po voľných finančných prostriedkoch; cena má formu úroku, kurzu alebo poistného.
@@ -126,3 +178,20 @@ Výrobca počítačových zostáv sa v priebehu roka stretáva so všetkými seg
 
 > [!question]- Vypočítaj úrok z 10 000 € na 3 mesiace pri 6 % p. a.
 > 10 000 × 0,06 × 0,25 = 150 €; splatná suma 10 150 €.
+
+> [!question]- Čo je kolektívne investovanie a aké má výhody?
+> Investori vložia peniaze do podielového fondu, ktorý spravuje správcovská
+> spoločnosť; dostanú podielové listy. Výhody: diverzifikácia aj s malou
+> sumou, odborná správa, likvidita. Nie je chránené FOV, výnos nie je zaručený.
+
+> [!question]- Ako sa určí hodnota podielového listu?
+> (Majetok fondu − záväzky) : počet podielových listov. Napr. 11,5 mil. € :
+> 10 mil. = 1,15 €.
+
+> [!question]- Čo je investičný trojuholník?
+> Výnos, riziko a likvidita – nemožno mať všetky tri naraz v najlepšej miere.
+> Vklad: nízky výnos, nízke riziko, vysoká likvidita; akcia: vysoký očakávaný
+> výnos aj riziko.
+
+> [!question]- Akcia kúpená za 50 €, dividenda 2 €, predaná za 55 €. Aký je výnos?
+> (2 + 5) : 50 × 100 = 14 %.

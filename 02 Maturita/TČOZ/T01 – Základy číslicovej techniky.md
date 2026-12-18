@@ -138,6 +138,153 @@ ostanú len premenné, ktoré sa v nej nemenia.
 - Základný **SR obvod z hradiel NOR** má zakázaný stav `S = R = 1`; pri
   hradlách NAND sú vstupy aktívne v nule.
 
+## Doplnené z osnov
+
+### Minimalizácia Karnaughovou mapou – riešený príklad
+
+Funkcia troch premenných `f(A, B, C)` má jednotky v mintermoch 1, 3, 6, 7
+(`001`, `011`, `110`, `111`). Stĺpce mapy sa zapisujú v **Grayovom kóde**
+(`00, 01, 11, 10`), aby sa susedné políčka líšili v jednom bite:
+
+| A \ BC | 00 | 01 | 11 | 10 |
+| --- | --- | --- | --- | --- |
+| **0** | 0 | 1 | 1 | 0 |
+| **1** | 0 | 0 | 1 | 1 |
+
+- skupina `m1, m3` (A = 0, C = 1, B sa mení) → `¬A·C`
+- skupina `m7, m6` (A = 1, B = 1, C sa mení) → `A·B`
+- výsledok: `f = ¬A·C + A·B`
+
+Algebrická kontrola: `¬A¬BC + ¬ABC + ABC + AB¬C = ¬AC(¬B + B) + AB(C + ¬C) = ¬AC + AB`.
+Pravidlá: skupiny majú 1, 2, 4 alebo 8 políčok, sú čo najväčšie, môžu sa
+prekrývať a mapa sa „zatáča“ cez okraje (prvý a posledný stĺpec susedia).
+Postup návrhu: slovné zadanie → pravdivostná tabuľka → Karnaughova mapa →
+minimálny výraz → schéma z hradiel.
+
+### Realizácia logických obvodov, TTL a CMOS
+
+- **Kontaktové** logické obvody používajú spínače alebo kontakty relé:
+  AND = kontakty **v sérii**, OR = kontakty **paralelne**, NOT = rozpínací kontakt.
+  Sú pomalé a opotrebúvajú sa.
+- **Bezkontaktné** obvody sú polovodičové (hradlá v integrovaných obvodoch),
+  rýchle a bez mechanického opotrebenia. Delíme ich na kombinačné a sekvenčné.
+
+| | **TTL** (séria 74xx, 74LS) | **CMOS** (séria 4000, 74HC) |
+| --- | --- | --- |
+| prvky | bipolárne tranzistory | komplementárne MOSFET (N a P) |
+| napájanie | 5 V ± 5 % | 4000: 3 – 15 V, 74HC: 2 – 6 V |
+| úrovne vstupu | log. 0 ≤ 0,8 V, log. 1 ≥ 2,0 V | približne pod 30 % / nad 70 % napájania |
+| spotreba | vyššia, aj v kľude | v kľude takmer nulová, rastie s frekvenciou |
+| poznámka | nezapojený vstup sa správa ako log. 1 | citlivé na statickú elektrinu, nepoužitý vstup sa nesmie nechať voľný |
+
+Príklad logického IO: **7400** obsahuje štyri dvojvstupové hradlá NAND.
+
+### Dekodéry, prevodníky kódu a multiplexory
+
+**Dekodér 2 → 4** aktivuje práve jeden výstup podľa binárnej adresy:
+`Y0 = ¬A1·¬A0`, `Y1 = ¬A1·A0`, `Y2 = A1·¬A0`, `Y3 = A1·A0`.
+Integrovaný dekodér 3 → 8 je **74138**; používa sa napr. na výber pamäte alebo
+periférie podľa adresy.
+
+**Prevodník kódu** mení jeden kód na iný, napr. **BCD → 7-segment** (7447 pre
+displej so spoločnou anódou, výstupy aktívne v nule; CD4511 pre spoločnú
+katódu). Zo 4 bitov BCD vytvorí 7 signálov `a` až `g`; číslica `1` rozsvieti
+segmenty `b` a `c`.
+
+**Multiplexor 4 : 1** má dátové vstupy `D0` až `D3` a adresu `S1 S0`:
+
+`Y = ¬S1·¬S0·D0 + ¬S1·S0·D1 + S1·¬S0·D2 + S1·S0·D3`
+
+Pri `n` adresových bitoch vyberá z `2ⁿ` vstupov (74151 je 8 : 1).
+**Demultiplexor** vedie jeden vstup na výstup vybraný adresou; zapojením
+dekodéra s povoľovacím vstupom ako dátovým vstupom vznikne DX.
+
+### Aritmeticko-logická jednotka (ALU)
+
+ALU je kombinačný obvod, ktorý podľa riadiacich vstupov vykoná s dvoma
+operandmi zvolenú operáciu. Je základnou časťou procesora.
+
+- **aritmetické operácie:** sčítanie (reťaz úplných sčítačiek), odčítanie
+  cez dvojkový doplnok `A − B = A + ¬B + 1`, inkrement, dekrement,
+- **logické operácie:** AND, OR, XOR, NOT po bitoch, posuny,
+- **príznaky (flags):** `Z` – výsledok je nula, `C` – prenos z najvyššieho
+  bitu, `N/S` – záporný výsledok, `V` – pretečenie pri čísle so znamienkom.
+
+Príklad: 4-bitová ALU `5 − 3` = `0101 + 1100 + 1 = 1 0010` → výsledok `0010`
+(2), prenos sa zahodí. Klasický integrovaný obvod je 4-bitová ALU **74181**.
+
+### Klopný obvod RS z hradiel NOR a NAND
+
+Dve hradlá so spätnou väzbou (výstup jedného na vstup druhého) si pamätajú bit.
+
+| S | R | Q (z hradiel **NOR**) |
+| --- | --- | --- |
+| 0 | 0 | pamätá predchádzajúci stav |
+| 1 | 0 | 1 (nastavenie) |
+| 0 | 1 | 0 (nulovanie) |
+| 1 | 1 | zakázaný stav (`Q = ¬Q = 0`) |
+
+Pri hradlách **NAND** sú vstupy aktívne v nule (`¬S`, `¬R`): `¬S = ¬R = 1`
+drží stav, `¬S = 0` nastaví `Q = 1`, `¬R = 0` vynuluje a `¬S = ¬R = 0` je
+zakázaný stav (`Q = ¬Q = 1`). Takýto obvod je **nesynchronizovaný**
+(reaguje hneď); doplnením hodinového vstupu vznikne **synchronizovaný** RS
+obvod, ktorý mení stav len pri aktívnom hodinovom signáli.
+
+### Dekadický čítač a integrované sekvenčné obvody
+
+**Asynchrónny binárny čítač** je reťaz klopných obvodov T (alebo JK s
+`J = K = 1`); každý ďalší dostáva hodiny z výstupu predchádzajúceho, takže
+každý stupeň delí frekvenciu dvoma.
+
+**Dekadický čítač** počíta modulo 10 (`0000` až `1001`). Potrebuje 4 klopné
+obvody; keď by dosiahol `1010` (10), hradlo NAND zachytí `Q3 = Q1 = 1` a
+asynchrónne čítač vynuluje. Používa sa s dekodérom pre displeje.
+
+Bežné integrované SLO: **7474** (2× D klopný obvod), **7476** (2× JK),
+**7490** (dekadický čítač), **7493** (4-bitový binárny čítač), **74164** a
+**74HC595** (posuvné registre sériový vstup → paralelný výstup).
+
+### Astabilný, monostabilný a bistabilný klopný obvod
+
+| Typ | Stabilné stavy | Činnosť | Použitie |
+| --- | --- | --- | --- |
+| **astabilný** | žiadny | sám sa preklápa, generuje obdĺžnik | blikač, generátor hodín |
+| **monostabilný** | jeden | po spúšťacom impulze prejde na čas `t` do nestabilného stavu a vráti sa | časovanie, oneskorenie |
+| **bistabilný** | dva | stav mení len vstupný impulz | pamäť bitu (RS, D, JK) |
+
+**Astabilný klopný obvod s dvoma tranzistormi:** kolektor každého tranzistora
+je cez kondenzátor spojený s bázou druhého. Vždy vedie jeden tranzistor;
+kondenzátor sa cez bázový rezistor nabíja, až otvorí druhý tranzistor, a
+stavy sa vymenia. Perióda `T ≈ 0,69·(R1·C1 + R2·C2)`, pri symetrickom
+zapojení `T ≈ 1,4·R·C`. LED v kolektoroch blikajú striedavo.
+
+**NE555** – vývody: 1 GND, 2 TRIG (spúšťanie, prah ⅓ Ucc), 3 OUT, 4 RESET,
+5 CONT, 6 THRES (prah ⅔ Ucc), 7 DISCH (vybíjanie), 8 Ucc. V astabilnom
+zapojení `t_H = 0,693·(R1 + R2)·C`, `t_L = 0,693·R2·C`,
+`f ≈ 1,44 / ((R1 + 2·R2)·C)`. **Blikač:** `R1 = 1 kΩ`, `R2 = 68 kΩ`,
+`C = 10 µF` → `f ≈ 1,44 / (137 000 · 0,00001) ≈ 1,05 Hz`.
+
+**Schmittov klopný obvod** má dve prahové úrovne (hysteréziu): zapne pri
+vyššom prahu, vypne pri nižšom. Mení pomaly sa meniaci alebo zašumený signál
+na čistý obdĺžnik (napr. 74HC14, ošetrenie tlačidla).
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ definovať algebru logiky, logickú funkciu a základné zákony Booleovej algebry — *Logické hradlá a Booleova algebra* · Elektronika, 2. r.
+- ✅ aplikovať pravdivostnú tabuľku ako formu zápisu logickej funkcie — *Logické hradlá a Booleova algebra* · Elektronika, 2. r.
+- ➕ vysvetliť a aplikovať minimalizáciu logických funkcií algebricky a Karnaughovou mapou — *Minimalizácia Karnaughovou mapou – riešený príklad* · Elektronika, 2. r.
+- ➕ poznať typy logických obvodov (kontaktové, bezkontaktné) a charakterizovať TTL a CMOS — *Realizácia logických obvodov, TTL a CMOS* · Elektronika, 2. r.
+- ✅ vymenovať kódy výpočtovej techniky a počítať v binárnom kóde — *Binárny kód*, *Riešené príklady prevodov* · Elektronika, 2. r.
+- ✅ prevádzať medzi desiatkovou, dvojkovou, šestnástkovou sústavou a BCD, zdôvodniť použitie binárneho a hexadecimálneho kódu — *Číselné sústavy a prevody* · Elektronika, 2. r.; Sieťové technológie, 1. r.; Programovanie, 1. r.
+- ➕ popísať funkciu prevodníkov kódu, dekodérov, multiplexorov a demultiplexorov — *Dekodéry, prevodníky kódu a multiplexory* · Elektronika, 2. r.
+- ➕ popísať sčítačku a základné funkcie ALU — *Aritmeticko-logická jednotka (ALU)* (sčítačka v *Sčítačky*) · Elektronika, 2. r.; PC architektúra, 2. r.
+- ✅ charakterizovať synchronizované a nesynchronizované preklápacie obvody a klopné obvody RS, D, JK — *Sekvenčné logické obvody*, *Klopné obvody* · Elektronika, 2. r.
+- ➕ vysvetliť klopný obvod RS zostavený z hradiel NAND a NOR — *Klopný obvod RS z hradiel NOR a NAND* · Elektronika, 2. r.
+- ➕ vysvetliť asynchrónny binárny a dekadický čítač, posuvné registre a integrované SLO — *Dekadický čítač a integrované sekvenčné obvody* (posuvný register v *Čítače a registre*) · Elektronika, 2. r.
+- ➕ charakterizovať astabilné, monostabilné a bistabilné preklápacie obvody, Schmittov obvod, astabilný obvod s dvoma tranzistormi a NE555 — *Astabilný, monostabilný a bistabilný klopný obvod* · Elektronika, 3. r.; Odborná prax [CEL], 1. r.
+
 ## Krátka ústna odpoveď
 
 Číslicová technika pracuje s diskrétnymi bitmi a binárnymi kódmi. Čísla možno prevádzať medzi binárnou, osmičkovou, desiatkovou a šestnástkovou sústavou pomocou pozičných váh. Kombinačné obvody, napríklad sčítačky a multiplexory, nemajú pamäť a výstup určujú iba aktuálne vstupy. Sekvenčné obvody pamäť majú a používajú hodinový signál; ich základom sú SR, D, JK a T klopné obvody, z ktorých sa skladajú registre a čítače.
@@ -170,3 +317,37 @@ ostanú len premenné, ktoré sa v nej nemenia.
 
 > [!question]- Koľko stavov má čítač z 3 klopných obvodov?
 > `2³ = 8` stavov, počíta 0 až 7.
+
+> [!question]- Zjednoduš Karnaughovou mapou funkciu s jednotkami v mintermoch 1, 3, 6, 7.
+> Skupina `m1, m3` dá `¬A·C`, skupina `m6, m7` dá `A·B`.
+> Výsledok `f = ¬A·C + A·B`.
+
+> [!question]- Porovnaj technológie TTL a CMOS.
+> TTL: bipolárne tranzistory, napájanie 5 V, vyššia kľudová spotreba. CMOS:
+> komplementárne MOSFET, široký rozsah napájania, v kľude takmer nulová
+> spotreba, citlivé na statickú elektrinu.
+
+> [!question]- Čo robí dekodér a čo multiplexor?
+> Dekodér podľa binárnej adresy aktivuje jeden z `2ⁿ` výstupov. Multiplexor
+> podľa adresy prepojí jeden z `2ⁿ` dátových vstupov na jediný výstup.
+
+> [!question]- Aké operácie vykonáva ALU a čo sú príznaky?
+> Aritmetické (sčítanie, odčítanie cez dvojkový doplnok) a logické (AND, OR,
+> XOR, NOT, posuny). Príznaky Z, C, N, V opisujú výsledok (nula, prenos,
+> záporné číslo, pretečenie).
+
+> [!question]- Kedy je klopný obvod RS z hradiel NOR v zakázanom stave?
+> Pri `S = R = 1`, oba výstupy sú 0. Pri NAND verzii sú vstupy aktívne
+> v nule a zakázané je `¬S = ¬R = 0`.
+
+> [!question]- Ako dekadický čítač vie, že sa má vynulovať?
+> Pri stave `1010` (10) hradlo NAND zachytí `Q3 = Q1 = 1` a asynchrónne
+> vynuluje všetky klopné obvody, takže čítač počíta 0 až 9.
+
+> [!question]- Aký je rozdiel medzi astabilným, monostabilným a bistabilným obvodom?
+> Astabilný nemá stabilný stav a sám kmitá (blikač). Monostabilný má jeden
+> stabilný stav, po impulze sa na čas `t` preklopí a vráti. Bistabilný má dva
+> stabilné stavy a pamätá si bit.
+
+> [!question]- Akú frekvenciu má blikač s NE555 (R1 = 1 kΩ, R2 = 68 kΩ, C = 10 µF)?
+> `f ≈ 1,44 / ((R1 + 2·R2)·C) = 1,44 / (137 kΩ · 10 µF) ≈ 1,05 Hz`.

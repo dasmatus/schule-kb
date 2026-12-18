@@ -54,6 +54,12 @@ Postup pri čítaní a popise grafu na skúške:
 
 Výrobca počítačových komponentov pri uvádzaní novej generácie [[Grafická karta|grafických kariet]] prechádza všetkými fázami životného cyklu. Vo **fáze vývoja** firma investuje do výskumu novej čipovej architektúry a výroby prototypov, bez akéhokoľvek predaja. Vo **fáze uvedenia na trh** ponúkne novú kartu za vysokú (alebo naopak zámerne nízku, prienikovú) cenu a podporí ju masívnou reklamou, aby prekonala počiatočnú nedôveru zákazníkov k ešte neoverenému produktu. Ak sa karta osvedčí, nasleduje **fáza rastu predaja** – dopyt prudko rastie, recenzie sú pozitívne, no zároveň konkurenčný výrobca urýchlene pripravuje vlastný konkurenčný model. Vo **fáze zrelosti** je na [[Trh|trhu]] už niekoľko porovnateľných modelov od rôznych výrobcov (partnerských značiek s rovnakým čipom), ceny mierne klesajú a výrobca investuje do nových verzií ovládačov a marketingových akcií. Vo **fáze nasýtenosti** väčšina záujemcov, ktorí kartu chceli, ju už vlastní, predaj stagnuje a obchodníci ju predávajú so zľavami. Napokon vo **fáze útlmu** výrobca oznámi novú generáciu kariet a starší model postupne stiahne z výroby a z ponuky, čím sa jeho životný cyklus uzatvára.
 
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ vysvetliť úlohu marketingu v podniku – ako sa marketingové kroky (cena, reklama, inovácia) menia v jednotlivých fázach — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 Pri odpovedi treba najprv vysvetliť podstatu životného cyklu produktu ako obdobia od vývoja po stiahnutie z trhu, nakresliť graf so zvislou osou obratu a vodorovnou osou času, a následne postupne opísať všetkých šesť fáz s dôrazom na to, čo sa v každej z nich deje s obratom, [[Zisk|ziskom]], cenou a [[Konkurencia|konkurenciou]]. Odpoveď je vhodné doplniť konkrétnym príkladom produktu z odboru (napr. generácie [[Grafická karta|grafických kariet]] alebo procesorov), na ktorom sa dá jednotlivé fázy prakticky ukázať.

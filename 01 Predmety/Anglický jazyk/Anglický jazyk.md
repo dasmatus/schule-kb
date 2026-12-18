@@ -33,10 +33,6 @@ aktualizované: 2026-11-26
 - [[Towns and Places – úlohy 1, 2, 7 a 8]] — *cvičenie*
 - [[Frankenstein – Chapter V]] — *cvičenie* · porozumenie textu
 
-## Odborný anglický jazyk
-
-- [[UO – Odborný anglický jazyk]] — *učebné osnovy* · 1. ročník, technická angličtina
-
 ## Súvisiace
 
 - [[Anglické ekvivalenty]] — slovná zásoba a termíny po anglicky

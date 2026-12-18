@@ -93,6 +93,68 @@ IT firma zaoberajúca sa predajom počítačových komponentov a montážou zost
 
 Z pohľadu firmy je dôležité, že [[Priama daň|priame dane]] znižujú jej vlastný [[Zisk|hospodársky výsledok]] (zisk po zdanení), zatiaľ čo nepriame dane firma len „prevádza“ v cene tovaru od zákazníka štátu – neznižujú priamo jej zisk, ale ovplyvňujú konečnú cenu, teda konkurencieschopnosť firmy na [[Trh|trhu]].
 
+## Doplnené z osnov
+
+### Ako sa určuje a platí daň z príjmov FO a PO
+
+**Základný princíp (FO aj PO):**
+
+**Základ dane = zdaniteľné príjmy − daňové výdavky** (výdavky preukázateľne vynaložené na dosiahnutie, zabezpečenie a udržanie príjmov)
+
+**Daň = základ dane × sadzba dane**; zdaňovacím obdobím je kalendárny rok (PO môže mať hospodársky rok).
+
+| | Fyzická osoba – zamestnanec | Fyzická osoba – podnikateľ (SZČO) | Právnická osoba (s. r. o., a. s.) |
+|---|---|---|---|
+| Základ dane | hrubá mzda − poistné zamestnanca | príjmy z podnikania − výdavky (skutočné alebo paušálne – percento z príjmov s ročným stropom) | účtovný výsledok hospodárenia (výnosy − náklady) upravený o položky, ktoré zákon neuznáva |
+| Úľavy | nezdaniteľná časť na daňovníka (aj na manželku), daňový bonus na dieťa | rovnako ako zamestnanec | nemá nezdaniteľné časti |
+| Ako platí | zamestnávateľ zráža **mesačné preddavky**; po roku **ročné zúčtovanie** (zamestnanec oň požiada do 15. februára) alebo daňové priznanie typu A | **daňové priznanie typu B**, počas roka preddavky podľa poslednej známej dane | **daňové priznanie k dani z príjmov PO**, preddavky podľa poslednej známej dane |
+| Sadzby | progresívne (2025: 19 % a 25 %) | ako zamestnanec, malí podnikatelia majú zníženú sadzbu 15 % | podľa výšky príjmov (2025: 10 %, 21 %, 24 %) |
+
+**Termín:** daňové priznanie sa podáva a daň platí **do 31. marca** nasledujúceho roka; lehotu možno predĺžiť oznámením daňovému úradu o 3 mesiace (pri príjmoch zo zahraničia o 6). Sadzby a hranice sa menia – pred skúškou ich over na stránke Finančnej správy SR.
+
+*Príklad (s. r. o., sadzba 21 % podľa stavu v roku 2025):* Výnosy 400 000 €, náklady 350 000 € → VH pred zdanením 50 000 €. Daňovo neuznané náklady (napr. pokuty) 2 000 € sa pripočítajú → základ dane 52 000 €. Daň = 52 000 × 0,21 = **10 920 €**. VH po zdanení = 50 000 − 10 920 = **39 080 €** – o jeho rozdelení rozhodujú spoločníci.
+
+### Princíp DPH: daň na výstupe a odpočet na vstupe
+
+DPH odvádza štátu len **platiteľ DPH** – podnikateľ registrovaný pre DPH (povinne, keď jeho obrat prekročí zákonnú hranicu, alebo dobrovoľne).
+
+- **daň na výstupe** – DPH, ktorú platiteľ pripočíta k cene svojho predaja,
+- **daň na vstupe** – DPH, ktorú zaplatil dodávateľom pri nákupe pre svoje podnikanie; **môže si ju odpočítať**.
+
+**Daň na výstupe − daň na vstupe = vlastná daňová povinnosť** (platiteľ ju odvedie); ak je výsledok záporný, ide o **nadmerný odpočet** (štát ho platiteľovi vráti). Daňové priznanie k DPH sa podáva za mesiac alebo štvrťrok.
+
+*Príklad (sadzba 23 %, rok 2026):*
+
+| Článok reťazca | Predaj bez DPH | DPH na výstupe | DPH na vstupe | Odvedie štátu |
+|---|---|---|---|---|
+| Dodávateľ komponentov → IT firma | 400 € | 92 € | 0 € | 92 € |
+| IT firma → zákazník (hotová zostava) | 800 € | 184 € | 92 € | 92 € |
+| **Spolu štát dostane** | | | | **184 €** |
+
+Štát dostane spolu 184 € = 23 % z konečnej ceny 800 €. Každý článok zdaňuje len **pridanú hodnotu**, ktorú sám vytvoril (IT firma 800 − 400 = 400 €, z nej 92 €). Celú daň **znáša konečný spotrebiteľ**, ktorý si ju odpočítať nemôže – preto je DPH nepriama daň.
+
+### Daňový a odvodový systém
+
+Z príjmu FO sa okrem dane platia aj **odvody (poistné)**. Nie sú to dane:
+
+| | Dane | Odvody (poistné) |
+|---|---|---|
+| Povaha | neúčelové, nenávratné, bez nároku na protihodnotu | účelové – zakladajú nárok na dávky |
+| Kam idú | štátny rozpočet, obce, VÚC | **Sociálna poisťovňa** (nemocenské, dôchodkové, úrazové, garančné, v nezamestnanosti, rezervný fond solidarity) a **zdravotné poisťovne** |
+| Kto platí | daňovník (FO, PO), nepriame dane spotrebiteľ v cene | zamestnanec aj zamestnávateľ zo mzdy, SZČO zo svojho vymeriavacieho základu, štát za svojich poistencov |
+
+**Celkové zaťaženie práce** (so sadzbami a nezdaniteľnou časťou k roku 2025 ako v téme E22): pri hrubej mzde 1 000 € zaplatí zamestnávateľ navyše odvody 36,20 % → **cena práce 1 362 €**; zamestnanec dostane čistú mzdu **792,56 €**. Štát a poisťovne získajú 1 362 − 792,56 = **569,44 €**, teda asi 42 % z celkovej ceny práce. Ako štát príjmy z daní používa, rozoberá [[E19 – Štátny rozpočet a rozpočtový proces]].
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ popísať druhy daní a ich členenie (priame, nepriame, miestne) — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ✅ charakterizovať daň ako príjem štátneho rozpočtu — *1. Vymedzenie pojmu* · Ekonomika, 3. r.
+- ➕ popísať priame dane FO a PO – ako sa určuje základ dane a ako sa daň platí — *Ako sa určuje a platí daň z príjmov FO a PO* · Ekonomika, 3. r.
+- ➕ popísať nepriamu daň DPH – ako funguje odpočet a kto daň znáša — *Princíp DPH: daň na výstupe a odpočet na vstupe* · Ekonomika, 3. r.
+- ➕ rozlíšiť daňový a odvodový systém — *Daňový a odvodový systém* · Finančná gramotnosť, 2. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 - Daň = povinná, zákonom stanovená, neúčelová a nenávratná platba FO a PO štátu; dane tvoria najväčšiu časť príjmov štátneho rozpočtu.
@@ -132,3 +194,20 @@ Z pohľadu firmy je dôležité, že [[Priama daň|priame dane]] znižujú jej v
 > [!question]- Aký je vzťah medzi daňami a štátnym rozpočtom?
 > Dane tvoria asi 90 % príjmov ŠR; potreby rozpočtu ovplyvňujú výšku daňového
 > zaťaženia.
+
+> [!question]- Ako sa určí základ dane z príjmov a ako ju platí zamestnanec, živnostník a s. r. o.?
+> Príjmy − daňové výdavky. Zamestnancovi zráža preddavky zamestnávateľ (potom
+> ročné zúčtovanie), živnostník podá priznanie typu B, s. r. o. priznanie k
+> dani PO – do 31. marca.
+
+> [!question]- Ako funguje DPH u platiteľa?
+> DPH na výstupe − DPH na vstupe = vlastná daňová povinnosť (záporný výsledok
+> = nadmerný odpočet). Každý článok zdaňuje len pridanú hodnotu, celú daň
+> znáša konečný spotrebiteľ.
+
+> [!question]- Firma kúpi diely za 400 € + DPH a predá zostavu za 800 € + DPH (23 %). Koľko odvedie?
+> Výstup 184 € − vstup 92 € = 92 €.
+
+> [!question]- Aký je rozdiel medzi daňou a odvodom?
+> Daň je neúčelová a ide do rozpočtov (ŠR, obce, VÚC). Odvod je účelové
+> poistné do Sociálnej a zdravotných poisťovní a zakladá nárok na dávky.
