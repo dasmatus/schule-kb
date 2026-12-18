@@ -85,6 +85,7 @@ export default {
         logo: { alt: '', src: 'img/favicon.svg' },
         items: [
           { to: '/maturita', label: 'Maturita', position: 'left' },
+          { to: '/externa-maturita', label: 'Externá maturita', position: 'left' },
           { to: '/pojmy', label: 'Pojmy', position: 'left' },
           { to: '/mapy', label: 'Mapy', position: 'left' },
           { to: '/karticky', label: 'Kartičky', position: 'left' },
