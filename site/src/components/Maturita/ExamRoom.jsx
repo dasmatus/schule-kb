@@ -1,0 +1,415 @@
+// The exam room: the whole window, like the desk on the day. Left, the
+// official test from NIVaM's server, opened at the right page: the text a
+// task works with stays pinned on top until the next text begins, the tasks
+// sit under it, and a strip under them takes answers marked "in the test"
+// first, as with a pencil in the booklet. Right, the answer sheet, which is
+// all that counts. After handing in, the key takes the left side and every
+// answer on the sheet gets a tick or not. As on the real maturita, no score
+// shows until the very end: only "Vyhodnotiť" reveals it, and then the
+// checking is closed.
+import React, { useEffect, useMemo, useState } from 'react';
+import clsx from 'clsx';
+import AnswerSheet from './AnswerSheet';
+import { answerText, draftText, transfer } from './marks';
+import { PASS_EC } from './data';
+import { clock, fmtPct, scoreSheet } from './score';
+import { elapsedSec, todayKey } from './store';
+import styles from './exam.module.css';
+
+function useTick(on) {
+  const [, setTick] = useState(0);
+  useEffect(() => {
+    if (!on) return undefined;
+    const id = setInterval(() => setTick((t) => t + 1), 500);
+    return () => clearInterval(id);
+  }, [on]);
+}
+
+// Phones and some tablets cannot show a PDF inside a page: link it instead.
+function usePdfInline() {
+  const [ok, setOk] = useState(true);
+  useEffect(() => {
+    if (typeof navigator !== 'undefined' && navigator.pdfViewerEnabled === false) setOk(false);
+  }, []);
+  return ok;
+}
+
+const at = (url, page) => `${url}#page=${page}&view=FitH&navpanes=0`;
+
+function PdfPane({ url, page, title, inline, className, children }) {
+  return (
+    <section className={clsx(styles.pane, className)} aria-label={title}>
+      <header className={styles.paneHead}>
+        <span className={styles.paneTitle}>{title}</span>
+        {page && <span className={styles.paneMeta}>strana {page}</span>}
+        <a className={styles.paneOpen} href={at(url, page ?? 1)} target="_blank" rel="noopener noreferrer">otvoriť ↗</a>
+      </header>
+      {children}
+      {inline ? (
+        <iframe key={`${url}#${page}`} className={styles.pdf} src={at(url, page ?? 1)} title={title} />
+      ) : (
+        <div className={styles.noPdf}>
+          <p>Tento prehliadač nevie ukázať PDF priamo v stránke.</p>
+          <a className={styles.btn} href={at(url, page ?? 1)} target="_blank" rel="noopener noreferrer">
+            Otvoriť {title.toLowerCase()} (strana {page ?? 1})
+          </a>
+        </div>
+      )}
+    </section>
+  );
+}
+
+const CHIPS = { tf: 'AB', para: 'abcde' };
+
+function DraftItem({ item, draft, sheetValue, onDraft, current, onPick }) {
+  const onSheet = answerText(item, sheetValue);
+  const inTest = draftText(item, draft);
+  const pending = inTest && inTest !== onSheet;
+  const chip = (letter, on, pick) => (
+    <button key={letter} type="button" className={clsx(styles.chip, on && styles.chipOn)} aria-pressed={on} onClick={pick}>
+      {letter}
+    </button>
+  );
+  let field;
+  if (item.kind === 'choice') {
+    field = item.opts.split('').map((l) => chip(l, draft === l, () => onDraft(draft === l ? null : l)));
+  } else if (item.kind === 'tfpara') {
+    field = Object.entries(CHIPS).map(([key, letters]) => (
+      <span key={key} className={styles.chipGroup}>
+        {letters.split('').map((l) => chip(l, draft?.[key] === l, () => onDraft({ ...draft, [key]: draft?.[key] === l ? undefined : l })))}
+      </span>
+    ));
+  } else {
+    field = (
+      <input
+        className={styles.draftInput}
+        value={draft ?? ''}
+        placeholder="…"
+        aria-label={`Predbežná odpoveď na úlohu ${item.n}`}
+        spellCheck={false}
+        autoComplete="off"
+        inputMode={item.kind === 'number' ? 'decimal' : undefined}
+        maxLength={item.kind === 'order' ? 1 : 60}
+        onChange={(e) => onDraft(e.target.value)}
+      />
+    );
+  }
+  return (
+    <div className={clsx(styles.draft, current && styles.draftCurrent)}>
+      <button type="button" className={styles.draftNum} onClick={onPick} title="Ukázať na hárku">{item.n}</button>
+      <span className={styles.draftField}>{field}</span>
+      <span
+        className={clsx(styles.draftState, pending && styles.draftPending)}
+        title={pending ? `Na hárku ${onSheet ? `je ${onSheet}` : 'nie je nič'}` : onSheet ? 'Na hárku' : ''}
+      >
+        {pending ? '→' : onSheet && inTest ? '✓' : ''}
+      </span>
+    </div>
+  );
+}
+
+function DraftStrip({ group, run, set, cur, setCur }) {
+  const drafts = run.draft ?? {};
+  const sheet = run.sheet ?? {};
+  const pending = group.items.filter((i) => {
+    const d = draftText(i, drafts[i.n]);
+    return d && d !== answerText(i, sheet[i.n]);
+  });
+  const [refused, setRefused] = useState([]);
+  useEffect(() => setRefused([]), [group.id]);
+  const copy = () => {
+    const no = [];
+    const changed = {};
+    for (const i of pending) {
+      const v = transfer(i, sheet[i.n], drafts[i.n]);
+      if (v == null) no.push(i.n);
+      else changed[i.n] = v;
+    }
+    set((r) => ({ ...r, sheet: { ...(r.sheet ?? {}), ...changed } }));
+    setRefused(no);
+  };
+  return (
+    <section className={styles.strip} aria-label="Predbežné odpovede v teste">
+      <header className={styles.stripHead}>
+        <span>
+          <strong>V teste</strong>
+          <span className={styles.paneMeta}> · predbežne, ako ceruzkou v zadaní; počíta sa len hárok</span>
+        </span>
+        <button type="button" className={styles.btnSmall} disabled={!pending.length} onClick={copy}>
+          Prepísať do hárka{pending.length ? ` (${pending.length})` : ''}
+        </button>
+      </header>
+      {refused.length > 0 && (
+        <p className={styles.warn}>
+          Úlohy {refused.join(', ')}: riadok na hárku už bol raz vrátený, ďalšia oprava by na skutočnom hárku neplatila.
+        </p>
+      )}
+      <div className={styles.drafts}>
+        {group.items.map((i) => (
+          <DraftItem
+            key={i.n}
+            item={i}
+            draft={drafts[i.n]}
+            sheetValue={sheet[i.n]}
+            current={cur === i.n}
+            onPick={() => setCur(i.n)}
+            onDraft={(v) => set((r) => ({ ...r, draft: { ...(r.draft ?? {}), [i.n]: v } }))}
+          />
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function GroupNav({ layout, cur, setCur, values, label }) {
+  const active = layout.groupOf(cur).id;
+  return (
+    <nav className={styles.nav} aria-label={label}>
+      {layout.groups.map((g) => {
+        const done = g.items.filter((i) => answerText(i, values[i.n])).length;
+        return (
+          <button
+            type="button"
+            key={g.id}
+            className={clsx(styles.navItem, g.id === active && styles.navOn)}
+            aria-current={g.id === active ? 'step' : undefined}
+            title={g.label}
+            onClick={() => setCur(g.items[0].n)}
+          >
+            <span>{g.short}</span>
+            <span className={clsx(styles.navCount, done === g.items.length && styles.navDone)}>{done}/{g.items.length}</span>
+          </button>
+        );
+      })}
+    </nav>
+  );
+}
+
+function LeftWriting({ subject, test, layout, run, set, inline }) {
+  const cur = run.cur ?? 1;
+  const setCur = (n) => set((r) => ({ ...r, cur: n }));
+  const group = layout.groupOf(cur);
+  const item = layout.byN.get(cur);
+  const showFormulas = layout.formulas && run.formulas;
+  const top = group.text
+    ? { page: group.text.page, title: group.text.label }
+    : showFormulas ? { page: layout.formulas, title: 'Prehľad vzťahov' } : null;
+  return (
+    <div className={styles.left}>
+      <div className={styles.leftBar}>
+        <GroupNav layout={layout} cur={cur} setCur={setCur} values={run.sheet ?? {}} label={subject.id === 'sjl' ? 'Ukážky' : 'Časti testu'} />
+        {layout.formulas && (
+          <button type="button" className={clsx(styles.btnSmall, run.formulas && styles.btnOn)} aria-pressed={!!run.formulas}
+            onClick={() => set((r) => ({ ...r, formulas: !r.formulas }))}>
+            Prehľad vzťahov
+          </button>
+        )}
+      </div>
+      {top && <PdfPane className={styles.paneTop} url={test.test} page={top.page} title={top.title} inline={inline} />}
+      <PdfPane
+        className={styles.paneTask}
+        url={test.test}
+        page={item.page}
+        title={group.audio ? `${group.label} – úlohy` : `${group.text ? 'Úlohy' : group.label} – úloha ${cur}`}
+        inline={inline}
+      />
+      <DraftStrip group={group} run={run} set={set} cur={cur} setCur={setCur} />
+    </div>
+  );
+}
+
+// the end of it all: the score, part by part where the parts weigh alike
+function Result({ subject, run, result, spent }) {
+  const lv = subject.levels[run.level];
+  return (
+    <section className={clsx(styles.left, styles.result)} aria-label="Výsledok">
+      <p className={styles.resultKicker}>Výsledok cvičného testu</p>
+      <p className={clsx(styles.resultPct, result.passed ? styles.hit : styles.miss)}>{fmtPct(result.pct)}</p>
+      <p className={styles.resultVerdict}>
+        {result.passed
+          ? `Viac ako ${PASS_EC} %: externá časť by bola úspešná.`
+          : `Na úspech v externej časti treba viac ako ${PASS_EC} %.`}
+      </p>
+      <dl className={styles.resultFacts}>
+        <dt>Body</dt>
+        <dd>{result.got} z {result.of}</dd>
+        {result.parts && lv.parts.map((p, i) => (
+          <React.Fragment key={p.label}>
+            <dt>{p.label}</dt>
+            <dd>{fmtPct(result.parts[i])}</dd>
+          </React.Fragment>
+        ))}
+        <dt>Čas písania</dt>
+        <dd>{Math.round(spent / 60)} z {lv.minutes} minút</dd>
+      </dl>
+      {result.parts && <p className={styles.paneMeta}>Každá časť váži tretinou, preto sa percentá nerátajú z bodov.</p>}
+      <p className={styles.paneMeta}>
+        Vpravo ostáva tvoj hárok s opravou. Výsledok je uložený v histórii tohto prehliadača.
+      </p>
+    </section>
+  );
+}
+
+function confirmHandIn(layout, run) {
+  const sheet = run.sheet ?? {};
+  const empty = layout.items.filter((i) => !answerText(i, sheet[i.n])).length;
+  const stranded = layout.items.filter((i) => {
+    const d = draftText(i, run.draft?.[i.n]);
+    return d && d !== answerText(i, sheet[i.n]);
+  }).length;
+  if (!empty && !stranded) return true;
+  const lines = ['Odovzdať test?'];
+  if (stranded) lines.push(`${stranded} odpovedí máš len v teste, nie na hárku. Na maturite by sa nerátali.`);
+  if (empty) lines.push(`${empty} políčok na hárku je prázdnych.`);
+  return window.confirm(lines.join('\n\n'));
+}
+
+export default function ExamRoom({ subject, run, test, layout, update }) {
+  const inline = usePdfInline();
+  const lv = subject.levels[run.level];
+  const writing = run.phase === 'writing';
+  const done = run.phase === 'result';
+  const paused = run.pausedAt != null;
+  useTick(writing && !paused);
+
+  useEffect(() => {
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => { document.body.style.overflow = prev; };
+  }, []);
+
+  const set = (fn) => update((s) => ({ ...s, runs: { ...s.runs, [subject.id]: fn(s.runs[subject.id]) } }));
+  const drop = () => update((s) => {
+    const runs = { ...s.runs };
+    delete runs[subject.id];
+    return { ...s, runs };
+  });
+
+  const spent = elapsedSec(run);
+  const left = lv.minutes * 60 - spent;
+  const over = left <= 0;
+  const values = run.sheet ?? {};
+  const filled = layout.items.filter((i) => answerText(i, values[i.n])).length;
+  const right = useMemo(() => new Set(run.right ?? []), [run.right]);
+  const score = scoreSheet(lv, right);
+  const title = `${subject.short}${run.level ? ` ${run.level}` : ''} · test ${run.year}`;
+
+  const pause = () => set((r) => ({ ...r, pausedAt: Date.now() }));
+  const resume = () => set((r) => ({ ...r, pausedMs: (r.pausedMs ?? 0) + Date.now() - r.pausedAt, pausedAt: null }));
+  const handIn = () => {
+    if (!confirmHandIn(layout, run)) return;
+    set((r) => ({ ...r, phase: 'checking', stoppedAt: r.pausedAt ?? Date.now(), pausedAt: null, cur: 1 }));
+  };
+  const quit = () => {
+    if (window.confirm(writing ? 'Zrušiť test? Odpovede z hárka sa zahodia.' : 'Zahodiť opravu? Výsledok sa neuloží.')) drop();
+  };
+  const toggleRight = (n) => set((r) => {
+    const next = new Set(r.right ?? []);
+    if (next.has(n)) next.delete(n); else next.add(n);
+    return { ...r, right: Array.from(next).sort((a, b) => a - b) };
+  });
+  // seal the checking, keep the score and show it for the first time
+  const evaluate = () => {
+    if (!window.confirm('Vyhodnotiť? Potom sa oprava už nedá meniť.')) return;
+    const result = {
+      pct: score.pct, got: score.got, of: score.of, passed: score.passed,
+      parts: score.parts.length > 1 ? score.parts.map((p) => p.pct) : undefined,
+    };
+    update((s) => {
+      const r = s.runs[subject.id];
+      const entry = {
+        subject: subject.id, level: r.level, year: r.year, day: todayKey(),
+        pct: result.pct, got: result.got, of: result.of, parts: result.parts,
+        minutes: Math.round(elapsedSec(r) / 60),
+      };
+      return {
+        ...s,
+        runs: { ...s.runs, [subject.id]: { ...r, phase: 'result', result } },
+        history: [entry, ...s.history].slice(0, 100),
+      };
+    });
+  };
+  const checked = right.size;
+
+  return (
+    <div className={styles.room} role="dialog" aria-modal="true" aria-label={`Cvičná maturita ${title}`}>
+      <header className={styles.top}>
+        <span className={styles.topTitle}>
+          <strong>{title}</strong>
+          <span>{writing ? 'píšeš' : done ? 'vyhodnotené' : 'oprava podľa kľúča'}</span>
+        </span>
+        {writing ? (
+          <>
+            <span className={clsx(styles.topClock, over && styles.over, paused && styles.dim)} role="timer" aria-live="off">
+              {over ? `+${clock(-left)}` : clock(left)}
+            </span>
+            <span className={styles.topBar} aria-hidden><span style={{ width: `${Math.min(100, (100 * spent) / (lv.minutes * 60))}%` }} /></span>
+            <span className={styles.topMeta}>na hárku {filled}/{layout.items.length}</span>
+            {test.audio && (
+              <audio className={styles.audio} controls preload="none" src={test.audio}>
+                <a href={test.audio}>nahrávka</a>
+              </audio>
+            )}
+            <span className={styles.topActions}>
+              {paused
+                ? <button type="button" className={styles.btn} onClick={resume}>Pokračovať</button>
+                : <button type="button" className={styles.btn} onClick={pause}>Pauza</button>}
+              <button type="button" className={styles.btnPrimary} onClick={handIn}>Odovzdať</button>
+              <button type="button" className={styles.btnGhost} onClick={quit} aria-label="Zrušiť test">✕</button>
+            </span>
+          </>
+        ) : done ? (
+          <span className={styles.topActions}>
+            <button type="button" className={styles.btnPrimary} onClick={drop}>Zavrieť</button>
+          </span>
+        ) : (
+          <>
+            <span className={styles.topMeta}>
+              odklikaných {checked} z {layout.items.length} · výsledok uvidíš až po vyhodnotení
+            </span>
+            <span className={styles.topActions}>
+              <button type="button" className={styles.btnPrimary} onClick={evaluate}>Vyhodnotiť</button>
+              <button type="button" className={styles.btnGhost} onClick={quit} aria-label="Zahodiť opravu">✕</button>
+            </span>
+          </>
+        )}
+      </header>
+
+      <div className={clsx(styles.main, paused && styles.blurred)}>
+        {writing && <LeftWriting subject={subject} test={test} layout={layout} run={run} set={set} inline={inline} />}
+        {done && <Result subject={subject} run={run} result={run.result} spent={spent} />}
+        {!writing && !done && (
+          <div className={styles.left}>
+            <PdfPane className={styles.paneTask} url={test.key} page={1} title="Kľúč správnych odpovedí" inline={inline}>
+              <p className={styles.paneNote}>
+                Kľúč býva pre viac verzií testu: hľadaj stĺpec s kódom <strong>{test.code}</strong>. Prejdi hárok riadok
+                po riadku a odklikni ✓ každú odpoveď, ktorú kľúč uznáva. Prázdne a neplatné riadky sú 0 bodov.
+              </p>
+            </PdfPane>
+          </div>
+        )}
+        <div className={styles.right}>
+          <AnswerSheet
+            layout={layout}
+            code={test.code}
+            subjectTitle={`${subject.title}${run.level ? ` ${run.level}` : ''}`}
+            values={values}
+            mode={writing ? 'write' : done ? 'result' : 'check'}
+            cur={run.cur ?? 1}
+            setCur={(n) => set((r) => ({ ...r, cur: n }))}
+            onChange={(n, v) => set((r) => ({ ...r, sheet: { ...(r.sheet ?? {}), [n]: v } }))}
+            right={right}
+            onRight={toggleRight}
+          />
+        </div>
+      </div>
+
+      {paused && (
+        <div className={styles.pauseCover}>
+          <p>Pozastavené. Na maturite hodiny nestoja.</p>
+          <button type="button" className={styles.btnPrimary} onClick={resume}>Pokračovať</button>
+        </div>
+      )}
+    </div>
+  );
+}

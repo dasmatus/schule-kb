@@ -10,7 +10,8 @@
 // /karticky by src/pages/karticky.jsx).
 //
 // Output (all gitignored): docs/, static/attachments/, src/data/canvas/,
-// src/data/leitner.json, src/data/synonyms.json
+// src/data/leitner.json, src/data/synonyms.json, src/data/routes.json (note
+// title -> route, for the React pages that link into the notes)
 
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -27,6 +28,7 @@ const OUT_ATT = path.join(SITE, 'static', 'attachments');
 const OUT_CANVAS = path.join(SITE, 'src', 'data', 'canvas');
 const OUT_DECK = path.join(SITE, 'src', 'data', 'leitner.json');
 const OUT_SYNONYMS = path.join(SITE, 'src', 'data', 'synonyms.json');
+const OUT_ROUTES = path.join(SITE, 'src', 'data', 'routes.json');
 
 const REPO_URL =
   process.env.GITHUB_SERVER_URL && process.env.GITHUB_REPOSITORY
@@ -922,6 +924,7 @@ const deckJson = JSON.stringify({ subjects: SUBJECTS.filter((s) => deckThemes.so
 fs.writeFileSync(OUT_DECK, deckJson);
 const synonyms = buildSynonyms(deckCards, VAULT);
 fs.writeFileSync(OUT_SYNONYMS, JSON.stringify(synonyms));
+fs.writeFileSync(OUT_ROUTES, JSON.stringify(Object.fromEntries([...notes.values()].map((n) => [n.base, n.route]))));
 
 const imgs = [...attachments.values()].filter((a) => a.published).length;
 console.log(`vault → docs: ${notes.size} notes, ${canvases.length} canvases, ${imgs} images, ${deckCards.length} cards, ${synonyms.length} synonym groups (${VAULT})`);
