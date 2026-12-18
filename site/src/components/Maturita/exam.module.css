@@ -386,7 +386,8 @@
   cursor: pointer;
 }
 
-.box:disabled { cursor: default; }
+.box:disabled,
+.tick:disabled { cursor: default; }
 .box:not(:disabled):hover { background: #f1f1f1; }
 
 /* a cross drawn by hand, corner to corner */
@@ -508,3 +509,28 @@
 
 .paper .warn { padding: 0; color: #b3261e; }
 .row_number { align-items: flex-start; }
+
+/* the result, shown only after "Vyhodnotiť" */
+.result {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  gap: 0.6rem;
+}
+
+.result p { margin: 0; }
+.resultKicker { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--soft); }
+.resultPct { font-size: clamp(3.5rem, 9vw, 6rem); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.resultVerdict { font-size: 1.05rem; font-weight: 600; }
+
+.resultFacts {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 0.3rem 1.4rem;
+  margin: 0.8rem 0 0.4rem;
+  text-align: left;
+}
+
+.resultFacts dt { color: var(--soft); }
+.resultFacts dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }

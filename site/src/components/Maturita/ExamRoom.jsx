@@ -4,11 +4,14 @@
 // sit under it, and a strip under them takes answers marked "in the test"
 // first, as with a pencil in the booklet. Right, the answer sheet, which is
 // all that counts. After handing in, the key takes the left side and every
-// answer on the sheet gets a tick or not.
+// answer on the sheet gets a tick or not. As on the real maturita, no score
+// shows until the very end: only "Vyhodnotiť" reveals it, and then the
+// checking is closed.
 import React, { useEffect, useMemo, useState } from 'react';
 import clsx from 'clsx';
 import AnswerSheet from './AnswerSheet';
 import { answerText, draftText, transfer } from './marks';
+import { PASS_EC } from './data';
 import { clock, fmtPct, scoreSheet } from './score';
 import { elapsedSec, todayKey } from './store';
 import styles from './exam.module.css';
@@ -215,6 +218,38 @@ function LeftWriting({ subject, test, layout, run, set, inline }) {
   );
 }
 
+// the end of it all: the score, part by part where the parts weigh alike
+function Result({ subject, run, result, spent }) {
+  const lv = subject.levels[run.level];
+  return (
+    <section className={clsx(styles.left, styles.result)} aria-label="Výsledok">
+      <p className={styles.resultKicker}>Výsledok cvičného testu</p>
+      <p className={clsx(styles.resultPct, result.passed ? styles.hit : styles.miss)}>{fmtPct(result.pct)}</p>
+      <p className={styles.resultVerdict}>
+        {result.passed
+          ? `Viac ako ${PASS_EC} %: externá časť by bola úspešná.`
+          : `Na úspech v externej časti treba viac ako ${PASS_EC} %.`}
+      </p>
+      <dl className={styles.resultFacts}>
+        <dt>Body</dt>
+        <dd>{result.got} z {result.of}</dd>
+        {result.parts && lv.parts.map((p, i) => (
+          <React.Fragment key={p.label}>
+            <dt>{p.label}</dt>
+            <dd>{fmtPct(result.parts[i])}</dd>
+          </React.Fragment>
+        ))}
+        <dt>Čas písania</dt>
+        <dd>{Math.round(spent / 60)} z {lv.minutes} minút</dd>
+      </dl>
+      {result.parts && <p className={styles.paneMeta}>Každá časť váži tretinou, preto sa percentá nerátajú z bodov.</p>}
+      <p className={styles.paneMeta}>
+        Vpravo ostáva tvoj hárok s opravou. Výsledok je uložený v histórii tohto prehliadača.
+      </p>
+    </section>
+  );
+}
+
 function confirmHandIn(layout, run) {
   const sheet = run.sheet ?? {};
   const empty = layout.items.filter((i) => !answerText(i, sheet[i.n])).length;
@@ -233,6 +268,7 @@ export default function ExamRoom({ subject, run, test, layout, update }) {
   const inline = usePdfInline();
   const lv = subject.levels[run.level];
   const writing = run.phase === 'writing';
+  const done = run.phase === 'result';
   const paused = run.pausedAt != null;
   useTick(writing && !paused);
 
@@ -272,24 +308,35 @@ export default function ExamRoom({ subject, run, test, layout, update }) {
     if (next.has(n)) next.delete(n); else next.add(n);
     return { ...r, right: Array.from(next).sort((a, b) => a - b) };
   });
-  const save = () => update((s) => {
-    const runs = { ...s.runs };
-    delete runs[subject.id];
-    const entry = {
-      subject: subject.id, level: run.level, year: run.year, day: todayKey(),
-      pct: score.pct, got: score.got, of: score.of,
+  // seal the checking, keep the score and show it for the first time
+  const evaluate = () => {
+    if (!window.confirm('Vyhodnotiť? Potom sa oprava už nedá meniť.')) return;
+    const result = {
+      pct: score.pct, got: score.got, of: score.of, passed: score.passed,
       parts: score.parts.length > 1 ? score.parts.map((p) => p.pct) : undefined,
-      minutes: Math.round(elapsedSec(run) / 60),
     };
-    return { ...s, runs, history: [entry, ...s.history].slice(0, 100) };
-  });
+    update((s) => {
+      const r = s.runs[subject.id];
+      const entry = {
+        subject: subject.id, level: r.level, year: r.year, day: todayKey(),
+        pct: result.pct, got: result.got, of: result.of, parts: result.parts,
+        minutes: Math.round(elapsedSec(r) / 60),
+      };
+      return {
+        ...s,
+        runs: { ...s.runs, [subject.id]: { ...r, phase: 'result', result } },
+        history: [entry, ...s.history].slice(0, 100),
+      };
+    });
+  };
+  const checked = right.size;
 
   return (
     <div className={styles.room} role="dialog" aria-modal="true" aria-label={`Cvičná maturita ${title}`}>
       <header className={styles.top}>
         <span className={styles.topTitle}>
           <strong>{title}</strong>
-          <span>{writing ? 'píšeš' : 'oprava podľa kľúča'}</span>
+          <span>{writing ? 'píšeš' : done ? 'vyhodnotené' : 'oprava podľa kľúča'}</span>
         </span>
         {writing ? (
           <>
@@ -311,14 +358,17 @@ export default function ExamRoom({ subject, run, test, layout, update }) {
               <button type="button" className={styles.btnGhost} onClick={quit} aria-label="Zrušiť test">✕</button>
             </span>
           </>
+        ) : done ? (
+          <span className={styles.topActions}>
+            <button type="button" className={styles.btnPrimary} onClick={drop}>Zavrieť</button>
+          </span>
         ) : (
           <>
-            <span className={clsx(styles.topClock, score.passed ? styles.hit : styles.miss)}>{fmtPct(score.pct)}</span>
             <span className={styles.topMeta}>
-              {score.got} / {score.of} bodov{lv.weighting === 'parts' ? ' · časti vážia rovnako' : ''} · písal si {Math.round(spent / 60)} min
+              odklikaných {checked} z {layout.items.length} · výsledok uvidíš až po vyhodnotení
             </span>
             <span className={styles.topActions}>
-              <button type="button" className={styles.btnPrimary} onClick={save}>Uložiť výsledok</button>
+              <button type="button" className={styles.btnPrimary} onClick={evaluate}>Vyhodnotiť</button>
               <button type="button" className={styles.btnGhost} onClick={quit} aria-label="Zahodiť opravu">✕</button>
             </span>
           </>
@@ -326,9 +376,9 @@ export default function ExamRoom({ subject, run, test, layout, update }) {
       </header>
 
       <div className={clsx(styles.main, paused && styles.blurred)}>
-        {writing ? (
-          <LeftWriting subject={subject} test={test} layout={layout} run={run} set={set} inline={inline} />
-        ) : (
+        {writing && <LeftWriting subject={subject} test={test} layout={layout} run={run} set={set} inline={inline} />}
+        {done && <Result subject={subject} run={run} result={run.result} spent={spent} />}
+        {!writing && !done && (
           <div className={styles.left}>
             <PdfPane className={styles.paneTask} url={test.key} page={1} title="Kľúč správnych odpovedí" inline={inline}>
               <p className={styles.paneNote}>
@@ -344,7 +394,7 @@ export default function ExamRoom({ subject, run, test, layout, update }) {
             code={test.code}
             subjectTitle={`${subject.title}${run.level ? ` ${run.level}` : ''}`}
             values={values}
-            mode={writing ? 'write' : 'check'}
+            mode={writing ? 'write' : done ? 'result' : 'check'}
             cur={run.cur ?? 1}
             setCur={(n) => set((r) => ({ ...r, cur: n }))}
             onChange={(n, v) => set((r) => ({ ...r, sheet: { ...(r.sheet ?? {}), [n]: v } }))}

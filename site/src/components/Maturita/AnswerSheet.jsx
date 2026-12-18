@@ -2,7 +2,8 @@
 // to cross, fields to write in, and for maths digit cells around a printed
 // decimal comma. While writing it follows the official rules for changing an
 // answer (see marks.js); while checking it shows what the scanner would read
-// and takes a tick for every answer the key accepts.
+// and takes a tick for every answer the key accepts; once evaluated it is
+// only shown.
 import React, { useEffect, useRef } from 'react';
 import clsx from 'clsx';
 import { answerText, cleanNumber, clickBox, isSpent, numberCells, numberWarning } from './marks';
@@ -63,7 +64,7 @@ function Row({ item, value, mode, onChange, current, onFocus, right, onRight }) 
   useEffect(() => {
     if (current) ref.current?.scrollIntoView({ block: 'nearest' });
   }, [current]);
-  const readOnly = mode === 'check';
+  const readOnly = mode !== 'write';
   const shown = answerText(item, value);
   const spent = item.kind === 'choice' ? isSpent(value) : item.kind === 'tfpara' && (isSpent(value?.tf) || isSpent(value?.para));
 
@@ -127,6 +128,7 @@ function Row({ item, value, mode, onChange, current, onFocus, right, onRight }) 
             className={clsx(styles.tick, right && styles.tickOn)}
             aria-pressed={!!right}
             aria-label={`Úloha ${item.n} je správne`}
+            disabled={mode === 'result'}
             onClick={onRight}
           >
             ✓
@@ -159,7 +161,7 @@ const fives = (items) => items.reduce((acc, it, i) => {
 
 // narrowest column a run's rows fit in, in rem
 function columnWidth(item, mode) {
-  const check = mode === 'check' ? 6 : 0;
+  const check = mode === 'write' ? 0 : 6;
   if (item.kind === 'choice') return 2.6 + 1.75 * item.opts.length + check + 1;
   if (item.kind === 'tfpara') return 2.6 + 1.75 * 7 + 1.2 + check + 1;
   if (item.kind === 'order') return 2.6 + 3 + check + 1;
