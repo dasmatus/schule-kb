@@ -20,6 +20,9 @@ aktualizované: 2026-12-17
 > **Definícia jazyka** a **porovnanie rozdielu medzi SJ a CJ** (slovenčinou
 > a češtinou). Patrí k téme [[J29 – Jazyk a reč – vývin, jazykové rodiny]];
 > nárečia k [[J30 – Národný jazyk a jeho formy]].
+>
+> Na konci každej časti sú **kartičky** (otázka – odpoveď); na webe sa dajú
+> precvičovať v Leitnerovej krabici.
 
 ## 1. Čo je jazyk
 
@@ -29,6 +32,14 @@ slovenčina.
 
 **[[písmo|Písmo]]** je sústava grafických znakov, ktorými jazyk zaznamenávame.
 Súčasnú slovenčinu zapisujeme **[[latinka|latinkou]]**.
+
+> [!question]- Čo je jazyk?
+> Sústava znakov a pravidiel, pomocou ktorých sa ľudia dorozumievajú
+> a vyjadrujú svoje myšlienky, pocity a skúsenosti.
+
+> [!question]- Čo je písmo a akým písmom píšeme slovenčinu?
+> Sústava grafických znakov, ktorými jazyk zaznamenávame; slovenčinu píšeme
+> latinkou.
 
 ## 2. Druhy písma a príklady
 
@@ -49,6 +60,32 @@ aj v západnom Iráne.
 >
 > **fénické písmo → grécke písmo → etruské písmo → latinka → slovenská abeceda**
 
+> [!question]- Čo je piktogram?
+> Obrazový znak, ktorý pripomína to, čo označuje (kresba ryby = ryba).
+
+> [!question]- Čo sú hieroglyfy?
+> Znaky staroegyptského písma; niektoré označovali celé slovo, iné hlásku
+> alebo skupinu hlások.
+
+> [!question]- Kto používal klinové písmo a na čo sa písalo?
+> Sumeri v južnej Mezopotámii (dnešný Irak, medzi Tigrisom a Eufratom); znaky
+> sa vtláčali do hlinených tabuliek.
+
+> [!question]- Medzi ktorými riekami ležala Mezopotámia?
+> Medzi Tigrisom a Eufratom (dnešný Irak).
+
+> [!question]- Koľko znakov malo fénické písmo?
+> 22, len pre spoluhlásky.
+
+> [!question]- Z ktorého písma vychádzala grécka abeceda?
+> Z fénického písma.
+
+> [!question]- Ako vznikla latinka?
+> Fénické písmo → grécke → etruské → latinka → slovenská abeceda.
+
+> [!question]- Nadväzujú hieroglyfy a klinové písmo na seba?
+> Nie, boli to dva samostatné systémy.
+
 ## 3. Hlaholika, staroslovienčina, cyrilika a azbuka
 
 | Pojem | Odpoveď na skúšanie |
@@ -62,6 +99,23 @@ aj v západnom Iráne.
 > Cyril vytvoril **hlaholiku** a spolu s Metodom prekladal texty do
 > **staroslovienčiny**. Hlaholika je **písmo**, staroslovienčina je **jazyk**.
 
+> [!question]- Kto vytvoril hlaholiku a kedy?
+> Konštantín-Cyril v 9. storočí; je to najstaršie známe slovanské písmo.
+
+> [!question]- Čo je staroslovienčina?
+> Prvý slovanský spisovný jazyk; Cyril a Metod v ňom prekladali náboženské
+> texty na misii na Veľkej Morave.
+
+> [!question]- Aký je rozdiel medzi hlaholikou a staroslovienčinou?
+> Hlaholika je písmo (vytvoril ho Konštantín-Cyril), staroslovienčina je jazyk
+> (prvý slovanský spisovný jazyk).
+
+> [!question]- Z čoho vychádzala cyrilika?
+> Najmä z veľkých písmen gréckeho písma; vznikla neskôr ako hlaholika.
+
+> [!question]- Čo je ruská azbuka?
+> Ruská podoba cyriliky.
+
 ## 4. Pôvod slovenčiny
 
 **Indoeurópsky prajazyk** je rekonštruovaný spoločný predok indoeurópskych
@@ -73,6 +127,19 @@ medzi **západoslovanské jazyky** spolu s češtinou, poľštinou a lužickou
 srbčinou.
 
 **indoeurópsky prajazyk → praslovančina → západoslovanská vetva → slovenčina**
+
+> [!question]- Čo je indoeurópsky prajazyk?
+> Rekonštruovaný spoločný predok indoeurópskych jazykov (napr. slovenčiny,
+> nemčiny, perzštiny, hindčiny).
+
+> [!question]- Čo je praslovančina?
+> Spoločný predok slovanských jazykov.
+
+> [!question]- Odkiaľ pochádza slovenčina?
+> Indoeurópsky prajazyk → praslovančina → západoslovanská vetva → slovenčina.
+
+> [!question]- Ktoré jazyky sú západoslovanské?
+> Slovenčina, čeština, poľština, lužická srbčina.
 
 ## 5. Slovenčina a čeština (SJ a CJ)
 
@@ -89,6 +156,30 @@ na prvej slabike. Líšia sa najmä hláskami a pravopisom:
 Príklady dvojíc: *rieka – řeka*, *biely – bílý*, *piatok – pátek*,
 *dievča – děvče*, *múka – mouka*.
 
+> [!question]- Aké sú hlavné rozdiely medzi slovenčinou a češtinou?
+> SJ má dvojhlásky ia, ie, iu, ô a písmená ä, ĺ, ŕ a rytmický zákon; ČJ má
+> ě, ř, ů, dvojhlásku ou a vokatív (7 pádov).
+
+> [!question]- Aké dvojhlásky má slovenčina a akú čeština?
+> Slovenčina: ia, ie, iu, ô. Čeština: ou.
+
+> [!question]- Ktoré písmená má slovenčina a čeština nie?
+> ä, ô, ĺ, ŕ (mäso, kôň, vĺča, vŕba).
+
+> [!question]- Ktoré písmená má čeština a slovenčina nie?
+> ě, ř, ů (děvče, řeka, dům).
+
+> [!question]- Čo je rytmický zákon a platí v češtine?
+> V slovenčine nesmú ísť dve dlhé slabiky za sebou (krásny); čeština ho
+> nemá (krásný).
+
+> [!question]- Koľko pádov má slovenčina a koľko čeština?
+> Slovenčina 6 (oslovujeme nominatívom: Peter!), čeština 7 vrátane vokatívu
+> (Petře!).
+
+> [!question]- Ako sa po slovensky povie české řeka, bílý, pátek, mouka?
+> Rieka, biely, piatok, múka.
+
 ## 6. Tri skupiny slovenských nárečí
 
 Na skúšaní: **„Ktoré nárečia patria do jednotlivých skupín?"** Nárečia sú
@@ -103,50 +194,30 @@ Na skúšaní: **„Ktoré nárečia patria do jednotlivých skupín?"** Náreč
 Na **stredoslovenskom** nárečí postavil Štúr spisovnú slovenčinu (1843) – pozri
 [[J28 – Vývin slovenského jazyka v spisovnom období]].
 
-## Kontrolné otázky
+> [!question]- Ktoré nárečia sú západoslovenské?
+> Záhorské, trnavské (ďalej napr. nitrianske, trenčianske).
 
-> [!question]- Čo je jazyk?
-> Sústava znakov a pravidiel, pomocou ktorých sa ľudia dorozumievajú
-> a vyjadrujú svoje myšlienky, pocity a skúsenosti.
+> [!question]- Ktoré nárečia sú stredoslovenské?
+> Oravské, liptovské, turčianske, zvolenské, tekovské, hontianske,
+> novohradské, gemerské.
 
-> [!question]- Čo je písmo a akým písmom píšeme slovenčinu?
-> Sústava grafických znakov, ktorými jazyk zaznamenávame; slovenčinu píšeme
-> latinkou.
+> [!question]- Ktoré nárečia sú východoslovenské?
+> Spišské, šarišské, abovské, zemplínske, užské, sotácke.
 
-> [!question]- Čo je piktogram?
-> Obrazový znak, ktorý pripomína to, čo označuje (kresba ryby = ryba).
+> [!question]- Do ktorej skupiny patrí záhorské nárečie?
+> Západoslovenská.
 
-> [!question]- Kto používal klinové písmo a na čo sa písalo?
-> Sumeri v južnej Mezopotámii (dnešný Irak, medzi Tigrisom a Eufratom); znaky
-> sa vtláčali do hlinených tabuliek.
+> [!question]- Do ktorej skupiny patrí liptovské nárečie?
+> Stredoslovenská.
 
-> [!question]- Koľko znakov malo fénické písmo?
-> 22, len pre spoluhlásky.
+> [!question]- Do ktorej skupiny patrí gemerské nárečie?
+> Stredoslovenská.
 
-> [!question]- Ako vznikla latinka?
-> Fénické písmo → grécke → etruské → latinka → slovenská abeceda.
+> [!question]- Do ktorej skupiny patrí šarišské nárečie?
+> Východoslovenská.
 
-> [!question]- Nadväzujú hieroglyfy a klinové písmo na seba?
-> Nie, boli to dva samostatné systémy.
-
-> [!question]- Aký je rozdiel medzi hlaholikou a staroslovienčinou?
-> Hlaholika je písmo (vytvoril ho Konštantín-Cyril), staroslovienčina je jazyk
-> (prvý slovanský spisovný jazyk).
-
-> [!question]- Čo je ruská azbuka?
-> Ruská podoba cyriliky.
-
-> [!question]- Odkiaľ pochádza slovenčina?
-> Indoeurópsky prajazyk → praslovančina → západoslovanská vetva → slovenčina.
-
-> [!question]- Aké sú hlavné rozdiely medzi slovenčinou a češtinou?
-> SJ má dvojhlásky ia, ie, iu, ô a písmená ä, ĺ, ŕ a rytmický zákon; ČJ má
-> ě, ř, ů, dvojhlásku ou a vokatív (7 pádov).
-
-> [!question]- Ktoré nárečia patria do jednotlivých skupín?
-> Západoslovenské: záhorské, trnavské. Stredoslovenské: oravské, liptovské,
-> turčianske, zvolenské, tekovské, hontianske, novohradské, gemerské.
-> Východoslovenské: spišské, šarišské, abovské, zemplínske, užské, sotácke.
+> [!question]- Na ktorom nárečí postavil Štúr spisovnú slovenčinu?
+> Na stredoslovenskom (1843).
 
 ## Zdroje
 
