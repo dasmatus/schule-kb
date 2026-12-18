@@ -86,6 +86,77 @@ Firma tento zisk následne rozdelí – časť použije na tvorbu rezervného fo
 
 E-shop s počítačovými komponentmi žiada banku o **prevádzkový úver** na nákup väčšej [[Krátkodobý majetok|zásoby]] tovaru pred vianočnou sezónou. [[Banka]] pri posudzovaní **bonity klienta** požaduje **súvahu a [[Účtovné výkazy|výkaz ziskov a strát]]** za posledné účtovné obdobia. Zo súvahy zistí pomer vlastného a cudzieho kapitálu a štruktúru [[Majetok|majetku]] (koľko je viazané v zásobách, koľko v pohľadávkach), z výkazu ziskov a strát vývoj tržieb a ziskovosti. Z **výkazu cash flow** banka zároveň overí, či firma reálne generuje dostatok peňazí na splácanie [[Úver|úveru]] – teda či dosahovaný účtovný zisk nie je len „papierový“ (napríklad viazaný v nezaplatených pohľadávkach od odberateľov).
 
+## Doplnené z osnov
+
+### Rozdelenie zisku a úhrada straty – zákonné povinnosti
+
+**Postup od výsledku hospodárenia k rozdeleniu:**
+
+1. výnosy − náklady = **VH pred zdanením**,
+2. − daň z príjmov právnických osôb = **VH po zdanení (čistý zisk)**,
+3. o rozdelení čistého zisku alebo úhrade straty rozhoduje **valné zhromaždenie** (v s. r. o. spoločníci, v a. s. akcionári) pri schválení **riadnej účtovnej závierky**.
+
+**Zákonné povinnosti pri rozdelení zisku (Obchodný zákonník):**
+
+- **rezervný fond** – kapitálové spoločnosti ho tvoria z čistého zisku a slúži na krytie budúcich strát, nesmie sa rozdeliť spoločníkom:
+  - **s. r. o.** – najmenej 5 % z čistého zisku, kým fond nedosiahne výšku určenú spoločenskou zmluvou, najmenej **10 % základného imania**,
+  - **a. s.** – pri prvom zisku najmenej 10 % čistého zisku, potom ročne najmenej 5 %, kým fond nedosiahne výšku podľa stanov, najmenej **20 % základného imania**,
+- spoločníkom možno vyplatiť **podiel na zisku (dividendu)** len z čistého zisku a len vtedy, ak tým spoločnosť neohrozí svoju platobnú schopnosť a nezníži vlastné imanie pod zákonnú hranicu,
+- zvyšok sa môže ponechať ako **nerozdelený zisk** (na investície) alebo previesť do iných fondov.
+
+**Úhrada straty** – stratu možno uhradiť:
+
+- z **nerozdeleného zisku minulých rokov**,
+- z **rezervného fondu** alebo iných fondov zo zisku,
+- **príplatkami spoločníkov**, prípadne znížením základného imania,
+- alebo ju previesť ako **neuhradenú stratu minulých rokov** a kryť ju budúcimi ziskami (daňovú stratu si firma môže za podmienok zákona odpočítať v nasledujúcich rokoch).
+
+*Príklad – firma z časti 3 ako s. r. o. (základné imanie 20 000 €, rezervný fond zatiaľ nemá; sadzba dane 10 % pre firmy s výnosmi do 100 000 €, stav v roku 2025):*
+
+| Položka | Výpočet | Suma |
+|---|---|---|
+| VH pred zdanením | 80 000 − 72 000 | 8 000 € |
+| daň z príjmov PO 10 % | 8 000 × 0,10 | − 800 € |
+| **čistý zisk** | 8 000 − 800 | **7 200 €** |
+| prídel do rezervného fondu 5 % | 7 200 × 0,05 (hranica 10 % ZI = 2 000 € neprekročená) | 360 € |
+| podiely na zisku spoločníkom (rozhodnutie VZ) | | 3 000 € |
+| nerozdelený zisk | 7 200 − 360 − 3 000 | 3 840 € |
+
+### Investovanie a financovanie v súvahe
+
+Súvaha zobrazuje naraz **dve strany toho istého majetku**:
+
+- **aktíva = investovanie** – do čoho podnik vložil (viazal) peniaze: dlhodobý majetok (stroje, budovy, softvér) a krátkodobý majetok (zásoby, pohľadávky, peniaze),
+- **pasíva = financovanie** – odkiaľ peniaze získal: **vlastné zdroje** (vklady spoločníkov, zisk) a **cudzie zdroje** (úvery, záväzky voči dodávateľom).
+
+**Investovanie** je teda použitie kapitálu (kúpa majetku), **financovanie** je získanie kapitálu (zdroje). Každá investícia musí mať zdroj financovania.
+
+**Zlaté bilančné pravidlo:** dlhodobý majetok sa má kryť **dlhodobými zdrojmi** (vlastné imanie, dlhodobé úvery), nie krátkodobými – inak firma splatné záväzky nestihne zaplatiť z majetku, ktorý sa premieňa na peniaze až po rokoch.
+
+*Kontrola na súvahe z časti 3:* dlhodobý majetok 25 000 € × dlhodobé zdroje = 20 000 + 5 000 + 15 000 = 40 000 € → dlhodobý majetok je krytý dlhodobými zdrojmi, pravidlo je splnené.
+
+### Inventarizácia pred zostavením účtovnej závierky
+
+Účtovné výkazy sú spoľahlivé, len ak čísla v účtovníctve zodpovedajú skutočnosti. Na to slúži:
+
+- **inventúra** – zistenie **skutočného stavu** majetku a záväzkov k určitému dňu (fyzická – spočítanie, zmeranie, zváženie; dokladová – pri pohľadávkach, záväzkoch, účtoch v banke); výsledkom je **inventúrny súpis**,
+- **inventarizácia** – celý proces: inventúra + **porovnanie** skutočného stavu so stavom v účtovníctve + **vysporiadanie rozdielov** (manko, škoda, prebytok) v **inventarizačnom zápise**.
+
+Zákon o účtovníctve ukladá inventarizáciu najmä **ku dňu, ku ktorému sa zostavuje účtovná závierka**. Význam pre podnik: súvaha ukazuje skutočný majetok, odhalia sa krádeže, poškodenie a chyby v evidencii, pri zodpovednosti zamestnanca za zverené hodnoty sa dá vymáhať náhrada.
+
+*Príklad:* V účtovníctve je na sklade 120 SSD diskov, fyzicky sa ich napočíta 117 → **manko 3 ks × 35 € = 105 €**. O manko sa zníži stav zásob v súvahe a zaúčtuje sa ako náklad (alebo sa predpíše na úhradu zodpovednému zamestnancovi).
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ vypočítať výsledok hospodárenia podniku — *3. Postup / vzorce / výpočet* · Ekonomika, 3. r.
+- ✅ vysvetliť, kedy podnik dosahuje zisk a kedy stratu — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ✅ charakterizovať dlhodobý a krátkodobý majetok (aktíva súvahy) — *2. Členenie a charakteristika*, *3. Postup / vzorce / výpočet* · Ekonomika, 3. r.
+- ➕ popísať zákonné povinnosti podniku pri rozdelení zisku a úhrade straty — *Rozdelenie zisku a úhrada straty – zákonné povinnosti* · Ekonomika, 3. r.
+- ➕ vysvetliť rozdiel medzi investovaním a financovaním podniku — *Investovanie a financovanie v súvahe* · Ekonomika, 3. r.
+- ➕ vysvetliť význam inventúry a inventarizácie majetku pre podnik — *Inventarizácia pred zostavením účtovnej závierky* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 - Účtovné výkazy sú súčasťou **účtovnej závierky** (zákon o účtovníctve) a slúžia na hodnotenie **finančného zdravia** podniku – likvidity a rentability.
@@ -122,3 +193,23 @@ E-shop s počítačovými komponentmi žiada banku o **prevádzkový úver** na 
 > [!question]- Čo je finančné zdravie podniku?
 > Podnik má likviditu (platí záväzky včas) a rentabilitu (dosahuje zisk).
 > Inak je vo finančnej tiesni.
+
+> [!question]- Aké zákonné povinnosti má s. r. o. pri rozdelení zisku?
+> Z čistého zisku (po dani) tvorí rezervný fond – najmenej 5 % ročne, kým
+> nedosiahne aspoň 10 % ZI (a. s. 20 %). Podiely spoločníkom len z čistého
+> zisku; o rozdelení rozhoduje valné zhromaždenie.
+
+> [!question]- Ako môže podnik uhradiť stratu?
+> Z nerozdeleného zisku minulých rokov, z rezervného fondu, príplatkami
+> spoločníkov alebo znížením ZI; inak ju prevedie ako neuhradenú stratu a kryje
+> budúcimi ziskami.
+
+> [!question]- Aký je rozdiel medzi investovaním a financovaním?
+> Investovanie = použitie kapitálu na majetok (aktíva). Financovanie =
+> získanie kapitálu zo zdrojov (pasíva). Dlhodobý majetok kryť dlhodobými
+> zdrojmi.
+
+> [!question]- Aký je rozdiel medzi inventúrou a inventarizáciou?
+> Inventúra zistí skutočný stav majetku. Inventarizácia ho porovná s
+> účtovníctvom a vysporiada rozdiely (manko, prebytok); povinne ku dňu
+> účtovnej závierky.

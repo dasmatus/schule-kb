@@ -175,6 +175,111 @@ v.Nazov = "ZIACI";                   // volá sa set
 - Konštruktorov môže byť viac s rôznymi parametrami (**preťaženie**).
 - V C# sa namiesto dvojice get/set metód bežne používa **vlastnosť** (*property*).
 
+## Doplnené z osnov
+
+### Štruktúra 802.1Q tagu
+
+Na trunku switch vloží do ethernetového rámca **4-bajtový tag** medzi zdrojovú MAC a pole EtherType a prepočíta FCS:
+
+```text
+| cieľ MAC | zdroj MAC | 802.1Q tag (4 B) | EtherType | dáta | FCS |
+                         │
+       TPID 16 b = 0x8100 │ PCP 3 b │ DEI 1 b │ VID 12 b
+```
+
+| Pole | Bity | Význam |
+| --- | --- | --- |
+| **TPID** | 16 | hodnota `0x8100` – oznamuje, že ide o tagovaný rámec |
+| **PCP** (priorita) | 3 | trieda služby CoS 0–7 (802.1p), napr. prednosť hlasu |
+| **DEI** (pôvodne CFI) | 1 | rámec možno pri preťažení zahodiť skôr |
+| **VID** | 12 | číslo VLAN – 2¹² = 4096 hodnôt, použiteľné **1–4094** |
+
+- Maximálna veľkosť rámca sa zväčší z 1518 B na **1522 B**.
+- Na **access porte** switch tag pred odoslaním k PC odstráni; koncové zariadenie tag nevidí.
+- Rámce **native VLAN** idú trunkom **bez tagu**. Netagovaný rámec prijatý na trunku switch zaradí do svojej native VLAN – preto musí byť na oboch koncoch rovnaká.
+
+### Diagnostika VLAN, trunku a inter-VLAN routingu
+
+| Chyba | Prejav | Oprava |
+| --- | --- | --- |
+| rozdielna native VLAN na koncoch trunku | CDP hlási *native VLAN mismatch*, netagovaná prevádzka sa dostane do inej VLAN | `switchport trunk native vlan 99` na oboch stranách |
+| nezhoda režimu (access proti trunk, `dynamic auto` na oboch koncoch) | trunk nevznikne | `switchport mode trunk` na oboch stranách |
+| VLAN chýba v zozname povolených | prevádzka tejto VLAN trunkom neprejde | `switchport trunk allowed vlan add 30` (bez `add` sa zoznam prepíše) |
+| port v zlej VLAN alebo VLAN neexistuje / bola zmazaná | PC nekomunikuje, port je neaktívny | `show vlan brief`, vytvoriť VLAN, `switchport access vlan …` |
+| zlá IP adresa, maska alebo brána na PC | komunikácia len v rámci vlastnej VLAN | brána = IP subrozhrania alebo SVI danej VLAN |
+| router-on-a-stick: fyzické rozhranie vypnuté | žiadne subrozhranie nefunguje | `interface g0/0` → `no shutdown` |
+| router-on-a-stick: zlé číslo v `encapsulation dot1Q` | jedna VLAN nedosiahne bránu | opraviť číslo VLAN na subrozhraní |
+| port switcha k routeru je access | prejde len jedna VLAN | `switchport mode trunk` |
+| L3 switch: chýba `ip routing` alebo je SVI down | VLAN sa medzi sebou nevidia | `ip routing`; SVI je up, len keď VLAN existuje a má aspoň jeden aktívny port |
+
+Postup: najprv fyzická vrstva a stav portov, potom priradenie VLAN, trunk a nakoniec adresy a smerovanie.
+
+```text
+show vlan brief                       ! VLAN a ich access porty
+show interfaces trunk                 ! režim, native VLAN, povolené VLAN
+show interfaces f0/1 switchport       ! režim a VLAN konkrétneho portu
+show ip interface brief               ! stav subrozhraní / SVI
+show ip route                         ! priamo pripojené siete VLAN (C)
+```
+
+### Preťaženie konštruktorov a deštruktor
+
+Trieda môže mať viac konštruktorov s rôznymi parametrami (**preťaženie**). V C# môže jeden konštruktor zavolať iný cez `: this(...)`, aby sa kontrola nepísala dvakrát:
+
+```csharp
+class Vlan
+{
+    private int id;
+    private string nazov;
+
+    public Vlan() : this(1, "default") { }              // bezparametrický
+    public Vlan(int id) : this(id, "VLAN" + id) { }      // jeden parameter
+    public Vlan(int id, string nazov)                    // hlavný konštruktor
+    {
+        if (id < 1 || id > 4094)
+            throw new ArgumentException("Neplatné číslo VLAN");
+        this.id = id;
+        this.nazov = nazov;
+    }
+}
+
+Vlan a = new Vlan();            // 1, "default"
+Vlan b = new Vlan(20);          // 20, "VLAN20"
+Vlan c = new Vlan(30, "WIFI");  // 30, "WIFI"
+```
+
+**Deštruktor** sa volá automaticky pri zániku objektu a uvoľní prostriedky. V C++ má názov `~NázovTriedy`, nemá parametre ani návratový typ a trieda má len jeden:
+
+```cpp
+class Spojenie {
+public:
+    Spojenie()  { cout << "spojenie otvorené\n"; }
+    ~Spojenie() { cout << "spojenie zatvorené\n"; }   // deštruktor
+};
+
+int main() {
+    Spojenie s;          // volá sa konštruktor
+}                        // koniec bloku → volá sa deštruktor
+```
+
+V C# pamäť uvoľňuje **garbage collector**, deštruktor (finalizér) sa píše zriedka; súbory a spojenia sa zatvárajú cez `using` a `Dispose()`.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ Vysvetliť význam VLAN, charakterizovať typy VLAN a výhody segmentácie — *Typy a rozsahy VLAN* · Sieťové technológie, 3. r.
+- ✅ Uviesť zariadenia a porty, na ktorých sa konfigurujú VLAN — *Zariadenia a porty pre VLAN* · Sieťové technológie, 3. r.
+- ✅ Opísať predvolené nastavenie VLAN 1 — *Predvolené nastavenie VLAN 1* · Sieťové technológie, 3. r.
+- ✅ Vytvárať, pomenovať a spravovať VLAN, konfigurovať access a trunk porty a overiť ich — *Konfigurácia VLAN v štýle Cisco IOS* · Sieťové technológie, 3. r.
+- ➕ Vysvetliť princíp IEEE 802.1Q — *Štruktúra 802.1Q tagu* · Sieťové technológie, 3. r.
+- ➕ Diagnostikovať a odstraňovať chyby VLAN, trunku a inter-VLAN routingu — *Diagnostika VLAN, trunku a inter-VLAN routingu* · Sieťové technológie, 3. r.
+- ✅ Vysvetliť potrebu komunikácie medzi VLAN a porovnať metódy inter-VLAN routingu — *Inter-VLAN routing na L3 switchi* · Sieťové technológie, 3. r.
+- ✅ Nakonfigurovať smerovanie medzi VLAN pomocou subrozhraní smerovača — *Inter-VLAN routing* · Sieťové technológie, 3. r.
+- ✅ Vytvárať a volať konštruktory — *Konštruktor a vlastnosti v C#* · Programovanie, 3. r.
+- ➕ Preťažiť konštruktor a vytvoriť deštruktor — *Preťaženie konštruktorov a deštruktor* · Programovanie, 2. r.
+- ✅ Deklarovať súkromné premenné a implementovať prístupové metódy k nim — *Konštruktor a vlastnosti v C#* · Programovanie, 2. r.
+
 ## Krátka ústna odpoveď
 
 VLAN konfigurujeme na managed switchi; access port patrí do jednej VLAN a trunk prenáša viac VLAN s tagom 802.1Q. VLAN 1 je predvolená, no bežnú prevádzku a správu je vhodné oddeliť. Inter-VLAN routing sa robí router-on-a-stick subrozhraniami alebo SVI na multilayer switchi. Konštruktor nastaví objekt pri vytvorení a gettery/settery kontrolujú prístup k zapuzdreným údajom.
@@ -212,3 +317,20 @@ VLAN konfigurujeme na managed switchi; access port patrí do jednej VLAN a trunk
 > [!question]- Na čo slúžia gettery a settery?
 > Kontrolovaný prístup k súkromným atribútom – čítanie a zmena s overením
 > hodnoty (zapuzdrenie).
+
+> [!question]- Z čoho sa skladá tag 802.1Q?
+> 4 B medzi zdrojovou MAC a EtherType: TPID `0x8100` (16 b), priorita PCP (3 b),
+> DEI (1 b), VLAN ID (12 b, VLAN 1–4094).
+
+> [!question]- Čo sa stane, keď sa na koncoch trunku nezhoduje native VLAN?
+> Netagované rámce sa na druhej strane dostanú do inej VLAN, CDP hlási native
+> VLAN mismatch. Oprava: rovnaká `switchport trunk native vlan` na oboch koncoch.
+
+> [!question]- Prečo nefunguje router-on-a-stick, hoci subrozhrania sú správne?
+> Často je vypnuté fyzické rozhranie (chýba `no shutdown`), port switcha k
+> routeru nie je trunk alebo nesedí číslo v `encapsulation dot1Q`.
+
+> [!question]- Čo je preťaženie konštruktora a deštruktor?
+> Preťaženie: viac konštruktorov s rôznymi parametrami (v C# reťazenie
+> `: this(...)`). Deštruktor `~Trieda` sa volá pri zániku objektu a uvoľní
+> prostriedky; v C# pamäť uvoľňuje garbage collector.

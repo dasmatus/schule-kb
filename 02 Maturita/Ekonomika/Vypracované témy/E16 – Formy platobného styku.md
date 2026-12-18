@@ -88,6 +88,52 @@ Malý **e-shop s počítačovými komponentmi** v praxi využíva viacero foriem
 - **kombinovane** – zákazník zvolí dobierku: kuriér prevezme hotovosť pri odovzdaní balíka a sumu následne prevedie e-shopu bezhotovostne,
 - **[[Platobný styk|elektronické bankovníctvo]]** – majiteľ e-shopu sleduje došlé platby cez internet banking, hromadným príkazom na úhradu vypláca [[Mzda|mzdy]] zamestnancom a platí faktúry veľkoobchodu s komponentmi (pamäte, disky, procesory).
 
+## Doplnené z osnov
+
+### Debetná a kreditná karta podrobnejšie
+
+| | Debetná karta | Kreditná karta |
+|---|---|---|
+| Čie peniaze míňam | vlastné, z bežného účtu | banky – úverový rámec (limit) |
+| Do akej výšky | do zostatku na účte (príp. povoleného prečerpania) | do schváleného limitu |
+| Úrok | neplatí sa | ak sa dlh splatí celý do konca **bezúročného obdobia**, žiadny; inak vysoký úrok z dlžnej sumy |
+| Splácanie | – | mesačný výpis, aspoň **minimálna splátka** |
+| Výber hotovosti | bežný | drahý – poplatok a úrok spravidla od prvého dňa |
+| Vhodná na | bežné platby | krátkodobé preklenutie, cestovanie; nie na dlhodobé zadlženie |
+
+Karta môže byť aj **virtuálna** v mobile (platba telefónom alebo hodinkami) – obchodník vtedy nedostane skutočné číslo karty.
+
+### Bezpečné používanie platobných kariet a internetbankingu
+
+- **PIN** nikomu nehovoriť, nepísať ho na kartu ani do mobilu, pri zadávaní zakryť klávesnicu; kartu nespúšťať z očí.
+- Pri bankomate skontrolovať, či na ňom nie je cudzie zariadenie (skimming).
+- Na internete platiť len na overených stránkach (https, recenzie obchodníka), platbu potvrdiť v aplikácii banky (3-D Secure).
+- Nastaviť **limity** karty (denný, na internet) a **notifikácie** o každej platbe.
+- Pri strate alebo krádeži kartu **okamžite zablokovať** (aplikácia, linka banky); neoprávnené platby reklamovať v banke.
+- **Banka sa nikdy nepýta na PIN, heslo ani overovací kód** – SMS, e-mail alebo telefonát, ktorý ich žiada, je podvod (phishing, vishing).
+- Internetbanking: silné heslo, aktualizovaný mobil, nie verejná Wi-Fi, po práci odhlásiť.
+- Banky používajú **silné overenie klienta** (pravidlá EÚ – PSD2): dva z troch prvkov – niečo **viem** (heslo, PIN), niečo **mám** (mobil, karta), niečo **som** (odtlačok prsta, tvár). Staršie GRID karty nahradili potvrdenia v aplikácii.
+
+### Nevýhody a riziká elektronického bankovníctva
+
+- závislosť od techniky, internetu a elektriny; výpadky systémov banky,
+- kybernetické podvody – najslabším článkom býva používateľ, ktorý prezradí údaje,
+- potrebná digitálna zručnosť (problém najmä pre starších ľudí),
+- menej osobného poradenstva,
+- ľahké platenie zvádza k impulzívnemu míňaniu,
+- banka a obchodníci majú veľa údajov o našich nákupoch (súkromie).
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ porovnať formy platobného styku a popísať rôzne metódy platenia — *2. Členenie a charakteristika* · Ekonomika, 3. r. · Finančná gramotnosť, 2. r.
+- ✅ vysvetliť výhody a nevýhody jednotlivých foriem platobného styku — *2. Členenie a charakteristika* · Finančná gramotnosť, 2. r.
+- ✅ opísať jednotlivé formy elektronického bankovníctva — *Elektronické bankovníctvo* · Finančná gramotnosť, 2. r.
+- ➕ vysvetliť výhody a nevýhody elektronického bankovníctva — *Nevýhody a riziká elektronického bankovníctva* · Finančná gramotnosť, 2. r.
+- ➕ vysvetliť rozdiel medzi debetnou a kreditnou kartou — *Debetná a kreditná karta podrobnejšie* · Ekonomika, 3. r. · Finančná gramotnosť, 2. r.
+- ➕ popísať postup pri bezpečnom používaní platobných kariet — *Bezpečné používanie platobných kariet a internetbankingu* · Finančná gramotnosť, 2. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 - Platobný styk = prevod peňazí od platiteľa k príjemcovi cez inštitúciu (banku, poštu); upravuje ho Obchodný zákonník, zákon o platobnom styku, zákon o bankách a devízový zákon.
@@ -133,3 +179,20 @@ Malý **e-shop s počítačovými komponentmi** v praxi využíva viacero foriem
 
 > [!question]- Aké sú výhody elektronického bankovníctva?
 > Dostupnosť 24/7 odkiaľkoľvek, aktívne aj pasívne operácie, nižšie poplatky.
+
+> [!question]- Kedy pri kreditnej karte neplatím úrok a čo je pri nej drahé?
+> Ak celý dlh splatím do konca bezúročného obdobia. Drahý je výber hotovosti
+> (poplatok a úrok od prvého dňa) a splácanie len minimálnymi splátkami.
+
+> [!question]- Ako bezpečne používať platobnú kartu?
+> PIN nikomu a zakryť ho, kontrolovať bankomat, platiť na overených
+> stránkach s potvrdením v aplikácii, limity a notifikácie, pri strate
+> okamžite zablokovať. Banka nikdy nežiada PIN ani heslo.
+
+> [!question]- Čo je silné overenie klienta?
+> Pravidlo EÚ (PSD2): prihlásenie či platbu treba potvrdiť dvoma z troch
+> prvkov – niečo viem (heslo), niečo mám (mobil), niečo som (odtlačok prsta).
+
+> [!question]- Aké nevýhody má elektronické bankovníctvo?
+> Závislosť od techniky a internetu, výpadky, kybernetické podvody, potrebná
+> digitálna zručnosť, menej osobného poradenstva, impulzívne míňanie.

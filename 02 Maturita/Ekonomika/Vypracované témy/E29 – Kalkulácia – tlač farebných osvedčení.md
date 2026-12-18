@@ -71,6 +71,73 @@ Ide priamo o situáciu firmy z odboru elektrotechniky/IT, ktorá poskytuje **šk
 
 Pri reálnom rozhodovaní by firma navyše zohľadnila aj **riziká**, ktoré čisto nákladová kalkulácia nezachytáva: riziko poruchy vlastnej tlačiarne (nutnosť servisu, záložné riešenie), potrebu zaškoliť zamestnanca na jej obsluhu a údržbu, ako aj to, či má firma voľnú administratívnu kapacitu na zabezpečenie tlače interne.
 
+## Doplnené z osnov
+
+### Zriaďovacie náklady a odpisy
+
+Výpočet vyššie započítal celú cenu tlačiarne (950 €) do jedného roka – je to **opatrný (konzervatívny) variant**. Tlačiareň však slúži **niekoľko rokov** a postupne sa **opotrebúva**. Ekonomicky presnejšie je rozložiť jej cenu na dobu používania pomocou **odpisov** – odpis je peňažné vyjadrenie opotrebenia majetku a ako náklad sa rozdelí do rokov, v ktorých majetok podniku slúži.
+
+**Ročný rovnomerný odpis = obstarávacia cena : doba používania (roky)**
+
+*Príklad:* Tlačiareň s rezačkou za 950 € sa bude používať 4 roky → ročný odpis = 950 : 4 = **237,50 €/rok**.
+
+- ročné náklady vlastnej tlače = 237,50 € + 5 000 × 0,25 € = 237,50 + 1 250 = **1 487,50 €**,
+- externá tlač = **3 000 €** → úspora **1 512,50 € ročne**,
+- ročný kritický objem = 237,50 : (0,60 − 0,25) = 237,50 : 0,35 ≈ **679 ks** – firma s 5 000 osvedčeniami je ďaleko nad ním.
+
+Záver (vlastná tlač je výhodnejšia) platí v oboch variantoch; s odpismi je výhoda ešte väčšia.
+
+**Daňový pohľad:** podľa zákona o dani z príjmov je dlhodobým hmotným majetkom, ktorý sa musí odpisovať, až majetok so vstupnou cenou **nad 1 700 €** a dobou použiteľnosti dlhšou ako rok. Tlačiareň za 950 € si preto firma môže dať do nákladov naraz ako drobný majetok – pre rozhodovanie o výhodnosti sa však aj tak oplatí počítať s tým, že slúži viac rokov. Ak by firma kúpila profesionálny stroj za viac ako 1 700 €, musela by ho daňovo odpisovať (pozri [[E05 – Opotrebenie a odpisovanie majetku]]).
+
+### Výpočet prevádzkových nákladov na jedno osvedčenie
+
+Variabilné (prevádzkové) náklady 0,25 €/ks sa dajú vyčísliť. Pri tonerovej tlači sa počíta **náklad na stranu**:
+
+**Náklad tonera na stranu = cena kazety : výťažnosť kazety** (výťažnosť = počet strán, ktoré výrobca udáva pri štandardnom pokrytí 5 %)
+
+Farebná laserová tlačiareň má 4 kazety – čiernu (K) a tri farebné (C, M, Y).
+
+| Položka (modelové ceny) | Výpočet | Na 1 osvedčenie |
+|---|---|---|
+| čierny toner 60 €, výťažnosť 3 000 strán | 60 : 3 000 | 0,020 € |
+| 3 farebné tonery po 70 €, výťažnosť 2 500 strán | 3 × (70 : 2 500) | 0,084 € |
+| kartón 250 listov za 30 € | 30 : 250 | 0,120 € |
+| opotrebenie valca a pásu, drobná údržba | odhad | 0,020 € |
+| **Spolu** | | **0,244 € ≈ 0,25 €** |
+
+Osvedčenie s logom a farebnými plochami má pokrytie vyššie ako 5 %, takže skutočná spotreba tonera bude vyššia – preto je rozumné počítať s rezervou. Ak by sa prevádzkové náklady zvýšili tak, že sa priblížia cene externej tlače (0,60 €/ks), výhoda vlastnej tlače zmizne.
+
+### Kalkulácia ceny osvedčenia: priame a nepriame náklady, zisk, DPH
+
+Predpokladajme, že firma má voľnú kapacitu tlačiarne a ponúkne tlač osvedčení aj **partnerskej školiacej firme**. Cenu stanoví kalkulačným vzorcom (modelové čísla, 5 000 ks ročne):
+
+| Položka | Výpočet | Na 1 ks |
+|---|---|---|
+| priamy materiál (toner, kartón, údržba) | z tabuľky vyššie | 0,25 € |
+| priama mzda (1 minúta práce pri 12 €/h – vyplnenie, tlač, kontrola) | 12 : 60 | 0,20 € |
+| **priame náklady** | 0,25 + 0,20 | **0,45 €** |
+| réžia – nepriame náklady (odpis tlačiarne 237,50 € + servis a energia 62,50 € = 300 € za rok) | 300 : 5 000 | 0,06 € |
+| **vlastné náklady** | 0,45 + 0,06 | **0,51 €** |
+| zisková prirážka 20 % | 0,51 × 0,20 | 0,10 € |
+| **cena bez DPH** | 0,51 + 0,10 | **0,61 €** |
+| DPH 23 % (sadzba k roku 2026) | 0,612 × 0,23 | 0,14 € |
+| **cena s DPH** | 0,612 × 1,23 | **0,75 €** |
+
+- **Priame náklady** sa dajú priradiť ku každému kusu (materiál, práca na ňom).
+- **Nepriame náklady (réžia)** sú spoločné pre celú tlač (odpis, servis, energia) a na kus sa rozpočítajú podľa objemu – čím viac kusov, tým nižšia réžia na kus.
+- Firma má **zisk**, ak je cena bez DPH vyššia ako vlastné náklady (0,61 € > 0,51 €); pri cene pod 0,51 € by tlačila so **stratou**.
+- **DPH** pripočíta len platiteľ DPH; pre neho DPH nie je náklad ani výnos, len ju odvedie štátu.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ objasniť podstatu nákladov – fixné (zriaďovacie) a variabilné (prevádzkové) — *1. Vymedzenie pojmu*, *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ✅ ukázať spôsob znižovania nákladov (výber lacnejšieho variantu, rozloženie fixných nákladov na väčší objem) — *3. Postup / vzorce / výpočet* · Ekonomika, 3. r.
+- ➕ pochopiť úlohu odpisov pri opotrebení majetku – rozloženie zriaďovacích nákladov — *Zriaďovacie náklady a odpisy* · Ekonomika, 3. r.
+- ➕ vyčísliť prevádzkové (variabilné) náklady na kus — *Výpočet prevádzkových nákladov na jedno osvedčenie* · Ekonomika, 3. r.
+- ➕ zostaviť kalkuláciu s priamymi a nepriamymi nákladmi (réžiou), ziskom a DPH a vysvetliť, kedy vzniká zisk a kedy strata — *Kalkulácia ceny osvedčenia: priame a nepriame náklady, zisk, DPH* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 - Rozhodnutie „vlastná tlač vs. externý dodávateľ“ je typické rozhodnutie **vyrobiť, alebo kúpiť**, riešené porovnaním fixných a variabilných nákladov.
@@ -107,3 +174,21 @@ Pri reálnom rozhodovaní by firma navyše zohľadnila aj **riziká**, ktoré č
 > [!question]- Kedy by bola výhodnejšia externá tlač?
 > Pri objeme pod kritickým bodom (menej ako ~2 715 ks), lebo firma neplatí
 > fixné náklady.
+
+> [!question]- Prečo je vhodné rozložiť cenu tlačiarne pomocou odpisov?
+> Tlačiareň slúži niekoľko rokov a postupne sa opotrebúva. Pri 950 € na 4 roky
+> je ročný odpis 237,50 €, ročné náklady vlastnej tlače 1 487,50 € oproti
+> 3 000 € externe.
+
+> [!question]- Ako vypočítaš náklad tonera na jednu stranu?
+> Cena kazety : výťažnosť (strany pri 5 % pokrytí). Farebná tlačiareň má 4
+> kazety, náklady sa sčítajú; k tomu papier a údržba.
+
+> [!question]- Aký je rozdiel medzi priamymi a nepriamymi nákladmi pri tlači osvedčení?
+> Priame sa priradia ku kusu (toner, kartón, práca pri tlači). Nepriame
+> (réžia) sú spoločné – odpis, servis, energia – a rozpočítajú sa na počet
+> kusov.
+
+> [!question]- Kedy firma pri tlači pre partnera dosahuje zisk?
+> Keď je cena bez DPH vyššia ako vlastné náklady (0,51 €/ks). Pri prirážke
+> 20 % je cena 0,61 € bez DPH, s DPH 23 % 0,75 €.

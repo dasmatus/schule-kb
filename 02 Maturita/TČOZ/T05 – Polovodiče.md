@@ -116,6 +116,187 @@ Predradný rezistor `R = (12 − 5,1) / 0,02 = 345 Ω` → zvolím 330 Ω.
 Typy: **bipolárne** NPN a PNP (riadené prúdom) a **unipolárne** JFET a
 MOSFET (riadené napätím). V značke NPN šípka emitora smeruje **von**.
 
+## Doplnené z osnov
+
+### Súčiastky bez PN priechodu – termistor a varistor
+
+Využívajú to, že odpor polovodičového materiálu sa mení s teplotou alebo
+napätím.
+
+- **Termistor NTC** (*negastor*): odpor s rastúcou teplotou **klesá**.
+  Použitie: meranie teploty, obmedzenie nábehového prúdu zdroja.
+- **Termistor PTC** (*pozistor*): odpor s teplotou **rastie**, nad určitou
+  teplotou prudko. Použitie: vratná nadprúdová ochrana, samoregulačné ohrievanie.
+- **Varistor (VDR):** odpor s rastúcim napätím prudko **klesá** (oxid
+  zinočnatý ZnO). Zapája sa **paralelne** k chránenému zariadeniu: pri
+  bežnom napätí nevedie, pri prepätí vedie a prepätie zvedie.
+
+### Parametre a VACH diódy
+
+**VACH** (voltampérová charakteristika) usmerňovacej diódy: v priepustnom
+smere tečie prúd až po prahovom napätí (Si ≈ 0,7 V) a potom rýchlo rastie;
+v závernom smere tečie len malý záverný prúd `I_R`, kým sa nedosiahne
+prierazné napätie.
+
+| Medzné parametre (nesmú sa prekročiť) | Prevádzkové parametre |
+| --- | --- |
+| `U_RRM` – max. opakovateľné špičkové záverné napätie | `U_F` – úbytok v priepustnom smere pri danom prúde |
+| `I_F(AV)` – max. stredný priepustný prúd | `I_R` – záverný prúd |
+| `I_FSM` – max. nárazový prúd (krátkodobo) | `t_rr` – zotavovacia doba pri prepnutí do záverného smeru |
+| `P_tot` – max. stratový výkon, `ϑ_j` – max. teplota priechodu | `C_j` – kapacita priechodu |
+
+Príklad: **1N4007** má `U_RRM = 1000 V`, `I_F(AV) = 1 A`, `I_FSM = 30 A`.
+
+**Zenerova dióda** vo VACH: v závernom smere pri Zenerovom napätí `U_Z` sa
+prúd výrazne mení, ale napätie ostáva takmer rovnaké (strmá časť
+charakteristiky). Preto sa zapája **záverne** s predradným rezistorom
+a napätie na záťaži paralelnej k dióde drží na `U_Z`; rezistor preberá rozdiel
+napätí.
+
+### Vysokofrekvenčné diódy
+
+- **hrotová dióda** – veľmi malá plocha priechodu, malá kapacita; detekcia vf signálov,
+- **Schottkyho dióda** – priechod kov–polovodič, vedú len väčšinové nosiče,
+  takže sa veľmi rýchlo prepína a má malý úbytok (spínané zdroje),
+- **kapacitná dióda (varikap)** – záverne polarizovaný priechod sa správa
+  ako kondenzátor, jeho **kapacita s rastúcim záverným napätím klesá**;
+  ladenie oscilátorov a prijímačov napätím,
+- **PIN dióda** – medzi P a N je nedotovaná vrstva I; vo vf technike pracuje
+  ako prúdom riadený odpor alebo spínač (atenuátory, prepínače antén),
+- **tunelová dióda** – veľmi silno dopovaná, má oblasť záporného
+  diferenciálneho odporu; mikrovlnné oscilátory.
+
+### Tranzistorový jav a rovnice bipolárneho tranzistora
+
+Tranzistory delíme na **bipolárne** (NPN, PNP; vedú elektróny aj diery,
+riadené prúdom bázy) a **unipolárne** (JFET, MOSFET; vedie jeden druh
+nosičov, riadené napätím).
+
+**Tranzistorový jav (NPN):** emitor je silno dopovaný, báza veľmi tenká a
+slabo dopovaná. Priechod B–E je v **priepustnom** smere, priechod B–C v
+**závernom**. Elektróny z emitora prejdú do bázy, len malá časť sa tam
+rekombinuje (to je prúd bázy), väčšina (asi 99 %) difunduje cez tenkú bázu a
+pole záverného priechodu ich vtiahne do kolektora. Malý prúd bázy tak riadi
+veľký prúd kolektora.
+
+Rovnice:
+
+- `I_E = I_B + I_C` (1. Kirchhoffov zákon pre tranzistor),
+- `I_C = β · I_B` (prúdový zosilňovací činiteľ v zapojení SE, typicky 50 – 500),
+- `I_C = α · I_E` (v zapojení SB, `α ≈ 0,98 – 0,995`),
+- `β = α / (1 − α)`, `α = β / (β + 1)`.
+
+Príklad: `I_B = 20 µA`, `β = 150` → `I_C = 3 mA`, `I_E = 3,02 mA`.
+
+### Zapojenia SB, SE, SK a charakteristiky tranzistora
+
+| Vlastnosť | **SE** (spoločný emitor) | **SB** (spoločná báza) | **SK** (spoločný kolektor, emitorový sledovač) |
+| --- | --- | --- | --- |
+| napäťové zosilnenie | veľké | veľké | ≈ 1 (trochu menej) |
+| prúdové zosilnenie | veľké (`β`) | < 1 (`α`) | veľké (`β + 1`) |
+| výkonové zosilnenie | najväčšie | stredné | malé |
+| vstupný odpor | stredný | malý | veľký |
+| výstupný odpor | stredný | veľký | malý |
+| fáza výstupu | otočená o 180° | bez zmeny | bez zmeny |
+| použitie | univerzálne zosilňovače | vf zosilňovače | impedančné prispôsobenie, oddeľovací stupeň |
+
+**Charakteristiky v zapojení SE:**
+
+- **vstupná** `I_B = f(U_BE)` pri stálom `U_CE` – podobá sa priepustnej VACH diódy,
+- **výstupná** `I_C = f(U_CE)` pri stálom `I_B` – sústava kriviek, pre každý
+  `I_B` jedna; pri malom `U_CE` je oblasť **saturácie**, potom takmer
+  vodorovná **aktívna** oblasť (`I_C ≈ β · I_B`), pri `I_B = 0` **záverná** oblasť.
+
+V zapojení SB je vstupná `I_E = f(U_EB)` a výstupná `I_C = f(U_CB)` pri stálom
+`I_E`; krivky sú takmer vodorovné, lebo `I_C ≈ I_E`.
+
+### Unipolárne tranzistory JFET a MOSFET
+
+Vývody: **G** (gate, hradlo), **S** (source, emitor), **D** (drain, kolektor).
+Riadi ich napätie `U_GS`, prúd hradla je takmer nulový (veľký vstupný odpor).
+
+- **JFET:** kanál N medzi S a D, hradlo tvorí PN priechod. Záverné napätie
+  na hradle rozširuje ochudobnenú oblasť a **zužuje kanál**; pri napätí
+  zovretia `U_GS(off)` kanál zanikne. Bez napätia na hradle vedie
+  (ochudobňovací typ).
+- **MOSFET:** hradlo je od kanála izolované tenkou vrstvou SiO₂.
+  - s **indukovaným kanálom** (obohacovací typ): bez napätia nevedie, kanál
+    vznikne až pri `U_GS > U_th` (prahové napätie); najčastejší spínač,
+  - so **zabudovaným kanálom** (ochudobňovací typ): vedie aj pri `U_GS = 0`.
+- **MOSFET s plávajúcim hradlom:** pod riadiacim hradlom je izolované
+  **plávajúce hradlo**; náboj na ňom zostane aj po vypnutí a zmení prahové
+  napätie tranzistora. Takto si bunka pamätá bit – základ pamätí EPROM,
+  EEPROM a **Flash** (USB kľúč, SSD).
+
+**Hybridné (H) rovnice** – štvorpól pre malé signály, používajú sa najmä pri
+bipolárnom tranzistore:
+
+`u₁ = h₁₁ · i₁ + h₁₂ · u₂`, `i₂ = h₂₁ · i₁ + h₂₂ · u₂`
+
+`h₁₁` – vstupný odpor [Ω], `h₁₂` – spätný napäťový prenos, `h₂₁` – prúdový
+zosilňovací činiteľ (`h₂₁ₑ = β`), `h₂₂` – výstupná vodivosť [S].
+
+**Admitančné (Y) rovnice** – používajú sa najmä pri unipolárnom tranzistore:
+
+`i₁ = y₁₁ · u₁ + y₁₂ · u₂`, `i₂ = y₂₁ · u₁ + y₂₂ · u₂`
+
+`y₂₁` je **strmosť** `S = ΔI_D / ΔU_GS` [mA/V] – o koľko sa zmení prúd
+drainu pri zmene napätia hradla.
+
+### Diak a integrované obvody
+
+**Diak** je obojsmerný spínací prvok bez riadiacej elektródy. Nevedie, kým
+napätie v ktoromkoľvek smere neprekročí **spínacie napätie** (typ DB3 asi
+30 V), potom náhle zopne. Používa sa na **zapaľovanie triaku** vo fázovej
+regulácii (stmievač: RC článok + diak + triak).
+
+**Integrovaný obvod (IO)** má na jednom kremíkovom čipe tranzistory, diódy,
+rezistory a ich prepojenia. Delíme ich na analógové (operačné zosilňovače,
+stabilizátory) a číslicové (hradlá, procesory, pamäte). Najpoužívanejšia je
+**planárna technológia** na kremíkovej doske (*wafer*): oxidácia povrchu →
+fotolitografia (maska určí, kde sa leptá) → dopovanie difúziou alebo
+iónovou implantáciou → metalizácia spojov → rozrezanie na čipy, zapuzdrenie.
+
+### Trojfázový usmerňovač, násobiče napätia a filtre
+
+- **Trojfázový mostíkový usmerňovač** má **6 diód** a využíva obe polvlny
+  všetkých troch fáz: zvlnenie má `6 · 50 = 300 Hz` a je veľmi malé, takže
+  stačí malý filter (priemyselné zdroje, nabíjačky, alternátor v aute).
+  Jednocestný trojfázový usmerňovač (3 diódy a stredný vodič) má zvlnenie 150 Hz.
+- **Zdvojovač napätia** (dve diódy a dva kondenzátory): kondenzátory sa
+  nabíjajú v rôznych polvlnách a ich napätia sa sčítajú, naprázdno
+  `U ≈ 2 · Um`. **Násobič** (kaskáda) pridáva ďalšie dvojice dióda –
+  kondenzátor, každá pridá približne `Um`. Dáva vysoké napätie pri malom
+  prúde (CRT obrazovky, laserové tlačiarne); pri záťaži napätie klesá.
+- **Filtre v zdroji** sú dolné priepusti, ktoré prepustia jednosmernú zložku
+  a potlačia zvlnenie: kondenzátorový (C), RC, LC (tlmivka v sérii,
+  kondenzátor paralelne) a Π-filter (C–L–C). Druhy frekvenčných filtrov
+  všeobecne: dolná priepusť, horná priepusť, pásmová priepusť, pásmová
+  zádrž; medzná frekvencia RC článku `f_m = 1 / (2πRC)`.
+- **Stabilizátory:** parametrický so Zenerovou diódou, integrované
+  stabilizátory (7805 = +5 V, 7812 = +12 V, 7905 = −5 V) a impulzné
+  (spínané) zdroje s vyššou účinnosťou.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ opísať stavbu hmoty a rozdeliť látky podľa vodivosti — *Rozdelenie materiálov podľa elektrickej vodivosti* · Elektrotechnika, 1. r.
+- ✅ vysvetliť vlastnú a nevlastnú vodivosť polovodičov — *Typy polovodičov a typy vodivosti*, *Dôležité hodnoty* · Elektronika, 2. r.
+- ➕ uviesť polovodičové súčiastky bez PN priechodu (termistory, varistory) — *Súčiastky bez PN priechodu – termistor a varistor* · Elektronika, 2. r.
+- ✅ vysvetliť javy v PN priechode a usmerňovací efekt — *PN priechod* · Elektronika, 2. r.
+- ➕ vymenovať typy diód, uviesť medzné a prevádzkové parametre a nakresliť VACH usmerňovacej diódy — *Parametre a VACH diódy* (typy v *Diódy*) · Elektronika, 2. r.
+- ➕ popísať Zenerovu diódu a princíp stabilizácie vo VACH — *Parametre a VACH diódy* (výpočet v *Riešené príklady*) · Elektronika, 2. r.
+- ➕ charakterizovať vysokofrekvenčné diódy — *Vysokofrekvenčné diódy* · Elektronika, 2. r.
+- ➕ uviesť rozdelenie tranzistorov, vysvetliť tranzistorový jav a napísať rovnice tranzistora — *Tranzistorový jav a rovnice bipolárneho tranzistora* · Elektronika, 2. r.
+- ➕ nakresliť a vysvetliť VACH tranzistora v SB a SE a uviesť vlastnosti zapojení SB, SE, SK — *Zapojenia SB, SE, SK a charakteristiky tranzistora* · Elektronika, 2. r.
+- ➕ popísať JFET a MOSFET (aj s plávajúcim hradlom) a napísať H a Y rovnice — *Unipolárne tranzistory JFET a MOSFET* · Elektronika, 2. r.
+- ✅ popísať tyristor a triak a ich aplikácie — *Tyristor, triak a tranzistor* · Elektronika, 2. r.
+- ➕ popísať diak a charakterizovať integrované obvody a technológiu ich výroby — *Diak a integrované obvody* · Elektronika, 2. r.
+- ✅ nakresliť a vysvetliť jednofázové jednocestné a dvojcestné usmerňovače — *Usmerňovače a priebehy po usmernení*, *Priebehy po usmernení* · Elektronika, 2. r.
+- ➕ uviesť príklad trojfázového usmerňovača a vysvetliť zdvojovače a násobiče napätia — *Trojfázový usmerňovač, násobiče napätia a filtre* · Elektronika, 2. r.; Elektrotechnické merania, 3. r.
+- ➕ objasniť filtráciu, druhy frekvenčných filtrov a význam stabilizátorov — *Trojfázový usmerňovač, násobiče napätia a filtre* (kondenzátorový filter v *Usmerňovače a priebehy po usmernení*) · Elektronika, 2. r.
+
 ## Krátka ústna odpoveď
 
 Polovodiče majú vodivosť medzi vodičmi a izolantmi a možno ju meniť dopovaním. Typ N vedie najmä elektrónmi, typ P dierami; ich spojením vznikne PN priechod. Dióda vedie v priepustnom smere, v závernom takmer nie, pričom diódy tvoria jednocestné, dvojcestné a mostíkové usmerňovače. Po usmernení dostaneme pulzujúce napätie a kondenzátor zmenší zvlnenie. Tyristor a triak sú riadené výkonové spínače a tranzistor sa používa ako zosilňovač alebo elektronický spínač.
@@ -151,3 +332,54 @@ Dióda usmerňuje; jednocestný usmerňovač využije jednu polvlnu, mostíkový
 > [!question]- Ako funguje tranzistor ako spínač?
 > Malý prúd bázy (BJT) alebo napätie na gate (MOSFET) otvorí tranzistor do
 > saturácie a cez kolektor tečie veľký prúd záťaže. Bez riadenia je zatvorený.
+
+> [!question]- Aký je rozdiel medzi termistorom NTC, PTC a varistorom?
+> NTC: odpor s teplotou klesá (meranie teploty). PTC: odpor s teplotou rastie
+> (nadprúdová ochrana). Varistor: odpor klesá s napätím, chráni pred prepätím.
+
+> [!question]- Vymenuj medzné a prevádzkové parametre diódy.
+> Medzné: `U_RRM`, `I_F(AV)`, `I_FSM`, `P_tot`, max. teplota priechodu.
+> Prevádzkové: úbytok `U_F`, záverný prúd `I_R`, zotavovacia doba `t_rr`,
+> kapacita priechodu.
+
+> [!question]- Ako vyzerá VACH Zenerovej diódy a prečo stabilizuje?
+> V závernom smere pri `U_Z` je charakteristika takmer zvislá – prúd sa mení
+> vo veľkom rozsahu, napätie skoro nie. S predradným rezistorom preto drží
+> stále napätie na záťaži.
+
+> [!question]- Ako funguje varikap a kde sa používa?
+> Záverne polarizovaný PN priechod sa správa ako kondenzátor, ktorého kapacita
+> klesá s rastúcim záverným napätím. Ladenie oscilátorov a prijímačov napätím.
+
+> [!question]- Vysvetli tranzistorový jav.
+> B–E je v priepustnom, B–C v závernom smere. Nosiče z emitora prejdú tenkou
+> bázou, len malá časť sa rekombinuje (`I_B`), väčšinu vtiahne pole do
+> kolektora (`I_C`). Platí `I_E = I_B + I_C`, `I_C = β·I_B`.
+
+> [!question]- Ktoré zapojenie tranzistora otáča fázu a ktoré má zosilnenie napätia ≈ 1?
+> SE otáča fázu o 180° a má najväčšie výkonové zosilnenie. SK (emitorový
+> sledovač) má napäťové zosilnenie ≈ 1, veľký vstupný a malý výstupný odpor.
+
+> [!question]- Aký je rozdiel medzi MOSFETom s indukovaným a so zabudovaným kanálom?
+> S indukovaným kanálom bez napätia na hradle nevedie, kanál vznikne až pri
+> `U_GS > U_th`. So zabudovaným kanálom vedie aj pri `U_GS = 0`.
+
+> [!question]- Ako si pamätá bit tranzistor s plávajúcim hradlom?
+> Na izolovanom plávajúcom hradle zostane náboj aj bez napájania a zmení
+> prahové napätie tranzistora. Je to základ EEPROM a Flash pamätí.
+
+> [!question]- Napíš H rovnice a význam h₂₁.
+> `u₁ = h₁₁·i₁ + h₁₂·u₂`, `i₂ = h₂₁·i₁ + h₂₂·u₂`. `h₂₁` je prúdový
+> zosilňovací činiteľ (v SE `h₂₁ₑ = β`).
+
+> [!question]- Na čo slúži diak?
+> Obojsmerný spínací prvok bez hradla, zopne pri spínacom napätí (asi 30 V).
+> Zapaľuje triak vo fázovej regulácii (stmievač).
+
+> [!question]- Aké zvlnenie má trojfázový mostíkový usmerňovač?
+> Má 6 diód a zvlnenie `6 · 50 Hz = 300 Hz`, veľmi malé, preto stačí malý filter.
+
+> [!question]- Ako funguje zdvojovač napätia?
+> Dva kondenzátory sa nabíjajú v rôznych polvlnách a ich napätia sa sčítajú,
+> naprázdno `≈ 2·Um`. Kaskáda (násobič) pridá s každou dvojicou dióda –
+> kondenzátor ďalšie `Um`.

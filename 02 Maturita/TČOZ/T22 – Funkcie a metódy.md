@@ -161,6 +161,106 @@ router ospf 1
  default-information originate       ! rozošli predvolenú trasu ostatným
 ```
 
+## Doplnené z osnov
+
+### Procedurálne programovanie a prototyp funkcie (C++)
+
+**Procedurálne programovanie** rozkladá program na funkcie (procedúry), ktoré sa volajú v určenom poradí; údaje sú oddelené od funkcií a odovzdávajú sa im cez parametre.
+
+- výhody: prehľadnejší a kratší kód (bez opakovania), funkcie sa dajú znovu použiť, samostatne testovať a rozdeliť medzi viac programátorov,
+- nevýhody: pri veľkých programoch sa ťažko udržiavajú spoločné (globálne) údaje a závislosti, údaje nie sú chránené zapuzdrením – to rieši až OOP.
+
+V C++ sa rozlišuje **deklarácia (prototyp)** – názov, návratový typ a typy parametrov bez tela – a **definícia** s telom. Prototyp treba, keď funkciu volám skôr (vyššie v súbore), než je definovaná; prototypy sa dávajú aj do hlavičkových súborov `.h`.
+
+```cpp
+#include <iostream>
+using namespace std;
+
+double obsahKruhu(double r);         // prototyp (deklarácia)
+void ciara();                        // bezparametrická, bez návratovej hodnoty
+
+int main()
+{
+    ciara();
+    cout << obsahKruhu(2.0) << endl; // volanie s argumentom → 12.5664
+    ciara();
+    return 0;
+}
+
+double obsahKruhu(double r)          // definícia
+{
+    return 3.14159265 * r * r;
+}
+
+void ciara() { cout << "----------" << endl; }
+```
+
+Odovzdanie referenciou v C++: `void zdvojnasob(int &x) { x *= 2; }`. V C# prototypy nie sú, prekladač pozná celú triedu naraz.
+
+### Metrika OSPF – cost
+
+Cena (*cost*) rozhrania = **referenčná šírka pásma / šírka pásma rozhrania**, výsledok je celé číslo, najmenej 1. Referenčná šírka pásma je predvolene 100 Mb/s.
+
+| Rozhranie | cost (ref. 100 Mb/s) | cost (ref. 1000 Mb/s) |
+| --- | --- | --- |
+| Ethernet 10 Mb/s | 10 | 100 |
+| FastEthernet 100 Mb/s | 1 | 10 |
+| GigabitEthernet 1 Gb/s | 1 | 1 |
+| sériová linka 1,544 Mb/s | 64 | 647 |
+
+Cena cesty je **súčet cien výstupných rozhraní** po ceste k cieľovej sieti. Príklad: R1 → (Gi, 1) → R2 → (sériová, 64) → R3 → (Gi do LAN, 1) → cena 1 + 64 + 1 = **66**. Vyhrá cesta s najmenšou súčtovou cenou.
+
+Pri predvolenej referencii majú 100 Mb/s aj 1 Gb/s rovnakú cenu 1, preto sa na **všetkých** routeroch rovnako nastaví `auto-cost reference-bandwidth 1000`. Cenu jedného rozhrania zmení `ip ospf cost 50` alebo `bandwidth` (v kb/s), ktorý mení výpočet.
+
+### Overenie OSPF a analýza smerovacej tabuľky
+
+```text
+router ospf 10
+ router-id 1.1.1.1
+ network 192.168.1.0 0.0.0.255 area 0
+ network 10.0.0.0 0.0.0.3 area 0
+ passive-interface g0/1          ! do LAN neposielaj Hello, sieť sa ale ohlasuje
+! alternatíva priamo na rozhraní:
+interface g0/0
+ ip ospf 10 area 0
+```
+
+Riadok smerovacej tabuľky:
+
+```text
+R1# show ip route ospf
+O     192.168.3.0/24 [110/66] via 10.0.0.2, 00:05:12, GigabitEthernet0/0
+```
+
+- `O` – trasa naučená cez OSPF v rovnakej oblasti (`O IA` z inej oblasti, `O*E2` predvolená trasa z `default-information originate`),
+- `192.168.3.0/24` – cieľová sieť,
+- `[110/66]` – administratívna vzdialenosť / metrika (cost),
+- `via 10.0.0.2` – ďalší skok (next hop), `00:05:12` – ako dlho je trasa v tabuľke, `GigabitEthernet0/0` – výstupné rozhranie.
+
+| Príkaz | Čo ukáže |
+| --- | --- |
+| `show ip ospf neighbor` | susedov, ich router ID a stav (FULL/DR, 2WAY/DROTHER) |
+| `show ip protocols` | router ID, siete v `network`, pasívne rozhrania, AD |
+| `show ip ospf interface brief` | rozhrania v OSPF, oblasť, cost, stav |
+| `show ip route ospf` | len trasy z OSPF |
+
+Susedstvo nevznikne pri rôznej oblasti, rôznych Hello/Dead intervaloch, inej podsieti alebo maske, rovnakom router ID, pasívnom rozhraní; pri rôznom MTU uviazne v stave ExStart/Exchange.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ➕ Charakterizovať procedurálne programovanie (výhody, nevýhody) a používať prototyp funkcie — *Procedurálne programovanie a prototyp funkcie (C++)* · Programovanie, 1. r.
+- ✅ Deklarovať, definovať a volať vlastné funkcie a metódy — *Funkcie a metódy v C#* · Programovanie, 1. a 3. r.
+- ✅ Správne deklarovať parametre, vytvoriť a volať funkcie bez návratovej hodnoty a s ňou — *Funkcie a metódy v C#*, *Návratová hodnota* · Programovanie, 1. r.
+- ✅ Využívať preťažovanie funkcií a metód — *Preťažovanie funkcií* · Programovanie, 1. a 4. r.
+- ✅ Efektívne využívať zabudované (preddefinované) funkcie — *Preddefinované metódy* · Programovanie, 2. r.
+- ✅ Vytvoriť a volať statické metódy, rozlišovať statické a nestatické — *Statická vs. inštančná metóda* · Programovanie, 2.–3. r.
+- ✅ Vysvetliť princíp OSPFv2, vytváranie susedstiev a výmenu smerovacích informácií — *OSPF podrobnejšie* · Sieťové technológie, 4. r.
+- ✅ Nakonfigurovať smerovanie OSPF v jednej oblasti — *OSPF* · Sieťové technológie, 4. r.; Odborná prax [ROO], 4. r.
+- ➕ Vysvetliť metriku OSPF (cost) — *Metrika OSPF – cost* · Odborná prax [ROO], 4. r.
+- ➕ Overiť konfiguráciu OSPF a analyzovať smerovaciu tabuľku — *Overenie OSPF a analýza smerovacej tabuľky* · Sieťové technológie, 4. r.
+
 ## Krátka ústna odpoveď
 
 Funkcia je znovupoužiteľný blok, metóda patrí triede alebo objektu. Bezparametrická nemá explicitné vstupy, parametrická prijíma argumenty a `return` odovzdá výsledok, kým `void` nič nevracia. Preťažovanie používa rovnaký názov s inou signatúrou. Statická metóda patrí triede, nestatická objektu; preddefinované metódy poskytuje knižnica. OSPF je link-state protokol s databázou topológie, oblasťami a SPF podľa costu.
@@ -207,3 +307,20 @@ Funkcia je znovupoužiteľný blok, metóda patrí triede alebo objektu. Bezpara
 > [!question]- Ako sa určuje router ID?
 > Ručne príkazom `router-id`, inak najvyššia IP loopbacku, inak najvyššia IP
 > aktívneho fyzického rozhrania.
+
+> [!question]- Aké výhody a nevýhody má procedurálne programovanie?
+> Výhody: kratší a prehľadný kód, opakované použitie a samostatné testovanie
+> funkcií. Nevýhody: pri veľkých programoch ťažko udržiavateľné spoločné údaje,
+> chýba zapuzdrenie – to rieši OOP.
+
+> [!question]- Čo je prototyp funkcie v C++?
+> Deklarácia funkcie bez tela (`double obsah(double r);`) – oznámi prekladaču
+> názov, návratový typ a parametre, aby sa funkcia dala volať pred definíciou.
+
+> [!question]- Ako sa počíta cena (cost) v OSPF?
+> Referenčná šírka pásma (predvolene 100 Mb/s) / šírka pásma rozhrania, celé
+> číslo, najmenej 1. Cena cesty je súčet cien výstupných rozhraní.
+
+> [!question]- Čo znamená v smerovacej tabuľke záznam O 192.168.3.0/24 [110/66] via 10.0.0.2?
+> Trasa naučená cez OSPF do siete 192.168.3.0/24, administratívna vzdialenosť
+> 110, metrika 66, ďalší skok 10.0.0.2.

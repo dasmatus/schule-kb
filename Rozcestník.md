@@ -7,7 +7,7 @@ ročník_teraz: "IV.IST"
 tags:
   - rozcestník
   - domov
-aktualizované: 2026-12-17
+aktualizované: 2026-12-18
 ---
 
 # 🎓 Školský trezor — III.IST
@@ -27,6 +27,9 @@ aktualizované: 2026-12-17
   (zoznam je odvodený zo zdrojov, nie od predmetovej komisie — pozri
   [[Tézy na maturitu – anglický jazyk]])
 - [[Zoznam tém – TČOZ]] — 25 tém odboru IST, všetky vypracované
+- [[Požiadavky z učebných osnov]] — čo zo školských osnov patrí k maturite,
+  doplnené do tém TČOZ a ekonomiky
+- [[PČOZ – maturitný projekt]] — čo komisia hodnotí pri obhajobe projektu
 - [[Online zdroje k maturite]] — bezplatné online materiály ku všetkým
   predmetom (nájdené cez [FMHY](https://fmhy.net), overené 11/2026)
 
@@ -79,4 +82,4 @@ aktualizované: 2026-12-17
 > z merania, `tag:#rozbor-diela` rozbory literárnych diel.
 
 > [!info] Naposledy aktualizované
-> 2026-12-17 — Poznámky z hodiny SJL 16. 12.: jazyk, vývin písma, slovenčina a čeština, skupiny nárečí
+> 2026-12-18 — Požiadavky z učebných osnov IST doplnené do maturitných tém, PČOZ

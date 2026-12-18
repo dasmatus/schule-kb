@@ -150,6 +150,160 @@ interface g0/2
 
 Kontrola: `show ipv6 dhcp pool`, `show ipv6 dhcp binding`.
 
+## Doplnené z osnov
+
+### Konzola v C++ – cin a cout
+
+V C++ (1. ročník) sú konzolový vstup a výstup **objekty prúdov** z knižnice `<iostream>`: `cout` je výstupný prúd (`ostream`) a operátor `<<` doň vkladá hodnoty, `cin` je vstupný prúd (`istream`) a operátor `>>` z neho hodnoty vyberá do premenných.
+
+```cpp
+#include <iostream>
+#include <cmath>
+#include <string>
+using namespace std;
+
+int main()
+{
+    // výpis literálov: celé číslo, desatinné číslo, znak, reťazec, bool
+    cout << 42 << " " << 3.14 << " " << 'A' << " " << "text" << " " << true << endl;
+    // true sa vypíše ako 1; s cout << boolalpha sa vypíše true
+
+    double r;
+    cout << "Zadaj polomer: ";
+    cin >> r;                         // číta po prvú bielu medzeru
+    if (cin.fail()) { cout << "Neplatny vstup" << endl; return 1; }
+    cout << "Obsah: " << 3.14159265 * pow(r, 2) << endl;
+
+    string meno;
+    cin.ignore();                     // zahodí '\n', ktorý ostal po cin >> r
+    getline(cin, meno);               // celý riadok aj s medzerami
+    cout << "Ahoj, " << meno << endl;
+    return 0;
+}
+```
+
+- `endl` = nový riadok a vyprázdnenie prúdu, `"\n"` = len nový riadok.
+- Matematické funkcie sú v `<cmath>`: `sqrt`, `pow`, `fabs`, `sin` (radiány), `round`, `floor`, `ceil`.
+- V C# zodpovedá `cout` → `Console.Write/WriteLine`, `cin` → `Console.ReadLine` + konverzia.
+
+### Implicitné a explicitné konverzie
+
+- **Implicitná (rozširujúca)** konverzia prebehne automaticky, keď nehrozí strata údajov: `int i = 5; long l = i; double d = i;`
+- **Explicitná** konverzia (pretypovanie, *cast*) sa musí napísať, lebo môže stratiť údaje: `(int)3.99` → `3` (odreže desatinnú časť), `(byte)300` → `44` (300 − 256, pretečenie).
+- `double d = 2.5; int x = d;` je **chyba prekladu** – zužujúca konverzia musí byť explicitná.
+- Reťazec ↔ číslo nie je pretypovanie, ale prevod metódou (`Parse`, `TryParse`, `Convert`, `ToString`).
+
+```csharp
+int a = 7, b = 2;
+Console.WriteLine(a / b);           // 3   – oba int → celočíselné delenie
+Console.WriteLine(a / 2.0);         // 3,5 – 2.0 je double, a sa implicitne rozšíri
+Console.WriteLine((double)a / b);   // 3,5 – explicitné pretypovanie pred delením
+Console.WriteLine((double)(a / b)); // 3   – pretypuje sa až výsledok 3
+```
+
+V C++ sa explicitná konverzia píše `(int)x` alebo `static_cast<int>(x)`.
+
+### Unárne a binárne operátory
+
+- **Unárny** operátor má jeden operand: `-x`, `+x`, `!b`, `++i`, `i++`, `--i`, `i--`.
+- **Binárny** operátor má dva operandy: aritmetické `+ - * / %`, relačné `< > <= >= == !=`, logické `&& ||`, priradenie `=` a zložené priradenia `+= -= *= /= %=`.
+- **Ternárny** `podmienka ? a : b` je jediný s tromi operandmi.
+
+Prefix a postfix:
+
+```csharp
+int a = 5;
+int b = a++;   // b = 5, potom a = 6  (postfix: najprv použije, potom zvýši)
+int c = ++a;   // a = 7, potom c = 7  (prefix: najprv zvýši, potom použije)
+int s = 10;
+s += 3;        // s = s + 3 → 13
+int z = 17 % 5;   // zvyšok po delení → 2
+```
+
+Priorita (od najvyššej): unárne `! - ++ --` → `* / %` → `+ -` → `< > <= >=` → `== !=` → `&&` → `||` → `?:` → priradenia. Preto `2 + 3 * 4` = 14 a `(2 + 3) * 4` = 20. Pri pochybnosti sa používajú zátvorky.
+
+### Náhodné čísla – trieda Random
+
+Počítač generuje **pseudonáhodné** čísla algoritmom zo začiatočnej hodnoty (*seed*); rovnaký seed dá rovnakú postupnosť.
+
+```csharp
+Random rnd = new Random();               // jeden objekt pre celý program
+int kocka = rnd.Next(1, 7);              // 1 až 6 – horná hranica sa NEzahŕňa
+int i = rnd.Next(10);                    // 0 až 9
+double d = rnd.NextDouble();             // 0,0 ≤ d < 1,0
+double x = 5 + rnd.NextDouble() * 5;     // reálne číslo z intervalu <5; 10)
+```
+
+Celé číslo z intervalu `<a; b>`: `rnd.Next(a, b + 1)`. Objekt `Random` sa nemá vytvárať znova v každej iterácii cyklu – v staršom .NET Framework môžu rýchlo vytvorené objekty dostať rovnaký seed a vrátiť rovnaké čísla.
+
+V C++ (1. ročník): `srand(time(0));` raz na začiatku (knižnice `<cstdlib>`, `<ctime>`), potom `rand() % 6 + 1` dá 1 až 6; všeobecne `rand() % (b - a + 1) + a` dá celé číslo z `<a; b>`.
+
+### Princíp SLAAC
+
+**SLAAC** (*Stateless Address Autoconfiguration*) – klient si vytvorí globálnu adresu (GUA) sám, bez servera, z informácií routera:
+
+1. Rozhranie si vytvorí link-local adresu `fe80::/64` + identifikátor rozhrania.
+2. Klient pošle **Router Solicitation** (RS, ICMPv6 typ 133) na `ff02::2` (všetky routery).
+3. Router odpovie **Router Advertisement** (RA, ICMPv6 typ 134) na `ff02::1` (všetky uzly); RA posiela aj periodicky. Obsahuje prefix, dĺžku prefixu (/64), príznaky A/O/M a ako bránu svoju link-local adresu.
+4. Klient spojí 64-bitový prefix a 64-bitový identifikátor rozhrania (**EUI-64** alebo náhodný) → GUA. Predvolená brána = LLA routera.
+5. **DAD** (*Duplicate Address Detection*) – klient pošle Neighbor Solicitation na vlastnú novú adresu; ak nikto neodpovie, adresa je jedinečná.
+
+EUI-64 z MAC `00:1A:2B:3C:4D:5E`: rozdeliť na polovice, vložiť `FFFE`, invertovať 7. bit prvého bajtu (`00` → `02`) → ID rozhrania `021a:2bff:fe3c:4d5e`.
+
+Router posiela RA, len keď má `ipv6 unicast-routing`. Overenie: na PC `ipconfig /all` (adresa, brána), na routeri `show ipv6 interface g0/1` a `show ipv6 interface brief`, pri stavovom DHCPv6 `show ipv6 dhcp binding`.
+
+### Záloha konfigurácie na TFTP server
+
+**TFTP** (*Trivial FTP*) beží na UDP porte 69, nemá prihlasovanie ani šifrovanie, preto sa používa len v dôveryhodnej LAN na zálohu konfigurácií a obrazov IOS na centrálny server.
+
+```text
+R1# copy running-config tftp:
+Address or name of remote host []? 192.168.10.100
+Destination filename [r1-confg]? R1-zaloha.cfg
+!!
+R1# copy startup-config tftp:        ! záloha uloženej konfigurácie
+R1# copy flash: tftp:                ! záloha obrazu IOS
+! obnova
+R1# copy tftp: running-config        ! zlúči sa s aktuálnou konfiguráciou
+R1# copy tftp: startup-config        ! prepíše uloženú, prejaví sa po reload
+```
+
+Predpoklad: zariadenie pingne TFTP server a služba TFTP je zapnutá (v Packet Traceri Server → Services → TFTP → On). Lokálna záloha do NVRAM je `copy running-config startup-config`.
+
+### Zálohovanie databázy – rollback a rollforward
+
+Databáza okrem úplnej, rozdielovej a prírastkovej zálohy vedie **transakčný log** (žurnál) všetkých zmien.
+
+- **Rollback** – vrátenie zmien transakcie, ktorá nebola potvrdená (`COMMIT`). Robí sa príkazom `ROLLBACK` alebo automaticky pri obnove po páde, aby v databáze neostali polovičné zmeny.
+- **Rollforward** – po obnove zo zálohy sa z transakčného logu znova aplikujú potvrdené transakcie, ktoré prebehli po zálohe. Databáza sa tak dostane do stavu tesne pred poruchou (alebo k zvolenému času).
+
+Postup obnovy: posledná úplná záloha → rozdielová alebo prírastkové zálohy → rollforward z logu → rollback nedokončených transakcií.
+
+```sql
+BEGIN TRANSACTION;
+UPDATE ucet SET zostatok = zostatok - 100 WHERE id = 1;
+UPDATE ucet SET zostatok = zostatok + 100 WHERE id = 2;
+COMMIT;        -- pri chybe ROLLBACK; – nevykoná sa ani jeden UPDATE
+```
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ Vykonávať vstupy a výstupy cez konzolu (objekt `Console`, validácia vstupu) — *Konzolový vstup a výstup* · Programovanie, 3. r.
+- ➕ Používať objekty `cin` a `cout` v C++ a vypisovať literály — *Konzola v C++ – cin a cout* · Programovanie, 1. r.
+- ✅ Spracovať vstupy a výstupy v grafickom rozhraní — *Vstup a výstup v GUI (WinForms)* · Programovanie, 2. r.
+- ✅ Konvertovať reťazce na čísla a čísla na reťazce — *Konverzie – prehľad* · Programovanie, 3. r.
+- ➕ Rozlišovať implicitné a explicitné konverzie medzi dátovými typmi — *Implicitné a explicitné konverzie* · Programovanie, 4. r.
+- ➕ Používať unárne a binárne operátory a vyhodnocovať aritmetické výrazy — *Unárne a binárne operátory* · Programovanie, 3.–4. r.
+- ✅ Používať matematické metódy triedy `Math` — *Matematické funkcie (trieda Math)* · Programovanie, 1. a 3. r.
+- ➕ Generovať náhodné čísla z rôznych intervalov — *Náhodné čísla – trieda Random* · Programovanie, 1. a 3. r.
+- ✅ Vysvetliť úplnú, rozdielovú a prírastkovú zálohu — *Zálohovanie – porovnanie* · Odborná prax [DAA], 3. r.
+- ➕ Vysvetliť rollback a rollforward pri obnove databázy — *Zálohovanie databázy – rollback a rollforward* · Odborná prax [DAA], 3. r.
+- ➕ Zálohovať konfiguráciu zariadení Cisco na TFTP server — *Záloha konfigurácie na TFTP server* · Odborná prax [CSI], 3. r.
+- ➕ Vysvetliť princíp automatickej konfigurácie IPv6 pomocou SLAAC — *Princíp SLAAC* · Sieťové technológie, 3. r.
+- ✅ Porovnať SLAAC, bezstavový a stavový DHCPv6, nakonfigurovať DHCPv6 a overiť adresovanie — *Konfigurácia DHCPv6 na routeri Cisco* · Sieťové technológie, 3. r.
+
 ## Krátka ústna odpoveď
 
 Konzolový vstup číta text, napríklad cez `Console.ReadLine`, a výstup zapisuje `WriteLine`; hodnotu treba validovať cez `TryParse`. GUI používa textové polia a udalosti tlačidiel. Pri konverzii riešim formát, kultúru, rozsah a delenie nulou. Aritmetické operátory dopĺňajú funkcie `sqrt`, `pow` a `abs`. Zálohy chránim podľa 3-2-1 a testujem obnovu. DHCPv6 môže prideľovať adresu stavovo alebo iba dopĺňať SLAAC a používa Solicit–Advertise–Request–Reply.
@@ -189,3 +343,35 @@ Konzolový vstup číta text, napríklad cez `Console.ReadLine`, a výstup zapis
 
 > [!question]- Aké správy používa DHCPv6?
 > Solicit, Advertise, Request, Reply (a Renew, Rebind, Release); porty UDP 546/547.
+
+> [!question]- Akú úlohu majú v C++ objekty cin a cout?
+> `cout` je výstupný prúd, operátor `<<` doň vkladá hodnoty; `cin` je vstupný
+> prúd, operátor `>>` z neho číta do premenných (po bielu medzeru). Celý riadok
+> načíta `getline(cin, s)`.
+
+> [!question]- Aký je rozdiel medzi implicitnou a explicitnou konverziou?
+> Implicitná prebehne sama, keď nehrozí strata (`int` → `double`). Explicitnú
+> (pretypovanie) treba napísať, lebo môže stratiť údaje: `(int)3.99` = 3.
+
+> [!question]- Aký je rozdiel medzi a++ a ++a?
+> Postfix `a++` najprv vráti pôvodnú hodnotu a potom zvýši, prefix `++a` najprv
+> zvýši a vráti novú hodnotu. Oba sú unárne operátory.
+
+> [!question]- Ako vygeneruješ v C# celé číslo od 1 do 6?
+> `Random rnd = new Random(); int k = rnd.Next(1, 7);` – horná hranica sa
+> nezahŕňa. Všeobecne `<a; b>` = `rnd.Next(a, b + 1)`.
+
+> [!question]- Ako prebieha SLAAC?
+> Klient pošle RS, router odpovie RA s prefixom /64. Klient k prefixu pridá
+> 64-bitové ID rozhrania (EUI-64 alebo náhodné), overí jedinečnosť cez DAD a za
+> bránu si dá link-local adresu routera.
+
+> [!question]- Ako zálohuješ konfiguráciu routera na TFTP server?
+> `copy running-config tftp:`, zadám IP servera a názov súboru. Obnova
+> `copy tftp: running-config` (zlúči) alebo `copy tftp: startup-config`. TFTP
+> beží na UDP 69 bez šifrovania.
+
+> [!question]- Čo je rollback a rollforward?
+> Rollback vráti zmeny nepotvrdenej transakcie. Rollforward po obnove zo zálohy
+> znova aplikuje z transakčného logu potvrdené transakcie, ktoré prebehli po
+> zálohe.

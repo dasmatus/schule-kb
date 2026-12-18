@@ -21,6 +21,7 @@ aktualizované: 2026-11-26
 
 ## Poznámky
 
+- [[Požiadavky z učebných osnov]] — *maturita* · čo z osnov odboru patrí k TČOZ a PČOZ
 - [[Počítačové siete – TČOZ]] — *maturitný prehľad*
 - [[Kybernetická bezpečnosť – SOC a kariéra]] — *poznámky* · SOC, SIEM, SOAR
 - [[Nebezpečenstvo v kybernetickom priestore]] — *poznámky* · CyberOps, modul 1

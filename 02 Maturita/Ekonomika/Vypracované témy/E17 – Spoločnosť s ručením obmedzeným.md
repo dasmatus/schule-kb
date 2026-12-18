@@ -76,6 +76,27 @@ Ak by spoločník A splatil zatiaľ len 1 000 € zo svojho vkladu, ručil by za
 
 Traja absolventi SPŠE Hálova sa rozhodnú založiť **s. r. o. na predaj a montáž počítačových zostáv a sieťových riešení pre malé firmy**. Zvolia si túto formu namiesto [[Živnosť|živnosti]] práve preto, že plánujú brať bankový úver na nákup skladových zásob ([[Grafická karta|grafické karty]], procesory) a chcú, aby v prípade neúspechu podnikania neručili celým svojím osobným [[Majetok|majetkom]], ale len do výšky svojich vkladov. Spoločnosť založia spoločenskou zmluvou, každý vloží časť základného imania, jeden z nich sa stane konateľom a spoločnosť zapíšu do obchodného registra pod obchodným menom s dodatkom „s. r. o.“.
 
+## Doplnené z osnov
+
+### Postup založenia s. r. o. krok za krokom
+
+1. **Spoločenská zmluva** (viac zakladateľov) alebo **zakladateľská listina** (jeden) – obchodné meno, sídlo, predmet podnikania, spoločníci, výška ZI a vkladov, rozsah a lehota splatenia, konatelia, správca vkladov. Podpisy sa úradne osvedčia (alebo sa dokument podpíše kvalifikovaným elektronickým podpisom).
+2. **Splatenie vkladov pred zápisom** – na každý peňažný vklad aspoň **30 %** a spolu aspoň **2 500 €**; nepeňažný vklad (napr. počítače) sa splatí celý a ocení znaleckým posudkom. Vklady prevezme **správca vkladov** (spravidla jeden zo spoločníkov) a vydá o tom vyhlásenie.
+3. **Živnostenské oprávnenie** na predmet podnikania – ohlásenie živnosti (aj cez jednotné kontaktné miesto).
+4. **Návrh na zápis do obchodného registra** – podáva sa elektronicky; spoločnosť **vzniká dňom zápisu**.
+5. **Po vzniku** – registrácia na daňovom úrade, bankový účet, podvojné účtovníctvo, pri prvom zamestnancovi registrácia zamestnávateľa v Sociálnej a zdravotnej poisťovni.
+
+*Príklad:* dvaja spoločníci, každý s vkladom 2 500 € (ZI 5 000 €). 30 % z vkladu je 750 €, ale spolu musí byť splatených aspoň 2 500 € – každý preto pred zápisom splatí aspoň **1 250 €**; zvyšok doplatí neskôr a dovtedy ručí do výšky nesplatenej časti.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ rozlišovať právnickú a fyzickú osobu (s. r. o. ako PO, ručenie spoločníka) — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ✅ vysvetliť rozdiely medzi právnymi formami (výhody a nevýhody s. r. o. oproti živnosti a a. s.) — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ✅ opísať zrušenie a zánik podniku — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ➕ vysvetliť, ako sa zakladá s. r. o. — *Postup založenia s. r. o. krok za krokom* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 - s. r. o. = obchodná [[Obchodná spoločnosť|kapitálová spoločnosť]] podľa Obchodného zákonníka, 1 až 50 spoločníkov.
@@ -115,3 +136,12 @@ Traja absolventi SPŠE Hálova sa rozhodnú založiť **s. r. o. na predaj a mon
 
 > [!question]- Ako sa rozdelí zisk 10 000 € pri vkladoch 2 000, 1 500 a 1 500 €?
 > Podľa podielu splatených vkladov: 40 % → 4 000 €, 30 % → 3 000 €, 30 % → 3 000 €.
+
+> [!question]- Opíš postup založenia s. r. o.
+> Spoločenská zmluva/zakladateľská listina s overenými podpismi → splatenie
+> vkladov správcovi (každý aspoň 30 %, spolu aspoň 2 500 €) → živnostenské
+> oprávnenie → elektronický návrh na zápis do OR → vznik zápisom.
+
+> [!question]- Koľko musia splatiť dvaja spoločníci s vkladmi po 2 500 € pred zápisom?
+> Každý aspoň 30 % (750 €), ale spolu aspoň 2 500 € – teda každý aspoň
+> 1 250 €.

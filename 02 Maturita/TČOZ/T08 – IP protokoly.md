@@ -111,6 +111,148 @@ interface g0/0
 - **Tunelovanie** – IPv6 paket sa zabalí do IPv4
 - **Preklad** (NAT64) – preklad medzi IPv6 a IPv4
 
+## Doplnené z osnov
+
+### Potreba IPv6
+
+IPv4 má 2³² ≈ 4,3 miliardy adries. Organizácia IANA rozdelila posledné voľné bloky v roku 2011 a európsky register RIPE NCC minul voľné IPv4 adresy v roku 2019, pričom pribúdajú mobilné a IoT zariadenia. **NAT** nedostatok len odďaľuje: rozbíja priamu komunikáciu medzi koncovými zariadeniami (end-to-end), komplikuje VoIP, P2P a IPsec a pridáva oneskorenie. **IPv6** má 2¹²⁸ ≈ 3,4 · 10³⁸ adries, jednoduchšiu hlavičku, automatickú konfiguráciu (SLAAC) a nepotrebuje NAT ani broadcast.
+
+### Delenie siete na podsiete (subnetting)
+
+**Prečo:** menšie broadcastové domény (menej broadcastov, lepší výkon), bezpečnosť (oddelenia sa dajú filtrovať), prehľadnejšia správa a šetrenie adries.
+
+**Postup:** z hostiteľskej časti si požičiam *n* bitov, aby `2ⁿ ≥ počet podsietí`; každá podsieť má `2ʰ − 2` hostí.
+
+Príklad: `192.168.1.0/24` rozdeliť na 4 podsiete → `2² = 4`, požičané 2 bity → **/26**, maska `255.255.255.192`, blok `256 − 192 = 64`, hostí `2⁶ − 2 = 62`.
+
+| Podsieť | Adresa siete | Hostia | Broadcast |
+| --- | --- | --- | --- |
+| 1 | 192.168.1.0/26 | .1 – .62 | .63 |
+| 2 | 192.168.1.64/26 | .65 – .126 | .127 |
+| 3 | 192.168.1.128/26 | .129 – .190 | .191 |
+| 4 | 192.168.1.192/26 | .193 – .254 | .255 |
+
+**Binárne:** `192 = 11000000` (128 + 64). Kam patrí `192.168.1.130`? `130 = 10000010`, AND s `11000000` dá `10000000 = 128` → sieť `192.168.1.128/26`.
+
+Pre siete triedy B a A platí to isté o oktet vyššie: `172.16.0.0/16` s maskou `/24` dá `2⁸ = 256` podsietí po 254 hostí; `10.0.0.0/8` s maskou `/16` dá 256 podsietí po 65 534 hostí. Podsiete rôznych veľkostí rieši VLSM v [[T18 – Algoritmy, vývojové diagramy a VLSM]].
+
+Konfigurácia prvej podsiete:
+
+```text
+R1(config)# interface g0/0
+R1(config-if)# ip address 192.168.1.1 255.255.255.192
+R1(config-if)# no shutdown
+```
+
+PC v nej: IP `192.168.1.10`, maska `255.255.255.192`, brána `192.168.1.1`.
+
+### GUA a LLA – štruktúra a dynamické prideľovanie
+
+**GUA** (*Global Unicast Address*, `2000::/3`) je smerovaná v celom internete:
+
+```text
+2001:0db8:acad : 0001     : 0000:0000:0000:0010
+globálny prefix  ID podsiete  ID rozhrania (64 b)
+(/48 od ISP)     (16 b)
+```
+
+**LLA** (*Link-Local Address*, `fe80::/10`) platí len na jednej linke, router ju nepreposiela. Má ju **každé** IPv6 rozhranie (vytvorí si ju samo) a používa sa ako adresa brány v RA a ako next hop v smerovacej tabuľke.
+
+| | GUA | LLA |
+| --- | --- | --- |
+| prefix | `2000::/3` | `fe80::/10` |
+| platnosť | celý internet | jedna linka |
+| smerovaná | áno | nie |
+| povinná | nie | áno, na každom IPv6 rozhraní |
+
+**Dynamická GUA** – router so zapnutým `ipv6 unicast-routing` posiela správy **RA** (*Router Advertisement*) s prefixom a svojou LLA ako bránou; host si o RA môže požiadať správou **RS**. Podľa príznakov v RA:
+
+1. **SLAAC** – host si adresu zloží sám z prefixu z RA a ID rozhrania (EUI-64 alebo náhodné),
+2. **SLAAC + bezstavový DHCPv6** – adresa zo SLAAC, DNS a ďalšie údaje z DHCPv6 servera,
+3. **stavový DHCPv6** – adresu aj ostatné údaje prideľuje DHCPv6 server; bránu sa host aj tak dozvie z RA.
+
+**Dynamická LLA** – OS ju vytvorí z prefixu `fe80::/64` a ID rozhrania (EUI-64 alebo náhodného). Na routeri sa kvôli prehľadnosti nastavuje ručne (`ipv6 address fe80::1 link-local`).
+
+**Neighbor Discovery** (správy ICMPv6) nahrádza ARP:
+
+- **RS/RA** – host a router: zistenie brány a prefixu,
+- **NS/NA** – preklad IPv6 adresy na MAC (NS ide na multicast *solicited-node* `ff02::1:ffXX:XXXX`, nie broadcast),
+- **DAD** – host pošle NS na vlastnú novú adresu; ak niekto odpovie, adresa je duplicitná.
+
+Tabuľka susedov: `show ipv6 neighbors` (Cisco), `netsh interface ipv6 show neighbors` (Windows), `ip -6 neigh` (Linux).
+
+### Podsiete IPv6
+
+Z prefixu **/48** ostáva na ID podsiete 16 bitov → `2¹⁶ = 65 536` podsietí **/64**. Nepočíta sa sieťová ani broadcastová adresa a hostiteľská časť má vždy 64 bitov, takže sa netreba „šetriť“. Podsiete sa tvoria zvyšovaním štvrtého hextetu:
+
+```text
+2001:db8:acad::/48  →  2001:db8:acad:1::/64
+                       2001:db8:acad:2::/64
+                       ...
+                       2001:db8:acad:ffff::/64
+```
+
+```text
+R1(config)# ipv6 unicast-routing
+R1(config)# interface g0/0
+R1(config-if)# ipv6 address 2001:db8:acad:1::1/64
+R1(config-if)# ipv6 address fe80::1 link-local
+R1(config)# interface g0/1
+R1(config-if)# ipv6 address 2001:db8:acad:2::1/64
+R1(config-if)# ipv6 address fe80::1 link-local
+```
+
+Rovnaká LLA `fe80::1` môže byť na viacerých rozhraniach, lebo platí len na svojej linke. Overenie: `show ipv6 interface brief`, `ping 2001:db8:acad:2::10`.
+
+### NAT a PAT
+
+**NAT** na hraničnom routeri prekladá súkromné adresy na verejné. Pojmy: **inside local** (súkromná adresa hosta), **inside global** (jeho verejná adresa po preklade), **outside global** (adresa servera v internete).
+
+| Typ | Preklad | Použitie |
+| --- | --- | --- |
+| statický NAT | 1 : 1, natrvalo | server dostupný z internetu |
+| dynamický NAT | mnoho : mnoho z poolu verejných adries | kto príde prvý, dostane voľnú adresu |
+| **PAT** (*NAT overload*) | mnoho : 1, rozlíšenie podľa portu | domáci a firemný prístup na internet |
+
+```text
+interface g0/0
+ ip nat inside
+interface s0/0/0
+ ip nat outside
+!
+! statický NAT – web server
+ip nat inside source static 192.168.1.10 209.165.200.226
+!
+! ktoré adresy sa smú prekladať
+access-list 1 permit 192.168.1.0 0.0.0.255
+!
+! A) dynamický NAT z poolu
+ip nat pool VEREJNE 209.165.200.230 209.165.200.235 netmask 255.255.255.224
+ip nat inside source list 1 pool VEREJNE
+!
+! B) alebo PAT na adresu výstupného rozhrania
+ip nat inside source list 1 interface s0/0/0 overload
+```
+
+Diagnostika: `show ip nat translations`, `show ip nat statistics`, `clear ip nat translation *`. Časté chyby: prehodené `inside`/`outside`, ACL nezahŕňa vnútornú sieť, chýba predvolená trasa k ISP.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ Definovať a vysvetliť masku siete a dĺžku prefixu — *Dĺžka prefixu a maska*, *Prehľad masiek* · Sieťové technológie, 2. r.
+- ✅ Popísať štruktúru IPv4 a porovnať adresu siete a hosta — *Dĺžka prefixu a maska*, *Riešený príklad podsiete* · Sieťové technológie, 2. r.
+- ✅ Definovať IPv4 unicast, broadcast a multicast — *Typy adries IPv4* · Sieťové technológie, 2. r.
+- ✅ Rozlíšiť verejné a privátne IPv4 adresy a zdôvodniť ich použitie — *Typy adries IPv4* · Sieťové technológie, 2. r.
+- ✅ Popísať vlastnosti protokolu IP — *IP protokoly a logické adresovanie* · Sieťové technológie, 2. r.
+- ✅ Definovať IPv6 unicast, anycast a multicast a vysvetliť prefix IPv6 — *IPv6*, *Dĺžka prefixu a maska* · Sieťové technológie, 2. r.
+- ✅ Konfigurovať statickú GUA a LLA na smerovači — *Konfigurácia IPv6 na routeri Cisco* · Sieťové technológie, 2. r.; Odborná prax, 3. r.
+- ➕ Vysvetliť a zdôvodniť potrebu zavedenia IPv6 — *Potreba IPv6* · Sieťové technológie, 2. r.
+- ➕ Zdôvodniť subnetovanie, vypočítať podsiete IPv4 (aj pre siete triedy A, B, C) a nakonfigurovať ich — *Delenie siete na podsiete (subnetting)* · Sieťové technológie, 2. r.; Odborná prax, 3. r.
+- ➕ Porovnať GUA a LLA a vysvetliť ich dynamické prideľovanie a Neighbor Discovery — *GUA a LLA – štruktúra a dynamické prideľovanie* · Sieťové technológie, 2. r.
+- ➕ Vypočítať a nakonfigurovať podsiete IPv6 — *Podsiete IPv6* · Sieťové technológie, 2. r.; Odborná prax, 3. r.
+- ➕ Vysvetliť preklad adries, rozlíšiť statický NAT, dynamický NAT a PAT, nakonfigurovať a diagnostikovať ich — *NAT a PAT* · Sieťové technológie, 4. r.; Odborná prax, 4. r.
+
 ## Krátka ústna odpoveď
 
 IPv6 má 128-bitovú adresu a používa prefix, napríklad `/64`; prefix určuje sieťovú časť. IPv4 má 32 bitov a maska `/24` je `255.255.255.0`. IPv4 adresy delíme na unicast, broadcast, multicast a smerovaním realizovaný anycast, pričom existujú aj verejné, súkromné, loopback a link-local adresy. IPv6 používa unicast, multicast a anycast, ale nemá broadcast; pri konfigurácii treba správne určiť prefix a bránu.
@@ -154,3 +296,34 @@ IPv6 má 128 bitov, zapisuje sa hexadecimálne a používa prefixy. `::` smie v 
 
 > [!question]- Koľko použiteľných hostí má podsieť /26?
 > `2⁶ − 2 = 62`.
+
+> [!question]- Prečo bolo potrebné zaviesť IPv6?
+> IPv4 má len asi 4,3 miliardy adries a voľné bloky sa minuli. NAT problém len
+> odďaľuje a rozbíja end-to-end komunikáciu. IPv6 má 2¹²⁸ adries a SLAAC.
+
+> [!question]- Rozdeľ 192.168.1.0/24 na 4 podsiete.
+> /26, maska 255.255.255.192, blok 64: `.0`, `.64`, `.128`, `.192`; každá má 62
+> hostí, napr. prvá `.1`–`.62`, broadcast `.63`.
+
+> [!question]- Porovnaj GUA a LLA.
+> GUA (`2000::/3`) je smerovaná v internete, nie je povinná. LLA (`fe80::/10`)
+> platí len na linke, router ju nepreposiela a má ju každé IPv6 rozhranie.
+
+> [!question]- Ako môže host dostať IPv6 adresu dynamicky?
+> Z RA správy routera: SLAAC (adresu si zloží sám), SLAAC + bezstavový DHCPv6
+> (DNS z DHCPv6) alebo stavový DHCPv6 (všetko zo servera).
+
+> [!question]- Čo v IPv6 nahrádza ARP?
+> Neighbor Discovery: správa NS (na multicast solicited-node) a odpoveď NA s
+> MAC adresou. RS/RA slúžia na zistenie brány a prefixu.
+
+> [!question]- Koľko podsietí /64 získaš z prefixu /48?
+> 16 bitov ID podsiete → 2¹⁶ = 65 536 podsietí, napr. `2001:db8:acad:1::/64`.
+
+> [!question]- Aký je rozdiel medzi statickým NAT, dynamickým NAT a PAT?
+> Statický 1 : 1 natrvalo (server), dynamický z poolu verejných adries, PAT
+> preloží mnoho súkromných adries na jednu verejnú a rozlíši ich podľa portov.
+
+> [!question]- Ako overíš, že NAT funguje?
+> `show ip nat translations` (tabuľka prekladov), `show ip nat statistics`;
+> skontrolovať `ip nat inside`/`outside` na rozhraniach a ACL.

@@ -71,6 +71,51 @@ Firma vyrábajúca stolové počítače kombinuje výrobné faktory takto:
 
 Vstupom sú teda komponenty ([[Krátkodobý majetok|obežný majetok]]), práca montážnikov a kapacita výrobnej linky (dlhodobý majetok), výstupom je funkčná a otestovaná zostava PC, ktorú firma prostredníctvom odbytu (e-shop, predajňa) predá zákazníkovi.
 
+## Doplnené z osnov
+
+### Činnosti podniku a príklady
+
+| Činnosť | Čo zabezpečuje | Príklad vo firme vyrábajúcej PC |
+|---|---|---|
+| zásobovacia (nákup) | materiál a suroviny | objednávka procesorov a dosiek u distribútora, sklad |
+| výrobná | premenu vstupov na výrobky | montáž, záťažový test zostavy |
+| odbytová a marketing | predaj a vzťah so zákazníkom | e-shop, reklama, expedícia, reklamácie |
+| personálna | pracovnú silu | nábor technika, zaškolenie, mzdy |
+| investičná | dlhodobý majetok | kúpa testovacej linky, licencia softvéru |
+| finančná | kapitál a platobnú schopnosť | úver, úhrady faktúr, sledovanie cash flow |
+| výskum a vývoj | inovácie | vývoj vlastnej skrine s lepším chladením |
+| správna (riadiaca) | riadenie, účtovníctvo, evidenciu | účtovníctvo, informačný systém, plánovanie |
+
+Výrobné faktory zabezpečujú: **zásobovanie** (materiál), **personálna** činnosť (práca), **investičná** činnosť (dlhodobý majetok) a **finančná** činnosť (kapitál).
+
+### Investovanie a financovanie
+
+| | Financovanie | Investovanie |
+|---|---|---|
+| Otázka | **odkiaľ** peniaze vezmeme | **na čo** ich použijeme |
+| Podstata | získanie kapitálu | vloženie kapitálu do majetku s cieľom budúceho úžitku |
+| Príklady | vklady vlastníkov, zisk, odpisy, úver, lízing, dotácia | stroj, budova, softvér, cenné papiere |
+| V súvahe | pasíva (zdroje krytia) | aktíva (majetok) |
+
+*Príklad:* firma si vezme úver 20 000 € (**financovanie**) a kúpi montážnu linku (**investovanie**). Každá investícia musí byť niečím financovaná.
+
+### Stránky výroby
+
+- **technická** – čím vyrábame: stroje, zariadenia, nástroje (montážne stoly, testovacie zariadenia),
+- **technologická** – ako vyrábame: postup a poradie operácií (montáž → zapojenie → inštalácia systému → záťažový test),
+- **organizačná** – usporiadanie pracovísk a typ výroby: **kusová** (zostava na mieru), **sériová** (séria rovnakých kancelárskych PC pre školu), **hromadná** (nepretržitá výroba veľkých množstiev, napr. pamäťových modulov),
+- **ekonomická** – náklady, produktivita, efektívnosť (koľko stojí jedna zostava, koľko ich technik zmontuje za deň),
+- **sociálna a ekologická** – pracovné podmienky a BOZP, odpady a likvidácia elektroodpadu.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ popísať jednotlivé fázy PTP — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ➕ uviesť príklady na jednotlivé činnosti podniku (aj činnosti zabezpečujúce výrobné faktory) — *Činnosti podniku a príklady* · Ekonomika, 3. r.
+- ➕ vysvetliť rozdiel medzi investovaním a financovaním podniku — *Investovanie a financovanie* · Ekonomika, 3. r.
+- ➕ popísať stránky výroby — *Stránky výroby* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 Podnik funguje ako transformačný systém, ktorý premieňa vstupy na výstupy v troch krokoch – zásobovanie, výroba, odbyt. Vstupmi sú výrobné faktory: práca (odmenená [[Mzda|mzdou]]), pôda/prírodné zdroje (odmenené rentou), kapitál – hmotný a finančný (odmenený úrokom) a [[Výrobné faktory|podnikateľské schopnosti]] (odmenené [[Zisk|ziskom]]). [[Dlhodobý majetok]] sa v procese opotrebúva postupne, krátkodobý sa spotrebuje naraz v jednom cykle. Na príklade výroby počítačov viem ukázať, ako sa tieto faktory reálne kombinujú vo výrobnom procese firmy.
@@ -105,3 +150,18 @@ Podnik funguje ako transformačný systém, ktorý premieňa vstupy na výstupy 
 > [!question]- Ako sa posudzuje efektívnosť transformačného procesu?
 > Pomerom výstupov k vstupom (produktivita) – čím menej faktorov na jednotku
 > výstupu, tým efektívnejšie.
+
+> [!question]- Aké činnosti podniku poznáš? Uveď príklady.
+> Zásobovacia, výrobná, odbytová, personálna, investičná, finančná, výskum a
+> vývoj, správna. Napr. nákup dosiek, montáž PC, e-shop, nábor technika,
+> kúpa linky, úver.
+
+> [!question]- Aký je rozdiel medzi financovaním a investovaním?
+> Financovanie = získanie kapitálu (odkiaľ – vklady, zisk, úver), v pasívach.
+> Investovanie = použitie kapitálu na majetok (na čo – stroj, softvér), v
+> aktívach.
+
+> [!question]- Aké stránky výroby poznáš?
+> Technickú (stroje), technologickú (postup), organizačnú (typ výroby – kusová,
+> sériová, hromadná), ekonomickú (náklady, produktivita), sociálnu a
+> ekologickú.

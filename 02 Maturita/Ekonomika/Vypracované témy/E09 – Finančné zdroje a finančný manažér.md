@@ -77,6 +77,54 @@ Finančný manažér na základe týchto ukazovateľov porovná viac variantov i
 
 Finančný manažér zároveň priebežne vykonáva **finančnú analýzu** (likviditu, rentabilitu) a zostavuje **finančný plán**, aby zabezpečil, že firma bude schopná splácať úver a súčasne financovať bežnú prevádzku.
 
+## Doplnené z osnov
+
+### Rozdelenie zisku a úhrada straty
+
+**Zisk** (obchodná spoločnosť):
+
+1. výsledok hospodárenia **pred zdanením**,
+2. − **daň z príjmov právnických osôb** (sadzba podľa zákona platného v danom roku),
+3. = **výsledok hospodárenia po zdanení (čistý zisk)**,
+4. o jeho rozdelení rozhoduje **najvyšší orgán** (valné zhromaždenie s. r. o. a a. s., členská schôdza družstva) pri schvaľovaní **riadnej účtovnej závierky**,
+5. použitie: prídel do **rezervného a iných fondov** (ak ho ukladá zákon alebo spoločenská zmluva či stanovy), **podiely na zisku** spoločníkom / **dividendy** akcionárom, tantiémy členom orgánov, úhrada strát minulých rokov, **nerozdelený zisk** na ďalší rozvoj.
+
+Obchodný zákonník zakazuje vyplatiť podiely na zisku, ak by si tým spoločnosť privodila **úpadok**. Živnostník zisk nerozdeľuje – po zaplatení dane z príjmov FO a odvodov mu patrí.
+
+*Príklad:* s. r. o. má VH pred zdanením 50 000 €, daň napr. 5 000 € → čistý zisk 45 000 €. Spoločenská zmluva ukladá 5 % do rezervného fondu (2 250 €), spoločníkom sa vyplatí 30 000 €, zvyšok **12 750 €** zostane ako nerozdelený zisk.
+
+**Úhrada straty** (rozhoduje tiež najvyšší orgán): z nerozdeleného zisku minulých rokov, z rezervného fondu a iných fondov, z príplatkov spoločníkov, znížením základného imania; alebo sa strata prenesie ako **neuhradená strata minulých rokov** a pokryjú ju budúce zisky. Daňovú stratu možno za podmienok zákona o dani z príjmov odpočítať od základu dane v ďalších rokoch.
+
+### Úver – podmienky získania, bonita a zadlženie
+
+**Bonita** je schopnosť a ochota klienta splácať záväzky včas. Banka pri žiadosti podniku o úver posudzuje:
+
+- finančné výkazy (súvaha, výkaz ziskov a strát), cash flow a doterajšiu zadlženosť,
+- históriu splácania (úverové registre),
+- podnikateľský plán alebo zámer, na ktorý úver žiada,
+- **zabezpečenie** – záložné právo na nehnuteľnosť či stroj, ručiteľ, banková záruka,
+- skúsenosti vedenia a situáciu v odvetví.
+
+Lepšia bonita = vyššia šanca na schválenie a **nižší úrok**.
+
+| Náklady úveru | Prínosy úveru |
+|---|---|
+| úroky, poplatky (poskytnutie, vedenie), náklady na zabezpečenie (znalecký posudok, poistenie), sankcie pri omeškaní | kapitál hneď, bez čakania na zisk; úroky sú daňovým nákladom; ak investícia zarába viac, než je úrok, zvyšuje výnosnosť vlastného kapitálu (finančná páka) |
+
+Úvery nebankových spoločností sú dostupnejšie, ale spravidla **drahšie**.
+
+**Ako sa vyhnúť problémom so zadlžením:** požičať si len na to, čo zarobí na splátky (investícia s výnosnosťou vyššou než úrok – v príklade vyššie 25 % oproti úroku napr. 6 %); dodržať zlaté bilančné pravidlo; naplánovať splátky v cash flow; držať rezervu likvidity; nesplácať jeden úver ďalším drahším; porovnať ponuky viacerých bánk.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ vysvetliť rozdiel medzi investovaním a financovaním podniku — *1. Vymedzenie pojmu* · Ekonomika, 3. r.
+- ➕ popísať zákonné povinnosti podniku pri rozdelení zisku a úhrade straty — *Rozdelenie zisku a úhrada straty* · Ekonomika, 3. r.
+- ➕ vysvetliť bonitu klienta a podmienky získania úveru — *Úver – podmienky získania, bonita a zadlženie* · Finančná gramotnosť, 2. r.
+- ➕ identifikovať náklady a prínosy úverov (bankových aj nebankových) — *Úver – podmienky získania, bonita a zadlženie* · Finančná gramotnosť, 2. r.
+- ➕ opísať spôsoby, ako sa vyhnúť problémom so zadlžením — *Úver – podmienky získania, bonita a zadlženie* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 Finančný manažér zabezpečuje financovanie, finančné plánovanie, [[Investícia|investovanie]] a finančnú analýzu podniku. [[Finančné zdroje]] delíme podľa vlastníctva na vlastné a cudzie, podľa spôsobu získavania na interné (zisk, odpisy) a externé (vklady, [[Úver|úvery]], dotácie, lízing, faktoring, forfaiting). Výrobca PC môže na financovanie novej výrobnej linky kombinovať vlastné zdroje, bankový úver alebo lízing a na preklenutie krátkodobého nedostatku hotovosti využiť faktoring. Rozhodnutie o investícii finančný manažér podloží výpočtom výnosnosti a doby návratnosti.
@@ -111,3 +159,16 @@ Finančný manažér zabezpečuje financovanie, finančné plánovanie, [[Invest
 > [!question]- Ako by si financoval novú výrobnú linku výrobcu PC?
 > Dlhodobým kapitálom – vlastné zdroje, investičný úver alebo lízing (zlaté
 > bilančné pravidlo); krátkodobý nedostatok hotovosti faktoringom.
+
+> [!question]- Ako sa rozdeľuje zisk obchodnej spoločnosti?
+> VH pred zdanením − daň = čistý zisk. Najvyšší orgán pri schválení závierky
+> rozhodne: fondy (ak ich ukladá zákon/zmluva), podiely či dividendy,
+> tantiémy, nerozdelený zisk. Nesmie sa vyplatiť, ak by viedlo k úpadku.
+
+> [!question]- Ako môže spoločnosť uhradiť stratu?
+> Z nerozdeleného zisku minulých rokov, z rezervného fondu, z príplatkov
+> spoločníkov, znížením ZI, alebo ju prenesie a pokryje budúcimi ziskami.
+
+> [!question]- Čo je bonita a čo banka pri úvere posudzuje?
+> Schopnosť a ochota splácať. Banka skúma výkazy, cash flow, zadlženosť,
+> históriu splácania, plán projektu a zabezpečenie (záloh, ručiteľ).

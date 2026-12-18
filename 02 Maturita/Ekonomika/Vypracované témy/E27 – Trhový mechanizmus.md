@@ -60,6 +60,55 @@ Na trhu s počítačovými komponentmi (napr. [[Grafická karta|grafické karty]
 
 Týmto spôsobom trh bez centrálneho plánovania sám rozhoduje, koľko ktorých komponentov sa má vyrábať (čo), akou technológiou (ako) a kto si ich pri danej cene môže kúpiť (pre koho).
 
+## Doplnené z osnov
+
+### Dopad ekonomických udalostí na ponuku a dopyt
+
+**Pohyb po krivke × posun krivky:**
+
+- ak sa zmení **cena samotného tovaru**, mení sa len dopytované alebo ponúkané **množstvo** – pohybujeme sa **po** krivke,
+- ak sa zmení **iný faktor**, **posunie sa celá krivka** – pri každej cene sa kupuje alebo ponúka viac (posun doprava) alebo menej (posun doľava).
+
+| Faktory dopytu (posúvajú krivku D) | Faktory ponuky (posúvajú krivku S) |
+|---|---|
+| príjmy spotrebiteľov | náklady výroby – ceny materiálu, energie, mzdy |
+| ceny **substitútov** (zdražie substitút → dopyt po našom tovare rastie) | technológia (lepšia technológia → ponuka rastie) |
+| ceny **komplementov** (zdražie doplnkový tovar → dopyt klesá) | počet výrobcov na trhu |
+| preferencie, móda, reklama | dane (ponuka klesá) a dotácie (ponuka rastie) |
+| očakávania (čakané zdraženie → kupujú teraz) | prírodné a mimoriadne udalosti (požiar, výpadok dodávok) |
+| počet kupujúcich | očakávania výrobcov |
+
+**Postup pri posudzovaní udalosti:** 1. Týka sa udalosť kupujúcich (dopyt), alebo predávajúcich (ponuka)? 2. Posunie sa krivka doprava, alebo doľava? 3. Ako sa zmení rovnovážna cena (P) a množstvo (Q)?
+
+| Udalosť | Čo sa posunie | Cena | Množstvo |
+|---|---|---|---|
+| rastú príjmy domácností → trh notebookov | D doprava | ↑ | ↑ |
+| zdražie elektrina → trh elektromobilov (komplement) | D doľava | ↓ | ↓ |
+| zdražie konkurenčná značka → trh našich telefónov (substitút) | D doprava | ↑ | ↑ |
+| požiar v továrni na pamäťové čipy → trh pamätí | S doľava | ↑ | ↓ |
+| nová, lacnejšia technológia výroby SSD | S doprava | ↓ | ↑ |
+| štát zvýši spotrebnú daň na cigarety | S doľava | ↑ | ↓ |
+
+**Príklad s číslami – nájdenie rovnováhy:**
+
+| Cena (€) | 40 | 50 | 60 | 70 | 80 |
+|---|---|---|---|---|---|
+| Dopytované množstvo (ks) | 100 | 80 | 60 | 40 | 20 |
+| Ponúkané množstvo (ks) | 20 | 40 | 60 | 80 | 100 |
+| Dopyt po raste príjmov (ks) | 140 | 120 | 100 | 80 | 60 |
+
+- Pôvodná rovnováha: dopyt = ponuka pri cene **60 €**, množstvo **60 ks**.
+- Príjmy vzrastú, pri každej cene sa dopytuje o 40 ks viac. Pri starej cene 60 € je dopyt 100 ks, ponuka 60 ks → **nedostatok 40 ks** → cena rastie.
+- Nová rovnováha: pri cene **70 €** je dopyt 80 ks = ponuka 80 ks. Posun dopytu doprava zvýšil cenu aj množstvo.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ objasniť podstatu trhovej ekonomiky a trhového mechanizmu — *1. Vymedzenie pojmu*, *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ✅ vysvetliť riešenie základných ekonomických otázok trhom — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ➕ posúdiť dopad bežných ekonomických udalostí na zmenu ponuky a dopytu — *Dopad ekonomických udalostí na ponuku a dopyt* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 - Trhový mechanizmus = vzájomné pôsobenie ponuky a dopytu, ktorého výsledkom je trhová (rovnovážna) cena.
@@ -99,3 +148,12 @@ Týmto spôsobom trh bez centrálneho plánovania sám rozhoduje, koľko ktorýc
 > [!question]- Akú úlohu má konkurencia v trhovom mechanizme?
 > Núti výrobcov k efektivite, rozhoduje, ako vyrábať – drahších a horších
 > vytlačí z trhu.
+
+> [!question]- Aký je rozdiel medzi pohybom po krivke dopytu a posunom krivky?
+> Pohyb po krivke spôsobí zmena ceny samotného tovaru (mení sa len množstvo).
+> Posun celej krivky spôsobí iný faktor – príjmy, ceny substitútov a
+> komplementov, preferencie, očakávania.
+
+> [!question]- Ako ovplyvní požiar v továrni na pamäťové čipy trh pamätí?
+> Ponuka sa posunie doľava → rovnovážna cena stúpne, predané množstvo klesne.
+> Rast príjmov naopak posunie dopyt doprava → cena aj množstvo rastú.

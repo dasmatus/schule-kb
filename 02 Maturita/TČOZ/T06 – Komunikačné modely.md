@@ -111,6 +111,124 @@ Algoritmus sa dá zapísať **slovne**, **pseudokódom**, **vývojovým diagramo
 alebo priamo v **programovacom jazyku** (pozri
 [[T18 – Algoritmy, vývojové diagramy a VLSM]]).
 
+## Doplnené z osnov
+
+### Pojem protokol a jeho úlohy
+
+**Protokol** je súbor pravidiel, ktorý určuje formát správ, ich poradie a to, ako odosielateľ a príjemca reagujú. Bez spoločného protokolu si zariadenia nerozumejú, aj keď sú fyzicky prepojené. Protokol určuje:
+
+- **kódovanie a formát** správy — aké polia má hlavička a kde začínajú dáta,
+- **veľkosť** správy — dlhé dáta sa delia na menšie časti (segmentácia),
+- **časovanie** — riadenie toku, čas čakania na odpoveď (*timeout*), metódu prístupu k médiu,
+- **spôsob doručenia** — unicast (jeden), multicast (skupina), broadcast (všetci),
+- adresovanie, detekciu chýb a nadviazanie a ukončenie spojenia.
+
+Protokoly spolupracujú v **sade protokolov** (*protocol suite*), napr. TCP/IP. Pri otvorení webu: HTTP (aplikačná) → TCP (transportná) → IP (internetová) → Ethernet (prístup k sieti). Štandardy vydávajú otvorené organizácie: **IETF** (RFC – IP, TCP, HTTP), **IEEE** (802.3 Ethernet, 802.11 Wi-Fi), **ISO** (model OSI), **ITU-T** (telekomunikácie). Otvorené štandardy zaručujú, že spolu fungujú zariadenia rôznych výrobcov.
+
+### Ethernetový rámec – PDU linkovej vrstvy
+
+| Pole | Veľkosť | Význam |
+| --- | --- | --- |
+| preambula + SFD | 7 + 1 B | synchronizácia prijímača, do veľkosti rámca sa nepočíta |
+| cieľová MAC | 6 B | komu je rámec určený |
+| zdrojová MAC | 6 B | kto ho poslal |
+| EtherType | 2 B | čo je v dátach: `0x0800` IPv4, `0x86DD` IPv6, `0x0806` ARP |
+| dáta | 46–1500 B | zapuzdrený paket; kratší sa doplní výplňou |
+| FCS | 4 B | kontrolný súčet CRC – príjemca chybný rámec zahodí |
+
+Rámec má **64–1518 B** (s tagom 802.1Q 1522 B). Kratší (*runt*) aj dlhší (*giant*) sa zahodí. Podrobnejšie v [[T13 – Komunikácia na vrstve L2]].
+
+### Hlavička IPv4 a IPv6
+
+**Úlohy sieťovej vrstvy:** adresovanie koncových zariadení, zapuzdrenie (pridá IP hlavičku), smerovanie cez routery a rozbalenie u cieľa. **IP** je bez spojenia (nenadväzuje reláciu), *best effort* (nezaručí doručenie, poradie ani neopakuje stratené pakety) a nezávislé od média (meď, optika, rádio).
+
+Hlavička **IPv4** (riadky po 32 bitoch, minimálne 20 B):
+
+```text
+|0      |4      |8             |16    |19                    31|
+|Verzia | IHL   | DS (DSCP/ECN)|        Celková dĺžka          |
+|       Identifikácia          |Flags | Posun fragmentu        |
+|    TTL        |  Protokol    |   Kontrolný súčet hlavičky    |
+|                  Zdrojová IPv4 adresa (32 b)                 |
+|                  Cieľová IPv4 adresa (32 b)                  |
+|                  Voľby (nepovinné)                           |
+```
+
+- **IHL** – dĺžka hlavičky v 32-bitových slovách (min. 5 = 20 B),
+- **DS** – priorita pre QoS,
+- **Identifikácia, Flags, Posun fragmentu** – delenie paketu, ak je väčší ako MTU linky (bit DF zakáže fragmentáciu),
+- **Kontrolný súčet** kontroluje len hlavičku; každý router ho prepočíta, lebo mení TTL.
+
+Hlavička **IPv6** má pevne **40 B**:
+
+```text
+|Verzia (4)|Trieda prevádzky (8)|      Označenie toku (20 b)      |
+|       Dĺžka dát (16 b)        |Ďalšia hlavička (8)|Hop Limit (8)|
+|                 Zdrojová IPv6 adresa (128 b)                    |
+|                 Cieľová IPv6 adresa (128 b)                     |
+```
+
+Rozdiely oproti IPv4: pevná dĺžka, **bez kontrolného súčtu** (kontrolujú L2 a L4), routery **nefragmentujú** (len odosielateľ), *Hop Limit* nahrádza TTL, *Ďalšia hlavička* nahrádza pole Protokol a môže ukazovať na rozšírenú hlavičku, *Označenie toku* zoskupí pakety jedného toku (napr. hovoru).
+
+### Hlavičky TCP a UDP, porty a soketový pár
+
+**Hlavička TCP** (min. 20 B): zdrojový port (16 b), cieľový port (16 b), **poradové číslo** (32 b), **číslo potvrdenia** (32 b), dĺžka hlavičky, príznaky (URG, **ACK**, PSH, **RST**, **SYN**, **FIN**), **okno** (16 b), kontrolný súčet, urgentný ukazovateľ, voľby.
+
+**Hlavička UDP** (8 B): zdrojový port, cieľový port, dĺžka a kontrolný súčet (každé 16 b). Je krátka, lebo UDP nemá spojenie, poradie ani potvrdenia.
+
+**Port** je 16-bitové číslo (0–65 535), ktoré určí aplikáciu v zariadení:
+
+| Rozsah | Názov | Použitie |
+| --- | --- | --- |
+| 0–1023 | dobre známe (*well-known*) | servery: 80, 443, 22, 53 |
+| 1024–49 151 | registrované | aplikácie, napr. 3389 RDP |
+| 49 152–65 535 | dynamické (súkromné) | dočasné zdrojové porty klienta |
+
+**Soket** = IP adresa + port, napr. `192.168.1.5:49152`. **Soketový pár** = zdrojový a cieľový soket; jednoznačne určí spojenie: `192.168.1.5:49152 ↔ 93.184.216.34:443`. Dve karty prehliadača na ten istý server majú rôzne zdrojové porty, preto sa odpovede nepomiešajú. Sokety ukáže `netstat -an`.
+
+**Komunikácia v TCP:** spojenie otvorí 3-way handshake (SYN → SYN-ACK → ACK), ukončí ho výmena FIN → ACK → FIN → ACK. Poradové čísla číslujú bajty, príjemca potvrdzuje číslom ďalšieho očakávaného bajtu (ACK). Nepotvrdené dáta odosielateľ po vypršaní času pošle znova. **Okno** udáva, koľko bajtov smie odosielateľ poslať bez potvrdenia (riadenie toku).
+
+### Etapy algoritmizácie a zložitosť
+
+**Zložky algoritmu:** vstupné údaje, spracovanie (kroky poskladané z troch štruktúr – **sekvencia**, **vetvenie**, **cyklus**) a výstupné údaje.
+
+**Etapy algoritmizácie** (riešenia úlohy na počítači):
+
+1. formulácia problému – presné zadanie,
+2. analýza – vstupy, výstupy, obmedzenia, hraničné prípady,
+3. návrh algoritmu – pseudokód alebo vývojový diagram,
+4. zápis v programovacom jazyku (kódovanie),
+5. preklad a ladenie – odstránenie syntaktických a logických chýb,
+6. testovanie na rôznych vstupoch,
+7. dokumentácia a údržba.
+
+**Zložitosť** hovorí, ako rastie počet krokov (časová) alebo potrebná pamäť (pamäťová) s veľkosťou vstupu *n*:
+
+| Zložitosť | Príklad |
+| --- | --- |
+| O(1) | prístup k prvku poľa podľa indexu |
+| O(log n) | binárne vyhľadávanie v usporiadanom poli |
+| O(n) | hľadanie maxima, prechod tabuľkou trás |
+| O(n²) | dva vnorené cykly, bublinkové triedenie |
+
+**Príklady algoritmov:** výpočet sieťovej adresy (AND adresy a masky), hľadanie maxima, triedenie, Euklidov algoritmus pre NSD, Dijkstrov algoritmus (SPF), ktorým OSPF hľadá najkratšie cesty.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ Vysvetliť a porovnať referenčné modely OSI a TCP/IP a opísať funkcie vrstiev — *Typy modelov a vrstvy*, *Protokoly a zariadenia na vrstvách* · Sieťové technológie, 1. r.
+- ✅ Opísať zapuzdrenie dát na jednotlivých vrstvách — *PDU na jednotlivých vrstvách* · Sieťové technológie, 1. a 2. r.
+- ✅ Analyzovať proces komunikácie medzi sieťovými zariadeniami — *Algoritmus komunikácie* · Sieťové technológie, 1. r.
+- ✅ Porovnať protokoly TCP a UDP, poznať čísla portov — *TCP a UDP* · Sieťové technológie, 2. r.
+- ✅ Vysvetliť pojem algoritmus a charakterizovať jeho vlastnosti — *Vlastnosti algoritmu* · Programovanie, 1. r.
+- ✅ Zostaviť jednoduchý algoritmus — *Algoritmus komunikácie* · Programovanie, 1. r.
+- ➕ Definovať protokol, uviesť príklady protokolov a organizácie štandardov — *Pojem protokol a jeho úlohy* · Sieťové technológie, 1. r.
+- ➕ Popísať rámec ako formát dát linkovej vrstvy — *Ethernetový rámec – PDU linkovej vrstvy* · Sieťové technológie, 1. r.
+- ➕ Načrtnúť a popísať hlavičku paketu IPv4 a IPv6, vymenovať úlohy sieťovej vrstvy a vlastnosti IP — *Hlavička IPv4 a IPv6* · Sieťové technológie, 2. r.
+- ➕ Porovnať hlavičky TCP a UDP, vysvetliť port, soketový pár a komunikáciu v TCP — *Hlavičky TCP a UDP, porty a soketový pár* · Sieťové technológie, 2. r.
+- ➕ Charakterizovať zložky algoritmu a etapy algoritmizácie, posúdiť zložitosť, uviesť príklady algoritmov — *Etapy algoritmizácie a zložitosť* · Programovanie, 1. r.
+
 ## Krátka ústna odpoveď
 
 Komunikačné modely delia komunikáciu na vrstvy; hlavné sú OSI a TCP/IP. Pri zapuzdrení sa z dát stanú na transportnej vrstve segment alebo datagram, na sieťovej paket, na linkovej rámec a na fyzickej vrstve bity. IPv4 používa 32-bitové adresy a smerovače podľa nich vyberajú ďalší skok. Algoritmus je presný konečný postup, ktorý možno zapísať pseudokódom alebo vývojovým diagramom.
@@ -146,3 +264,33 @@ IPv4 má 32 bitov a zapisuje sa desiatkovo s bodkami. Algoritmus je konečný, j
 > [!question]- Aké vlastnosti má mať algoritmus?
 > Konečnosť, jednoznačnosť, hromadnosť, rezultatívnosť, elementárnosť,
 > efektívnosť.
+
+> [!question]- Čo je protokol a čo určuje?
+> Súbor pravidiel komunikácie. Určuje formát a kódovanie správy, jej veľkosť,
+> časovanie (riadenie toku, timeout) a spôsob doručenia (unicast, multicast,
+> broadcast). Štandardy vydáva napr. IETF (RFC) a IEEE (802.3, 802.11).
+
+> [!question]- Ako príjemca ethernetového rámca zistí, aký paket nesie?
+> Podľa poľa EtherType: `0x0800` IPv4, `0x86DD` IPv6, `0x0806` ARP. Rámec má
+> 64–1518 B a končí FCS (CRC) na kontrolu chýb.
+
+> [!question]- Aké sú hlavné rozdiely medzi hlavičkou IPv4 a IPv6?
+> IPv6 má pevných 40 B, nemá kontrolný súčet, routery nefragmentujú, TTL
+> nahrádza Hop Limit a pole Protokol nahrádza Ďalšia hlavička; pribudlo
+> Označenie toku. Adresy majú 128 b namiesto 32 b.
+
+> [!question]- Čo je soketový pár?
+> Dvojica zdrojový soket (IP + port) a cieľový soket, napr.
+> `192.168.1.5:49152 ↔ 93.184.216.34:443`. Jednoznačne určí jedno spojenie.
+
+> [!question]- Prečo má hlavička UDP len 8 B a TCP aspoň 20 B?
+> UDP nesie len porty, dĺžku a kontrolný súčet. TCP potrebuje poradové číslo,
+> číslo potvrdenia, príznaky (SYN, ACK, FIN) a okno pre spoľahlivosť a riadenie toku.
+
+> [!question]- Aké sú etapy algoritmizácie?
+> Formulácia problému, analýza, návrh algoritmu (pseudokód, vývojový diagram),
+> zápis v jazyku, preklad a ladenie, testovanie, dokumentácia a údržba.
+
+> [!question]- Akú zložitosť má hľadanie maxima v poli a prečo?
+> O(n) – každý z n prvkov treba raz porovnať, počet krokov rastie lineárne s
+> veľkosťou poľa.

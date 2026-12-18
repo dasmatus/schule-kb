@@ -108,6 +108,92 @@ if (ip != null && ip.Length > 0) { /* ... */ }
 Priorita (od najvyššej): `!` → `< > <= >=` → `== !=` → `&&` → `||`.
 Pozor na rozdiel `=` (priradenie) a `==` (porovnanie).
 
+## Doplnené z osnov
+
+### Konektory a typy káblov
+
+| Kábel | Konektor | Poznámka |
+| --- | --- | --- |
+| **UTP** – netienená krútená dvojlinka | RJ45 (8P8C) | najbežnejšia kabeláž v LAN, do 100 m |
+| **STP/FTP** – tienená krútená dvojlinka | tienený RJ45 | do prostredia s rušením (motory, rozvádzače), tienenie sa musí uzemniť |
+| **koaxiálny** | F (káblová TV a internet), BNC (staršie siete, video) | stredný vodič, izolácia, tienenie |
+| **optický** | LC (malý, najčastejší v switchoch), SC (hranatý, zasúvací), ST (bajonet, starší) | multimode (oranžový alebo tyrkysový plášť), singlemode (žltý) |
+| – | modul **SFP/SFP+** | vymeniteľný transceiver v porte switcha pre optiku alebo meď |
+| **konzolový** (rollover) | RJ45 – DB9 alebo USB | správa Cisco zariadení |
+
+Kategórie UTP: **Cat5e** 1 Gb/s, **Cat6** 1 Gb/s (10 Gb/s do 55 m), **Cat6A** 10 Gb/s do 100 m.
+
+**Výber média:** UTP je lacné a jednoduché, ale len do 100 m a citlivé na rušenie. Optika zvládne kilometre, je odolná voči elektromagnetickému rušeniu a ťažšie sa odpočúva – chrbtica medzi budovami a WAN. Wi-Fi dáva mobilitu, ale je pomalšie a zdieľané.
+
+**Prax:** konektor sa krimpuje krimpovacími kliešťami podľa T568B, páry sa rozpletú len minimálne (najviac asi 13 mm) a kábel sa overí testerom (prepojenie všetkých 8 vodičov, prehodené páry, dĺžka).
+
+### Druhy MAC adries a MAC vs. IP
+
+**Druhy MAC adries podľa cieľa:**
+
+- **unicast** – jedno rozhranie, najnižší bit prvého oktetu je 0,
+- **broadcast** – `FF-FF-FF-FF-FF-FF`, všetky zariadenia v segmente alebo VLAN (ARP Request, DHCP Discover),
+- **multicast** – skupina zariadení; pre IPv4 multicast `01-00-5E-…`, pre IPv6 `33-33-…`.
+
+| | MAC adresa | IP adresa |
+| --- | --- | --- |
+| vrstva | L2 linková | L3 sieťová |
+| dĺžka | 48 b | 32 b (IPv4), 128 b (IPv6) |
+| zápis | hexadecimálne | desiatkovo s bodkami / hexadecimálne |
+| pridelenie | výrobca (OUI), uložená v NIC | správca, DHCP alebo SLAAC |
+| platnosť | len v lokálnom segmente | od zdroja po cieľ cez viac sietí |
+| štruktúra | OUI + číslo zariadenia | sieťová + hostiteľská časť |
+
+**Komunikácia v rámci LAN:** cieľová MAC je MAC cieľového zariadenia. **Do inej siete:** cieľová MAC je MAC predvolenej brány. Router na každom skoku vymení linkovú hlavičku (nové zdrojové aj cieľové MAC), IP adresy zdroja a cieľa ostávajú rovnaké (ak nejde o NAT).
+
+| Úsek | Zdrojová MAC | Cieľová MAC | Zdrojová IP | Cieľová IP |
+| --- | --- | --- | --- | --- |
+| PC1 → R1 | PC1 | R1 g0/0 | PC1 | PC2 |
+| R1 → PC2 | R1 g0/1 | PC2 | PC1 | PC2 |
+
+### Pravdivostná tabuľka a ternárny operátor
+
+| A | B | A AND B | A OR B | NOT A | A XOR B |
+| --- | --- | --- | --- | --- | --- |
+| false | false | false | false | true | false |
+| false | true | false | true | true | true |
+| true | false | false | true | false | true |
+| true | true | true | true | false | false |
+
+V C# je AND `&&`, OR `||`, NOT `!` a XOR `^`. **De Morganove zákony:** `!(a && b)` je to isté ako `!a || !b` a `!(a || b)` je `!a && !b`.
+
+**Ternárny operátor** `podmienka ? hodnota_ak_platí : hodnota_ak_neplatí` je skrátený `if-else`, ktorý vracia hodnotu:
+
+```csharp
+int ping = 45;
+string stav = ping < 100 ? "OK" : "pomalé";          // "OK"
+
+// to isté cez if-else:
+string stav2;
+if (ping < 100) stav2 = "OK";
+else stav2 = "pomalé";
+
+bool linkUp = true, ipOk = false;
+string vysledok = (linkUp && ipOk) ? "funguje" : "chyba konfigurácie";
+```
+
+Ternárny operátor sa hodí na jednoduché priradenie; pri viacerých príkazoch vo vetve je čitateľnejší `if-else`.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ Vymenovať a popísať typy sieťových zariadení — *Sieťové zariadenia* · Sieťové technológie, 1. r.
+- ✅ Definovať a vysvetliť štruktúru MAC adresy — *MAC adresa* · Sieťové technológie, 1. r.
+- ✅ Vysvetliť úlohu ARP v rámci LAN aj pri komunikácii do inej siete — *Protokol ARP*, *ARP krok za krokom* · Sieťové technológie, 2. r.
+- ✅ Popísať ARP tabuľku, príkazy na jej zobrazenie a riziká útokov cez ARP — *Protokol ARP*, *ARP krok za krokom* · Sieťové technológie, 2. r.
+- ✅ Zapojiť RJ45 podľa T568A/B a zvoliť priamy, krížený alebo konzolový kábel — *Zapojenie RJ45*, *Ktorý kábel kam* · Sieťové technológie, 1. r.
+- ✅ Ovládať príkaz na zobrazenie tabuľky MAC adries — *ARP krok za krokom* · Odborná prax, 3. r.
+- ✅ Vytvárať a vyhodnocovať relačné a logické výrazy — *Relačné a logické operátory*, *Relačné a logické operátory v C#* · Programovanie, 1. a 3. r.
+- ➕ Identifikovať sieťové konektory a kabeláž a posúdiť vhodnosť média — *Konektory a typy káblov* · Sieťové technológie, 1. r.
+- ➕ Porovnať MAC a IP adresy, rozlíšiť druhy MAC adries a vysvetliť komunikáciu v LAN a medzi sieťami — *Druhy MAC adries a MAC vs. IP* · Sieťové technológie, 1. a 2. r.
+- ➕ Vhodne používať ternárny operátor a vyhodnocovať logické výrazy — *Pravdivostná tabuľka a ternárny operátor* · Programovanie, 1. r.
+
 ## Krátka ústna odpoveď
 
 Sieťový adaptér môže byť Ethernet, Wi-Fi, optický, celulárny alebo virtuálny. Na linkovej vrstve má MAC adresu. ARP zistí MAC adresu známej IPv4 adresy pomocou broadcast požiadavky a odpovede a výsledok uloží do cache. Pri RJ45 sa používajú normy T568A/B; rovnaké konce tvoria priamy kábel. Relačné operátory porovnávajú hodnoty a logické operátory skladajú podmienky.
@@ -146,3 +232,22 @@ Sieťový adaptér môže byť Ethernet, Wi-Fi, optický, celulárny alebo virtu
 > [!question]- Čo je skrátené vyhodnocovanie pri && a ||?
 > Ak je výsledok jasný z prvej časti (false pri `&&`, true pri `||`), druhá
 > časť sa nevyhodnotí. Využíva sa pri kontrole `null`.
+
+> [!question]- Aké optické konektory poznáš a ktorá optika je na dlhé vzdialenosti?
+> LC (malý, najčastejší), SC (hranatý zasúvací), ST (bajonet). Na desiatky km
+> singlemode (laser, žltý plášť), multimode na stovky metrov.
+
+> [!question]- Kedy použiješ STP namiesto UTP?
+> V prostredí s elektromagnetickým rušením (motory, rozvádzače). Tienenie musí
+> byť uzemnené.
+
+> [!question]- Ktoré adresy sa menia, keď paket prechádza routerom?
+> MAC adresy (router dá novú linkovú hlavičku so svojou zdrojovou MAC a MAC
+> ďalšieho skoku). Zdrojová a cieľová IP ostávajú, ak nejde o NAT.
+
+> [!question]- Ako vyzerá broadcastová MAC adresa a kedy sa používa?
+> `FF-FF-FF-FF-FF-FF`; prijmú ju všetky zariadenia vo VLAN, napr. ARP Request
+> alebo DHCP Discover.
+
+> [!question]- Čo vráti `ping < 100 ? "OK" : "pomalé"` pre ping = 120?
+> `"pomalé"` – podmienka neplatí, preto ternárny operátor vráti druhú hodnotu.

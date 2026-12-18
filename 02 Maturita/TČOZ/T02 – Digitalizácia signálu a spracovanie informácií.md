@@ -121,6 +121,128 @@ timer.Start();
 Na Arduine sa namiesto blokujúceho `delay()` používa `millis()`: program si
 zapamätá čas poslednej akcie a v cykle kontroluje, či už uplynul interval.
 
+## Doplnené z osnov
+
+### Údaj, informácia a kódovanie rôznych typov informácie
+
+- **Údaj (dáta)** je zaznamenaný fakt bez výkladu, napr. číslo `23`.
+- **Informácia** je údaj, ktorý má pre príjemcu význam a zmenšuje jeho
+  neurčitosť („v izbe je 23 °C“). Jednotkou množstva informácie je **bit**.
+- **Kódovanie** je dohodnuté priradenie znakov alebo hodnôt k bitovým
+  kombináciám (verejné pravidlo, nie tajomstvo). **Digitalizácia** je prevod
+  spojitej veličiny na čísla.
+
+| Typ informácie | Ako sa kóduje | Príklad |
+| --- | --- | --- |
+| text | každý znak má číslo v kódovej tabuľke | ASCII (7 bitov, 128 znakov): `A = 65 = 41₁₆`; Unicode/UTF-8 (1 – 4 bajty, `á` má 2 bajty) |
+| číslo | binárne, dvojkový doplnok, pohyblivá čiarka | `−5` → `11111011` |
+| rastrový obraz | mriežka pixelov, každý má farbu (RGB) | 24-bitová farba = 3 × 8 bitov ≈ 16,7 mil. farieb |
+| vektorový obraz | geometrické objekty (čiary, krivky) | SVG, CAD výkres; zväčšenie bez straty kvality |
+| zvuk | vzorkovanie a kvantovanie | CD: 44,1 kHz, 16 bitov |
+| video | postupnosť obrázkov + zvuk | 25 snímok/s |
+
+**Objem rastrového obrázka** = šírka × výška × farebná hĺbka:
+`1920 · 1080 · 24 b = 6 220 800 B ≈ 6,2 MB` (bez kompresie).
+
+### Kompresia dát – princíp
+
+Kompresia odstraňuje nadbytočnosť (redundanciu) dát.
+
+- **RLE** (*run-length encoding*): opakujúce sa znaky sa zapíšu počtom,
+  `AAAABBBCC` → `4A3B2C` (9 znakov → 6). Vhodné pre obrázky s plochami jednej farby.
+- **Huffmanovo kódovanie:** častejšie znaky dostanú kratší bitový kód,
+  zriedkavé dlhší (základ ZIP, JPEG).
+- **Kompresný pomer** = pôvodná veľkosť / skomprimovaná veľkosť.
+- Bezstratovú kompresiu používajú archivačné programy (7-Zip, WinRAR,
+  vstavaný ZIP vo Windows; formáty `.zip`, `.7z`, `.rar`), stratovú formáty
+  médií (JPEG, MP3, H.264).
+
+### Šifrovanie a jednoduché šifry
+
+**Šifrovanie** mení čitateľný text (*plaintext*) pomocou **kľúča** na
+nečitateľný (*ciphertext*); bez kľúča sa nedá prečítať. Kódovanie (ASCII,
+Base64) nie je šifrovanie, lebo pravidlo je verejné.
+
+- **Caesarova šifra** posúva každé písmeno o `k` pozícií v abecede; pri
+  `k = 3`: `AHOJ` → `DKRM`. Dešifrovanie posúva späť. Je ľahko prelomiteľná
+  (len 25 kľúčov, frekvenčná analýza).
+- **Symetrické šifrovanie** (AES): rovnaký kľúč na zašifrovanie aj dešifrovanie.
+- **Asymetrické šifrovanie** (RSA): verejný kľúč šifruje, súkromný dešifruje.
+
+```csharp
+static string Caesar(string text, int k)
+{
+    var sb = new System.Text.StringBuilder();
+    foreach (char c in text.ToUpper())
+        sb.Append(c >= 'A' && c <= 'Z' ? (char)('A' + (c - 'A' + k + 26) % 26) : c);
+    return sb.ToString();
+}
+// Caesar("AHOJ", 3) == "DKRM", Caesar("DKRM", -3) == "AHOJ"
+```
+
+### Modulácie a PCM
+
+**Modulácia** je zmena parametra vysokofrekvenčnej **nosnej** vlny podľa
+prenášaného (modulačného) signálu; **demodulácia** v prijímači signál spätne
+získa. Umožňuje prenos rádiom (anténa primeraných rozmerov), viac kanálov na
+rôznych frekvenciách a vyššiu odolnosť voči rušeniu.
+
+| Skupina | Typy | Čo sa mení |
+| --- | --- | --- |
+| analógové | AM, FM, PM | amplitúda, frekvencia, fáza spojitej nosnej |
+| číslicové (kľúčovanie) | ASK, FSK, PSK, QAM | amplitúda, frekvencia, fáza podľa bitov; QAM mení amplitúdu aj fázu (Wi-Fi, DVB) |
+| impulzové | PAM, PWM, PPM, PCM | amplitúda, šírka, poloha impulzov; PCM prenáša čísla |
+
+**PCM** (*pulzná kódová modulácia*) je digitalizácia v praxi: vzorkovanie →
+kvantovanie → binárne kódovanie. Telefónny kanál: `fₛ = 8 kHz`, `8 bitov`
+→ `8 000 · 8 = 64 kb/s`.
+
+### Digitalizácia obrazu a digitálna televízia
+
+Obrazový signál sa rozloží na **jas** `Y` a dve farebné rozdielové zložky
+(`Cb`, `Cr`), tie sa vzorkujú, kvantujú a kódujú. Nekomprimované HD video
+(`1920 × 1080`, 24 bitov, 25 snímok/s) má
+`6 220 800 B · 8 · 25 ≈ 1,24 Gb/s`, preto sa komprimuje (MPEG-2, H.264/AVC,
+H.265/HEVC) – posielajú sa hlavne zmeny medzi snímkami.
+
+**Digitálna TV (DVB)**: pozemná DVB-T/DVB-T2, satelitná DVB-S, káblová
+DVB-C. V jednom kanáli (**multiplexe**) sa prenáša viac programov naraz.
+Pri slabom signále sa obraz nezašumí ako pri analógovej TV, ale rozpadne
+na štvorčeky alebo vypadne.
+
+### Hodnoty striedavého signálu a ich meranie
+
+Pre sínusové napätie `u = Um · sin(ωt)`, `ω = 2πf`:
+
+| Hodnota | Vzťah | Pri 230 V siete |
+| --- | --- | --- |
+| okamžitá `u` | hodnota v danom čase | mení sa |
+| maximálna (amplitúda) `Um` | vrchol | ≈ 325 V |
+| efektívna `U` | `Um / √2 ≈ 0,707·Um` (rovnaký tepelný účinok ako DC) | 230 V |
+| stredná (za polperiódu) `Us` | `2·Um / π ≈ 0,637·Um` (za celú periódu je 0) | ≈ 207 V |
+
+**Fázor** je otáčajúci sa vektor s dĺžkou amplitúdy (alebo efektívnej hodnoty)
+a uhlom rovným fáze; fázory umožňujú sčítať striedavé napätia graficky.
+Multimeter v režime AC ukazuje efektívnu hodnotu (presne pre nesínusový
+priebeh len prístroj *True RMS*). Na osciloskope: `T = počet dielikov ·
+čas/dielik`, napr. `4 · 5 ms = 20 ms` → `f = 1/T = 50 Hz`.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ vysvetliť princíp digitalizácie (vzorkovanie, kvantovanie, kódovanie) — *Úvod: signál a digitalizácia*, *Porovnanie druhov signálov* · PC architektúra, 2. r.
+- ✅ rozlíšiť analógové a číslicové prístroje, vysvetliť význam A/D prevodníka a rozlíšenie — *A/D a D/A prevodníky* · Elektrotechnické merania, 3. r.
+- ➕ vysvetliť pojmy údaj, informácia, kódovanie a princípy kódovania rôznych typov informácie — *Údaj, informácia a kódovanie rôznych typov informácie* · PC architektúra, 2. r.
+- ➕ vysvetliť princíp komprimácie dát a použiť komprimačný program — *Kompresia dát – princíp* (stratová/bezstratová v *Výpočet objemu dát*) · PC architektúra, 2. r.
+- ➕ vysvetliť pojem šifrovanie a použiť jednoduché šifry — *Šifrovanie a jednoduché šifry* · PC architektúra, 2. r.
+- ➕ vysvetliť význam modulácie a demodulácie, analógové, číslicové a impulzové modulácie a PCM — *Modulácie a PCM* · Elektronika, 3. r.
+- ➕ vysvetliť digitalizáciu obrazových signálov a popísať digitálnu televíziu — *Digitalizácia obrazu a digitálna televízia* · Elektronika, 3. r.; PC architektúra, 2. r.
+- ➕ vysvetliť okamžitú, maximálnu, efektívnu, strednú a fázorovú hodnotu a určiť frekvenciu signálu — *Hodnoty striedavého signálu a ich meranie* · Elektrotechnické merania, 3. r.
+- ✅ uviesť príklady IO na generovanie signálov (časovač 555) — *Výpočet časovača* · Elektronika, 3. r.
+- ✅ používať komponent timer v aplikácii — *Časovač v programe (C#)* · Programovanie, 2. r.
+- ✅ riadiť jas LED a jednosmerné motory pomocou PWM — *Časovače* · Odborná prax [SOA], 2. r.
+
 ## Krátka ústna odpoveď
 
 Analógový signál je spojitý, digitálny používa vzorky a konečné úrovne. Digitalizácia zahŕňa vzorkovanie, kvantovanie a kódovanie; podľa Nyquista musí byť `fₛ` najmenej dvojnásobná oproti najvyššej frekvencii. Časovač počíta impulzy hodín a po nastavenom počte tikov vyvolá udalosť, prerušenie alebo PWM. Dôležité je správne nastaviť frekvenciu, deličku, interval, pretečenie a neblokovať zbytočne celý program.
@@ -156,3 +278,34 @@ Analógový signál je spojitý, digitálny používa vzorky a konečné úrovne
 
 > [!question]- Koľko tikov treba na 1 ms pri 16 MHz a deličke 64?
 > Tik trvá 4 µs, teda 250 tikov.
+
+> [!question]- Aký je rozdiel medzi údajom a informáciou?
+> Údaj je zaznamenaný fakt bez výkladu (`23`). Informácia je údaj, ktorý má
+> pre príjemcu význam a zmenšuje jeho neurčitosť („v izbe je 23 °C“).
+
+> [!question]- Koľko zaberie nekomprimovaný obrázok 1920 × 1080 v 24-bitovej farbe?
+> `1920 · 1080 · 3 B = 6 220 800 B ≈ 6,2 MB`.
+
+> [!question]- Ako funguje kompresia RLE?
+> Opakujúce sa znaky nahradí počtom a znakom: `AAAABBBCC` → `4A3B2C`.
+> Je bezstratová, vhodná na plochy jednej farby.
+
+> [!question]- Zašifruj AHOJ Caesarovou šifrou s posunom 3. Prečo nie je bezpečná?
+> `DKRM`. Má len 25 možných kľúčov a zachováva početnosť písmen, takže sa dá
+> prelomiť skúšaním alebo frekvenčnou analýzou.
+
+> [!question]- Čo je modulácia a aké poznáš skupiny?
+> Zmena amplitúdy, frekvencie alebo fázy nosnej podľa prenášaného signálu.
+> Analógové (AM, FM, PM), číslicové (ASK, FSK, PSK, QAM) a impulzové (PAM,
+> PWM, PPM, PCM).
+
+> [!question]- Akú bitovú rýchlosť má PCM telefónny kanál?
+> `8 kHz · 8 bitov = 64 kb/s`.
+
+> [!question]- Prečo musí digitálna televízia komprimovať obraz?
+> Nekomprimované HD video má asi 1,24 Gb/s. Kompresia MPEG-2/H.264/H.265
+> ho zmenší tak, že sa do jedného multiplexu zmestí viac programov.
+
+> [!question]- Aký je vzťah medzi efektívnou, maximálnou a strednou hodnotou sínusového napätia?
+> `U = Um/√2 ≈ 0,707·Um`, stredná hodnota za polperiódu `Us = 2·Um/π ≈ 0,637·Um`.
+> Pri 230 V je `Um ≈ 325 V`.

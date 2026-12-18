@@ -69,6 +69,52 @@ Po štyroch rokoch je počítač úplne odpísaný, jeho **[[Odpisy|zostatková 
 
 **IT firma** zaradí do majetku novú pracovnú stanicu za 2 400 € (bez DPH) na vývoj aplikácií. Podľa vyššie uvedeného výpočtu ju bude rovnomerne odpisovať 4 roky po 600 € ročne. Súčasne však počítačová technika rýchlo morálne zastaráva – o dva roky môže byť na [[Trh|trhu]] dostupný výkonnejší a lacnejší model. Ak sa firma rozhodne stanicu vymeniť už po dvoch rokoch používania (napriek tomu, že účtovne ešte nie je odpísaná, [[Odpisy|zostatková cena]] je 1 200 €), ide o prejav **morálneho opotrebenia** – zariadenie nie je fyzicky opotrebené, ale ekonomicky nevýhodné ďalej používať. Neodpísanú zostatkovú cenu môže firma jednorazovo odpísať pri vyradení majetku alebo pokračovať v predaji/vyradení podľa účtovných predpisov.
 
+## Doplnené z osnov
+
+### Obstaranie a ocenenie dlhodobého majetku
+
+| Spôsob obstarania | Ocenenie v účtovníctve |
+|---|---|
+| kúpa | **obstarávacia cena** = kúpna cena + náklady s obstaraním (doprava, montáž, inštalácia, clo) |
+| vytvorenie vlastnou činnosťou (napr. vlastný softvér) | **vlastné náklady** |
+| bezodplatne – dar, dedičstvo | **reprodukčná obstarávacia cena** (koľko by stál v čase nadobudnutia) |
+| vklad spoločníka | hodnota vkladu určená pri vklade (pri nepeňažnom vklade znaleckým posudkom) |
+| finančný lízing | majetok sa splácaním nadobudne do vlastníctva |
+
+Odpisovať sa začína až po **zaradení do používania**. *Príklad:* server za 2 100 € + inštalácia a konfigurácia dodávateľom 300 € → vstupná cena **2 400 €**.
+
+### Úloha odpisov
+
+1. **Vyjadrujú opotrebenie v peniazoch** – hodnota majetku sa postupne prenáša do nákladov a cez ne do ceny výrobkov.
+2. **Sú nákladom** – znižujú výsledok hospodárenia, a daňové odpisy aj základ dane, teda daň.
+3. **Nie sú výdavkom** – peniaze odišli raz pri kúpe; odpis v cene výrobkov sa však podniku vracia v tržbách a zostane mu. Odpisy sú preto **vnútorný zdroj financovania obnovy** majetku.
+
+*Príklad:* PC za 2 400 € znižuje každý rok zisk o 600 €, hoci firma v tom roku za neho nič neplatí. Po 4 rokoch má firma (ak sa jej tržby vrátili) z odpisov spolu 2 400 € na nový počítač.
+
+### Obnova a vyradenie dlhodobého majetku
+
+**Obnova:**
+
+- **opravy a údržba** – udržia pôvodný stav, sú priamo nákladom,
+- **technické zhodnotenie (modernizácia)** – zvýši výkon alebo použiteľnosť, zvyšuje vstupnú cenu a ďalej sa odpisuje,
+- **nahradenie novým** – **prostá obnova** (rovnaký stroj) alebo **rozšírená** (výkonnejší, viac strojov).
+
+Zdroje obnovy: odpisy, zisk, úver, lízing.
+
+**Vyradenie:** predaj, likvidácia (fyzické zničenie – neopraviteľný alebo zastaraný majetok), manko či škoda (krádež, havária), darovanie, vklad do inej spoločnosti. Pri vyradení sa **neodpísaná zostatková cena** zaúčtuje do nákladov.
+
+*Príklad:* PC so zostatkovou cenou 1 200 € firma po 2 rokoch predá za 700 € → výnos 700 €, náklad 1 200 €, na predaji **stratí 500 €**.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ charakterizovať dlhodobý majetok a zaradiť doň konkrétnu vec (PC) — *1. Vymedzenie pojmu* · Ekonomika, 3. r.
+- ✅ vysvetliť opotrebenie a odpisy dlhodobého majetku — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ➕ opísať obstarávanie dlhodobého majetku — *Obstaranie a ocenenie dlhodobého majetku* · Ekonomika, 3. r.
+- ➕ pochopiť úlohu odpisov pri opotrebení majetku podniku — *Úloha odpisov* · Ekonomika, 3. r.
+- ➕ opísať obnovu a vyradenie majetku — *Obnova a vyradenie dlhodobého majetku* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 - PC sa zaraďuje do **dlhodobého hmotného majetku**, ak vstupná cena > 1 700 € a doba použitia > 1 rok; inak ide o drobný hmotný majetok účtovaný priamo do [[Náklady|nákladov]].
@@ -110,3 +156,18 @@ Po štyroch rokoch je počítač úplne odpísaný, jeho **[[Odpisy|zostatková 
 
 > [!question]- Ako sa počíta zostatková cena?
 > Vstupná cena mínus oprávky.
+
+> [!question]- Akými spôsobmi podnik obstaráva dlhodobý majetok a ako ho ocení?
+> Kúpa – obstarávacia cena (cena + doprava, montáž, clo). Vlastná činnosť –
+> vlastné náklady. Dar – reprodukčná obstarávacia cena. Ďalej vklad
+> spoločníka a lízing.
+
+> [!question]- Prečo sú odpisy zdrojom financovania obnovy?
+> Odpis je náklad, ale nie výdavok. Je zahrnutý v cene výrobkov, vráti sa v
+> tržbách a peniaze zostanú v podniku na nový majetok. Zároveň znižuje základ
+> dane.
+
+> [!question]- Ako podnik obnovuje a vyraďuje dlhodobý majetok?
+> Obnova: opravy, technické zhodnotenie, prostá alebo rozšírená výmena.
+> Vyradenie: predaj, likvidácia, manko/škoda, dar, vklad; neodpísaná
+> zostatková cena ide do nákladov.

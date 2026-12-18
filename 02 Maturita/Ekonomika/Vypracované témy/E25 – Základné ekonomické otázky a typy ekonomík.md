@@ -59,6 +59,60 @@ Táto téma je čisto teoretická, výpočet neobsahuje. Namiesto vzorca možno 
 
 Výrobca počítačových zostáv na Slovensku pôsobí v podmienkach **[[Zmiešaná ekonomika|zmiešanej ekonomiky]]**. O tom, **čo** bude vyrábať – či sa zameria na lacné kancelárske zostavy, výkonné herné počítače alebo servery pre dátové centrá – rozhoduje predovšetkým prieskum dopytu zákazníkov. O tom, **ako** bude vyrábať – akých dodávateľov komponentov zvolí, či zautomatizuje montážnu linku, aké výrobné postupy použije na zníženie [[Náklady|nákladov]] – rozhoduje konkurenčný tlak ostatných výrobcov PC na [[Trh|trhu]]. O tom, **pre koho** bude vyrábať – či sa zameria na domácnosti, firmy, herných nadšencov alebo verejnú správu – rozhoduje kúpyschopnosť a záujem jednotlivých skupín zákazníkov, čiastočne aj štát, napríklad pravidlami verejného obstarávania alebo požiadavkami na energetickú hospodárnosť zariadení. Práve táto kombinácia voľného trhu a regulačných zásahov štátu je typickým znakom [[Zmiešaná ekonomika|zmiešanej ekonomiky]].
 
+## Doplnené z osnov
+
+### Potreby a zdroje ich uspokojovania
+
+**Potreba** je pocit nedostatku niečoho, ktorý sa človek snaží odstrániť. Ekonomika existuje práve preto, aby potreby uspokojovala.
+
+| Členenie potrieb | Príklady |
+|---|---|
+| hmotné × nehmotné | jedlo, oblečenie, bývanie × vzdelanie, kultúra, priateľstvo |
+| individuálne × kolektívne (spoločenské) | vlastný notebook × bezpečnosť, verejné osvetlenie, cesty |
+| podľa naliehavosti (Maslowova pyramída) | fyziologické → bezpečie → spolupatričnosť → uznanie → sebarealizácia |
+
+**Rozmanitosť a vývoj potrieb:** potreby sa líšia podľa veku, kultúry, príjmu a doby a s rastom životnej úrovne a technológií **neustále pribúdajú**. Pred tridsiatimi rokmi nebol mobilný internet potrebou nikoho, dnes je bežnou potrebou študenta aj firmy; uspokojením jednej potreby vznikajú nové (k počítaču treba softvér, pripojenie, zabezpečenie). Preto sú potreby ako celok **neobmedzené**.
+
+**Prostriedky uspokojovania potrieb:**
+
+- **statky** (hmotné výrobky) a **služby** (nehmotné činnosti – oprava PC, doprava),
+- **voľné statky** – je ich dosť pre všetkých, nemajú cenu (vzduch); **ekonomické statky** – sú **vzácne**, treba ich vyrobiť, preto majú cenu,
+- **spotrebné statky** (priamo uspokojujú potrebu – jedlo, mobil) a **kapitálové (výrobné) statky** (slúžia na výrobu iných statkov – stroj, server firmy).
+
+**Výrobné faktory (zdroje):** **práca** (odmena mzda), **pôda** a prírodné zdroje (renta), **kapitál** – stroje, budovy, zariadenia (úrok); ako štvrtý faktor sa uvádzajú **podnikateľské schopnosti** (zisk).
+
+### Vzácnosť, voľba a náklady obetovanej príležitosti
+
+Keďže zdroje (peniaze, čas, materiál, ľudia) sú **vzácne** a potreby neobmedzené, každý – človek, firma aj štát – musí **voliť**. Každá voľba niečo stojí:
+
+**Náklady obetovanej príležitosti** = hodnota **najlepšej alternatívy**, ktorej sa vzdáme tým, že sme si vybrali inú možnosť.
+
+*Príklady z bežného života:*
+
+- Študent má v sobotu 4 hodiny voľna: môže ísť na brigádu za 6 €/h, alebo sa učiť na maturitu. Ak sa učí, nákladom obetovanej príležitosti je **24 €** (4 × 6 €), ktoré nezarobil.
+- Firma má 20 000 €: kúpi novú montážnu linku, alebo spustí e-shop. Ak kúpi linku, obetovala zisk, ktorý by priniesol e-shop.
+- Štát dá viac peňazí na obranu → menej mu zostane na školstvo.
+
+**Krivka produkčných možností** ukazuje, čo všetko sa dá vyrobiť z daných zdrojov. Firma vyrába PC zostavy a servery:
+
+| Variant | PC zostavy | Servery |
+|---|---|---|
+| A | 100 | 0 |
+| B | 80 | 10 |
+| C | 50 | 20 |
+| D | 0 | 30 |
+
+Presun z B do C znamená +10 serverov za cenu −30 PC → jeden server „stojí“ **3 PC zostavy**. Body na krivke znamenajú **efektívne** využitie zdrojov, bod pod krivkou (napr. 50 PC a 5 serverov) **nevyužité zdroje** (nečinní ľudia, stroje), bod nad krivkou je pri súčasných zdrojoch **nedosiahnuteľný**. Práve na otázku, ktorý bod na krivke spoločnosť zvolí (**čo** vyrábať), dávajú jednotlivé typy ekonomík rôznu odpoveď.
+
+## Čo chcú osnovy
+
+Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracovaní vyššie, ➕ je doplnené v časti Doplnené z osnov.
+
+- ✅ vysvetliť základné ekonomické otázky a ich riešenie v rôznych typoch ekonomík — *2. Členenie a charakteristika*, *3. Postup / vzorce / výpočet* · Ekonomika, 3. r.
+- ✅ objasniť podstatu trhovej ekonomiky — *2. Členenie a charakteristika* · Ekonomika, 3. r.
+- ➕ dokumentovať rozmanitosť a vývoj potrieb a pomenovať zdroje ich uspokojovania — *Potreby a zdroje ich uspokojovania* · Ekonomika, 3. r.
+- ➕ aplikovať základné ekonomické pojmy (vzácnosť, voľba, náklady obetovanej príležitosti) na príkladoch z bežného života — *Vzácnosť, voľba a náklady obetovanej príležitosti* · Ekonomika, 3. r.
+
 ## 5. Zhrnutie na ústnu odpoveď
 
 - Každá ekonomika rieši tri základné otázky: **čo, ako a pre koho vyrábať** – dôsledok obmedzenosti (vzácnosti) výrobných zdrojov.
@@ -95,3 +149,16 @@ Výrobca počítačových zostáv na Slovensku pôsobí v podmienkach **[[Zmieš
 > [!question]- Čo je zmiešaná ekonomika?
 > Trhový mechanizmus doplnený zásahmi štátu (pravidlá, ochrana spotrebiteľa,
 > riešenie nezamestnanosti); funguje v nej aj Slovensko.
+
+> [!question]- Čo je potreba a ako sa potreby členia?
+> Pocit nedostatku, ktorý chce človek odstrániť. Hmotné × nehmotné,
+> individuálne × kolektívne, podľa naliehavosti (Maslowova pyramída). S rastom
+> životnej úrovne pribúdajú, sú neobmedzené.
+
+> [!question]- Aký je rozdiel medzi voľným a ekonomickým statkom?
+> Voľný statok je k dispozícii pre všetkých bez ceny (vzduch). Ekonomický je
+> vzácny, treba ho vyrobiť, a preto má cenu.
+
+> [!question]- Čo sú náklady obetovanej príležitosti? Uveď príklad.
+> Hodnota najlepšej alternatívy, ktorej sa vzdáme. Ak sa študent 4 hodiny učí
+> namiesto brigády za 6 €/h, obetuje 24 €.
