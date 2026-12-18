@@ -15,6 +15,11 @@ aktualizované: 2026-11-26
 > [!info] Maturita
 > áno – TČOZ / PČOZ
 
+## Učebné osnovy
+
+- [[Učebné osnovy IST]] — *prehľad* · 14 odborných predmetov odboru, ročníky a hodiny
+- [[UO – Sieťové technológie]] · [[UO – PC architektúra]] · [[UO – Odborná prax]] · [[UO – Robotika]]
+
 ## CCNA3 – ENSA (IV. ročník)
 
 - [[CCNA3 – ENSA]] — *rozcestník kurzu* · 14 modulov + [[ENSA – Ťahák príkazov|ťahák príkazov]]

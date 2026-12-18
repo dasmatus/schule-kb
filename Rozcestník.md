@@ -7,7 +7,7 @@ ročník_teraz: "IV.IST"
 tags:
   - rozcestník
   - domov
-aktualizované: 2026-12-17
+aktualizované: 2026-12-18
 ---
 
 # 🎓 Školský trezor — III.IST
@@ -54,6 +54,9 @@ aktualizované: 2026-12-17
 | [[Občianska náuka]] | — |
 | [[Programovanie]] | — |
 
+[[Učebné osnovy IST]] — čo sa učí v 14 odborných predmetoch odboru po
+ročníkoch a hodinách (ŠkVP od 2026/27), s mapou na témy TČOZ.
+
 
 ## 🗂️ Ako je trezor usporiadaný
 
@@ -79,4 +82,4 @@ aktualizované: 2026-12-17
 > z merania, `tag:#rozbor-diela` rozbory literárnych diel.
 
 > [!info] Naposledy aktualizované
-> 2026-12-17 — Poznámky z hodiny SJL 16. 12.: jazyk, vývin písma, slovenčina a čeština, skupiny nárečí
+> 2026-12-18 — Učebné osnovy 14 odborných predmetov IST (ŠkVP 2026/27)

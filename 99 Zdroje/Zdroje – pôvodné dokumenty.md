@@ -6,7 +6,7 @@ ročník_teraz: "IV.IST"
 tags:
   - referencia
   - zdroje
-aktualizované: 2026-12-17
+aktualizované: 2026-12-18
 ---
 
 # 📦 Zdroje — pôvodné dokumenty
@@ -286,3 +286,25 @@ v trezore nie sú. Povinná DÚ z 7. 9. je v [[Definičný obor a inverzná funk
 
 > [!info] Naposledy aktualizované
 > 2026-12-03 — Odstránenie ciest k nepridaným originálom z EduPage (1. polrok 2026/27)
+
+## Učebné osnovy IST (14) – 18. 12. 2026
+
+Učebné osnovy odborných predmetov odboru 2561 M zo ŠkVP platného od
+1. 9. 2026 (stiahnuté z EduPage). Prehľad je v [[Učebné osnovy IST]].
+
+| Súbor | Poznámka |
+| --- | --- |
+| `10_Odborny_anglicky_jazyk_UO_OAJ_IST.pdf` | [[UO – Odborný anglický jazyk]] |
+| `11_Elektrotechnicka_sposobilost_UO_ELS_IST.pdf` | [[UO – Elektrotechnická spôsobilosť]] |
+| `12_Technicke_kreslenie_UO_TCK_IST.pdf` | [[UO – Technické kreslenie]] |
+| `13_Elektrotechnika_UO_ELK_IST.pdf` | [[UO – Elektrotechnika]] |
+| `14_Elektronika_UO_ELE_IST.pdf` | [[UO – Elektronika]] |
+| `15_PC_architektura_UO_PAY_IST.pdf` | [[UO – PC architektúra]] |
+| `16_Ekonomika_UO_EKN_IST.pdf` | [[UO – Ekonomika]] |
+| `17_Robotika_UO_ROB_IST.pdf` | [[UO – Robotika]] |
+| `18_Financna_gramotnost_UO_FIG_IST.pdf` | [[UO – Finančná gramotnosť]] |
+| `19_Sietove_technologie_UO_SIE_IST.pdf` | [[UO – Sieťové technológie]] |
+| `20_Elektrotechnicke_merania_UO_ELM_IST.pdf` | [[UO – Elektrotechnické merania]] |
+| `21_Programovanie_UO_PRO_IST.pdf` | [[UO – Programovanie]] |
+| `22_Rocnikovy_projekt_UO_RPJ_IST.pdf` | [[UO – Ročníkový projekt]] |
+| `23_Odborna_prax_UO_PRX_IST.pdf` | [[UO – Odborná prax]] |
