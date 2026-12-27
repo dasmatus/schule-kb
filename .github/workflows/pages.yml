@@ -21,6 +21,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    container: ghcr.io/losos-project/common:latest
     defaults:
       run:
         working-directory: site
@@ -29,11 +30,8 @@ jobs:
         with:
           fetch-depth: 0 # full history for "last updated" dates
 
-      - uses: oven-sh/setup-bun@v2
-
-      - uses: actions/setup-node@v7 # Docusaurus itself runs on Node
-        with:
-          node-version: 22
+      - name: Install Bun and Node.js
+        run: nix profile add nixpkgs#bun nixpkgs#nodejs_22
 
       - id: pages
         uses: actions/configure-pages@v6
