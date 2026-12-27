@@ -23,4 +23,5 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Validate note structure
-        run: nix shell --impure --expr '(import /etc/nix/nixpkgs {}).python312.withPackages (p: [ p.pyyaml ])' -c python3 .github/scripts/validate-vault.py
+        run: |
+          nix shell --impure --expr '(import /etc/nix/nixpkgs {}).python312.withPackages (p: [ p.pyyaml ])'             -c python3 .github/scripts/validate-vault.py
