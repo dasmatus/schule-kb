@@ -53,7 +53,8 @@ export default function ExternaMaturita() {
           <p>
             Celoslovenské testy (EČ) zo slovenčiny, angličtiny a matematiky, ktoré zadáva a opravuje NIVaM. Do prvého
             zostáva <strong>{dni(daysUntil(first.date))}</strong>. Pri každom predmete si môžeš napísať test z minulých
-            rokov na čas a opraviť si ho podľa kľúča; výsledky sa ukladajú len v tomto prehliadači.
+            rokov na čas a opraviť si ho podľa kľúča. Zo slovenčiny sú úlohy aj v Leitnerovej krabici, s ukážkami
+            a vysvetlením každej odpovede. Výsledky sa ukladajú len v tomto prehliadači.
           </p>
         </header>
 

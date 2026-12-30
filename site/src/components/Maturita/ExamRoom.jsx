@@ -7,8 +7,16 @@
 // answer on the sheet gets a tick or not. As on the real maturita, no score
 // shows until the very end: only "Vyhodnotiť" reveals it, and then the
 // checking is closed.
-import React, { useEffect, useMemo, useState } from 'react';
+// For Slovak the vault has the texts, the key and an explanation per item
+// (src/data/ecms-sjl.json, passed as ec): the text gets a yellow highlighter,
+// the key is applied on handing in, the checking shows why each answer is
+// right, and evaluating puts all 64 answers in the Leitner box.
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import clsx from 'clsx';
+import Link from '@docusaurus/Link';
+import { fileAnswers } from '../Karticky/box';
+import { markShort } from '../Karticky/short';
+import Passage from '../Marker/Passage';
 import AnswerSheet from './AnswerSheet';
 import { answerText, draftText, transfer } from './marks';
 import { PASS_EC } from './data';
@@ -36,13 +44,14 @@ function usePdfInline() {
 
 const at = (url, page) => `${url}#page=${page}&view=FitH&navpanes=0`;
 
-function PdfPane({ url, page, title, inline, className, children }) {
+function PdfPane({ url, page, title, inline, className, tools, children }) {
   return (
     <section className={clsx(styles.pane, className)} aria-label={title}>
       <header className={styles.paneHead}>
         <span className={styles.paneTitle}>{title}</span>
         {page && <span className={styles.paneMeta}>strana {page}</span>}
         <a className={styles.paneOpen} href={at(url, page ?? 1)} target="_blank" rel="noopener noreferrer">otvoriť ↗</a>
+        {tools}
       </header>
       {children}
       {inline ? (
@@ -185,7 +194,106 @@ function GroupNav({ layout, cur, setCur, values, label }) {
   );
 }
 
-function LeftWriting({ subject, test, layout, run, set, inline }) {
+// does the key accept what stands on the sheet?
+function keyAccepts(item, value) {
+  const text = answerText(item.o ? { kind: 'choice' } : { kind: 'write' }, value);
+  if (!text) return false;
+  return item.o ? Boolean(item.o['ABCD'.indexOf(text)]?.ok) : markShort(item, text).known;
+}
+
+function TextPane({ text, run, set, evidence, className, children }) {
+  return (
+    <Passage
+      className={className}
+      title={`Ukážka ${text.k} – ${text.title}`}
+      html={text.html}
+      marks={run.marks?.[text.id]}
+      onMarks={(ranges) => set((r) => ({ ...r, marks: { ...(r.marks ?? {}), [text.id]: ranges } }))}
+      evidence={evidence}
+    >
+      {children}
+    </Passage>
+  );
+}
+
+// One text's items in words: while writing (where the PDF cannot be shown)
+// just the questions, while checking also the answers and why.
+function Items({ text, run, cur, setCur, right, reveal }) {
+  const here = useRef(null);
+  useEffect(() => { here.current?.scrollIntoView({ block: 'nearest' }); }, [cur]);
+  return (
+    <section className={clsx(styles.pane, styles.paneTask)} aria-label={reveal ? 'Vysvetlenia' : 'Úlohy'}>
+      <header className={styles.paneHead}>
+        <span className={styles.paneTitle}>{reveal ? 'Prečo je to tak' : 'Úlohy'}</span>
+        {reveal && <span className={styles.paneMeta}>klikni na úlohu a v ukážke sa zelenou podčiarkne, odkiaľ odpoveď je</span>}
+      </header>
+      <ol className={styles.items}>
+        {text.items.map((i) => {
+          const mine = answerText(i.o ? { kind: 'choice' } : { kind: 'write' }, run.sheet?.[i.n]);
+          const ok = right?.has(i.n);
+          return (
+            <li key={i.n} ref={cur === i.n ? here : undefined} className={clsx(styles.item, cur === i.n && styles.itemCurrent)}>
+              <button type="button" className={styles.itemHead} aria-expanded={cur === i.n} onClick={() => setCur(i.n)}>
+                <span className={styles.num}>{i.n}</span>
+                <span dangerouslySetInnerHTML={{ __html: i.q }} />
+                {reveal && <span className={ok ? styles.hit : styles.miss} aria-label={ok ? 'správne' : 'nesprávne'}>{ok ? '✓' : '✗'}</span>}
+              </button>
+              {i.o && (
+                <ul className={styles.itemOptions}>
+                  {i.o.map((o, k) => {
+                    const letter = 'ABCD'[k];
+                    return (
+                      <li key={letter} className={clsx(reveal && o.ok && styles.itemRight, reveal && mine === letter && !o.ok && styles.itemWrong)}>
+                        <b>{letter}</b> <span dangerouslySetInnerHTML={{ __html: o.h }} />
+                        {reveal && mine === letter && <em> (tvoja odpoveď)</em>}
+                        {reveal && o.why && <small dangerouslySetInnerHTML={{ __html: o.why }} />}
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+              {reveal && !i.o && (
+                <p className={styles.itemText}>
+                  Kľúč: <b>{i.k[0]}</b>{i.k.length > 1 && <> (uznáva aj: {i.k.slice(1).join(' · ')})</>}
+                  <br />Ty: {mine ?? 'nič'}
+                </p>
+              )}
+              {reveal && (
+                <p className={styles.itemText}>
+                  <b>Prečo:</b> <span dangerouslySetInnerHTML={{ __html: i.e }} />
+                  {i.th && <> <Link to={i.th[1]} target="_blank">{i.th[0]} ↗</Link></>}
+                </p>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  );
+}
+
+function LeftChecking({ test, layout, run, set, right, ec }) {
+  const cur = run.cur ?? 1;
+  const setCur = (n) => set((r) => ({ ...r, cur: n }));
+  const text = ec.texts[layout.groups.indexOf(layout.groupOf(cur))];
+  const evidence = text.items.find((i) => i.n === cur)?.ev;
+  return (
+    <div className={styles.left}>
+      <div className={styles.leftBar}>
+        <GroupNav layout={layout} cur={cur} setCur={setCur} values={run.sheet ?? {}} label="Ukážky" />
+        <a className={styles.paneOpen} href={test.key} target="_blank" rel="noopener noreferrer">kľúč NIVaM ↗</a>
+      </div>
+      <TextPane className={styles.paneTop} text={text} run={run} set={set} evidence={evidence} />
+      <Items text={text} run={run} cur={cur} setCur={setCur} right={right} reveal />
+      <p className={styles.paneMeta}>
+        Hárok vpravo je opravený podľa kľúča. Ak si myslíš, že by hodnotiteľ odpoveď uznal (alebo neuznal), prepni pri nej ✓.
+        Vysvetlenia sú naše, nie od NIVaM.
+      </p>
+    </div>
+  );
+}
+
+function LeftWriting({ subject, test, layout, run, set, inline, ec }) {
   const cur = run.cur ?? 1;
   const setCur = (n) => set((r) => ({ ...r, cur: n }));
   const group = layout.groupOf(cur);
@@ -194,6 +302,12 @@ function LeftWriting({ subject, test, layout, run, set, inline }) {
   const top = group.text
     ? { page: group.text.page, title: group.text.label }
     : showFormulas ? { page: layout.formulas, title: 'Prehľad vzťahov' } : null;
+  const text = ec?.texts[layout.groups.indexOf(group)];
+  const swap = text && inline && (
+    <button type="button" className={styles.btnSmall} onClick={() => set((r) => ({ ...r, pdf: !r.pdf }))}>
+      {run.pdf ? 'Text so zvýrazňovačom' : 'PDF'}
+    </button>
+  );
   return (
     <div className={styles.left}>
       <div className={styles.leftBar}>
@@ -205,21 +319,23 @@ function LeftWriting({ subject, test, layout, run, set, inline }) {
           </button>
         )}
       </div>
-      {top && <PdfPane className={styles.paneTop} url={test.test} page={top.page} title={top.title} inline={inline} />}
-      <PdfPane
+      {text && !(run.pdf && inline)
+        ? <TextPane className={styles.paneTop} text={text} run={run} set={set}>{swap}</TextPane>
+        : top && <PdfPane className={styles.paneTop} url={test.test} page={top.page} title={top.title} inline={inline} tools={swap} />}
+      {text && !inline ? <Items text={text} run={run} cur={cur} setCur={setCur} /> : <PdfPane
         className={styles.paneTask}
         url={test.test}
         page={item.page}
         title={group.audio ? `${group.label} – úlohy` : `${group.text ? 'Úlohy' : group.label} – úloha ${cur}`}
         inline={inline}
-      />
+      />}
       <DraftStrip group={group} run={run} set={set} cur={cur} setCur={setCur} />
     </div>
   );
 }
 
 // the end of it all: the score, part by part where the parts weigh alike
-function Result({ subject, run, result, spent }) {
+function Result({ subject, run, result, spent, ec }) {
   const lv = subject.levels[run.level];
   return (
     <section className={clsx(styles.left, styles.result)} aria-label="Výsledok">
@@ -246,6 +362,12 @@ function Result({ subject, run, result, spent }) {
       <p className={styles.paneMeta}>
         Vpravo ostáva tvoj hárok s opravou. Výsledok je uložený v histórii tohto prehliadača.
       </p>
+      {ec && run.boxed && (
+        <p className={styles.paneMeta}>
+          Všetkých {ec.texts.length * 8} úloh je v Leitnerovej krabici: čo si vedel(a), je o priehradku vyššie, chyby čakajú zajtra
+          v prvej. <Link to="/karticky">Otvoriť krabicu ↗</Link>
+        </p>
+      )}
     </section>
   );
 }
@@ -264,7 +386,7 @@ function confirmHandIn(layout, run) {
   return window.confirm(lines.join('\n\n'));
 }
 
-export default function ExamRoom({ subject, run, test, layout, update }) {
+export default function ExamRoom({ subject, run, test, layout, update, ec }) {
   const inline = usePdfInline();
   const lv = subject.levels[run.level];
   const writing = run.phase === 'writing';
@@ -298,7 +420,10 @@ export default function ExamRoom({ subject, run, test, layout, update }) {
   const resume = () => set((r) => ({ ...r, pausedMs: (r.pausedMs ?? 0) + Date.now() - r.pausedAt, pausedAt: null }));
   const handIn = () => {
     if (!confirmHandIn(layout, run)) return;
-    set((r) => ({ ...r, phase: 'checking', stoppedAt: r.pausedAt ?? Date.now(), pausedAt: null, cur: 1 }));
+    const byKey = (r) => ec.texts.flatMap((t) => t.items).filter((i) => keyAccepts(i, r.sheet?.[i.n])).map((i) => i.n);
+    set((r) => ({
+      ...r, phase: 'checking', stoppedAt: r.pausedAt ?? Date.now(), pausedAt: null, cur: 1, ...(ec && { right: byKey(r), auto: true }),
+    }));
   };
   const quit = () => {
     if (window.confirm(writing ? 'Zrušiť test? Odpovede z hárka sa zahodia.' : 'Zahodiť opravu? Výsledok sa neuloží.')) drop();
@@ -315,6 +440,7 @@ export default function ExamRoom({ subject, run, test, layout, update }) {
       pct: score.pct, got: score.got, of: score.of, passed: score.passed,
       parts: score.parts.length > 1 ? score.parts.map((p) => p.pct) : undefined,
     };
+    const boxed = Boolean(ec) && fileAnswers(layout.items.map((i) => ({ id: `${ec.set}-${i.n}`, known: right.has(i.n) })));
     update((s) => {
       const r = s.runs[subject.id];
       const entry = {
@@ -324,7 +450,7 @@ export default function ExamRoom({ subject, run, test, layout, update }) {
       };
       return {
         ...s,
-        runs: { ...s.runs, [subject.id]: { ...r, phase: 'result', result } },
+        runs: { ...s.runs, [subject.id]: { ...r, phase: 'result', result, boxed } },
         history: [entry, ...s.history].slice(0, 100),
       };
     });
@@ -365,7 +491,7 @@ export default function ExamRoom({ subject, run, test, layout, update }) {
         ) : (
           <>
             <span className={styles.topMeta}>
-              odklikaných {checked} z {layout.items.length} · výsledok uvidíš až po vyhodnotení
+              {run.auto ? 'opravené podľa kľúča' : `odklikaných ${checked} z ${layout.items.length}`} · výsledok uvidíš až po vyhodnotení
             </span>
             <span className={styles.topActions}>
               <button type="button" className={styles.btnPrimary} onClick={evaluate}>Vyhodnotiť</button>
@@ -376,9 +502,10 @@ export default function ExamRoom({ subject, run, test, layout, update }) {
       </header>
 
       <div className={clsx(styles.main, paused && styles.blurred)}>
-        {writing && <LeftWriting subject={subject} test={test} layout={layout} run={run} set={set} inline={inline} />}
-        {done && <Result subject={subject} run={run} result={run.result} spent={spent} />}
-        {!writing && !done && (
+        {writing && <LeftWriting subject={subject} test={test} layout={layout} run={run} set={set} inline={inline} ec={ec} />}
+        {done && <Result subject={subject} run={run} result={run.result} spent={spent} ec={ec} />}
+        {!writing && !done && ec && <LeftChecking test={test} layout={layout} run={run} set={set} right={right} ec={ec} />}
+        {!writing && !done && !ec && (
           <div className={styles.left}>
             <PdfPane className={styles.paneTask} url={test.key} page={1} title="Kľúč správnych odpovedí" inline={inline}>
               <p className={styles.paneNote}>
