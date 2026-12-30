@@ -7,7 +7,7 @@ maturitný: "nie"
 tags:
   - rozcestník
   - predmet
-aktualizované: 2026-11-26
+aktualizované: 2026-12-30
 ---
 
 # 📐 Matematika
@@ -28,6 +28,12 @@ aktualizované: 2026-11-26
 - [[Geometrická postupnosť – pracovný list č. 21]] — *cvičenie s riešeniami*
 - [[Kombinatorika]] — *poznámky* · variácie, permutácie, kombinácie, slovné úlohy
 - [[Faktoriál – úpravy a rovnice]] — *poznámky*
+- [[Prijímačky FIIT]] — celá stredoškolská matematika po témach, s kartičkami
+
+## Učebná osnova
+
+- Matematika, ŠkVP od 1. 9. 2026 — [[07_Matematika_UO_MAT.pdf|PDF]]; porovnanie s okruhmi FIIT je v [[Prijímačky FIIT]]
 
 > [!info] Naposledy aktualizované
+> 2026-12-30 — Osnova matematiky a odkaz na prijímačky FIIT
 > 2026-11-26 — Poznámky z matematiky – postupnosti a kombinatorika (1. polrok 2026/27)

@@ -308,3 +308,50 @@ Učebné osnovy odborných predmetov odboru 2561 M zo ŠkVP platného od
 | `21_Programovanie_UO_PRO_IST.pdf` | [[Požiadavky z učebných osnov]] |
 | `22_Rocnikovy_projekt_UO_RPJ_IST.pdf` | [[PČOZ – maturitný projekt]] |
 | `23_Odborna_prax_UO_PRX_IST.pdf` | [[Požiadavky z učebných osnov]] |
+
+## Matematika a prijímačky FIIT (39) – 30. 12. 2026
+
+Osnova matematiky je z EduPage, zadania prijímacích skúšok zo
+[stránky FIIT STU](https://www.fiit.stuba.sk/5763) (priečinok `99 Zdroje/pdf/fiit/`).
+
+| Súbor | Poznámka |
+| --- | --- |
+| `07_Matematika_UO_MAT.pdf` | [[Matematika]], [[Prijímačky FIIT]] |
+| `Prijimacia-skuska-INFO-A_20230203_new.pdf` | [[Prijímačky FIIT]] |
+| `Prijimacia-skuska-INFO-B_20230203_new.pdf` | [[Prijímačky FIIT]] |
+| `Prijimacia-skuska-MATEM_20230203.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska-inf-A_1704_01.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska-inf-A_2301_01.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska-inf-A_2301_02.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska-inf-B_1704_01.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska-inf-B_2301_01.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska-inf-B_2301_02.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_inf1A_20240426_new.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_inf1A_20250425_new.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_inf1B_20240426_new.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_inf1B_20250425_new.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_inf2A_20240426.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_inf2A_20250425.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_inf2B_20240426.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_inf2B_20250425.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_infA_20240209.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_infA_20250214_new.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_infB_20240209.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_infB_20250214_new.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_mat1A_20240426.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_mat1B_20240426.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_mat2C_20240426.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_mat2D_20240426.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_matA_20240209.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_matA_20250214_new.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_matB_20240209.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_matB_20250214_new.pdf` | [[Prijímačky FIIT]] |
+| `prijimacia-skuska_mat_2301_2026.pdf` | [[Prijímačky FIIT]] |
+| `prijmacia-skuska_info1A_20230421.pdf` | [[Prijímačky FIIT]] |
+| `prijmacia-skuska_info1B_20230421.pdf` | [[Prijímačky FIIT]] |
+| `prijmacia-skuska_info2A_20230421.pdf` | [[Prijímačky FIIT]] |
+| `prijmacia-skuska_info2B_20230421.pdf` | [[Prijímačky FIIT]] |
+| `prijmacia-skuska_matA_20230421_new.pdf` | [[Prijímačky FIIT]] |
+| `prijmacia-skuska_matB_20230421_new.pdf` | [[Prijímačky FIIT]] |
+| `prijmacia-skuska_matC_20230421_new.pdf` | [[Prijímačky FIIT]] |
+| `prijmacia-skuska_matD_20230421_new.pdf` | [[Prijímačky FIIT]] |
