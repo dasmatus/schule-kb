@@ -20,6 +20,9 @@ export default {
   trailingSlash: false,
 
 
+  // the service that reads typed flashcard answers (grader/README.md); empty turns it off
+  customFields: { graderEndpoint: process.env.GRADER_ENDPOINT ?? 'https://karticky-opencode.onrender.com' },
+
   onBrokenLinks: 'warn',
   onBrokenAnchors: 'ignore',
 

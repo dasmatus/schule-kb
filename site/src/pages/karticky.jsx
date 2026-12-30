@@ -15,11 +15,14 @@
 // stands beside the card with a yellow highlighter (Marker/Passage.jsx), the
 // options are the test's own, short answers are checked against NIVaM's key
 // (short.js), and every option says why it is wrong.
+// A typed answer is scored by key words at once and then read by OpenCode
+// (grader.js), whose verdict replaces the score when it comes.
 // Deck: scripts/build-vault.mjs, scripts/ec-notes.mjs.
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import clsx from 'clsx';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import deck from '@site/src/data/leitner.json';
 import ecTests from '@site/src/data/ecms-sjl.json';
 import synonymGroups from '@site/src/data/synonyms.json';
@@ -34,6 +37,7 @@ import {
 } from '@site/src/components/Karticky/quiz';
 import { maskOption, sharedTerms } from '@site/src/components/Karticky/mask';
 import { synonymLookup } from '@site/src/components/Karticky/synonyms';
+import { MAX_TYPED, askGrader, wakeGrader } from '@site/src/components/Karticky/grader';
 import { markShort } from '@site/src/components/Karticky/short';
 import {
   BOXES, INTERVAL, STORE, addDays, dayKey, moved, withDay,
@@ -52,6 +56,7 @@ const MODES = [
   { id: 'type', label: 'Písanie', title: 'Vždy napíšeš odpoveď' },
 ];
 const LETTERS = ['A', 'B', 'C', 'D'];
+const READ = { correct: 'Správne!', partial: 'Čiastočne.', wrong: 'Vedľa.' };
 
 const themeByCode = new Map(deck.themes.map((t) => [t.code, t]));
 const subjectOf = new Map(deck.themes.map((t) => [t.code, t.subject]));
@@ -76,7 +81,7 @@ function intervalLabel(box) {
 
 function loadProgress() {
   const base = {
-    cards: {}, days: [], size: 20, subject: 'all', mode: 'mix', selected: [], credit: 0, sound: true, dailyDone: '',
+    cards: {}, days: [], size: 20, subject: 'all', mode: 'mix', selected: [], credit: 0, sound: true, grader: true, dailyDone: '',
   };
   try {
     const p = JSON.parse(localStorage.getItem(STORE));
@@ -88,6 +93,7 @@ function loadProgress() {
         selected: Array.isArray(p.selected) ? p.selected.filter((c) => cardsByTheme.has(c)) : [],
         credit: Number.isFinite(p.credit) ? p.credit : 0,
         sound: p.sound !== false,
+        grader: p.grader !== false,
         dailyDone: typeof p.dailyDone === 'string' ? p.dailyDone : '',
       };
     }
@@ -343,6 +349,8 @@ export default function Karticky() {
   const [bump, setBump] = useState(null);
   const [party, setParty] = useState({ burst: 0, size: 'big' });
   const reasons = useReasons();
+  const { graderEndpoint } = useDocusaurusContext().siteConfig.customFields;
+  const grader = progress?.grader && graderEndpoint;
   const today = dayKey();
   const daily = useMemo(() => {
     // maturita themes only: a lesson note is not a "téma"
@@ -498,10 +506,32 @@ export default function Karticky() {
           known: r.known, suggested: r.known, score: r.score, hits: r.hits, near: r.near, synonyms: r.synonyms,
           full: r.total > 0 && r.score === 1,
         };
+        // every key word is there: nothing to ask about
+        if (grader && r.score < 1 && typed.length <= MAX_TYPED) result.reading = { id: card.id, typed };
       }
       return { ...s, phase: 'checked', result };
     });
-  }, []);
+  }, [grader]);
+
+  // OpenCode's verdict replaces the key-word one, unless you have moved on.
+  const reading = session?.result?.reading;
+  useEffect(() => {
+    if (!reading) return;
+    askGrader(graderEndpoint, reading.id, reading.typed).then((read) => {
+      setSession((s) => {
+        if (s?.result?.reading !== reading || s.committed) return s;
+        const { reading: _, ...result } = s.result;
+        if (!read) return { ...s, result };
+        const known = read.verdict === 'correct';
+        return { ...s, result: { ...result, known, suggested: known, read } };
+      });
+    });
+  }, [reading, graderEndpoint]);
+
+  const inSession = Boolean(session);
+  useEffect(() => {
+    if (inSession && grader) wakeGrader(graderEndpoint);
+  }, [inSession, grader, graderEndpoint]);
 
   const finish = useCallback((known) => {
     commit(known);
@@ -526,7 +556,7 @@ export default function Karticky() {
   useEffect(() => {
     if (session?.view?.kind === 'type' && session.phase === 'ask') answerBox.current?.focus();
     if (session?.phase === 'checked') nextButton.current?.focus({ preventScroll: true });
-  }, [session?.view, session?.phase]);
+  }, [session?.view, session?.phase, session?.result?.suggested]);
 
   useEffect(() => {
     if (!session) return undefined;
@@ -704,9 +734,17 @@ export default function Karticky() {
                             ? 'Nevadí, tu je odpoveď.'
                             : view.ec
                               ? (result.known ? 'Správne!' : result.spelling ? 'Skoro. Tu sa počíta aj presný pravopis a tvar.' : 'Kľúč túto odpoveď neuznáva.')
+                              : result.read
+                                ? READ[result.read.verdict]
                             : `${result.suggested ? 'Dobré' : 'Málo'} – trafil si ${Math.round(result.score * 100)} % kľúčových slov${
                               result.synonyms ? ` (${result.synonyms} ${result.synonyms === 1 ? 'synonymom' : 'synonymami'})` : ''}.`}
                       </p>
+                      {result.reading && <p className={styles.reading}>OpenCode číta tvoju odpoveď…</p>}
+                      {result.read && (
+                        <p className={styles.reading}>
+                          {result.read.reason} <small>OpenCode, môže sa mýliť · kľúčové slová {Math.round(result.score * 100)} %</small>
+                        </p>
+                      )}
                       {view.kind === 'type' && (
                         <div className={styles.reference}>
                           <div
@@ -839,6 +877,7 @@ export default function Karticky() {
             Otázky z externej maturity zo slovenčiny majú pri sebe ukážku so žltým zvýrazňovačom a vždy vlastné
             možnosti z testu. Za každú odpoveď dostaneš alebo stratíš sociálny kredit (ABCD ±10, písanie +20/−15, séria a čisté
             kolo bonus). Pokrok sa ukladá len v tomto prehliadači.
+            {grader && ' Písané odpovede sa posielajú AI modelu cez OpenCode, dá sa to vypnúť nižšie.'}
           </p>
         </header>
 
@@ -903,6 +942,12 @@ export default function Karticky() {
               </button>
             ))}
           </span>
+          {graderEndpoint && (
+            <label title="Písanú odpoveď a číslo kartičky dostane AI model cez OpenCode. Nepíš do nej osobné údaje.">
+              <input type="checkbox" checked={progress.grader} onChange={(e) => save({ ...progress, grader: e.target.checked })} />
+              {' '}písané odpovede číta AI
+            </label>
+          )}
           <span className={styles.muted}>
             {selectedCards.length
               ? <>vybrané témy · <button type="button" className={styles.linkish} onClick={() => save({ ...progress, selected: [] })}>zrušiť výber</button></>

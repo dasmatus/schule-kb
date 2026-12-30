@@ -1,0 +1,21 @@
+name: Wake the flashcard grader
+
+# The grader (grader/README.md) keeps itself awake from 14 to 22 Slovak time,
+# but something has to wake it first. Cron is in UTC: one of the two runs is
+# 14:07 in winter, the other in summer. The minute is off the crowded full hour.
+on:
+  schedule:
+    - cron: '7 12,13 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: >-
+          curl --fail --silent --show-error --max-time 60
+          --retry 4 --retry-delay 15 --retry-all-errors
+          https://karticky-opencode.onrender.com/healthz
