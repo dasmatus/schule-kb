@@ -1,7 +1,7 @@
 // Grades typed flashcard answers with OpenCode, for the static site.
 // Starts `opencode serve` on loopback and answers POST /grade
 // { id, typed } → { verdict, reason }. Set-up: README.md.
-import { limiter, promptFor, readRequest, readVerdict } from './grade.mjs';
+import { awakeAt, limiter, promptFor, readRequest, readVerdict } from './grade.mjs';
 
 const env = process.env;
 const PORT = Number(env.PORT ?? 8080);
@@ -144,4 +144,16 @@ Bun.serve({
     return Response.json(body, { status, headers });
   },
 });
+// The free host stops a service nobody has called for 15 minutes. In the awake
+// hours it calls itself through its public address, which counts as a visit.
+// Not round the clock: the host's free hours are shared (README.md).
+const AWAKE_HOURS = env.AWAKE_HOURS ?? '14-22';
+if (env.RENDER_EXTERNAL_URL) {
+  setInterval(() => {
+    if (!awakeAt(AWAKE_HOURS, new Date())) return;
+    fetch(`${env.RENDER_EXTERNAL_URL}/healthz`, { signal: AbortSignal.timeout(20_000) })
+      .catch((e) => console.error(`keepalive: ${e.message}`));
+  }, Number(env.KEEPALIVE_MS ?? 600_000));
+}
+
 console.log(`grader on :${PORT}, model ${model.providerID}/${model.id}`);

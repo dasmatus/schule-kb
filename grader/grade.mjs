@@ -42,3 +42,12 @@ export function limiter(max, ms, now = Date.now) {
     return n <= max;
   };
 }
+
+// Whether the clock in Slovakia is within hours like "14-22" (the end is not
+// in it). Anything else, an empty value too, is never.
+export function awakeAt(hours, date) {
+  const [, from, to] = /^(\d{1,2})-(\d{1,2})$/.exec(hours) ?? [];
+  if (!from) return false;
+  const hour = Number(new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Bratislava' }).format(date));
+  return hour >= Number(from) && hour < Number(to);
+}

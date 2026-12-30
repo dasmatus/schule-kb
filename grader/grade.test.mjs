@@ -1,5 +1,5 @@
 import { expect, test } from 'bun:test';
-import { MAX_TYPED, limiter, promptFor, readRequest, readVerdict } from './grade.mjs';
+import { MAX_TYPED, awakeAt, limiter, promptFor, readRequest, readVerdict } from './grade.mjs';
 
 test('takes a card id and an answer only', () => {
   expect(readRequest({ id: 'A11-x', typed: ' floods ' })).toEqual({ id: 'A11-x', typed: 'floods' });
@@ -28,4 +28,11 @@ test('the limiter counts per key and starts again', () => {
   expect([ok('a'), ok('a'), ok('a'), ok('b')]).toEqual([true, true, false, true]);
   t = 1000;
   expect(ok('a')).toBe(true);
+});
+
+test('awake hours follow the clock in Slovakia, summer time too', () => {
+  const at = (iso) => awakeAt('14-22', new Date(iso));
+  expect([at('2026-12-30T12:59Z'), at('2026-12-30T13:00Z'), at('2026-12-30T20:59Z'), at('2026-12-30T21:00Z')]).toEqual([false, true, true, false]);
+  expect([at('2026-07-01T11:59Z'), at('2026-07-01T12:00Z'), at('2026-07-01T20:00Z')]).toEqual([false, true, false]);
+  expect([awakeAt('', new Date()), awakeAt('nonsense', new Date())]).toEqual([false, false]);
 });

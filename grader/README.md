@@ -18,9 +18,16 @@ Beží na Renderi (`karticky-opencode`, free, Frankfurt) z vetvy `main`, prieči
 | `DAILY_LIMIT` | `500` | Strop volaní modelu za deň (od štartu služby). |
 | `PER_MINUTE` | `15` | Strop požiadaviek na jednu IP za minútu. |
 | `ORIGINS` | `https://abitur.dasmat.us` | Weby, ktoré smú službu volať, oddelené čiarkou. |
+| `AWAKE_HOURS` | `14-22` | Hodiny (slovenský čas), keď služba nezaspí. Prázdne to vypne. |
 | `DECK_URL` | `https://abitur.dasmat.us/grader-deck.json` | Odkiaľ sú kartičky. |
 
 Stránka volá adresu z `GRADER_ENDPOINT` pri zostavení webu; prázdna hodnota kontrolu vypne.
+
+## Aby nezaspala
+
+Render uspí free službu po 15 minútach bez návštevy a zobudenie trvá asi minútu. V hodinách `AWAKE_HOURS` sa preto služba každých 10 minút sama zavolá cez verejnú adresu a `.github/workflows/wake-grader.yml` ju na začiatku zobudí. Mimo nich ju zobudí stránka na začiatku kola.
+
+Nerozširuj to na celý deň: Render dáva 750 free hodín mesačne na celý workspace, 24/7 je 744, a po minutí uspí do konca mesiaca **všetky** free služby. 14–22 je asi 248 hodín.
 
 ## Testy
 
