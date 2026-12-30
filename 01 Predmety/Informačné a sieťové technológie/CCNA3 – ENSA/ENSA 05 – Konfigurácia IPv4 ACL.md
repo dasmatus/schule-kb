@@ -106,7 +106,7 @@ Router(config)# access-list <100-199|2000-2699> {deny | permit | remark text} <p
 - **Protokol:** `ip` (všetko), `tcp`, `udp`, `icmp`…
 - **Operátory:** `eq` (=), `neq`, `lt` (<), `gt` (>), `range`.
 - Porty názvom (`www`, `ftp`, `ftp-data`, `telnet`, `smtp`, `domain`) alebo číslom (SSH **22**, HTTPS **443** – pre ne názov často nie je).
-- **`established`** (len TCP) – povolí iba **návratovú** prevádzku na spojenia, ktoré iniciovala vnútorná sieť (ACK/RST bit) – jednoduchý stavový firewall.
+- **`established`** (len TCP) – povolí iba **návratovú** prevádzku: kontroluje len ACK/RST bit, spojenia si nepamätá (nie je to stavový firewall).
 
 ### Príklad – povoliť LAN surfovať (HTTP/HTTPS) a len odpovede späť
 

@@ -167,7 +167,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **O čom je Na západe nič nové?** Učiteľ hovorí o vlasti a cti, no sám nebojuje. Chlapci preto na fronte strácajú dôveru v celú staršiu generáciu a oporou sa im stáva skúsený vojak Katczinsky a kamarátstvo. ^L16-3nnzcn
 - **Aký význam má názov románu?** Vojenské hlásenie počíta iba posun frontu, nie jednotlivých mŕtvych. Čitateľ pozná Paula celý román, preto veta, že sa nič nestalo, pôsobí kruto. ^L16-1gugqnm
 - **Aký rozprávač je v diele a prečo?** Čitateľ vie iba to, čo vie vojak v zákope, teda nič o plánoch generálov. Keď Paul padne, sám to už rozprávať nemôže, preto krátky záver dopovie iný hlas v 3. osobe. ^L16-1w87osl
-- **Vymenuj ďalších autorov vojnovej prózy.** Prví dvaja opisujú samotný front, Fitzgerald nie: Gatsby je vojnový veterán, no román ukazuje Ameriku 20. rokov, kde peniaze a zábava zakrývajú prázdnotu. ^L16-12om57j
+- **Vymenuj ďalších autorov vojnovej prózy.** Hemingway a Barbusse opisujú samotný front. Gatsby je síce vojnový veterán, no román ukazuje Ameriku 20. rokov, kde peniaze a zábava zakrývajú prázdnotu. ^L16-12om57j
 - **Aký je rozdiel medzi fabulou a sujetom?** Detektívka to ukazuje jasne: vo fabule sa vražda stane pred vyšetrovaním, v sujete sa o jej priebehu dozvieme až na konci. Jedna fabula sa dá vyrozprávať mnohými sujetmi. ^L16-ql38bs
 
 ## L17 – Fantastická a detektívna literatúra
@@ -341,9 +341,9 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 ## L33 – Román – charakteristika, vývin, typy
 
 - **Čo je román a čím sa líši od novely a poviedky?** Veľký rozsah umožňuje ukázať, ako sa postava mení v čase aj ako vyzerá celá spoločnosť. Novela na to nemá priestor, preto si vyberie jedinú udalosť s nečakaným koncom. ^L33-uglt2h
-- **Ako sa vyvíjal román?** Každá doba vložila do románu svoju otázku, od putovania hrdinu po jeho vnútro. Vzorom pikareskného románu je však španielsky Lazarillo z Tormesu, Don Quijote je najmä paródia na rytiersky román. ^L33-1h5tjo1
+- **Ako sa vyvíjal román?** Každá doba vložila do románu svoju otázku, od putovania hrdinu po jeho vnútro. Don Quijote má s pikaresknou prózou spoločné putovanie, no najmä sa vysmieva rytierskym románom. ^L33-1h5tjo1
 - **Aké typy románu poznáš?** Typy sa určujú podľa témy a môžu sa spájať. Pikareskný má za hrdinu tuláka a figliara, utopický opisuje ideálny štát, nový román (Robbe-Grillet) sa vzdáva deja a klasických postáv. ^L33-lx3ic4
-- **Uveď príklady ku každému typu románu.** O type rozhoduje, čo je v strede: dejinná udalosť, spoločnosť alebo vnútro človeka. Don Quijote má s pikaresknou prózou spoločné putovanie, ale je to paródia na rytiersky román; pikareskný je Lazarillo z Tormesu. ^L33-11kv5pb
+- **Uveď príklady ku každému typu románu.** O type rozhoduje, čo je v strede: dejinná udalosť, spoločnosť alebo vnútro človeka. Lazarillo je pikareskný, lebo chudobný a prefíkaný hrdina prechádza od pána k pánovi a ukazuje tak celú spoločnosť. ^L33-11kv5pb
 - **Čo je paralelná kompozícia?** Línie sa navzájom osvetľujú: rozpad Anninho vzťahu s Vronským stojí vedľa šťastného manželstva Ľevina a Kitty, takže autor nemusí svoj názor vysloviť. V rámcovej kompozícii je príbeh v príbehu, tu idú vedľa seba. ^L33-sb1n45
 - **Čo je retardácia deja?** Dej brzdia opisy, úvahy či rozprávačovo oslovenie postavy. V detektívke má spomalenie iný účel, odďaľuje riešenie a zvyšuje napätie. ^L33-11xqx8z
 - **Môže byť román veršovaný?** Žáner určuje rozsah, dej a vývin postáv, nie to, či je text v próze. Puškin si vytvoril aj vlastnú štrnásťveršovú strofu, ktorá sa volá oneginská. ^L33-1izpe7m
@@ -353,7 +353,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo je komédia a čím sa líši od tragédie?** Rozdiel je aj v postavách: podľa antických pravidiel v tragédii trpeli králi a hrdinovia, v komédii sa vysmievali obyčajní ľudia. V komédii hrdina svoju chybu prežije a môže sa poučiť. ^L34-nmt5yg
 - **Aký je rozdiel medzi komédiou a veselohrou?** Molièrov Lakomec je komédia, ktorá vlastnosť odsudzuje, Palárikovo Dobrodružstvo pri obžinkoch je veselohra, kde sa po omyloch všetci zmieria a nikto nie je naozaj zlý. ^L34-1w300oa
 - **Aké zdroje komiky poznáš?** V Palárikových hrách smiech vyvoláva zámena osôb, u Molièra sama povaha: Harpagon v každej situácii myslí na truhličku s peniazmi. Hyperbola takú vlastnosť zväčší, až je smiešna. ^L34-17dbj3s
-- **Vymenuj slovenské veselohry a ich autorov.** K Tajovskému presnejšie patrí veselohra Ženský zákon. Statky-zmätky majú síce komické miesta, ale končia sa rozpadom manželstva, preto sa zaraďujú k sociálnym drámam. ^L34-fvh39p
+- **Vymenuj slovenské veselohry a ich autorov.** Veselohra potrebuje zmierlivý koniec: v Ženskom zákone sa mladí napokon vezmú. Statky-zmätky majú síce komické miesta, ale končia sa rozpadom manželstva, preto sa zaraďujú k sociálnym drámam. ^L34-fvh39p
 - **O čom je Palárikovo Zmierenie?** Hra je z roku 1862, keď po páde Bachovho absolutizmu Slováci a Maďari hľadali nový vzťah. Dve dvojice si vymenia úlohy, a tak sa ľudia spoznajú bez ohľadu na titul. ^L34-1x229f9
 - **Prečo sa Statky-zmätky označujú skôr ako sociálna dráma?** Veselohra by manželov na konci zmierila ako u Palárika. Tajovský namiesto toho ukazuje príčinu nešťastia v zvyku ženiť deti kvôli poliam, teda spoločenský problém, ktorý sa smiechom nevyrieši. ^L34-8hgthr
 - **Kto je Harpagon?** Peniaze sú mu milšie než deti: dcéru chce vydať za starca, lebo nežiada veno. Molière námet prevzal z Plautovej Komédie o hrnci a jednu vlastnosť zveličil podľa pravidiel klasicizmu. ^L34-bn8wul

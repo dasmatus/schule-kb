@@ -29,7 +29,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Who is your favourite actor, singer or writer? Describe them.** Je to osnova odpovede, nie hotová veta. Začiatky na dosadenie: *My favourite writer is… He is best known for… I admire him for his…*; *famous for* aj *admire for* majú rovnakú predložku. ^A02-17gnay0
 - **Do you like folk music and folk dance performances? Why or why not?** *Keep something alive* znamená udržiavať pri živote, aj o zvykoch. Súhlas s výhradou (*I do not… but I respect it*) znie úprimnejšie než len *yes*; pomôže názov súboru, napríklad *Lúčnica*. ^A02-1mg0hgu
 - **What is an Oscar, and do you think film awards really matter?** *Help* má po predmete neurčitok s *to* aj bez neho: *help films (to) get attention*. Oficiálny názov cien je *Academy Awards*, Oscar je prezývka sošky. ^A02-1rkvh0e
-- **Should the state support culture with public money?** *To some extent* („do istej miery“) robí názor opatrnejším. Namiesto *survive only from tickets* sa prirodzene povie *survive on ticket sales alone*, lebo *survive* má v tomto význame *on*. ^A02-mcjbnh
+- **Should the state support culture with public money?** *To some extent* („do istej miery“) robí názor opatrnejším. *Survive on* znamená vyžiť z niečoho a *alone* za podstatným menom znamená „iba z toho“, preto *survive on ticket sales alone*. ^A02-mcjbnh
 
 ## A03 – Sport and Games
 

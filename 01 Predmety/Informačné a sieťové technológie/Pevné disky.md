@@ -71,7 +71,7 @@ Obr.2.: Obrázok s popisom častí disku
 Pevný disk sa skladá z niekoľkých kľúčových komponentov:
 
 - **Platne:** Kruhové disky, zhotovené z materiálov ako hliník, sklo, alebo keramika, ktoré sú pokryté magnetickým materiálom. Dáta sú uchovávané na týchto platniach.
-- **Vreteno:** Motor, ktorý zabezpečuje rotáciu platní vysokou rýchlosťou.
+- **Vreteno:** Os, na ktorej sú upevnené platne; motor ju otáča vysokou rýchlosťou.
 - **Čítacie a zapisovacie hlavy:** Komponenty, ktorých funkciou je vykonávať operácie čítania a zápisu dát na platne. Tieto sa vznášajú v tesnej blízkosti povrchu platní.
 - **Rameno aktuátora:** Mechanizmus, ktorý premiestňuje čítacie a zapisovacie hlavy po platniach, čím umožňuje prístup k rôznym oblastiam dát.
 - **Aktuátor:** Zariadenie, ktoré riadi pohyb ramena aktuátora, a tým zaisťuje presné umiestnenie čítacích a zapisovacích hláv.

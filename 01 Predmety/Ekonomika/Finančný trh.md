@@ -241,8 +241,8 @@ So zlatom sa obchoduje vo forme zlatých odliatkov, ich hmotnosť sa pohybuje od
 - **trh zlata a drahých kovov**
 - **poistný trh**
 1. **z hľadiska organizovanosti**
-- organizovaný
-- neorganizovaný – bankovou formou, burzovou formou
+- organizovaný – burzový trh s pevnými pravidlami, miestom a časom obchodovania
+- neorganizovaný – priame obchody mimo burzy (OTC)
 1. **z hľadiska účastníkov na finančnom trhu, resp. inštitúcií**
 - **bankový trh**
 - **medzibankový trh**

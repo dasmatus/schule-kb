@@ -191,7 +191,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo znamená remark?** Poznámka prevádzku neovplyvní, slúži správcovi, aby o rok vedel, prečo pravidlo vzniklo. Log zapisuje zhody, čo zaťažuje CPU, preto sa necháva zapnutý len pri hľadaní chyby. ^C-W5NLRT-xok5d6
 - **Čo znamená Protokol?** TCP, UDP aj ICMP sa prenášajú v IP, preto `ip` zahŕňa všetky. Porty sa dajú zadať len pri `tcp` a `udp`, lebo ICMP ani samotné IP čísla portov nemá. ^C-W5NLRT-stv4ei
 - **Čo znamená Operátory?** Porovnávajú číslo portu: `eq 443` je HTTPS, `gt 1023` všetky porty nad 1023 a `range 20 21` obe FTP. Operátor za zdrojovou adresou platí pre zdrojový port, za cieľovou pre cieľový. ^C-W5NLRT-1sdfpn5
-- **Čo znamená established (len TCP)?** Prvý paket nového spojenia má len SYN bez ACK, preto pokus zvonka neprejde. ACL si však spojenia nepamätá, kontroluje iba bity, takže podvrhnutý ACK prepustí; skutočný stavový firewall nie. ^C-W5NLRT-19s3pyn
+- **Čo znamená established (len TCP)?** Prvý paket nového spojenia má len SYN bez ACK, preto pokus zvonka neprejde. Podvrhnutý paket s nastaveným ACK však ACL prepustí; skutočný stavový firewall by ho zahodil. ^C-W5NLRT-19s3pyn
 
 ## ENSA 06 – NAT pre IPv4
 

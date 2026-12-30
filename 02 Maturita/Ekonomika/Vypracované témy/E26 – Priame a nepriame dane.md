@@ -22,7 +22,7 @@ tags:
 
 **Daňová sústava** je súhrn všetkých daní, ktoré je možné na území daného štátu vyberať. Na Slovensku ju upravuje najmä **zákon č. 595/2003 Z. z. o dani z príjmov** a **zákon č. 222/2004 Z. z. o dani z pridanej hodnoty**, obe v znení neskorších predpisov.
 
-Dane sú najvýznamnejším príjmom [[Štátny rozpočet|štátneho rozpočtu]] – tvoria približne 90 % jeho príjmov. Práve preto je vzťah medzi štátnym rozpočtom a daňami obojsmerný: výška vybraných daní určuje, koľko má štát na výdavky, a naopak, potreby [[Štátny rozpočet|štátneho rozpočtu]] ovplyvňujú výšku daňového zaťaženia.
+Dane sú najvýznamnejším príjmom [[Štátny rozpočet|štátneho rozpočtu]] – tvoria vyše 80 % jeho príjmov. Práve preto je vzťah medzi štátnym rozpočtom a daňami obojsmerný: výška vybraných daní určuje, koľko má štát na výdavky, a naopak, potreby [[Štátny rozpočet|štátneho rozpočtu]] ovplyvňujú výšku daňového zaťaženia.
 
 ## 2. Členenie a charakteristika
 
@@ -192,7 +192,7 @@ Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracova
 > DPH 23 % = 184 €, cena s DPH 984 €.
 
 > [!question]- Aký je vzťah medzi daňami a štátnym rozpočtom?
-> Dane tvoria asi 90 % príjmov ŠR; potreby rozpočtu ovplyvňujú výšku daňového
+> Dane tvoria vyše 80 % príjmov ŠR; potreby rozpočtu ovplyvňujú výšku daňového
 > zaťaženia.
 
 > [!question]- Ako sa určí základ dane z príjmov a ako ju platí zamestnanec, živnostník a s. r. o.?

@@ -25,13 +25,13 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 ## I02 – Podmienky a logické výrazy
 
 - **Podmienka priestupného roka?** Rok má asi 365,2425 dňa, takže priestupný každý štvrtý je mierne priveľa a storočia sa vynechávajú. Preto rok 1900 priestupný nebol, ale 2000 áno, lebo je deliteľný 400. ^U-1SP3L0K-1qv2j51
-- **Štvorciferné číslo má cifry T, S, D, J. Kedy je palindróm?** V odpovedi vypadlo ==, správne je (T == J) AND (S == D). Prvá cifra sa musí rovnať poslednej a druhá tretej, ako v čísle 4774. ^U-1SP3L0K-10y3si4
+- **Štvorciferné číslo má cifry T, S, D, J. Kedy je palindróm?** Palindróm sa číta rovnako odpredu aj odzadu. Prvá cifra sa musí rovnať poslednej a druhá tretej, ako v čísle 4774. ^U-1SP3L0K-10y3si4
 - **Štvorciferné číslo má cifry T, S, D, J. Kedy je párne a aspoň 7000?** O parnosti rozhoduje iba posledná cifra, lebo desiatky, stovky aj tisícky sú vždy párne. Pri hranici 7000 stačí pozrieť cifru tisícok. ^U-1SP3L0K-1kfw1bp
 - **Podozrivá je transakcia nad 50 % zostatku, alebo nad 2000 € pri zostatku najviac 20 €. Zapíš podmienku.** Slovo „pri“ spája dve podmienky, ktoré musia platiť naraz, preto AND, a slovo „alebo“ medzi prípadmi je OR. 50 % zostatku je 0,5 · Z; „najviac“ zahŕňa aj rovnosť, preto <=. ^U-1SP3L0K-13rbxfk
 - **Zjednoduš: $ABCD+\overline ABCD+A\overline BCD+\overline A\,\overline BCD$** Vo všetkých štyroch členoch je CD a pred ním sú všetky kombinácie A a B. Po vyňatí CD ostane v zátvorke výraz, ktorý je vždy 1. ^U-1SP3L0K-ykihoy
 - **Zjednoduš: $ABC+\overline ABC+AB\overline C$** Člen ABC sa smie použiť dvakrát, lebo X + X = X. S druhým členom dá BC(A + ¬A) = BC, s tretím AB(C + ¬C) = AB. ^U-1SP3L0K-1bolx6b
 - **Koľko riešení má $(K\lor L)\Rightarrow(L\land M\land N)=0$?** Implikácia je 0 len pri pravdivom predpoklade a nepravdivom závere. K∨L platí v 3 · 4 = 12 zo 16 možností a z nich odpadnú 2, kde L = M = N = 1 (K je ľubovoľné). ^U-1SP3L0K-kdxld6
-- **Platí $\neg(X=Y)$, $(X>Y)\Rightarrow(Y>Z)$, $(Y>X)\Rightarrow(Z>Y)$, $X=45$, $Z=43$. Koľko je celé Y?** Výsledok je Y = 44, v odpovedi vypadol. Ak je 45 > Y, musí platiť aj Y > 43 a medzi 43 a 45 leží jediné celé číslo. ^U-1SP3L0K-lorub0
+- **Platí $\neg(X=Y)$, $(X>Y)\Rightarrow(Y>Z)$, $(Y>X)\Rightarrow(Z>Y)$, $X=45$, $Z=43$. Koľko je celé Y?** Z prvej podmienky je Y iné ako 45 a tretia vylúči Y > 45, lebo Z = 43 nie je väčšie. Ak je teda 45 > Y, musí platiť aj Y > 43 a medzi 43 a 45 leží jediné celé číslo. ^U-1SP3L0K-lorub0
 - **Čo je skrátené vyhodnocovanie pri && a ||?** Výsledok je už istý: false && čokoľvek je false a true || čokoľvek je true. Využíva sa to pri ochrane, napríklad `b != 0 && a / b > 2` nikdy nedelí nulou. ^U-1SP3L0K-c73vby
 - **x = 5, y = 10; z = x > y ? ++x : y++; Aké sú x, y, z?** Podmienka 5 > 10 neplatí, vykoná sa teda iba vetva y++. Tá najprv vráti starú hodnotu 10 do z a až potom zväčší y; ++y by dalo z = 11. ^U-1SP3L0K-14n9gsi
 - **Čo má prednosť, AND alebo OR?** AND sa správa ako násobenie a OR ako sčítanie. Preto A OR B AND C znamená A OR (B AND C); iné poradie si treba vynútiť zátvorkami. ^U-1SP3L0K-5ku1oh
@@ -159,7 +159,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 
 - **Čo je pravda: $\log_{0{,}25}4<-\log_4 0{,}25$, alebo naopak?** 0,25 je 4⁻¹, preto log₀,₂₅ 4 = -1 a rovnako log₄ 0,25 = -1. Mínus pred druhým logaritmom z neho urobí 1, takže -1 < 1. ^U-57S21A-2t3q21
 - **Ktoré je väčšie: $\log_{0{,}3}5$ alebo $\log_{0{,}3}8$?** Funkcia klesá, väčšiemu číslu 8 preto patrí menší logaritmus. Oba sú záporné, lebo 5 aj 8 sú väčšie ako 1 a základ je menší ako 1. ^U-57S21A-62ssxm
-- **Rieš: $\log_{2x}(x^2-5x+6)=1$** Logaritmus sa rovná 1, keď sa argument rovná základu: x² - 5x + 6 = 2x, teda x² - 7x + 6 = 0. V odpovedi vypadla časť podmienky, má byť x < 2 alebo x > 3; 1 aj 6 ju spĺňajú. ^U-57S21A-1349gcn
+- **Rieš: $\log_{2x}(x^2-5x+6)=1$** Logaritmus sa rovná 1, keď sa argument rovná základu: x² - 5x + 6 = 2x, teda x² - 7x + 6 = 0. Argument musí byť kladný, teda x < 2 alebo x > 3; 1 aj 6 to spĺňajú. ^U-57S21A-1349gcn
 - **Rieš: $\log_x(x^2+5x-32)=1$** Argument sa musí rovnať základu: x² + 5x - 32 = x, čiže x² + 4x - 32 = (x + 8)(x - 4). Základ logaritmu musí byť kladný a rôzny od 1. ^U-57S21A-12kjc94
 - **Rieš: $\log_2(4^x+1)=x+\log_2(2^{x+3}-6)$** Zapíš x ako log₂ 2ˣ a súčet logaritmov zmeň na súčin: t² + 1 = t(8t - 6). Druhý koreň t = -1/7 odpadá, lebo 2ˣ je vždy kladné. ^U-57S21A-bln84v
 - **Rieš: $\log_3(4\cdot3^x-1)=2x+1$** Podľa definície je 4 · 3ˣ - 1 = 3²ˣ⁺¹, s t = 3ˣ teda 3t² - 4t + 1 = 0. Vyjde t = 1 a t = 1/3, oba kladné a argument logaritmu tiež. ^U-57S21A-siavwn
@@ -235,7 +235,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Všeobecný tvar kružnice $S=[1,3]$, $r=2$?** Vychádza z (x - 1)² + (y - 3)² = 4 po roznásobení. Absolútny člen je 1 + 9 - 4 = 6 a koeficienty -2, -6 sú mínus dvojnásobky súradníc stredu. ^U-18K3EX8-129g7kj
 - **Ktoré kružnice sa dotýkajú oboch osí a prechádzajú bodom $[6,-3]$?** Pri dotyku s oboma osami je stred od oboch vo vzdialenosti r a bod je v štvrtom kvadrante, preto S = [r, -r]. Z (6 - r)² + (r - 3)² = r² je r² - 18r + 45 = 0. ^U-18K3EX8-1q8lj7c
 - **Stred a polomer kružnice $x^2+y^2-4x-2y-20=0$?** Doplň na štvorce: (x - 2)² - 4 + (y - 1)² - 1 - 20 = 0, teda (x - 2)² + (y - 1)² = 25. Polomer je odmocnina z 25. ^U-18K3EX8-dyjvh9
-- **Akú dlhú tetivu vytína priamka $x=2+t,\ y=1+2t$ na kružnici $x^2+y^2-4x-2y-20=0$?** Tetiva má dĺžku 10, číslo v odpovedi vypadlo. Pre t = 0 dáva priamka bod [2, 1], čo je stred, a polomer je √(20 + 4 + 1) = 5, priemer teda 10. ^U-18K3EX8-ysen2m
+- **Akú dlhú tetivu vytína priamka $x=2+t,\ y=1+2t$ na kružnici $x^2+y^2-4x-2y-20=0$?** Pre t = 0 dáva priamka bod [2, 1], čo je stred, a polomer je √(20 + 4 + 1) = 5, priemer teda 10. ^U-18K3EX8-ysen2m
 - **Pre aké $t$ leží bod $[-2,5]$ na priamke $x=2-t,\ y=-3+2t$?** Z prvej rovnice 2 - t = -2 je t = 4, v druhej -3 + 2 · 4 = 5 vyjde naozaj y bodu. Keby každá rovnica dala iné t, bod by na priamke neležal. ^U-18K3EX8-kdwrb8
 - **Dotyčnice z bodu $[0,10]$ ku kružnici $(x-5)^2+(y-5)^2=25$ a body dotyku?** Stred [5, 5] má od oboch osí vzdialenosť 5, rovnú polomeru. Zvislá priamka x = 0 aj vodorovná y = 10 sú od stredu tiež vo vzdialenosti 5 a obe prechádzajú bodom [0, 10]. ^U-18K3EX8-1rbzrpt
 - **Stredy strán sú $P$ (na $AB$), $Q$ (na $BC$), $R$ (na $CA$). Ako vypočítaš vrchol $A$?** P je (A + B)/2, R je (C + A)/2 a Q je (B + C)/2. V súčte P + R - Q sa polovice B a C zrušia a z A ostanú dve polovice. ^U-18K3EX8-18dyxa5

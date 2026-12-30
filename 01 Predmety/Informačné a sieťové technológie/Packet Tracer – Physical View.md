@@ -149,26 +149,26 @@ tags:
 
 ## 13. Výber správneho kábla
 
-- Copper Straight-Through — modrý
+- Copper Straight-Through — plná čierna čiara
 - PC → Switch, Switch → Router (rôzne typy zariadení)
-- pravidlo: ak spájaš rôzne zariadenia = modrý priamy kábel
-- Copper Crossover — červený
+- pravidlo: ak spájaš rôzne zariadenia = priamy kábel
+- Copper Crossover — prerušovaná čierna čiara
 - Switch → Switch, PC → PC (rovnaké typy zariadení)
 - Serial — hrubý červený
 - Router → Router — simuluje linku od ISP (internetového poskytovateľa)
-- Console — plochý tmavomodrý
+- Console — svetlomodrý
 - nastavenie zariadenia cez COM port — bez siete
-- Pre dnešnú úlohu: vždy Copper Straight-Through (modrý)
-- PC→Switch = modrý | Switch→Router = modrý | ostatné dnes nepoužívame
+- Pre dnešnú úlohu: vždy Copper Straight-Through (plná čierna čiara)
+- PC→Switch = priamy | Switch→Router = priamy | ostatné dnes nepoužívame
 
 ## 14. Zapojenie káblov
 
-- Panel nástrojov → Copper Straight-Through (modrý kábel)
+- Panel nástrojov → Copper Straight-Through (plná čierna čiara)
 - Klikni na Switch v racku → port FastEthernet0/1
 - Klikni na PC0 na First Floor → port FastEthernet0
 - Zelená čiara = spojenie OK, port svieti nazeleno
 - Zopakuj: PC1 → Switch Fa0/2, PC2 → Switch Fa0/3
-- Switch GigabitEthernet0/1 → Router GigabitEthernet0/0 (tiež modrý)
+- Switch GigabitEthernet0/1 → Router GigabitEthernet0/0 (tiež priamy kábel)
 - Všetky káble zelené — fyzická [[Topológia siete|hviezdicová topológia]] je hotová!
 - Oranžová = port sa štartuje (počkaj 30 s), Červená = zlý kábel alebo vypnutý port
 - ⏸ Žiaci: Zapojte všetky káble. Máte 5 zelených spojení? (PC0,1,2 → Switch → Router)

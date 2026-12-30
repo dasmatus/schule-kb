@@ -49,9 +49,9 @@ tags:
 
 ## 2. O autorovi
 
-- **Celé meno:** [[Milo Urban]] (vlastným menom Emil Urban)<br>**Narodenie:** 23. augusta 1904, Rabčice (Orava)<br>**Úmrtie:** 10. marca 1982, Bratislava<br>**Literárne zaradenie:** Medzivojnová generácia, slovenský expresionizmus a realizmus
+- **Celé meno:** [[Milo Urban]] (vlastným menom Emil Urban)<br>**Narodenie:** 24. augusta 1904, Rabčice (Orava)<br>**Úmrtie:** 10. marca 1982, Bratislava<br>**Literárne zaradenie:** Medzivojnová generácia, slovenský expresionizmus a realizmus
 
-Milo Urban patrí medzi najvýznamnejších slovenských prozaikov 20. storočia. Narodil sa na Orave, v prostredí, ktoré ho hlboko ovplyvnilo a stalo sa inšpiráciou pre väčšinu jeho tvorby. Vyrastal v roľníckom prostredí, čo sa odrazilo v jeho detailnom a autentickom zobrazení dedinského života.
+Milo Urban patrí medzi najvýznamnejších slovenských prozaikov 20. storočia. Narodil sa na Orave, v prostredí, ktoré ho hlboko ovplyvnilo a stalo sa inšpiráciou pre väčšinu jeho tvorby. Vyrastal v rodine hájnika, čo sa odrazilo v jeho detailnom a autentickom zobrazení dedinského života.
 
 Literárne začal tvoriť v období prvej Československej republiky. Jeho tvorba je poznačená zážitkami z 1. svetovej vojny (hoci ju prežil iba ako dieťa) a hlbokým vzťahom k oravskej prírode a ľudovej kultúre. Patrí k literárnej generácii, ktorá sa vyznačovala snahou o modernizáciu slovenskej prózy.
 
@@ -60,10 +60,10 @@ Román [[Živý bič]] (1927) je jeho najvýznamnejším a umelecky najzrelším
 ### Ďalšie diela Mila Urbana
 
 - Hmly na úsvite (1930) – pokračovanie témy oravského vidieka
-- Jašteričky (1948) – zbierka próz
-- Za vyšným mlynom (1953)
-- Kto seje vietor (1935)
-- Zelená krv (1929)
+- Z tichého frontu (1932) – zbierka noviel
+- Za vyšným mlynom (1926)
+- Kto seje vietor (1964)
+- Zelená krv (1970)
 
 ## 3. Dej románu
 

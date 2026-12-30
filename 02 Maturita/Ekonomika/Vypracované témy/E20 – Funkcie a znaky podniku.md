@@ -51,7 +51,7 @@ Keďže základnou funkciou podniku je podnikateľská činnosť, nazýva sa aj 
 
 | Hľadisko | Typy |
 |---|---|
-| Podľa veľkosti | malé (do 50 zamestnancov), stredné (51 – 500), veľké (nad 500) |
+| Podľa veľkosti | malé (menej ako 50 zamestnancov), stredné (50 – 249), veľké (250 a viac) – hranice podľa EÚ; cvičebnica uvádza stredné do 500 |
 | Podľa formy vlastníctva | štátne, súkromné, zmiešané |
 | Podľa právnej formy | podnik jednotlivca, obchodné spoločnosti (napr. s. r. o., a. s.), družstvá |
 
@@ -69,7 +69,7 @@ Téma nevyžaduje výpočet typu nulový bod či mzda, no pri **členení podnik
 Postup pri posudzovaní, či subjekt spĺňa znaky podniku, možno zhrnúť do troch krokov:
 1. overiť, či subjekt vykonáva **ekonomickú funkciu** (zásobovanie – výroba – odbyt),
 2. overiť, či je **ekonomicky samostatný** (sám si vedie hospodárenie a vykazuje zisk/stratu),
-3. overiť, či má **právnu subjektivitu** (je zapísaný v obchodnom registri alebo má [[Živnosť|živnostenské oprávnenie]]).
+3. overiť, či má **právnu subjektivitu** (právnická osoba ju získa zápisom do obchodného registra; človek má spôsobilosť na práva od narodenia a [[Živnosť|živnostenské oprávnenie]] mu dáva právo podnikať).
 
 ## 4. Príklad z praxe
 
@@ -163,11 +163,14 @@ Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracova
 > Ekonomická samostatnosť, právna subjektivita, prípadne majetková samostatnosť.
 
 > [!question]- Kedy podnik nadobúda právnu subjektivitu?
-> Zápisom do obchodného registra alebo získaním živnostenského oprávnenia.
+> Právnická osoba (napr. s. r. o.) zápisom do obchodného registra. Fyzická
+> osoba má právnu subjektivitu od narodenia, živnostenské oprávnenie jej dáva
+> právo podnikať.
 
 > [!question]- Ako sa delia podniky podľa veľkosti?
-> Malé (do 50 zamestnancov), stredné (51–500), veľké (nad 500). Firma s 80
-> zamestnancami je stredná.
+> Malé (menej ako 50 zamestnancov), stredné (50 – 249), veľké (250 a viac) –
+> hranice podľa EÚ. Firma s 80 zamestnancami je stredná. (Cvičebnica uvádza
+> stredné až do 500.)
 
 > [!question]- Čo je podnikanie podľa Obchodného zákonníka a aké má znaky?
 > Sústavná činnosť vykonávaná samostatne podnikateľom vo vlastnom mene a na

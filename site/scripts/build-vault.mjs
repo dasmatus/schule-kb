@@ -575,7 +575,7 @@ const DEF_COLON_RE = /^(\s*)[-*+]\s+\*\*([^*]{1,60}?):\*\*\s*(\S.{10,})$/;
 // the same without bold, as a converted .docx leaves it: "- Ontológia – veda o bytí"
 const PLAIN_DEF_RE = /^(\s*)(?:[-*+]|\d{1,2}[.)])\s+([^\s–—=:][^–—=:]{0,40}?)\s+[–—]\s+(\S.{4,})$/;
 const NOT_A_TERM = /^(inhalt|quelle|fokus|zdroj|poznámka|príklad|pozor|tip|úloha|otázka|odpoveď|výsledok|riešenie|note|example|source)\b/i;
-const SKIP_SECTION = /^(súvisiace|zdroje?|zadani[ea]|úlohy|riešeni[ea]|obsah|formát|poznámky|odkazy|kontrolné otázky|literatúra|related|sources?)\b/i;
+const SKIP_SECTION = /^(?:[\d.]+\s+)?(?:použité\s+)?zdroje?\b|^(súvisiace|zdroje?|zadani[ea]|úlohy|riešeni[ea]|obsah|formát|poznámky|odkazy|kontrolné otázky|literatúra|related|sources?)\b/i;
 
 function fnv1a(s) {
   let h = 0x811c9dc5;

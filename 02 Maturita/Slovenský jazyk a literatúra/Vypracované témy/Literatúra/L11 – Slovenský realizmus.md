@@ -45,7 +45,7 @@ Slovenský realizmus sa vyvíja približne od 80. rokov 19. storočia do prvej s
 
 **[[Martin Kukučín]]** (vlastným menom [[Martin Kukučín|Matej Bencúr]]) – zakladateľ slovenskej realistickej dedinskej prózy. Písal poviedky s láskavým humorom (*Rysavá jalovica*, *[[Keď báčik z Chochoľova umrie]]*), neskôr aj rozsiahlejšiu prózu ([[román]] *Dom v stráni*). Dlho pôsobil ako lekár mimo Slovenska (Chorvátsko, Južná Amerika), čo mu dávalo odstup potrebný na triezvy, no láskavý pohľad na rodnú dedinu.
 
-**[[Božena Slančíková-Timrava]]** – najkritickejšia autorka slovenského realizmu. Poviedka *[[Ťapákovci]]* kritizuje lenivosť a zápecníctvo, [[novela]] *Skon Paľa Ročku* je psychologickou sondou do vnútra umierajúceho sedliaka, ktorý bilancuje svoj život, lásku zničenú chudobou a vzťah k manželke i k matke, [[novela]] *Hrdinovia* zachytáva vytriezvenie z ilúzií o hrdinstve počas 1. svetovej vojny. [[Božena Slančíková-Timrava|Timrava]] sa nebojí ukázať aj tienisté stránky dediny.
+**[[Božena Slančíková-Timrava]]** – najkritickejšia autorka slovenského realizmu. Poviedka *[[Ťapákovci]]* kritizuje lenivosť a zápecníctvo, [[novela]] *Skon Paľa Ročku* je psychologickou sondou do vnútra umierajúceho sedliaka, ktorý bilancuje svoj život, nedokonalé manželstvo z lásky a vzťah k manželke i k matke, [[novela]] *Hrdinovia* zachytáva vytriezvenie z ilúzií o hrdinstve počas 1. svetovej vojny. [[Božena Slančíková-Timrava|Timrava]] sa nebojí ukázať aj tienisté stránky dediny.
 
 **[[Jozef Gregor Tajovský]]** – tvoril prózu aj drámu. Poviedka *[[Maco Mlieč]]* stavia na kontraste medzi životom pána a sluhu, [[poviedka]] *Mamka Pôstková* zobrazuje obetavosť matky. Drámou *[[Statky-zmätky]]* sa venuje samostatná téma L12.
 
@@ -94,8 +94,8 @@ Slovenský realizmus je reakciou na neúspech romantických národných snáh a 
 > sa, že dlh splatí, keď zdedí po báčikovi; satira na úpadok zemianstva.
 
 > [!question]- Čo kritizuje Timrava?
-> Ťapákovci – lenivosť a zápecníctvo; Skon Paľa Ročku – zničená láska a
-> chudoba; Hrdinovia – ilúzie o hrdinstve vo vojne.
+> Ťapákovci – lenivosť a zápecníctvo; Skon Paľa Ročku – nezhody
+> v manželstve z lásky, ktoré Paľo prehodnotí až pred smrťou; Hrdinovia – ilúzie o hrdinstve vo vojne.
 
 > [!question]- Ktoré diela napísal Hviezdoslav?
 > Hájnikova žena, Ežo Vlkolinský, Krvavé sonety, Letorosty.

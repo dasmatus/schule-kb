@@ -94,7 +94,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 
 ## Zvuková rovina jazyka
 
-- **Čo vieš o téme Rytmické krátenie — výnimky?** Pravidlo zakazuje dve dlhé slabiky za sebou, tu však obe zostávajú, lebo koncovka alebo prípona by po skrátení stratila svoj tvar či význam. *Horárí* je chyba, má byť *horární* (genitív od *horáreň*). ^S-5F7WFU-8591x8
+- **Čo vieš o téme Rytmické krátenie — výnimky?** Pravidlo zakazuje dve dlhé slabiky za sebou, tu však obe zostávajú, lebo koncovka alebo prípona by po skrátení stratila svoj tvar či význam. *Horární* je genitív množného čísla od *horáreň*. ^S-5F7WFU-8591x8
 
 ## Drak sa vracia – rozbor diela
 
@@ -119,7 +119,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo znamená replika?** Je to najmenšia jednotka dialógu: striedaním replík dialóg vzniká. V texte hry stojí pred replikou meno postavy. ^S-13X216P-epp8uy
 - **Čo znamená dialóg?** Dialóg v dráme posúva dej a odhaľuje konflikt, lebo postavy sa presviedčajú, hádajú alebo si klamú. V próze môže túto úlohu prebrať rozprávač. ^S-13X216P-xy6gza
 - **Čo znamená monológ?** Umožňuje divákovi spoznať myšlienky, ktoré by postava inému nepovedala. Známy je Hamletov monológ *Byť či nebyť*. ^S-13X216P-n9w9jx
-- **Čo znamená aside / odchodová poznámka?** Je to dohoda s publikom: diváci repliku počujú, postavy na javisku akoby nie. Správny názov je replika bokom (stranou, aparte); s odchodom postavy nesúvisí. ^S-13X216P-elhc8p
+- **Čo znamená replika bokom (stranou, aparte)?** Je to dohoda s publikom: diváci repliku počujú, postavy na javisku akoby nie. Divák sa tak dozvie, čo si postava naozaj myslí, a vie viac než jej partneri v dialógu. ^S-13X216P-159afqm
 - **Čo znamená scénické poznámky?** Diváci ich nepočujú, len vidia ich výsledok, napríklad *(vojde, ticho)*. V tlačenom texte bývajú v zátvorke alebo kurzívou, aby sa odlíšili od replík. ^S-13X216P-1rey8y2
 - **Čo znamená konflikt?** Bez neho by postavy nemali dôvod konať. Môže byť medzi postavami, medzi človekom a spoločnosťou alebo vnútri jednej postavy, ktorá sa nevie rozhodnúť. ^S-13X216P-oihg3k
 - **Čo znamená expozícia?** Divák musí najprv vedieť, kto je kto a aké sú medzi postavami vzťahy. V Romeovi a Júlii sa v nej dozvie o nepriateľstve Montekovcov a Kapuletovcov. ^S-13X216P-1l07upq
@@ -203,9 +203,9 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo znamená Z tvorby (poézia)?** Aj ženský pseudonym Petra Malúchová je mystifikácia: autor predstieral, že píše debutujúca poetka. Názvy ako *Cvičná pitva* ukazujú, že báseň rozoberá text chladne, bez citu. ^S-1BLSKPW-41299
 - **Čo znamená Básnické pojmy k ukážkam?** Voľný verš nemá pravidelný rytmus, rým ani rovnaký počet slabík, delí ho len členenie do riadkov. Strofa je skupina veršov, ktorá v básni tvorí celok. ^S-1BLSKPW-1k5bclq
 - **Čo znamená Autor?** Eco bol najprv vedec a až potom prozaik, *Meno ruže* je jeho prvý román. Semiológia je náuka o znakoch, preto aj jeho detektív číta stopy ako znaky. ^S-1BLSKPW-xej3kd
-- **Čo znamená Z tvorby?** Z uvedených diel je románom iba *Foucaultovo kyvadlo*. *Otvorené dielo*, *Traktát o všeobecnej semiotike* a obe *Dejiny* sú odborné práce, nie umelecká literatúra. ^S-1BLSKPW-dk1hfa
+- **Čo znamená Z tvorby?** Eco bol najprv vedec a až potom romanopisec. *Otvorené dielo*, *Traktát o všeobecnej semiotike* a obe *Dejiny* sú odborné práce; jeho teóriu znakov a výkladu potom nájdeš aj v románoch. ^S-1BLSKPW-dk1hfa
 - **Čo znamená Pojem?** Intertextualita znamená, že text nadväzuje na iné texty citátom, narážkou alebo paródiou. V *Mene ruže* postava Viliama z Baskervillu odkazuje na Sherlocka Holmesa. ^S-1BLSKPW-q6aj9p
-- **Čo sa stalo Meno ruže (1980, román)?** Ockamova britva hovorí: z viacerých vysvetlení vyber to, ktoré potrebuje najmenej predpokladov. Viliam tak pátra rozumom, kým mnísi vidia vo vraždách znamenia konca sveta. ^S-1BLSKPW-1w56mj
+- **Čo sa stalo Meno ruže?** Ockamova britva hovorí: z viacerých vysvetlení vyber to, ktoré potrebuje najmenej predpokladov. Viliam tak pátra rozumom, kým mnísi vidia vo vraždách znamenia konca sveta. ^S-1BLSKPW-wjloa5
 - **Čo znamená Znaky postmoderny v diele?** Kvázivýklad vyzerá ako odborný text, ale obsahom je žart. Čitateľ tak zistí, že aj vážne znejúce dejiny môžu byť vymyslené; príkladom je próza *Večne je zelený...* ^S-1BLSKPW-r1i40y
 - **Čo znamená Názov z fr. soirée?** Slovo je odvodené od *soir*, večer. Názov sľubuje vznešenú spoločnosť, no na javisku zaznievajú nezmysly, a už tento rozpor vyvoláva smiech. ^S-1BLSKPW-is9a5p
 - **Čo znamená Komické prostriedky?** Nonsens porušuje logiku, ale vetu stavia správne, preto znie vážne. Čierny humor zasa žartuje o smrti, hoci sa od nej čaká smútok. ^S-1BLSKPW-tqgy7v
@@ -228,7 +228,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo znamená Návratová poézia?** Téma domova dovoľovala písať osobnejšie, a pritom vyhovieť požiadavkám doby. Bola to teda čiastočná cesta od schémy späť k citu. ^S-HLNH02-xl5cx2
 - **Čo znamená Odmeny a sankcie?** Režim nepotreboval len zakazovať: kto písal na želanú tému, mal istý honorár a vydanie. Kto odmietol, prišiel o možnosť publikovať, často aj o zamestnanie. ^S-HLNH02-16sy0nr
 - **Čo znamená Tvorba (výber)?** Ide o Borisa Polevého, ktorý bol vojnovým novinárom. Norimberský denník vychádza z toho, že osobne sledoval proces s nacistickými zločincami, preto má dokumentárny ráz. ^S-HLNH02-1kht711
-- **Čo znamená Podnet?** Autor zmenil v priezvisku jediné písmeno (Maresiev, Meresiev), aby naznačil skutočnú predlohu, ale mohol si dej upraviť. Pilota zostrelili podľa bežne uvádzaných údajov v apríli 1942. ^S-HLNH02-13atwv4
+- **Čo znamená Podnet?** Autor zmenil v priezvisku jediné písmeno (Maresiev, Meresiev), aby naznačil skutočnú predlohu, ale mohol si dej upraviť. Zdroje uvádzajú 4. alebo 5. apríl 1942. ^S-HLNH02-13atwv4
 - **Čo znamená Skutočná predloha?** Práve skutočný osud dáva románu presvedčivosť, slovo *ozajstný* je preto aj v názve. Vyhovoval aj ideológii: ukazuje sovietskeho človeka, ktorý vôľou prekoná všetko. ^S-HLNH02-1u0n4ul
 - **Čo znamená Kompozícia a prostriedky?** Statický opis dej spomalí, bojová scéna zrýchli, preto napätie rastie. Vnútorný monológ je potrebný, lebo zranený pilot je v lese dlho sám a nemá s kým hovoriť. ^S-HLNH02-1301q05
 - **Čo znamená Kontext žánru/témy?** Kolektivizácia znamenala spájanie súkromných polí do družstiev, často pod nátlakom. Literatúra ju mala predstaviť ako správnu voľbu, preto odporca v nej zvyčajne zmení názor. ^S-HLNH02-1tsdx8f
@@ -247,8 +247,8 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo znamená Nespokojnosť po vojne?** Vojna a atómová bomba otriasli vierou, že rozum vedie k pokroku. Existencializmus z toho vyvodil, že človek je slobodný a sám zodpovedá za svoje rozhodnutia. ^S-1KNHD80-u8ntrn
 - **Čo znamená Rozdielne príčiny revolty?** V bohatých USA vadila mladým prázdnota blahobytu, v Británii triedne rozdiely, pre ktoré sa vzdelaný človek z nižšej vrstvy nemal kde uplatniť. Osbornov hrdina Jimmy Porter je práve taký. ^S-1KNHD80-10d4kph
 - **Čo znamená „Sixties“?** Na Západe mládež protestovala proti vlastnej konzumnej spoločnosti, v ČSSR proti strate slobody po auguste 1968. Palach a Zajíc sa na protest upálili začiatkom roka 1969. ^S-1KNHD80-135m9yd
-- **Čo znamená Slovenský kontext?** V 60. rokoch cenzúra povolila, preto mohli mladé postavy vyjadriť nespokojnosť; po roku 1970 sa to sťažilo. Osamelí bežci vznikli už v 60. rokoch, nie až v 70. – 80. ^S-1KNHD80-1g151g7
-- **Čo znamená Vznik a názov?** Začiatky hnutia siahajú do New Yorku 40. rokov, známym sa stalo knihami *Vytie* (1956) a *Na ceste* (1957). Výklad cez *beatitude* pochádza od Kerouaca. ^S-1KNHD80-3kvxsv
+- **Čo znamená Slovenský kontext?** V 60. rokoch cenzúra povolila, preto mohli mladé postavy vyjadriť nespokojnosť a Osamelí bežci vydať svoje manifesty; po roku 1970 sa to sťažilo. ^S-1KNHD80-1g151g7
+- **Čo znamená Vznik a názov?** Začiatky hnutia siahajú do New Yorku 40. rokov, verejnosť si ho všimla až pri knihách *Vytie* a *Na ceste*. Slovo *beat* tak spája únavu zo spoločnosti s hľadaním duchovného pokoja a rytmu. ^S-1KNHD80-3kvxsv
 - **Čo znamená Protest a hodnoty?** Orientálne náboženstvá, najmä zen, lákali tým, že kladú dôraz na vnútorný pokoj, nie na majetok a úspech. Bol to opak amerického ideálu kariéry a domu na predmestí. ^S-1KNHD80-1mtaz5l
 - **Čo znamená Poézia a prejav?** Džez je založený na improvizácii, preto sa podľa neho písalo aj recitovalo: dlhý verš zodpovedá jednému nádychu. Báseň sa tak dostala z knihy medzi ľudí. ^S-1KNHD80-1fu773d
 - **Čo znamená Predstavitelia?** Kerouacov román je o cestách naprieč Amerikou a Ginsbergova báseň o generácii zničenej spoločnosťou. Burroughs je známy prózou *Nahý obed*. ^S-1KNHD80-bffzv7
@@ -257,7 +257,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo znamená Forma?** Opakovanie slova *Amerika* na začiatku veršov je anafora a drží text pokope, keď chýba rým a pravidelný rytmus. Od Whitmana pochádza dlhý verš s výpočtami. ^S-1KNHD80-9ef8wf
 - **Čo znamená Kontext?** Súd v roku 1957 rozhodol, že poéma má spoločenský význam a nie je obscénna. Rozsudok pomohol k vydávaniu ďalších dovtedy zakazovaných kníh. ^S-1KNHD80-e3ycmt
 - **Čo znamená Autor?** City Lights vydávalo lacné brožované knihy, aby sa poézia dostala aj k chudobným čitateľom. Vyšlo tu Ginsbergovo *Vytie*, za ktoré Ferlinghettiho súdili. ^S-1KNHD80-xej3kd
-- **Čo znamená Báseň?** Refrén je ironický: po slovách o úžasnom mieste nasleduje dodatok typu „ak vám neprekáža“ a vymenovanie hrôz. Správne znie „kam sa narodiť“, nie „narodil“. ^S-1KNHD80-s9qm5x
+- **Čo znamená Báseň?** Refrén je ironický: po slovách o úžasnom mieste nasleduje dodatok typu „ak vám neprekáža“ a vymenovanie hrôz. Čitateľ preto pochvalu prestane brať doslova. ^S-1KNHD80-s9qm5x
 - **Čo znamená Prostriedky?** Katalóg je dlhý výpočet vecí vedľa seba, známy od Whitmana. Pekné a hrozné veci v ňom stoja v jednom rade, a z toho vzniká irónia. ^S-1KNHD80-1pc28ka
 - **Čo znamená Skupina?** Mladá tvorba bol časopis pre začínajúcich autorov. Beh v Sillitoeovej próze znamená vzdor jednotlivca voči inštitúcii, preto si názov zvolila skupina, ktorá nechcela písať podľa predpisu. ^S-1KNHD80-9y4oct
 - **Čo znamená Spoločné východiská?** Osamelosť neberú len ako smútok: kto beží sám, nemusí sa prispôsobiť skupine. Konformný znamená prispôsobený tomu, čo sa oficiálne očakáva. ^S-1KNHD80-e0grhk
@@ -288,7 +288,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo znamená Zmeny?** Kamenné divadlo má stálu budovu, súbor a dotácie, preto sa mení pomaly. Malé skupiny ako Stoka a GUnaGU si písali vlastné hry a mohli hneď reagovať na nové pomery. ^S-1ERJB7I-1rist7f
 - **Čo znamená Výrazné žánre?** Klimáček písal pre GUnaGU a Kerata pre Stoku, hra teda vznikala priamo pre konkrétnych hercov. Dramatizácia je iný postup: prepíše hotovú prózu do dialógov a scén. ^S-1ERJB7I-1fs4469
 - **Čo znamená Život a pôsobenie?** Výtvarné vzdelanie pomáha vysvetliť, prečo sú jeho texty postavené na silných obrazoch. Bez pravidelnej dráhy spisovateľa zapadá medzi autorov, ktorí začínali tesne pred rokom 1989. ^S-1ERJB7I-12h9taa
-- **Čo znamená Tvorba?** Poéziou sú *Prinesené búrkou*, *Rock and roll*, *Pôvabné hry aristokracie* a *Na výslní*. *Porušenie raja* je próza, rovnako ako *Mlčať*, *Daj zbohom básneniu* a *Nožnice*. ^S-1ERJB7I-44ws94
+- **Čo znamená Tvorba?** Kolenič začal ako básnik a k próze prešiel až v 90. rokoch knihami *Mlčať* (1992) a *Porušenie raja* (1993). Pomôcka: *Prinesené búrkou* je básnický debut, *Mlčať* prvá próza. ^S-1ERJB7I-44ws94
 - **Čo znamená Ukážka?** Road movie má cestu, ktorá hrdinu mení alebo niekam dovedie. V básni jazda cieľ nemá a zrýchľuje sa smerom k smrti, preto obrazy plynú bez rýmu a bez pevnej strofy. ^S-1ERJB7I-1pohrt5
 - **Čo znamená Poetika?** Moderna skúma vedomie postavy, postmoderna k tomu pridáva miešanie žánrov a hru. Preto môže mať text Bodnárovej naraz znaky poviedky, básne v próze aj scenára. ^S-1ERJB7I-2p8k9h
 - **Čo znamená Poetika (podľa učebnice)?** Filmovosť vzniká tým, že rozprávačka ukáže gesto, predmet alebo svetlo a pocit postavy nepomenuje. Čitateľ si ho odvodí z obrazu, ako keď divák sleduje záber. ^S-1ERJB7I-73wdbq
@@ -369,10 +369,10 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo znamená Filozofia?** Bytie o sebe majú veci: kameň je len tým, čím je. Bytie pre seba má človek, lebo si uvedomuje sám seba a môže sa zmeniť, preto za seba zodpovedá. ^S-MNUYO1-1k3tgxf
 - **Čo znamená Motívy?** Motívy patria k novele *Múr*, kde odsúdení čakajú v cele na ranné zastrelenie. Keď človek vie, že ráno zomrie, plány strácajú význam a aj vlastné telo vníma ako cudziu vec. ^S-MNUYO1-1jlsxdg
 - **Čo znamená Prostredie?** Ide o hru *S vylúčením verejnosti*. Zrkadlá chýbajú, aby sa postavy mohli vidieť len očami ostatných, a nôž je zbytočný, lebo mŕtvi sa už zabiť nedajú. ^S-MNUYO1-177tw4j
-- **Čo znamená Postavy?** Každý z nich najprv svoju vinu zatajuje a ostatní ju z neho vytiahnu. Inès samovraždu nespáchala: plyn v noci pustila jej priateľka Florence a zahynuli obe. ^S-MNUYO1-aood12
+- **Čo znamená Postavy?** Každý z nich najprv svoju vinu zatajuje a ostatní ju z neho vytiahnu. Inès ako jediná svoju krutosť prizná hneď, preto ostatných najľahšie prekukne. ^S-MNUYO1-aood12
 - **Čo znamená Myšlienka?** Veta neznamená, že ľudia sú zlí. Peklo vzniká, keď sa posudzujem len podľa cudzieho pohľadu, a mŕtvi ho už nemôžu vyvrátiť novým činom. ^S-MNUYO1-1nlvn2r
 - **Čo znamená Život?** Vlastným menom sa volal Friedmann. Tábor aj boje poznal zo skúsenosti, preto sú jeho postavy v situáciách, kde o živote rozhoduje náhoda alebo cudzia svojvôľa. ^S-MNUYO1-50r6og
-- **Čo znamená Tvorba?** *Posledná vec* vyšla až v roku 1968, keď sa jeho texty mohli doma znova vydávať. Názov scenára má správne znieť *Vlčie diery*, je to film o SNP z roku 1948. ^S-MNUYO1-44ws94
+- **Čo znamená Tvorba?** *Posledná vec* vyšla až v roku 1968, keď sa jeho texty mohli doma znova vydávať. *Vlčie diery* sú film o SNP z roku 1948, na ktorom využil vlastnú skúsenosť z povstania. ^S-MNUYO1-44ws94
 - **Čo znamená Situácia?** Slovo *Vogel* znamená po nemecky vták, z toho vzniká krutá hračka vojakov. Advokát je zvyknutý obhajovať iných slovom a zákonom, tu mu ani jedno nepomôže. ^S-MNUYO1-1qnr7wz
 - **Čo znamená Symbolika?** Zvedavci nikoho nebijú, no svojím prizeraním ponižovanie umožňujú. Groteska tu spája smiešny výkon so strachom o život, takže smiech čitateľa zaráža. ^S-MNUYO1-rubvhp
 - **Čo znamená Zápletka?** Ide o hru *Kým kohút nezaspieva*. Spev kohúta je hranica rána, dokedy musia vybrať obeť. Fischl tak vinu za smrť prenáša na samotných rukojemníkov. ^S-MNUYO1-1rq1aqq
@@ -420,7 +420,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo je absurdná dráma a odkiaľ má názov?** Predpona anti- ukazuje, čo sa obracia: hrdina nekoná, dialóg nič neoznamuje a hra nemá rozuzlenie. Forma je rozbitá zámerne, aby zodpovedala svetu bez poriadku. ^S-1196K1O-1gnlb71
 - **Čo je antidialóg?** Príklad z *Čakania na Godota*: na otázku, kde strávil noc, Estragon odpovie len „V priekope“ a spresnenie „Tam niekde“. Reč nič nevysvetlí, len vypĺňa čakanie. ^S-1196K1O-1f6jz53
 - **Čím sa slovenská absurdná dráma líši od západnej?** Západní autori hovoria o postavení človeka vo svete všeobecne, slovenskí často mierili na konkrétny režim. Divák v absurdnej situácii spoznal úrady a frázy, ktoré poznal zo života. ^S-1196K1O-m18kln
-- **Prečo je Čakanie na Godota cyklická hra?** Ide o 2. dejstvo, ktorého číslo v odpovedi vypadlo. Lineárna hra sa niekam posunie, cyklická sa vráti na začiatok, takže záver nie je riešením, ale novým začiatkom čakania. ^S-1196K1O-5vizk9
+- **Prečo je Čakanie na Godota cyklická hra?** Lineárna hra sa niekam posunie, cyklická sa vráti na začiatok, takže záver nie je riešením, ale novým začiatkom čakania. ^S-1196K1O-5vizk9
 - **Aké roviny výkladu ponúka Čakanie na Godota?** Viac výkladov je možných preto, že Godot nemá opis ani vlastnosti. Každý výklad však treba oprieť o text, napríklad náboženský o rozhovor o dvoch lotroch. ^S-1196K1O-1ah1bmc
 - **Čo zľahčuje pesimizmus hry?** Hra má podtitul tragikomédia: smutná situácia je podaná klaunskými prostriedkami. Smiech dáva divákovi odstup, ale samotný problém čakania nevyrieši. ^S-1196K1O-1bilf0r
 - **Čo je nový román a kto ho reprezentuje?** Zmena sa dá zhrnúť ako prechod od románu rozprávania k románu opisu. Od absurdnej drámy sa líši druhom: tu ide o prózu a stredobodom sú predmety a pohľad, nie rozpad reči. ^S-1196K1O-ool8qh
@@ -448,7 +448,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 
 - **Čo znamená Geopolitická zmena?** Západná avantgarda reagovala na veľkomestá a stroje, slovenská literatúra ešte riešila dedinu, jazyk a vlastné inštitúcie. Preto sem moderné smery prichádzali neskôr a v miernejšej podobe. ^S-SBFR6A-1iwkkne
 - **Čo znamená Kultúrna emancipácia?** V Uhorsku slovenčinu vytláčala maďarizácia škôl a úradov. Po roku 1918 vznikla Univerzita Komenského, Slovenské národné divadlo a obnovila sa Matica slovenská. ^S-SBFR6A-1cvwa3i
-- **Čo znamená Intelektuálny deficit?** Presnejšie: tri slovenské gymnáziá v Revúcej, Martine a Kláštore pod Znievom existovali, no Uhorsko ich v rokoch 1874 až 1875 zatvorilo. Po roku 1918 preto na školách pomáhali českí učitelia. ^S-SBFR6A-oklj2j
+- **Čo znamená Intelektuálny deficit?** Bez slovenských gymnázií sa vzdelaní ľudia školili po maďarsky a mnohí sa pomaďarčili. Po roku 1918 preto na školách pomáhali českí učitelia. ^S-SBFR6A-oklj2j
 - **Čo znamená Literárny pluralizmus?** Pluralizmus znamená, že smery existovali súčasne, nie po sebe. V poézii bol popri vitalizme aj neosymbolizmus, poetizmus, proletárska poézia a koncom 30. rokov nadrealizmus. ^S-SBFR6A-14az106
 - **Čo znamená Postavy?** Ide o znaky expresionizmu. Autor nechce verný opis, ale výraz vnútorného napätia, preto postavu preženie a postaví do krajnej situácie, kde koná skôr pudom než rozumom. ^S-SBFR6A-aood12
 - **Čo znamená Témy?** Expresionizmus vyrástol zo skúsenosti prvej svetovej vojny. Od naturalizmu, ktorý biedu vysvetľuje dedičnosťou a prostredím, sa líši tým, že ju ukazuje cez úzkosť a vypäté obrazy. ^S-SBFR6A-1u2kx1z
@@ -462,9 +462,9 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 
 - **Čo znamená Tvorivosť?** Po vojne, ktorá ničila, oslavovali vitalisti stavanie a tvorenie. Rovnaký dôvod má aj hravosť: človek sa má zo života tešiť, nie sa ho báť. ^S-1VCV5PL-tlm7n
 - **Čo znamená Človeku patrí svet?** Hranice po vojne pre mladých znamenali starý svet. Smrek preto v *Cválajúcich dňoch* spája mladosť s pohybom, cestovaním a túžbou po diaľkach. ^S-1VCV5PL-1gyuypz
-- **Čo znamená Hovorový každodenný jazyk básní?** *Poeta natus* nie je hovorový jazyk, ale „rodený básnik“, ktorý píše spontánne z citu, ako Smrek. Opakom je *poeta doctus*, učený básnik, napríklad Lukáč. Hovorovosť je len dôsledkom tejto spontánnosti. ^S-1VCV5PL-13j2oln
+- **Čo znamená Hovorový každodenný jazyk básní?** Kto píše z okamžitého citu, siahne po slovách, ktorými bežne hovorí, preto je Smrekov jazyk hovorový. Lukáč verš premýšľa a skladá, preto je jeho slovník knižný. ^S-1VCV5PL-13j2oln
 - **Čo znamená Typické symbolistické témy?** Tie isté pocity má už Kraskova poézia. Neosymbolizmus na ňu po prvej svetovej vojne nadviazal, pridal vieru a etické otázky a stál proti optimizmu vitalistov. ^S-1VCV5PL-g2dhzo
-- **Čo sa stalo 1938 manifest slovenského realizmu?** *Áno a nie* je manifest slovenského nadrealizmu, nie realizmu; v zdroji chýba predpona „nad“. Zborník *Sen a skutočnosť* na program nadviazal v roku 1940. ^S-1VCV5PL-9adduc
+- **Čo sa stalo 1938 manifest slovenského nadrealizmu?** Slovo *manifest* znamená, že skupina ním verejne vyhlásila svoj program. Nadrealizmus je slovenská podoba surrealizmu, s realizmom ho nespájaj, hoci sa slová podobajú. ^S-1VCV5PL-u958mh
 - **Čo znamená Straníckosť?** Stranícky autor nesmel ostať nestranný: dielo malo hodnotiť udalosti tak, ako ich hodnotila komunistická strana. Kto ukázal chyby režimu, bol obvinený z nepriateľského postoja. ^S-1VCV5PL-d6wfb0
 - **Čo znamená Ľudovosť?** Požiadavka vylučovala experiment, voľné asociácie aj zložitú symboliku. Preto sa kritizoval nadrealizmus, hoci jeho autori boli často ľavicovo orientovaní. ^S-1VCV5PL-15o8cdh
 - **Čo znamená Idealizovaný kladný hrdina?** Taký hrdina nepochybuje a nemá vážne slabosti, teda sa ani nevyvíja. V kritickom realizme má postava dobré aj zlé stránky, tu je vopred určeným vzorom. ^S-1VCV5PL-1ls8wv4
@@ -499,7 +499,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo znamená Druhá svetová vojna?** Pátos je vznešený, citovo vypätý tón. Bol typický pre prvé roky po vojne, keď sa oslavoval odboj; neskoršie diela, napríklad *Hlava XXII*, vojnu ukazujú ako nezmysel. ^S-X7ST0E-1x16xpq
 - **Čo znamená Bipolarita sveta?** Západný blok viedli USA, východný ZSSR. V literatúre to znamenalo rozdiel medzi viacerými smermi vedľa seba a jediným povoleným, socialistickým realizmom. ^S-X7ST0E-e71g3w
 - **Čo znamená Studená vojna?** V Kórei a vo Vietname podporovala každá veľmoc inú stranu, takže proti sebe bojovali cez iné štáty. Strach z jadrovej vojny cítiť v absurdnej dráme aj u bitníkov. ^S-X7ST0E-148la8o
-- **Čo znamená Taliansko, 30.?** Karta patrí k neorealizmu, ktorý trval asi od 30. do 50. rokov. Na realizmus 19. storočia nadväzuje opisom skutočných pomerov, no hrdinom je chudobný človek a ľudový jazyk. ^S-X7ST0E-14291yn
+- **Čo znamená Neorealizmus?** Predpona *neo-* znamená nový: na realizmus 19. storočia nadväzuje opisom skutočných pomerov, no hrdinom je chudobný človek po vojne a hovorí ľudovým jazykom. ^S-X7ST0E-1rh9oi2
 - **Čo znamená Holden sa stal archetypom?** Archetyp je vzor, ktorý sa opakuje v ďalších dielach. Po Holdenovi sa v knihách a filmoch objavuje citlivý mladý rebel, ktorý sa vysmieva dospelým a pritom je sám. ^S-X7ST0E-1428iqe
 - **Čo znamená Salinger ako „najznámejší neznámy“?** Slávu mu priniesla kniha, nie vystupovanie. Odchod do ústrania pripomína Holdenov sen žiť v chate ďaleko od ľudí, preto čitatelia autora s hrdinom často stotožňujú. ^S-X7ST0E-1tdcvmq
 - **Čo znamená mnohostranný konflikt?** Vonkajší konflikt je spor s inými ľuďmi, vnútorný spor so sebou. Holden má oba: vyčíta druhým falošnosť, no sám priznáva, že je veľký klamár. ^S-X7ST0E-xglqou
@@ -542,9 +542,9 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 
 ## Živý bič – čitateľský denník
 
-- **Čo znamená Celé meno?** Väčšina zdrojov uvádza narodenie 24. augusta 1904. Vyrastal v horárni pod Babou horou a vojnu zažil ako dieťa v zázemí, preto *Živý bič* ukazuje dedinu, nie front. ^S-3JI5VG-1phtv22
+- **Čo znamená Celé meno?** Vyrastal v hájovni pod Babou horou a vojnu zažil ako dieťa v zázemí, preto *Živý bič* ukazuje dedinu, nie front. ^S-3JI5VG-1phtv22
 - **Čo sa stalo Hmly na úsvite (1930)?** Je to druhá časť voľnej trilógie *Živý bič*, *Hmly na úsvite* a *V osídlach*. Kým prvá končí rozpadom monarchie, ďalšie sledujú pomery už v novej republike. ^S-3JI5VG-dxi410
-- **Čo sa stalo Jašteričky (1948)?** Bežné prehľady Urbanovej tvorby takú zbierku neuvádzajú, preto ju na skúške nespomínaj. Overené zbierky noviel sú *Výkriky bez ozveny* a *Z tichého frontu*. ^S-3JI5VG-xqsm9w
+- **Čo sa stalo Z tichého frontu (1932)?** Urban písal novely ešte pred románmi aj popri nich. Staršia zbierka sa volá *Výkriky bez ozveny* (1928); nemýľ si ich so *Živým bičom*, ktorý je román. ^S-3JI5VG-w8yvnm
 - **Čo znamená Vojna a jej dôsledky?** Antivojnový účinok vzniká tým, že front takmer nevidno: vojna prichádza ako povolávací rozkaz, rekvirácia a list o smrti. Podobnú tému má v zahraničí Remarque, ten však píše priamo zo zákopov. ^S-3JI5VG-1gvubf8
 - **Čo znamená Príroda Oravy?** Romantizmus nechával prírodu smútiť s hrdinom, tu ostáva rovnaká, nech sa stane čokoľvek. Tým viac vidno, že utrpenie nespôsobila príroda, ale ľudia. ^S-3JI5VG-xvpwqq
 - **Čo znamená Odchod a návrat?** Leitmotív je motív, ktorý sa v diele opakovane vracia. Na Ondrejovi Koreňovi je zmena viditeľná: z vojny sa vrátil zmrzačený a nedokáže o nej ani hovoriť. ^S-3JI5VG-1dcjv1y

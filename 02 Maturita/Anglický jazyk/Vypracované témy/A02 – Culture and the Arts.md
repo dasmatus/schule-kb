@@ -145,5 +145,5 @@ Among the famous names in culture I should mention Louis Armstrong and the Beatl
 > always mean quality.
 
 > [!question]- Should the state support culture with public money?
-> Yes, to some extent. Theatres, museums and libraries could not survive only
-> from tickets, and culture is part of our national identity.
+> Yes, to some extent. Theatres, museums and libraries could not survive on
+> ticket sales alone, and culture is part of our national identity.

@@ -65,10 +65,10 @@ tags:
 ### Autor
 - Ruský spisovateľ; vyštudoval technickú školu, pred vojnou pôsobil ako novinár.
 - Počas druhej svetovej vojny frontový reportér; dokumentoval aj Norimberský proces.
-- **Tvorba (výber)**: romány *Parížania*, *Vyhne* > [!Overiť] presné názvy v preklade; memoáre *Norimberský denník* a i.
+- **Tvorba (výber)**: román *Príbeh ozajstného človeka*, *Norimberský denník* a i. > [!Overiť] Zápis uvádzal aj romány Parížania a Vyhne, tie sa nepodarilo potvrdiť — over v učebnici.
 
 ### *Príbeh ozajstného človeka* (1946/1947 vo vydaniach; v učebnici uvádzaný 1947) – vojnový román
-- **Podnet**: skutočný osud sovietskeho stíhacieho pilota **Alexeja Petroviča Maresieva** (v románe **Meresiev**), zostreleného v marci 1942.
+- **Podnet**: skutočný osud sovietskeho stíhacieho pilota **Alexeja Petroviča Maresieva** (v románe **Meresiev**), zostreleného začiatkom apríla 1942.
 - **Skutočná predloha**: po páde ťažké zranenia a omrzliny nôh, amputácia, náročná rekonvalescencia a návrat k lietaniu.
 - **Dej**:
   - pilot Alexej Meresiev je zostrelený na nepriateľskom území, zranený sa dostáva späť; po amputácii oboch nôh prežíva krízu a beznádej,

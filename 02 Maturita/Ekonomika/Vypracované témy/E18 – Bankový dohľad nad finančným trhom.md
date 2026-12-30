@@ -154,7 +154,7 @@ Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracova
 > správu, odobratie bankového povolenia.
 
 > [!question]- Čo je nútená správa?
-> Najzávažnejšie opatrenie – pôsobnosť predstavenstva a dozornej rady prejde na
+> Jedno z najzávažnejších opatrení – pôsobnosť predstavenstva a dozornej rady prejde na
 > správcu menovaného NBS.
 
 > [!question]- Koľko vyplatí Fond ochrany vkladov?

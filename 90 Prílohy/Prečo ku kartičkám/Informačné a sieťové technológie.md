@@ -52,7 +52,6 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 ## Grafické karty
 
 - **Čo vieš o téme 1.2. Typické parametre grafických kariet?** Parametre treba čítať spolu: rýchly čip s malou VRAM sa pri 4K textúrach spomalí a karta s vysokým TDP potrebuje silnejší zdroj. DLSS a FSR počítajú obraz v nižšom rozlíšení a potom ho zväčšia. ^I-J9BQKE-2zug0k
-- **Čo vieš o téme 1.9. Zdroje?** Sú to len odkazy na obrázky v referáte, učiť sa ich netreba. Adresa obrázka z vyhľadávača navyše nestačí ako citácia: chýba autor, názov, pôvodná stránka a dátum. ^I-J9BQKE-2s382o
 
 ## História počítačov
 
@@ -63,7 +62,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 
 ## Nebezpečenstvo v kybernetickom priestore
 
-- **Čo znamená Unesené osoby?** V kurze nejde o únos tela, ale o ukradnuté účty: obeť sa v kaviarni pripojí na falošnú Wi-Fi útočníka a ten zachytí jej prihlásenie. *Hijacked* tu znamená prevzaté cudzou osobou. ^I-90O8OS-yjtybr
+- **Čo znamená Unesené osoby?** V kurze nejde o únos tela: obeť sa v kaviarni pripojí na falošnú Wi-Fi útočníka a ten zachytí jej prihlásenie. *Hijacked* tu znamená prevzaté cudzou osobou. ^I-90O8OS-yjtybr
 - **Čo znamená Vykúpené spoločnosti?** Ransomware zašifruje firemné súbory a útočník pýta výkupné za kľúč. Zaplatenie obnovu nezaručí, preto pomáhajú zálohy uložené mimo siete, ktoré malvér nezašifruje. ^I-90O8OS-y6s01j
 - **Čo znamená Cielené národy?** Štátom podporovaný útočník nechce peniaze, ale škodu alebo informácie. Stuxnet napadol riadenie odstrediviek na obohacovanie uránu v Iráne, kým ransomware mieri na toho, kto zaplatí. ^I-90O8OS-1oygslk
 - **Čo znamená PII, PHI a PSI?** PII sú údaje, ktoré určia osobu (meno, rodné číslo), PHI zdravotné záznamy a PSI prihlasovacie údaje. Kartu možno zablokovať, dátum narodenia ani diagnózu zmeniť nejde, preto sa zneužívajú roky. ^I-90O8OS-bpr17c
@@ -89,11 +88,11 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo znamená napájacia lišta v racku?** Jeden prívod rozdelí na viac zásuviek pre celý rack. Od UPS sa líši tým, že nemá batériu: keď vypadne prúd, zhasne všetko, čo je v nej zapojené. ^I-1WL69YD-wclefd
 - **Čo znamená V racku nájdi PDU?** Od nej vedie napájací kábel do portu PWR na switchi a potom na routeri, ku každému zvlášť. Kto PDU vynechá, má zariadenia bez prúdu a `ping` zlyhá aj pri správnych IP. ^I-1WL69YD-10jr0e3
 - **Čo znamená LEDky sa rozsvietia nazeleno?** Zelená tu hovorí o napájaní, nie o sieti. Či funguje spojenie, ukáže až farba kábla: zelená je v poriadku, oranžová čaká na port a červená znamená chybu. ^I-1WL69YD-7ce88r
-- **Čo znamená Copper Straight-Through?** Oba konce majú rovnaké poradie vodičov, lebo rôzne zariadenia (PC a switch) vysielajú na iných pinoch. Farba typ kábla neurčuje: v Packet Traceri je priamy kábel plná čierna čiara. ^I-1WL69YD-wyw5n7
-- **Čo znamená Copper Crossover?** Rovnaké zariadenia vysielajú na tých istých pinoch, preto kábel kríži vysielací pár s prijímacím. Farba typ neurčuje, v Packet Traceri je krížený kábel prerušovaná čierna čiara. ^I-1WL69YD-1b510dh
+- **Čo znamená Copper Straight-Through?** Oba konce majú rovnaké poradie vodičov, lebo rôzne zariadenia (PC a switch) vysielajú na iných pinoch. Čiara je značka v Packet Traceri; skutočný kábel môže mať akúkoľvek farbu. ^I-1WL69YD-wyw5n7
+- **Čo znamená Copper Crossover?** Rovnaké zariadenia vysielajú na tých istých pinoch, preto kábel kríži vysielací pár s prijímacím. Prerušovaná čiara ho v Packet Traceri odlíši od priameho; skutočný kábel sa farbou líšiť nemusí. ^I-1WL69YD-1b510dh
 - **Čo znamená Serial?** Sériová linka spája routery na diaľku (WAN), nie počítače v miestnosti. Jeden koniec je DCE a udáva takt príkazom `clock rate`, druhý (DTE) sa mu prispôsobí. ^I-1WL69YD-1wrf33q
 - **Čo znamená Router → Router?** Na tomto spojení sa používa sériový kábel, lebo prenajaté linky WAN od poskytovateľa boli sériové. Dnes býva prípojka k ISP väčšinou ethernetová alebo optická. ^I-1WL69YD-1mlyp3a
-- **Čo znamená Console?** Vedie zo sériového (COM) alebo USB portu PC do portu Console a funguje aj na zariadení bez IP adresy. V Packet Traceri aj na starších kábloch Cisco je svetlomodrý. ^I-1WL69YD-fglp23
+- **Čo znamená Console?** Vedie zo sériového (COM) alebo USB portu PC do portu Console a funguje aj na zariadení bez IP adresy. Svetlomodré sú aj staršie konzolové káble Cisco. ^I-1WL69YD-fglp23
 - **Čo znamená Všetky káble zelené?** Hviezda preto, že každé PC má vlastný kábel do switchu v strede. Pri prerušení jedného kábla vypadne jedno PC, pri poruche switchu všetky. ^I-1WL69YD-1clxe6
 - **Čo znamená Router má IP 192.168.1.1?** PC posiela na bránu všetko, čo nie je v jeho sieti 192.168.1.0. Preto musí byť brána v rovnakej sieti ako PC, inak by sa k nej nedostalo. ^I-1WL69YD-126q2lv
 - **Čo znamená Reply from 192.168.1.11?** Windows aj PC v Packet Traceri posielajú štyri požiadavky, preto štyri odpovede. Prvá môže zlyhať, kým ARP zisťuje MAC adresu, a sieť je pritom v poriadku. ^I-1WL69YD-1w1wcq8
@@ -116,12 +115,11 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 
 ## Pamäte
 
-- **Čo vieš o téme 1.4 Použité zdroje?** Je to zoznam odkazov z referátu, učiť sa ho netreba. K produktu z e-shopu patrí do citácie názov, stránka a dátum prezretia, lebo ponuka sa mení alebo zmizne. ^I-18LHXS-102msl1
 
 ## Pevné disky
 
 - **Čo znamená Platne?** Bit je smer zmagnetovania malého miesta na povrchu, preto údaje ostanú aj po vypnutí prúdu. Podklad musí byť nemagnetický a dokonale rovný, lebo hlava letí tesne nad ním. ^I-1YRE341-6cukvi
-- **Čo znamená Vreteno?** Presnejšie je vreteno os, na ktorej sú platne upevnené, a otáča ju motor. Všetky platne sa točia naraz, najčastejšie 5400 alebo 7200 otáčok za minútu. ^I-1YRE341-pq8pqx
+- **Čo znamená Vreteno?** Všetky platne sú na jednej osi, preto sa točia naraz, najčastejšie 5400 alebo 7200 otáčok za minútu. Čím rýchlejšie, tým kratšie čaká hlava na správny sektor. ^I-1YRE341-pq8pqx
 - **Čo znamená Čítacie a zapisovacie hlavy?** Nad platňou ich drží tenká vrstva vzduchu, ktorú strháva rotácia. Pri náraze sa hlava môže platne dotknúť a poškrabať ju (*head crash*), preto HDD za chodu nemá spadnúť. ^I-1YRE341-7eehzb
 - **Čo znamená Rameno aktuátora?** Rameno sa vychyľuje medzi okrajom a stredom, platňa sa točí pod ním, takže hlava dosiahne každé miesto. Presun na inú stopu trvá milisekundy a spomaľuje náhodné čítanie. ^I-1YRE341-1sdqo04
 - **Čo znamená Aktuátor?** Rameno je časť, ktorá sa hýbe, aktuátor je pohon, ktorý ju hýbe. Je to cievka v poli silného magnetu: prúd v nej vytvorí silu a jeho smer určí, kam sa rameno otočí. ^I-1YRE341-1t3yczd
@@ -168,7 +166,6 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 
 - **Čo vieš o téme 1.2 Výrobcovia základných dosiek?** Výrobca dosky nevyrába procesor ani čipovú sadu, tie dodáva Intel alebo AMD. Preto majú dosky rôznych značiek rovnakú čipovú sadu, napríklad B550, a líšia sa napájaním, portmi a BIOSom. ^I-1ID0DW7-1wvxoat
 - **Čo vieš o téme 1.4 Popis komponentov na základnej doske?** Väčšina pravidiel kompatibility vychádza odtiaľto: pätica určí, ktorý procesor sadne, sloty typ RAM (DDR4 nejde do DDR5) a čipová sada počet portov a liniek PCIe. ^I-1ID0DW7-q47dmj
-- **Čo vieš o téme 1.6 Zdroje?** Je to zoznam zdrojov z referátu, učiť sa ho netreba. Vidno na ňom rozdiel: záznam z Wikipédie má názov, rok, dátum citovania a adresu, holý odkaz na obrázok nič z toho nemá. ^I-1ID0DW7-16i318p
 
 ## Zostavenie PC
 
@@ -177,8 +174,8 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo znamená Vzhľad a LED?** Kontrolky pomáhajú pri hľadaní chyby bez monitora: svieti napájanie, ale disk nebliká, takže systém sa asi nenačítava. Dekoratívne RGB svetlá takú úlohu nemajú. ^I-1B1BJOY-1pi3vtz
 - **Čo znamená Vetracie otvory?** Bez otvorov by ventilátor len miešal teplý vzduch vnútri. Preto sa nesmú zakryť stenou ani kobercom a treba z nich čistiť prach. ^I-1B1BJOY-keqmiw
 - **Čo znamená Ventilátory?** Zvyčajne nasávajú vpredu a dolu a vyfukujú vzadu a hore, lebo teplý vzduch stúpa. Smer ukazuje šípka na ráme ventilátora. ^I-1B1BJOY-1yfeu57
-- **Čo znamená 32-bit vs. 64-bit?** Rozdiel nie je v počte inštrukcií za takt, ale v šírke registrov: 64-bitový CPU naraz spracuje väčšie čísla. Hlavne adresuje oveľa viac pamäte, 32 bitov dá len 2³² bajtov = 4 GB. ^I-1B1BJOY-32u0u6
-- **Čo znamená SD?** Rozsah závisí od typu: SD do 2 GB, SDHC do 32 GB, SDXC do 2 TB, novšie SDUC až do 128 TB. Stará čítačka preto väčšiu kartu neprečíta, hoci sa do nej zmestí. ^I-1B1BJOY-uwsv0l
+- **Čo znamená 32-bit vs. 64-bit?** Šírka registra určuje, koľko pamäte vie procesor adresovať: 32 bitov dá len 2³² bajtov = 4 GB, 64 bitov prakticky neobmedzene veľa. 32-bitový systém preto väčšiu RAM nevyužije. ^I-1B1BJOY-32u0u6
+- **Čo znamená SD?** Rozsah závisí od typu: SD do 2 GB, SDHC do 32 GB, SDXC do 2 TB, SDUC do 128 TB. Stará čítačka preto väčšiu kartu neprečíta, hoci sa do nej zmestí. ^I-1B1BJOY-uwsv0l
 - **Čo znamená microSD?** Elektricky je to tá istá technológia ako SD, preto stačí plastový adaptér bez čipu a karta ide do čítačky SD. Naopak to nejde, SD je väčšia. ^I-1B1BJOY-19k2629
 - **Čo znamená miniSD?** Vznikla, keď bola bežná SD pre telefóny priveľká, a stratila zmysel po príchode ešte menšej microSD. S adaptérom sa dá použiť v slote pre SD. ^I-1B1BJOY-15me0e2
 - **Čo znamená CompactFlash?** Má vlastný radič a rozhranie odvodené od IDE, preto sa počítaču javí ako malý disk. Je väčšia a odolnejšia než SD, používali ju najmä profesionálne fotoaparáty. ^I-1B1BJOY-1rxm2vb

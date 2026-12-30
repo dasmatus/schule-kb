@@ -92,7 +92,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Porovnaj jednocestný a mostíkový usmerňovač.** Pri 100 Hz sú medzery medzi impulzmi polovičné, takže sa kondenzátor vybije menej. Nevýhodou mostíka je dvojnásobný úbytok, lebo prúd tečie vždy cez dve diódy, teda asi 1,4 V. ^T05-1mlia77
 - **Na čo slúži Zenerova dióda?** Bežnú diódu by prieraz bez obmedzenia prúdu zničil, Zenerova je naň vyrobená. Zapája sa opačne ako usmerňovacia, katódou na plus, a vždy s predradným rezistorom. ^T05-189yxnw
 - **Aký je rozdiel medzi tyristorom a triakom?** Triak sa správa ako dva tyristory zapojené antiparalelne. V striedavom obvode sa vypne sám pri každom prechode prúdu nulou, preto ho treba v každej polvlne znova zapáliť. ^T05-16pi1rk
-- **Ako funguje tranzistor ako spínač?** Zapnutý má malý úbytok a vypnutý takmer nulový prúd, preto sa málo zahrieva. Do saturácie sa otvára len BJT; MOSFET ako spínač pracuje v lineárnej (odporovej) oblasti s malým odporom a záťaž sa zapája k elektróde drain. ^T05-1wd3qbm
+- **Ako funguje tranzistor ako spínač?** Zapnutý má malý úbytok a vypnutý takmer nulový prúd, preto sa málo zahrieva. Slovo saturácia znamená pri MOSFET-e niečo iné ako pri BJT: ako spínač pracuje v lineárnej oblasti s malým odporom. ^T05-1wd3qbm
 - **Aký je rozdiel medzi termistorom NTC, PTC a varistorom?** V NTC sa teplom uvoľnia ďalšie nosiče. Pri PTC nadprúd súčiastku zahreje, jej odpor prudko stúpne a prúd obmedzí. Varistor sa pri prepätí otvorí a zvedie ho mimo zariadenia. ^T05-capva8
 - **Vymenuj medzné a prevádzkové parametre diódy.** Medzné sa nesmú prekročiť ani krátko, inak sa dióda zničí, prevádzkové opisujú bežné správanie. Pre 230 V siete treba U_RRM nad 325 V, lebo to je maximum, preto sa berie napríklad 1N4007 s 1000 V. ^T05-v5rw96
 - **Ako vyzerá VACH Zenerovej diódy a prečo stabilizuje?** Keď vstupné napätie stúpne, dióda odoberie väčší prúd, na predradnom rezistore vznikne väčší úbytok a prebytok ostane na ňom. Bez rezistora by prúd rástol až do zničenia diódy. ^T05-1t1ceb3
@@ -312,7 +312,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo je mBlock a mBot?** Bloky do seba zapadnú len tam, kde to dáva zmysel, takže nevznikne syntaktická chyba. Doska mCore je kompatibilná s Arduinom, preto sa dajú bloky preložiť na kód Arduina. ^T17-7kwnhk
 - **Ako sa riadi rýchlosť a smer DC motora?** Pin Arduina dá len desiatky mA a motor potrebuje viac, preto prúd spína budič, napr. L298N. Príklad: `analogWrite(pin, 128)` je strieda asi 50 %, čiže pri 6 V priemerne okolo 3 V. ^T17-8th4ky
 - **Ako sa otáča 2WD robot na mieste?** Ak majú kolesá rovnakú rýchlosť opačným smerom, ich posuny sa vyrušia a zostane len otáčanie okolo stredu nápravy. Keď jedno koleso stojí, robot sa otáča okolo neho. ^T17-9krus6
-- **Aké generácie robotov poznáš?** Prvá generácia (v odpovedi pri nej chýba číslo 1) opakuje pohyb aj vtedy, keď súčiastka chýba. Druhá to snímačom zistí a prispôsobí sa, tretia si postup volí sama podľa cieľa. ^T17-mz7jv2
+- **Aké generácie robotov poznáš?** Prvá generácia opakuje pohyb aj vtedy, keď súčiastka chýba. Druhá to snímačom zistí a prispôsobí sa, tretia si postup volí sama podľa cieľa. ^T17-mz7jv2
 - **Ako znejú zákony robotiky?** Zákony majú poradie, aby bolo jasné, čo platí pri rozpore: príkaz ublížiť človeku robot odmietne, lebo prvý zákon je nad druhým. Zaviedol ich spisovateľ Isaac Asimov v poviedkach. ^T17-imi7yp
 
 ## T18 – Algoritmy, vývojové diagramy a VLSM

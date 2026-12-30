@@ -33,8 +33,8 @@ tags:
 
 | Forma | Charakteristika | Kto ju emituje / vytvára |
 | --- | --- | --- |
-| **Papierové peniaze (bankovky)** | hotovostné peniaze | emituje výlučne centrálna (emisná) banka – dnes eurá emituje Európska centrálna banka |
-| **Drobné mince** | hotovostné platidlo popri bankovkách | centrálna banka |
+| **Papierové peniaze (bankovky)** | hotovostné peniaze | emituje výlučne centrálna (emisná) banka – eurobankovky vydáva Európska centrálna banka spolu s národnými centrálnymi bankami (u nás NBS) |
+| **Drobné mince** | hotovostné platidlo popri bankovkách | členské štáty eurozóny, objem schvaľuje ECB |
 | **Depozitné (bankové) peniaze** | bezhotovostné peniaze – vklady na účtoch | vytvárajú obchodné banky vedením účtov klientov |
 
 > [!note] Upresnenie k emisii eura
@@ -109,8 +109,9 @@ Pri odpovedi je vhodné postupovať chronologicky: najprv vysvetliť podstatu pe
 > monometalizmus) → papierové peniaze.
 
 > [!question]- Aké sú súčasné formy peňazí?
-> Bankovky a mince (hotovosť, emituje centrálna banka – ECB) a depozitné
-> (bankové) peniaze na účtoch, ktoré vytvárajú obchodné banky.
+> Hotovosť – eurobankovky (vydáva ECB s národnými centrálnymi bankami) a
+> euromince (vydávajú členské štáty, objem schvaľuje ECB). Depozitné (bankové)
+> peniaze na účtoch vytvárajú obchodné banky.
 
 > [!question]- Vymenuj funkcie peňazí.
 > Prostriedok výmeny, zúčtovacia jednotka (vyjadrenie ceny), nositeľ hodnoty

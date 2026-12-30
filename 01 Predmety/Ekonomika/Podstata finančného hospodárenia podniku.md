@@ -93,8 +93,8 @@ podľa vlastníctva:
 
 podľa spôsobu získavania:
 
-- **interné zdroje** – patrí tu zisk, odpisy a ostatné interné finančné zdroje,
-- **externé zdroje** – tu patria vklady vlastníkov, úvery, dotácie, rezervy, lízing, faktoring, forfaiting
+- **interné zdroje** – patrí tu zisk, odpisy, rezervy a ostatné interné finančné zdroje,
+- **externé zdroje** – tu patria vklady vlastníkov, úvery, dotácie, lízing, faktoring, forfaiting
 
 ![[podstata-financneho-hospodarenia-podniku-003.png]]
 

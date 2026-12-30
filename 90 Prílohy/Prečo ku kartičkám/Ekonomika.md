@@ -248,8 +248,8 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Aké zložky tvoria podnik?** Dve firmy s rovnakými strojmi môžu mať rôznu cenu, lebo jedna má známe meno a skúsených ľudí. Práve preto sa medzi zložky ráta aj povesť a kvalifikácia, nielen majetok. ^E20-1geka9o
 - **Aké funkcie má podnik?** Ekonomická funkcia firmu živí, mimoekonomická ukazuje jej vplyv na okolie. Stravovanie zamestnancov je sociálna funkcia, filter na komíne ochrana životného prostredia. ^E20-1is8r9d
 - **Aké sú základné znaky podniku?** Majetková samostatnosť znamená, že majetok podniku je oddelený od majetku vlastníka. Pri živnostníkovi to neplatí, preto sa uvádza len „prípadne“. ^E20-16dwi89
-- **Kedy podnik nadobúda právnu subjektivitu?** Presné je to pri právnickej osobe: s. r. o. pred zápisom neexistuje. Živnostník ako človek má spôsobilosť na práva už od narodenia, oprávnenie mu dáva iba právo podnikať. ^E20-15quezq
-- **Ako sa delia podniky podľa veľkosti?** Toto je školské delenie. Odporúčanie EÚ kladie hranice inde: mikropodnik má do 10, malý do 50, stredný do 250 zamestnancov a sleduje sa aj obrat. Firma s 80 ľuďmi je stredná podľa oboch. ^E20-11gnvs9
+- **Kedy podnik nadobúda právnu subjektivitu?** Presný okamih má právnická osoba: s. r. o. pred zápisom neexistuje, preto nemôže uzavrieť zmluvu. Živnostník je človek, práva má od narodenia a oprávnenie mu dovoľuje iba podnikať. ^E20-15quezq
+- **Ako sa delia podniky podľa veľkosti?** Hranice pochádzajú z odporúčania EÚ, ktoré sleduje aj obrat a pozná ešte mikropodnik (menej ako 10 zamestnancov). Podľa veľkosti sa rozhoduje napríklad o dotáciách. Firma s 80 ľuďmi je stredná podľa EÚ aj podľa cvičebnice. ^E20-11gnvs9
 - **Čo je podnikanie podľa Obchodného zákonníka a aké má znaky?** Účel zisku neznamená, že zisk musí naozaj vzniknúť, podniká aj firma v strate. Nadácia naopak môže hospodáriť dobre, ale jej účelom zisk nie je. ^E20-6dvwrb
 - **Kto je podnikateľ podľa Obchodného zákonníka?** Spoločné je oprávnenie, nie zisk ani veľkosť. Lekár nemá živnosť preto, že jeho povolanie upravuje osobitný zákon a dohliada naň komora, podnikateľom je však aj on. ^E20-18jz7hn
 - **Aký je rozdiel medzi fyzickou a právnickou osobou pri podnikaní?** Štatutárny orgán treba preto, že právnická osoba sama nič nepodpíše: za s. r. o. koná konateľ, za a. s. predstavenstvo. Zmluva pritom zaväzuje spoločnosť, nie konateľa osobne. ^E20-gipujg
@@ -536,13 +536,13 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 ## Typy kapitálov
 
 - **Čo znamená základného kapitálu?** Spoločníci s. r. o. a akcionári neručia za dlhy firmy celým svojím majetkom, preto zákon žiada aspoň minimálny vklad: v s. r. o. 5 000 € a v a. s. 25 000 €. ^E-1P2UEQ4-1hfde0s
-- **Čo znamená kapitálových fondov?** Emisné ážio: akcia s menovitou hodnotou 10 € sa predá za 15 €, teda 10 € ide do základného imania a 5 € do kapitálových fondov. Kapitálový fond z príspevkov spoločníkov však môže mať aj s. r. o., nielen a. s. ^E-1P2UEQ4-t9vnmz
+- **Čo znamená kapitálových fondov?** Emisné ážio na príklade: akcia s menovitou hodnotou 10 € sa predá za 15 €, teda 10 € ide do základného imania a 5 € do kapitálových fondov. V s. r. o. fond vznikne z príspevkov spoločníkov nad rámec vkladov. ^E-1P2UEQ4-t9vnmz
 - **Čo znamená fondov zo zisku?** Patrí sem najmä zákonný rezervný fond, z ktorého s. r. o. a a. s. kryjú stratu. Od kapitálových fondov sa líšia zdrojom: tieto pochádzajú zo zisku, nie z peňazí vložených vlastníkmi. ^E-1P2UEQ4-1tqjfnb
 - **Čo znamená nerozdeleného zisku?** Firma ho použije napríklad na nákup stroja bez toho, aby platila úroky banke. Vlastníkom stále patrí, preto je súčasťou vlastného kapitálu a môžu si ho rozdeliť aj v neskorších rokoch. ^E-1P2UEQ4-1hwonos
 
 ## Banky
 
-- **Čo znamená Národná banka Slovenska (NBS)?** NBS neobsluhuje bežných ľudí, ale banky a štát. Presnejšie je súčasťou Eurosystému, ktorý tvorí ECB a národné centrálne banky štátov s eurom; tých je po vstupe Chorvátska (2023) a Bulharska (2026) už 21. ^E-YMMB82-bokvcy
+- **Čo znamená Národná banka Slovenska (NBS)?** NBS neobsluhuje bežných ľudí, ale banky a štát. Eurosystém tvorí ECB a národné centrálne banky štátov s eurom; posledné pribudli Chorvátsko (2023) a Bulharsko (2026). ^E-YMMB82-bokvcy
 - **Čo znamená Komerčné (obchodné) banky?** Zarábajú najmä na úrokovom rozpätí: z vkladov platia napríklad 1 % a za úvery pýtajú 4 %, rozdiel kryje náklady, riziko nesplatenia a zisk. Od centrálnej banky sa líšia tým, že ich cieľom je zisk. ^E-YMMB82-li1p1k
 - **Čo znamená univerzálne?** Klient v nich vybaví účet, kartu, hypotéku, investície aj platby do zahraničia na jednom mieste. Banka zároveň rozkladá riziko, lebo pokles jednej služby môže vyrovnať iná. Patria sem napríklad Slovenská sporiteľňa či VÚB. ^E-YMMB82-1sa0ov1
 - **Čo znamená špecializované?** Sústredia sa na úzku oblasť, v ktorej poznajú riziká lepšie než ostatní. Stavebná sporiteľňa napríklad zbiera vklady a požičiava na bývanie, EXIMBANKA podporuje vývozcov, ktorým hrozí, že zahraničný odberateľ nezaplatí. ^E-YMMB82-1mequ19
@@ -559,7 +559,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 
 ## Úver, úrok a RPMN
 
-- **Čo vieš o téme Úrokové skratky?** Skratka určuje, za aké obdobie sa percento počíta: 1 % p. m. je bez zloženého úročenia 12 % p. a., teda zdanlivo malé číslo môže znamenať drahý úver. Správny latinský tvar pre mesiac je *per mensem*. ^E-1UYDVGS-r6wz0n
+- **Čo vieš o téme Úrokové skratky?** Skratka určuje, za aké obdobie sa percento počíta: 1 % p. m. je bez zloženého úročenia 12 % p. a., teda zdanlivo malé číslo môže znamenať drahý úver. Latinské *per mensem* znamená „za mesiac“. ^E-1UYDVGS-r6wz0n
 
 ## Agregátny dopyt a agregátna ponuka
 
@@ -639,7 +639,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 
 ## Zhrnutie – ekonomická stabilita
 
-- **Čo znamená Inflácia?** Vysoká inflácia vtedy spojila viac príčin: drahý plyn a elektrinu po ruskej invázii a dopyt po pandémii. Presnejšie bola podľa CPI 12,8 % v roku 2022 a okolo 10,5 % v roku 2023, teda nad 10 %. ^E-DKY22M-5zbwj1
+- **Čo znamená Inflácia?** Vysoká inflácia vtedy spojila viac príčin: drahý plyn a elektrinu po ruskej invázii a dopyt po pandémii. Podľa CPI bola 12,8 % v roku 2022 a 10,5 % v roku 2023. ^E-DKY22M-5zbwj1
 - **Čo znamená Nezamestnanosť?** Delí sa pracovnou silou, nie celým obyvateľstvom, lebo dieťa či dôchodca prácu nehľadá. Príklad: 54 nezamestnaných na 1 000 ľudí, ktorí pracujú alebo hľadajú prácu, je 5,4 %. ^E-DKY22M-1abopd5
 
 ## Fiškálna politika
@@ -763,7 +763,8 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo znamená termínové devízové trhy?** Používajú ich firmy na zaistenie: dovozca, ktorý zaplatí v dolároch o pol roka, si dohodne kurz už teraz. Vzdá sa prípadného zisku z lepšieho kurzu, ale pozná svoje náklady. ^E-1QYXUH9-1p84xaw
 - **Čo znamená peňažný trh?** Krátkodobé znamená splatnosť do jedného roka, napríklad pokladničné poukážky. Slúži na preklenutie dočasného nedostatku peňazí, nie na investície, a pre krátky čas má nižšie riziko aj výnos. ^E-1QYXUH9-1lmnw4b
 - **Čo znamená kapitálový trh?** Hranicou je splatnosť nad jeden rok, akcie splatnosť nemajú vôbec. Fabrika sa vráti až po rokoch, preto ju firma platí z dlhopisov alebo akcií, nie z pôžičky splatnej o tri mesiace. ^E-1QYXUH9-5t16fg
-- **Čo znamená neorganizovaný?** Odpoveď je v poznámke posunutá: burza má pevné pravidlá, miesto a čas, preto patrí k organizovanému trhu. Neorganizovaný trh je priama dohoda dvoch strán mimo burzy (OTC). ^E-1QYXUH9-85sbfs
+- **Čo znamená neorganizovaný?** Pri obchode mimo burzy (OTC) sa cena a podmienky dohodnú priamo medzi dvoma stranami. Je to pružnejšie, ale rizikovejšie, lebo nikto tretí neručí za splnenie dohody. ^E-1QYXUH9-85sbfs
+- **Čo znamená organizovaný?** Burza určuje, kto smie obchodovať, kedy a s čím, a zverejňuje ceny. Kupujúci preto nemusí poznať predávajúceho a obchod je bezpečnejší. ^E-1QYXUH9-1drcr8t
 
 ## Obchodné banky
 
@@ -771,7 +772,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo znamená Minimálny peňažný vklad?** Vlastné imanie kryje prvé straty, aby ich nezaplatili vkladatelia. Suma je okrúhla v bývalej mene: 500 mil. Sk pri kurze 30,1260 je asi 16,6 mil. €. Bežná a. s. potrebuje len 25 000 €. ^E-1YL0WSK-1musj3n
 - **Čo znamená Povinné rezervy?** Banka s nimi nemôže voľne nakladať, ich výšku v eurozóne určuje ECB na 1 % z vybraných vkladov. Pracovné rezervy sú naopak dobrovoľné a banka si ich určuje sama. ^E-1YL0WSK-j5hnve
 - **Čo znamená Pracovné rezervy?** Z nich banka vypláca bežné výbery a platby klientov. Príliš veľa znamená nižší zisk, lebo tieto peniaze takmer nezarábajú, príliš málo zas hrozí, že banka nebude mať z čoho vyplácať. ^E-1YL0WSK-bd59cf
-- **Čo znamená Solventnosť?** Presnejšie je solventnosť dlhodobá schopnosť splatiť všetky záväzky, teda majetok banky musí prevyšovať jej dlhy. Likvidita sa týka toho, či má peniaze práve dnes; aj solventná banka môže byť dočasne nelikvidná. ^E-1YL0WSK-xa16ew
+- **Čo znamená Solventnosť?** Solventná banka má majetok väčší ako dlhy, takže stratu z nesplatených úverov pokryje vlastným kapitálom. Likvidita sa týka toho, či má peniaze práve dnes; aj solventná banka môže byť dočasne nelikvidná. ^E-1YL0WSK-xa16ew
 - **Čo znamená Likviditu?** Vklady sú splatné ihneď, no hypotéky sa vracajú desiatky rokov, preto banka drží časť v hotovosti a v ľahko predajných papieroch. Pri hromadnom výbere by nestačila ani tak, vtedy pomáha centrálna banka. ^E-1YL0WSK-okjvnb
 - **Čo znamená Rentabilitu?** Meria sa pomerom, napríklad zisk / vlastný kapitál · 100. Ide proti likvidite: hotovosť je bezpečná, ale nezarába, dlhé úvery zarábajú, ale nedajú sa rýchlo premeniť na peniaze. ^E-1YL0WSK-3w036t
 
@@ -820,7 +821,7 @@ Vysvetlenia, ktoré ukáže [krabica](/karticky) po odpovedi. Každý riadok pat
 - **Čo znamená odkiaľ zabezpečí finančné zdroje?** Je to druhá otázka financovania po otázke, koľko kapitálu treba. Vlastné zdroje netreba splácať, no bývajú obmedzené, cudzie sú dostupnejšie, ale stoja úrok a treba ich vrátiť. ^E-7ZEBKL-1loiz45
 - **Čo znamená cudzie zdroje?** Podnik ich má len dočasne a musí ich vrátiť alebo použiť na daný účel. Môžu však vyjsť lacnejšie než vlastné, lebo úroky sú výdavok, ktorý znižuje základ dane (daňový štít). ^E-7ZEBKL-1mkkwki
 - **Čo znamená interné zdroje?** Vznikajú činnosťou podniku, preto netreba nikoho žiadať. Odpis je náklad, pri ktorom peniaze neodídu: v tržbách sa však vrátia, takže ostanú k dispozícii napríklad na nový stroj. ^E-7ZEBKL-yp161f
-- **Čo znamená externé zdroje?** Externý nie je to isté ako cudzí: vklad vlastníka prichádza zvonka, no je vlastným zdrojom. Rezervy si podnik tvorí sám z nákladov, preto patria skôr medzi interné cudzie zdroje. ^E-7ZEBKL-1ynxfrp
+- **Čo znamená externé zdroje?** Externý nie je to isté ako cudzí: vklad vlastníka prichádza zvonka, no je vlastným zdrojom. Rezervy tu nie sú, lebo si ich podnik tvorí sám z nákladov. ^E-7ZEBKL-1ynxfrp
 - **Čo znamená náklady kapitálu?** Aj vlastný kapitál niečo stojí: vlastník čaká podiel na zisku, inak by peniaze vložil inde. Investícia sa oplatí, len ak vynesie viac, napríklad 8 % pri kapitáli za 5 %. ^E-7ZEBKL-1ly3sr
 - **Čo znamená majetková štruktúra podniku?** Ide o zlaté bilančné pravidlo: neobežný majetok sa má kryť dlhodobým kapitálom, obežný krátkodobým. Budova prináša peniaze desiatky rokov, úver splatný o rok by z nej podnik nesplatil. ^E-7ZEBKL-82mwc8
 - **Čo znamená hmotné /vecné/ investície?** Výdavok na stroj nie je hneď celý nákladom, do nákladov sa dostáva postupne odpismi. Zásoby sa tu rátajú tiež, lebo peniaze sú v nich viazané, kým sa tovar nepredá. ^E-7ZEBKL-1bb2vbl

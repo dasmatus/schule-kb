@@ -32,7 +32,7 @@ Román je **najrozsiahlejší epický žáner**, spravidla písaný prózou (vý
 ## 3. Vývin románu
 
 - **Staroveké a stredoveké korene:** [[epos]] a rytiersky [[epos]] pripravili pôdu neskoršiemu [[román|románu]] (rozsiahly dej, veľa postáv), samotný pojem „román" sa však viaže až na neskoršie obdobia.
-- **Renesancia:** vzniká **pikareskný (dobrodružný) román** s komickým hrdinom, ktorý paroduje idealizované rytierske príbehy – najznámejším príkladom je [[Miguel de Cervantes|Cervantesov]] *[[Don Quijote]]*.
+- **Renesancia:** vzniká **pikareskný (šibalský) román** o putovaní prefíkaného hrdinu – vzorom je anonymný *Život Lazarilla z Tormesu*. Rytierske príbehy v tom istom období paroduje [[Miguel de Cervantes|Cervantesov]] *[[Don Quijote]]*.
 - **[[Klasicizmus]] a osvietenstvo:** rozvíja sa výchovný a filozofický román.
 - **[[Romantizmus]]:** obľúbený je historický a dobrodružný román (napr. [[Alexander Sergejevič Puškin|A. S. Puškin]] – *[[Kapitánova dcéra]]*).
 - **[[Realizmus]] 19. storočia:** vrchol žánru – **spoločenský a psychologický román** (Balzac, Tolstoj, Dostojevskij), ktorý sa snaží objektívne a kriticky zobraziť dobovú spoločnosť.
@@ -49,7 +49,7 @@ Román je **najrozsiahlejší epický žáner**, spravidla písaný prózou (vý
 | Sociálny | zameraný na životy a problémy určitej spoločenskej vrstvy | H. de Balzac – Otec Goriot |
 | Psychologický | dôraz na vnútorné prežívanie a citový svet postáv | F. M. Dostojevskij – Zločin a trest |
 | Sociálno-psychologický | spája sociálnu tému s vnútorným prežívaním | J. C. Hronský – Jozef Mak |
-| Pikareskný | parodický, s komickým alebo podvodníckym hrdinom | M. de Cervantes – Don Quijote |
+| Pikareskný | putovanie prefíkaného hrdinu (pícaro) naprieč spoločnosťou | Život Lazarilla z Tormesu |
 | Utopický | opisuje predstavu (ne)dosiahnuteľnej dokonalej spoločnosti | – |
 | Dievčenský | určený dospievajúcim dievčatám, dôraz na citovú stránku | – |
 | [[Nový román]] | popiera tradičný dej a postavu, dôraz na jazyk a podtext | [[Alain Robbe-Grillet|A. Robbe-Grillet]] – [[Žiarlivosť]] |
@@ -88,7 +88,8 @@ Odpoveď stavám na troch krokoch: (1) definícia románu cez porovnanie s [[pov
 > postáv, dlhé časové obdobie.
 
 > [!question]- Ako sa vyvíjal román?
-> Pikareskný (renesancia, Don Quijote) → výchovný (osvietenstvo) → historický
+> Pikareskný (renesancia, Lazarillo z Tormesu) a paródia na rytiersky román
+> (Don Quijote) → výchovný (osvietenstvo) → historický
 > (romantizmus) → spoločenský a psychologický (realizmus) → sociálno-
 > psychologický a nový román (20. storočie).
 
@@ -98,7 +99,8 @@ Odpoveď stavám na troch krokoch: (1) definícia románu cez porovnanie s [[pov
 
 > [!question]- Uveď príklady ku každému typu románu.
 > Historický – Kapitánova dcéra; sociálny – Otec Goriot; psychologický –
-> Zločin a trest; sociálno-psychologický – Jozef Mak; pikareskný – Don Quijote.
+> Zločin a trest; sociálno-psychologický – Jozef Mak; pikareskný –
+> Lazarillo z Tormesu (Don Quijote je paródia na rytiersky román).
 
 > [!question]- Čo je paralelná kompozícia?
 > Viacero dejových línií sledovaných súčasne (Vojna a mier, Anna Kareninová).

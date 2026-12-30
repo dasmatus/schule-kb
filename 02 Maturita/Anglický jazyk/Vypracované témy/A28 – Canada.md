@@ -111,8 +111,9 @@ Politically, Canada is a constitutional monarchy and a parliamentary democracy. 
 ## Kontrolné otázky
 
 > [!question]- Where exactly is Canada situated and which countries and oceans does it border on?
-> In the northern part of North America. It borders only on the USA and on
-> three oceans – the Atlantic, the Pacific and the Arctic.
+> In the northern part of North America. It borders on the USA (and, since
+> 2022, on Denmark on tiny Hans Island) and on three oceans – the Atlantic, the
+> Pacific and the Arctic.
 
 > [!question]- Why is Canada less crowded than the USA even though it is much bigger?
 > Most of the country is cold, with forests, tundra and mountains, so people

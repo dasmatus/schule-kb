@@ -37,7 +37,7 @@ Vitalizmus (vitae, vital – život)
 - Človeku patrí svet – bez hraníc
 - Vnímanie krásy života všetkými zmyslami – [[senzualizmus]]
 - Témy mieru, krásy, lásky, priateľstva…
-- Hovorový každodenný jazyk básní – poeta natus
+- Hovorový každodenný jazyk básní – básnik je poeta natus (rodený básnik, tvorí spontánne, napr. Smrek), opakom je poeta doctus (učený básnik, napr. Lukáč)
 - Uvoľňovanie sylabotonického [[veršový systém|veršového systému]] – nepravidelný [[rým]], uvoľňovanie verša, chýba stopová pravidelnosť; nerovnaký počet [[slabika|slabík]] vo veršoch, experimenty s grafickým usporiadaním veršov
 
 ## Strana 3
@@ -255,10 +255,10 @@ Nadrealizmus – [[Surrealizmus|surrealizmus]] na Slovensku (40. roky 20. st.)
     - nepopierali funkciu rozumu bezvýhradne
     - [[automatický text|automatické texty]] boli umelcovou štylizáciou
     - návrat k spoločenskej funkcii umenia (prechod od experimentovania k tvorbe proti fašizmu, k hľadaniu riešenia)
-- 1938 manifest slovenského realizmu – zborník [[Áno a nie]]; Sen a skutočnosť
+- 1938 manifest slovenského nadrealizmu – zborník [[Áno a nie]]; naň nadviazal zborník Sen a skutočnosť (1940)
 
-> [!warning] Overiť
-> Slajd píše „manifest slovenského **realizmu**“, no zborník [[Áno a nie]] je manifestom slovenského **nadrealizmu** — over v učebnici.
+> [!note] Oprava slajdu
+> Slajd píše „manifest slovenského **realizmu**“, zborník [[Áno a nie]] je však manifestom slovenského **nadrealizmu**.
 
 *(Priezvisko básnika je v slajdoch **Fabry**; staršie poznámky v trezore používajú tvar Fábry.)*
 
