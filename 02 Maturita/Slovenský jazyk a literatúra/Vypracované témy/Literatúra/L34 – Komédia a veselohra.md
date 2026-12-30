@@ -90,7 +90,8 @@ Odpoveď postavím na dvoch pilieroch: (1) Molièrov [[Lakomec]] ako svetový pr
 
 > [!question]- Vymenuj slovenské veselohry a ich autorov.
 > J. Chalupka – Kocúrkovo, J. Palárik – Zmierenie alebo Dobrodružstvo pri
-> obžinkoch, J. G. Tajovský – Statky-zmätky.
+> obžinkoch, J. G. Tajovský – Ženský zákon. (Jeho Statky-zmätky sú skôr
+> sociálna dráma.)
 
 > [!question]- O čom je Palárikovo Zmierenie?
 > Veselohra s dvojitou zámenou osôb; výzva na zmierenie šľachty s ľudom a

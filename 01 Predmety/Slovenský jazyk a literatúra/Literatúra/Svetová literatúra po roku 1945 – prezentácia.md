@@ -66,8 +66,7 @@ podobách: oficiálna literárna tvorba, exilová literatúra a samizdat.
 
 ## 2. Neorealizmus (s. 8)
 
-- Taliansko, 30. – 50. roky 20. storočia; nadväzuje na realistickú
-  tradíciu.
+- **Neorealizmus** – smer v Taliansku od 30. do 50. rokov 20. storočia, nadväzuje na realistickú tradíciu.
 - Sociálne problémy povojnového Talianska, spoločenská a politická situácia
   zostáva v pozadí.
 - Hrdinovia sú jednoduchí ľudia, chudobní vidiečania alebo mešťania

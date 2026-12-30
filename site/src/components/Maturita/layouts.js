@@ -1,7 +1,9 @@
 // Where things are in NIVaM's past tests, so the exam room can open the
 // official PDF at the right page and draw the right answer sheet. Only the
 // shape of each test is recorded here (page numbers, item types, option
-// letters), none of its content: the tests themselves stay on NIVaM's server.
+// letters), none of its content. The PDFs stay on NIVaM's server; for Slovak
+// the texts, items and explanations are in the vault ("EČ SJL 2026" and so on,
+// scripts/ec-notes.mjs).
 //
 // Item kinds, as on the official answer sheet:
 //   choice  – boxes to cross (opts are the letters)

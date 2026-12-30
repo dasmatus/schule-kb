@@ -10,7 +10,9 @@
 // /karticky by src/pages/karticky.jsx).
 //
 // Output (all gitignored): docs/, static/attachments/, src/data/canvas/,
-// src/data/leitner.json, src/data/synonyms.json, src/data/routes.json (note
+// src/data/leitner.json, src/data/ecms-sjl.json (the past external maturita
+// tests, see ec-notes.mjs), src/data/reasons.json (why each card's answer is
+// right, see card-reasons.mjs), src/data/synonyms.json, src/data/routes.json (note
 // title -> route, for the React pages that link into the notes)
 
 import { execFileSync } from 'node:child_process';
@@ -20,6 +22,8 @@ import yaml from 'js-yaml';
 import { slug as headingSlug } from 'github-slugger';
 import katex from 'katex';
 import { buildSynonyms } from './build-synonyms.mjs';
+import { EC_RE, parseEc } from './ec-notes.mjs';
+import { REASONS_DIR, readReasons } from './card-reasons.mjs';
 
 const SITE = path.resolve(import.meta.dirname, '..');
 const VAULT = path.resolve(process.env.VAULT_DIR ?? path.join(SITE, '..'));
@@ -27,6 +31,8 @@ const OUT_DOCS = path.join(SITE, 'docs');
 const OUT_ATT = path.join(SITE, 'static', 'attachments');
 const OUT_CANVAS = path.join(SITE, 'src', 'data', 'canvas');
 const OUT_DECK = path.join(SITE, 'src', 'data', 'leitner.json');
+const OUT_EC = path.join(SITE, 'src', 'data', 'ecms-sjl.json');
+const OUT_REASONS = path.join(SITE, 'src', 'data', 'reasons.json');
 const OUT_SYNONYMS = path.join(SITE, 'src', 'data', 'synonyms.json');
 const OUT_ROUTES = path.join(SITE, 'src', 'data', 'routes.json');
 
@@ -147,6 +153,7 @@ for (const rel of allFiles.sort(collator.compare)) {
   const ext = path.extname(rel).toLowerCase();
   const relDir = rel.includes('/') ? rel.slice(0, rel.lastIndexOf('/')) : '';
   const base = path.basename(rel, path.extname(rel));
+  if (relDir === REASONS_DIR) continue; // shown on the cards; a page would only fill the search with answers
   if (ext === '.md') {
     const raw = fs.readFileSync(path.join(VAULT, rel), 'utf8');
     const { data, body } = parseFrontmatter(raw);
@@ -522,7 +529,9 @@ function propertiesCallout(note) {
 // - a lesson note in "01 Predmety" (NetAcad's CCNA notes are a subject of
 //   their own): its question callouts, its "- **term** – definition" lines,
 //   and when it has neither, its short list sections ("what do you know
-//   about …").
+//   about …"),
+// - a text of a past external maturita test ("EČ SJL 2026"), eight themes a
+//   note: its items with the test's own options (ec-notes.mjs).
 // Ids hash the question, so editing an answer keeps the progress. Every card
 // remembers the heading above it, so the page can link to the exact place in
 // the note that says why the answer is what it is.
@@ -531,6 +540,7 @@ const SUBJECTS = [
   { id: 'T', label: 'TČOZ' },
   { id: 'J', label: 'Slovenčina – jazyk' },
   { id: 'L', label: 'Slovenčina – literatúra' },
+  { id: 'X', label: 'Slovenčina – externá maturita' },
   { id: 'S', label: 'Slovenčina – hodiny' },
   { id: 'A', label: 'Angličtina' },
   { id: 'N', label: 'Nemčina' },
@@ -565,7 +575,7 @@ const DEF_COLON_RE = /^(\s*)[-*+]\s+\*\*([^*]{1,60}?):\*\*\s*(\S.{10,})$/;
 // the same without bold, as a converted .docx leaves it: "- Ontológia – veda o bytí"
 const PLAIN_DEF_RE = /^(\s*)(?:[-*+]|\d{1,2}[.)])\s+([^\s–—=:][^–—=:]{0,40}?)\s+[–—]\s+(\S.{4,})$/;
 const NOT_A_TERM = /^(inhalt|quelle|fokus|zdroj|poznámka|príklad|pozor|tip|úloha|otázka|odpoveď|výsledok|riešenie|note|example|source)\b/i;
-const SKIP_SECTION = /^(súvisiace|zdroje?|zadani[ea]|úlohy|riešeni[ea]|obsah|formát|poznámky|odkazy|kontrolné otázky|literatúra|related|sources?)\b/i;
+const SKIP_SECTION = /^(?:[\d.]+\s+)?(?:použité\s+)?zdroje?\b|^(súvisiace|zdroje?|zadani[ea]|úlohy|riešeni[ea]|obsah|formát|poznámky|odkazy|kontrolné otázky|literatúra|related|sources?)\b/i;
 
 function fnv1a(s) {
   let h = 0x811c9dc5;
@@ -585,14 +595,20 @@ function cardInline(s) {
   return cardMarkup(s).replace(/\u0000(\d+)\u0000/g, (all, i) => math[i]);
 }
 
+// A code span is taken out first: "T == J and S == D" in one is no highlight.
 function cardMarkup(s) {
+  const code = [];
+  const rest = s.replace(/`([^`]+)`/g, (all, c) => `\u0001${code.push(`<code>${escHtml(c)}</code>`) - 1}\u0001`);
+  return textMarkup(rest).replace(/\u0001(\d+)\u0001/g, (all, i) => code[i]);
+}
+
+function textMarkup(s) {
   return escHtml(
     s.replace(/!?\[\[([^\]]+)\]\]/g, (all, inner) => {
       const { file, heading, label } = parseLinkInner(inner);
       return label || (heading ? `${file} › ${heading}` : file);
     }),
   )
-    .replace(/`([^`]+)`/g, '<code>$1</code>')
     .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
     .replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?![*\w])/g, '$1<em>$2</em>')
     .replace(/(^|[^\w])_([^_\s][^_]*?)_(?![\w])/g, '$1<em>$2</em>')
@@ -757,6 +773,28 @@ for (const note of notes.values()) {
   cardsByNote.set(note, { code, count: cards.length });
   deckThemes.push({ code, tag, subject, title: m ? m[3] : note.base, route: note.route, order: `${m ? 0 : 1}/${note.rel}` });
 }
+// The cards of a past test only carry the question and the answer; options,
+// accepted answers, reasons and the texts are in ecms-sjl.json.
+const ecTests = [];
+for (const note of notes.values()) {
+  if (!note.rel.startsWith('02 Maturita/') || !EC_RE.test(note.base)) continue;
+  const test = parseEc(note, {
+    inline: cardInline,
+    blocks: cardBlocks,
+    anchor: headingAnchor,
+    themeRoute: (title) => { const r = resolve(title, note.relDir); return r?.kind === 'note' ? r.target.route : null; },
+  });
+  ecTests.push(test);
+  for (const t of test.texts) {
+    for (const i of t.items) deckCards.push({ id: i.id, t: t.id, q: i.q, a: i.a, ec: 1 });
+    deckThemes.push({
+      code: t.id, tag: `EČ${test.year % 100}`, set: test.set, subject: 'X', title: `${t.k}. ${t.title}`,
+      label: `EČ ${test.year} · ukážka ${t.k} – ${t.title}`, route: t.route, order: `0/${3000 - test.year}/${t.k}`,
+    });
+  }
+  cardsByNote.set(note, { code: test.set, count: test.texts.reduce((n, t) => n + t.items.length, 0), top: true });
+}
+ecTests.sort((a, b) => b.year - a.year);
 const subjectOrder = new Map(SUBJECTS.map((s, i) => [s.id, i]));
 deckThemes.sort((a, b) => subjectOrder.get(a.subject) - subjectOrder.get(b.subject) || collator.compare(a.order, b.order));
 for (const t of deckThemes) delete t.order;
@@ -808,7 +846,9 @@ for (const note of notes.values()) {
   const deck = cardsByNote.get(note);
   if (deck) {
     const cta = `<div class="leitner-cta">\n\n[🗂️ Precvičiť ${deck.count} ${plural(deck.count, 'kartičku', 'kartičky', 'kartičiek')} v Leitnerovej krabici](/karticky?tema=${deck.code})\n\n</div>`;
-    body = body.replace(/^## Kontrolné otázky[ \t]*$/m, (h) => `${h}\n\n${cta}`);
+    body = deck.top
+      ? body.replace(/^(?=## )/m, `${cta}\n\n`)
+      : body.replace(/^## Kontrolné otázky[ \t]*$/m, (h) => `${h}\n\n${cta}`);
   }
 
   const refs = (backlinks.get(note) ?? []).sort((a, b) => collator.compare(a.title, b.title));
@@ -924,6 +964,11 @@ import data from '@site/src/data/canvas/${jsonName}';
 
 const deckJson = JSON.stringify({ subjects: SUBJECTS.filter((s) => deckThemes.some((t) => t.subject === s.id)), themes: deckThemes, cards: deckCards });
 fs.writeFileSync(OUT_DECK, deckJson);
+fs.writeFileSync(OUT_EC, JSON.stringify(ecTests));
+const { reasons, missing, orphans } = readReasons(VAULT, deckCards.filter((c) => !c.ec), cardMarkup);
+fs.writeFileSync(OUT_REASONS, JSON.stringify(reasons));
+if (missing.length) console.warn(`kartičky bez vysvetlenia: ${missing.length} (${missing.slice(0, 5).join(', ')}…)`);
+if (orphans.length) console.warn(`vysvetlenia bez kartičky: ${orphans.length} (${orphans.slice(0, 5).join(', ')}…)`);
 const synonyms = buildSynonyms(deckCards, VAULT);
 fs.writeFileSync(OUT_SYNONYMS, JSON.stringify(synonyms));
 fs.writeFileSync(OUT_ROUTES, JSON.stringify(Object.fromEntries([...notes.values()].map((n) => [n.base, n.route]))));

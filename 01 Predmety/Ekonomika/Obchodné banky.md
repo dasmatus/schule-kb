@@ -112,7 +112,7 @@ Bankové operácie, v dôsledku ktorých sa mení objem aktív, sa nazývajú ak
 
 **Ak chce banka dosiahnuť maximálny zisk a pritom uspokojiť potreby klientov, musí sledovať svoju:**
 
-**1. Solventnosť** – t. j. schopnosť uhrádzať zo svojich bežných príjmov bežné výdavky.
+**1. Solventnosť** – t. j. dlhodobá schopnosť splatiť všetky svoje záväzky; opiera sa o dostatočný vlastný kapitál.
 **2. Likviditu** – t. j. schopnosť vyplatiť veriteľom vklady kedykoľvek na ich požiadanie.
 **3. Rentabilitu** – efektívnosť obchodnej činnosti, ktorá závisí od dosiahnutého zisku.
 

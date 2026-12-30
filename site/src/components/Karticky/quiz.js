@@ -56,7 +56,7 @@ export function keywords(text) {
 }
 
 // One edit apart: a letter added, dropped or changed, or two neighbours swapped.
-function within1(a, b) {
+export function within1(a, b) {
   if (a === b) return true;
   if (Math.abs(a.length - b.length) > 1) return false;
   let i = 0;

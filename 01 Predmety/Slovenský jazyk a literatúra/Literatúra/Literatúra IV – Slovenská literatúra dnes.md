@@ -63,7 +63,7 @@ tags:
 
 ### Ivan Kolenič (*1965)
 - **Život a pôsobenie:** narodil sa vo Zvolene; vyštudoval Strednú umeleckopriemyselnú školu v Bratislave. Vystriedal rôzne povolania (od robotníka pri archeologických vykopávkach po výtvarného lektora a redaktora); venuje sa literatúre a výtvarnému umeniu. > [!Overiť] (detail biografie podľa OCR)
-- **Tvorba:** zbierky básní *Prinesené búrkou, Porušenie raja, Rock and roll, Na výslní* a i.; prozaické diela *Mlčať, Porušenie raja, Daj zbohom básneniu, Nožnice* > [!Overiť] (OCR mieša názvy: „Pôvobné hry aristokracie“, „Bajzbohom básneniu“).
+- **Tvorba:** zbierky básní *Prinesené búrkou, Rock and roll, Pôvabné hry aristokracie, Na výslní* a i.; prozaické diela *Mlčať, Porušenie raja, Daj zbohom básneniu, Nožnice*.
 - **Ukážka:** *Jazda do pekiel 1990* – báseň *(September)* (str. 176).
   - **Motívy a obraznosť:** jeseň/september ako strata a choroba („v septembri sa vo vlastnej krvi utopili srdcia…“), jazda taxíkom/mestom ako únik a pád do „predpeklia“, motív rýchlosti a smrti; oslovenie „Eli“ ako kontrast neviny a pokoja.
   - **Kompozícia/prózaizácia:** voľný verš, dlhé prúdy obrazov, expresívna metaforika (mesto „vykašlalo“, horizont „prehltne“ slnko), dynamika jazdy a vnútorný monológ.

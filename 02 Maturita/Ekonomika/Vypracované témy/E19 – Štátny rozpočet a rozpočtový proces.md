@@ -27,9 +27,11 @@ Príjmy a výdavky ŠR úzko súvisia s **daňovou sústavou** – súhrnom dan�
 ## 2. Členenie a charakteristika
 
 **Príjmy ŠR:**
-- **daňové príjmy** – tvoria najvyššiu príjmovú položku ŠR (takmer 90 % príjmov ŠR tvoria [[Daň|dane]]),
-- **nedaňové príjmy** – z vlastníctva [[Majetok|majetku]], clo, dary, úroky z [[Úver|úverov]], kapitálové príjmy,
+- **daňové príjmy** – tvoria najvyššiu príjmovú položku ŠR ([[Daň|dane]] tvoria vyše 80 % príjmov ŠR; cvičebnica uvádza takmer 90 %),
+- **nedaňové príjmy** – z vlastníctva [[Majetok|majetku]], dary, úroky z [[Úver|úverov]], kapitálové príjmy,
 - **príjmy zo splácania úverov a z predaja akcií**.
+
+Clá sú príjmom rozpočtu EÚ, štátu z nich zostáva len časť za ich výber.
 
 **Výdavky ŠR:**
 - **dotácie podnikateľským subjektom**,
@@ -127,7 +129,7 @@ Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracova
 ## 5. Zhrnutie na ústnu odpoveď
 
 - Štátny rozpočet = centralizovaný fond štátu, bilancia príjmov a výdavkov na rok.
-- Príjmy: dane (≈ 90 %), nedaňové príjmy, príjmy z úverov a predaja akcií. Výdavky: dotácie, verejná spotreba, transfery.
+- Príjmy: dane (vyše 80 %), nedaňové príjmy, príjmy z úverov a predaja akcií. Výdavky: dotácie, verejná spotreba, transfery.
 - Rozpočtový proces má tri etapy: návrh (MF SR) → plnenie a kontrola → záverečný účet (schvaľuje parlament).
 - Rozpočet ovplyvňuje hospodársky cyklus, nezamestnanosť, inflácia, daňové sadzby, demografia, dlhová služba.
 - Saldo ŠR = príjmy − výdavky; kladné = prebytok, záporné = schodok krytý dlhopismi alebo [[Úver|úverom]].
@@ -144,8 +146,8 @@ Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracova
 > kalendárny rok.
 
 > [!question]- Aké sú príjmy štátneho rozpočtu?
-> Daňové (takmer 90 %), nedaňové (z majetku, clá, dary, úroky), príjmy zo
-> splácania úverov a predaja akcií.
+> Daňové (vyše 80 %), nedaňové (z majetku, dary, úroky), príjmy zo
+> splácania úverov a predaja akcií. Clá sú príjmom rozpočtu EÚ.
 
 > [!question]- Aké sú výdavky štátneho rozpočtu?
 > Dotácie podnikom, verejná spotreba obyvateľstva (školstvo, kultúra) a štátu
@@ -160,7 +162,7 @@ Požiadavky z učebných osnov, ktoré patria k tejto téme. ✅ je vo vypracova
 > demografia, obrana a obsluha dlhu, členstvo v EÚ.
 
 > [!question]- Aký je vzťah medzi štátnym rozpočtom a daňami?
-> Dane tvoria takmer 90 % príjmov ŠR; výška sadzieb a ekonomická situácia
+> Dane tvoria vyše 80 % príjmov ŠR; výška sadzieb a ekonomická situácia
 > priamo určujú, koľko štát vyberie.
 
 > [!question]- Aký môže byť rozpočet podľa salda?

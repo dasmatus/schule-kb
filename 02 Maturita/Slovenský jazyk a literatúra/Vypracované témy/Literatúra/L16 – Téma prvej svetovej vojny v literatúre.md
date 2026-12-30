@@ -91,8 +91,8 @@ Prvá svetová vojna vyvolala v literatúre hlbokú krízu hodnôt, ktorú najsi
 > Ich-forma (Paul Bäumer) – zvyšuje autentickosť a naliehavosť.
 
 > [!question]- Vymenuj ďalších autorov vojnovej prózy.
-> Hemingway (Zbohom, zbraniam), Barbusse (Oheň), Fitzgerald (Veľký Gatsby –
-> povojnové rozčarovanie).
+> Hemingway (Zbohom, zbraniam), Barbusse (Oheň). K stratenej generácii patrí
+> aj Fitzgerald, no jeho Veľký Gatsby je o povojnovej Amerike, nie o vojne.
 
 > [!question]- Aký je rozdiel medzi fabulou a sujetom?
 > Fabula – chronologický sled udalostí. Sujet – spôsob, akým ich autor

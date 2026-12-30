@@ -17,7 +17,7 @@ tags:
 
 # 🔑 Daň
 
-Povinná, zákonom stanovená, neúčelová a nenávratná platba, ktorú musia fyzické a právnické osoby odvádzať štátu alebo územnej samospráve v stanovenej výške a čase. Dane tvoria približne 90 % príjmov [[Štátny rozpočet|štátneho rozpočtu]]. Podľa dopadu sa delia na priame a nepriame; ďalej sa členia podľa objektu zdanenia (z príjmov, z [[Majetok|majetku]], zo spotreby) a podľa subjektu (FO/PO).
+Povinná, zákonom stanovená, neúčelová a nenávratná platba, ktorú musia fyzické a právnické osoby odvádzať štátu alebo územnej samospráve v stanovenej výške a čase. Dane tvoria vyše 80 % príjmov [[Štátny rozpočet|štátneho rozpočtu]]. Podľa dopadu sa delia na priame a nepriame; ďalej sa členia podľa objektu zdanenia (z príjmov, z [[Majetok|majetku]], zo spotreby) a podľa subjektu (FO/PO).
 
 ## Súvisí
 

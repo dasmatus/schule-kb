@@ -26,8 +26,8 @@ tags:
 
 ## Balla: *Premena* (z knihy *Cudzí*, 2008)
 
-- **Ukážka 1** – groteskná parafréza Kafkovej *Premeny*: Gregor Samsa sa jedného rána prebudí zo sivých, „ako mäkká a príjemná hlina", nevie sa pohnúť; rodina (mama, sestra, brat Zmenevil) reaguje na zmenu odmietavo a triviálne — kanonický príbeh je zvrátený do domáckej scény. > [!Overiť] Mená členov rodiny v parafráze sú podľa scan nepresné.
-- **Úlohy k ukážke 1:** spomenúť, či ste čítali poviedku F. Kafku *Premena* (útliv 3. ročník); kto bol hlavnou postavou poviedky a čo bolo dôvodom premien? dokázať, že *Premena* od Ballu je napísaná palimpsestovou technikou; ako vníma *Premenu* „Ballov" spisovateľ oproti prototextu; čím postmoderný autor v spisbe literatúru využíva Kafkovu *Premenu*? Otvoriť pred vami otázky, nad ktorými ste premýšľali pri prototexte novej *Neuvážaná?* — hľadať v nej znaky palimpsestu. > [!Overiť] Znenie úloh je podľa scan skrumážované.
+- **Ukážka 1** – groteskná parafréza Kafkovej *Premeny*: postava sa jedného rána prebudí zmenená a nevie sa pohnúť; rodina reaguje na zmenu odmietavo a triviálne — známy príbeh je prenesený do obyčajnej domácej scény. > [!Overiť] Podrobnosti ukážky (mená členov rodiny, citát o hline) over v učebnici.
+- **Úlohy k ukážke 1:** pripomenúť si poviedku F. Kafku *Premena* (hlavná postava, dôvod premeny); dokázať, že Ballova *Premena* je palimpsest – nový text, cez ktorý presvitá Kafkov prototext; porovnať obe *Premeny*. > [!Overiť] Presné znenie úloh over v učebnici.
 
 ## Michal Habaj (* 1974, Bratislava) – postmoderná poézia
 
@@ -42,7 +42,7 @@ Básnik, prozaik a literárny vedec (Ústav slovenskej literatúry SAV), syn spi
 ## Peter Macsovszky (* 1966)
 
 - Narodil sa v Nových Zámkoch; študoval na Pedagogickej fakulte v Nitre (slovenský jazyk – výtvarná výchova, angličtina); pracoval ako ošetrovateľ, redaktor (časopis *Dotyky*, kultúrne prílohy týždenníkov *Slovo* a *Hospodárske noviny*), učiteľ, strihač upútaviek v súkromnej televízii a copywriter v reklamnej agentúre; prekladá z angličtiny a maďarčiny; literárna kritika ho považuje za ústrednú osobnosť slovenskej postmodernistickej poézie.
-- **Z tvorby (poézia):** *Strach z utópie* (1994), *Súmrak cudnosti* (1996, pod gynonymom Petra Malúchová), *Cvičná pitva* (1997), *Álbonctan* (1998), *Sangaku* (1998), *Súmračná reč* (1999), *Generátor X: Hmlovina* (1999, spoluautor s M. Habajom, P. Šulejom, A. Hablákom), *Kivéve* (2000), *Gestika* (2001), výber *Klišémantra* (2005). > [!Overiť] Názvy prózaických kníh („Frustrácia", „Hroznovudor", „Mrkat kostlivcami") a preklady (S. Márai) sú podľa scan nepresné — overiť.
+- **Z tvorby (poézia):** *Strach z utópie* (1994), *Súmrak cudnosti* (1996, pod gynonymom Petra Malúchová), *Cvičná pitva* (1997), *Álbonctan* (1998), *Sangaku* (1998), *Súmračná reč* (1999), *Generátor X: Hmlovina* (1999, spoluautor s M. Habajom, P. Šulejom, A. Hablákom), *Kivéve* (2000), *Gestika* (2001), výber *Klišémantra* (2005). Prózy: *Frustraeón* (2000), *Hromozvonár* (2008), *Mykať kostlivcami* (2010).
 - **Ukážka 7 – This is a real thing** (1994, z knihy *Strach z utópie*): básnické konštatovanie — „Toto je viaciaže rež básnického prejavu. Označuje stupeň textovej viazanosti, usporiadanie textu v jeho tvorivej podobe…" — metapoezia; motto „Je dovolené nauzvať všetko, čo poezia a záuba" (P. Macsovský).
 - **Básnické pojmy k ukážkam:** poézia (*gr.* poiesis = tvorba), verš/veršovaný text, strofa (*gr.* strophe = obrat), **Vers libre** (voľný verš).
 
@@ -51,9 +51,9 @@ Básnik, prozaik a literárny vedec (Ústav slovenskej literatúry SAV), syn spi
 ## Umberto Eco (1932–2016): *Meno ruže* (1980)
 
 - **Autor:** významný taliansky literárny kritik a teoretik, novinár, odborník na stredovekú estetiku, semiológiu a filozofiu; prednášal na univerzite v Bologne.
-- **Z tvorby:** umelecké diela *Foucaultovo kyvadlo*, *Otvorené dielo*, *Traktát o všeobecnej semiotike*, *Dejiny krásy*, *Dejiny škaredosti*.
+- **Z tvorby:** román *Foucaultovo kyvadlo*; odborné práce *Otvorené dielo*, *Traktát o všeobecnej semiotike*, *Dejiny krásy*, *Dejiny škaredosti*.
 - **Pojem:** každý prečítaný text v nás zanechá utržok vynášaný do iného textu — poznanie je mechanizmus nachádzania nových vzťahov a chápania: „poznať" nás… každý text, každá kniha je znakom o iných znakoch… — **intertextualita** (U. Eco).
-- **Meno ruže (1980, román):** postmodernistický román je zložitou syntézou, ktorá prináša čitateľovi možnosť čítania na viacerých úrovniach: ako román historický, detektívny, psychologický, filozofický. Hľadanie príčin záhadných úmrtí v talianskom opátstve je aj hľadanie podstaty a zmyslu stredovekej kultúry (teologické spory, jazyk, dedičstvo znalostí, inklúzícia). Hlavná postava Vilém z Baskervillu mal predstavy filozofa **Vilíama z Ockamu** — františkánskeho stredovekého teológa; je autorom známej **Ockamovej britvy**.
+- **Meno ruže:** postmodernistický román (1980) je zložitou syntézou, ktorá prináša čitateľovi možnosť čítania na viacerých úrovniach: ako román historický, detektívny, psychologický, filozofický. Hľadanie príčin záhadných úmrtí v talianskom opátstve je aj hľadanie podstaty a zmyslu stredovekej kultúry (teologické spory, jazyk, dedičstvo znalostí, inkvizícia). Hlavná postava Viliam z Baskervillu má názory filozofa **Viliama z Ockamu** — františkánskeho stredovekého teológa, ktorý je autorom známej **Ockamovej britvy**.
 - **Ukážka 10** (preklad A. Ferencíková, 1980): dialóg Adsa a Wilhelma — hra s výkladom, biblická symbolika; úlohy: aké hriechy sa podľa ukážky dopúšťa Adso? prečo bolo zahraničné telesnej váhy v 14. storočí hriechom? hľadanie typické pre detektívny román; dvojité zápor; biblická symbolika; filozofický termín **Ockamova britva** a jej využitie v románe *Meno ruže*. > [!Overiť] Znenie niektorých úloh je v scan skrumážované.
 
 ## Pavel Vilikovský – postmoderné postupy v próze
@@ -166,7 +166,7 @@ Básnik, prozaik a literárny vedec (Ústav slovenskej literatúry SAV), syn spi
 
 ## Divadelné premeny po roku 1989 (súvis s postmodernou v divadle)
 
-- **Zlom:** koniec tvorby staršej generácie, stagnácia veľkých „kamenných divadiel“; transformácia niektorých menších divadiel na komerčné (napr. Astorka).
+- **Zlom:** koniec tvorby staršej generácie, stagnácia veľkých „kamenných divadiel“; transformácia niektorých menších divadiel na komerčné. > [!Overiť] Zápis tu ako príklad uvádzal Astorku, tá je však verejné umelecké divadlo Bratislavského kraja — príklad over v učebnici.
 - **Úspech neformálnych združení** (vznikajúcich už v 80. rokoch): napr. bratislavské divadlá **Stoka** či **GUnaGU**.
 - Výrazný žáner: **absurdná postmodernistická hra** (napr. Viliam Klimáček, Laco Kerata); pozoruhodné aj dramatizácie prozaických diel.
 
@@ -185,5 +185,5 @@ Básnik, prozaik a literárny vedec (Ústav slovenskej literatúry SAV), syn spi
 
 **Ivan Kolenič – *Jazda do pekiel 1900* (1990):** lyrická básnická skladba (uvedená na str. 173/175 ako začiatok nasledujúceho celku v zadanom rozsahu).
 - **Ivan Kolenič** (1965), narodený vo Zvolene; štúdium na Strednej umeleckopriemyselnej škole v Bratislave; rôzne povolania, neskôr literatúra a výtvarné umenie.
-- Z tvorby (podľa učebnice): zbierky básní *Prinesené búrkou*, *Pôvodné hry aristokracie*, *Na výslní*; prozaické diela *Mláť*, *Porušenie raja*, *Bájzbohom básneniu*, *Nožnice*.
+- Z tvorby (podľa učebnice): zbierky básní *Prinesené búrkou*, *Pôvabné hry aristokracie*, *Na výslní*; prozaické diela *Mlčať*, *Porušenie raja*, *Daj zbohom básneniu*, *Nožnice*.
 - **Pojem pri texte:** *road movie* – filmový žáner, v ktorom hlavná postava prekonáva vzdialenosti dopravným prostriedkom, uteká alebo hľadá. > [!Overiť] Súvislosť pojmu s dielom je v OCR naznačená stručne.

@@ -35,7 +35,7 @@ Dráma je **literárny druh**, ktorý je určený predovšetkým na **predvádza
 - **replika** – prehovor jednej postavy,
 - **dialóg** – rozhovor dvoch alebo viacerých postáv,
 - **monológ** – súvislý prejav jednej postavy,
-- **aside / odchodová poznámka** – poznámka alebo prehovor určený iba divákom, nie ostatným postavám,
+- **replika bokom (stranou, aparte)** – prehovor určený iba divákom, nie ostatným postavám,
 - **scénické poznámky** – autorove pokyny pre hercov, režiséra a scénu,
 - **konflikt** – stret protichodných záujmov, názorov alebo síl,
 - **expozícia** – úvodné predstavenie postáv, prostredia a situácie,

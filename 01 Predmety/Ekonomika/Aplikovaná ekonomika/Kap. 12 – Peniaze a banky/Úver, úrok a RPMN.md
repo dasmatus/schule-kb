@@ -63,7 +63,7 @@ n = počet splátok
 - p. a. - per annum - ročne
 - p. s. - per semestre - polročne
 - p. q. - per quartale - štvrťročne
-- p. m. - per mensen - mesačne
+- p. m. - per mensem - mesačne
 - p. d. - per diem - denne
 
 Ak je úrok uvedený bez akejkoľvek skratky, malo by ísť práve o ročný úrok.

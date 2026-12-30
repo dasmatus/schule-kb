@@ -4,18 +4,24 @@
 // Cards climb five compartments (I–V) when you answer them and fall back to I
 // when you don't; compartment n comes back after INTERVAL[n] days. A card is
 // asked either as ABCD or as a typed answer (src/components/Karticky/quiz.js),
-// and once answered it shows why: the place in the note the answer comes from
-// and, for a wrong pick, the question that pick answers. Answers pay or cost
+// and once answered it shows why: the reason (reasons.json, written in the
+// vault), the place in the note it comes from and, under every wrong option,
+// the question that option answers. Answers pay or cost
 // social credit
 // (credit.js) with a jingle (sound.js). Every day one maturita theme is the
 // téma dňa (daily.js): its questions as one round, worth a bonus once a day.
 // Progress lives in this browser only (localStorage).
-// Deck: scripts/build-vault.mjs.
+// The past external maturita tests are cards too: the text they ask about
+// stands beside the card with a yellow highlighter (Marker/Passage.jsx), the
+// options are the test's own, short answers are checked against NIVaM's key
+// (short.js), and every option says why it is wrong.
+// Deck: scripts/build-vault.mjs, scripts/ec-notes.mjs.
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import clsx from 'clsx';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import deck from '@site/src/data/leitner.json';
+import ecTests from '@site/src/data/ecms-sjl.json';
 import synonymGroups from '@site/src/data/synonyms.json';
 import Confetti from '@site/src/components/Karticky/Confetti';
 import {
@@ -28,14 +34,17 @@ import {
 } from '@site/src/components/Karticky/quiz';
 import { maskOption, sharedTerms } from '@site/src/components/Karticky/mask';
 import { synonymLookup } from '@site/src/components/Karticky/synonyms';
+import { markShort } from '@site/src/components/Karticky/short';
+import {
+  BOXES, INTERVAL, STORE, addDays, dayKey, moved, withDay,
+} from '@site/src/components/Karticky/box';
+import Passage from '@site/src/components/Marker/Passage';
+import { useMarks } from '@site/src/components/Marker/store';
 import styles from './karticky.module.css';
 
 const sameMeaning = synonymLookup(synonymGroups);
 
-const STORE = 'schule-kb:leitner:v1';
-const BOXES = [1, 2, 3, 4, 5];
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V'];
-const INTERVAL = { 1: 1, 2: 2, 3: 4, 4: 8, 5: 16 }; // days
 const SIZES = [10, 20, 50];
 const MODES = [
   { id: 'mix', label: 'Zmiešane', title: 'Nové a slabšie kartičky ABCD, zvládnutejšie písaním' },
@@ -47,9 +56,12 @@ const LETTERS = ['A', 'B', 'C', 'D'];
 const themeByCode = new Map(deck.themes.map((t) => [t.code, t]));
 const subjectOf = new Map(deck.themes.map((t) => [t.code, t.subject]));
 // a maturita theme is "E07 – Title"; a lesson note's title carries its own tag
-const themeLabel = (t) => (t.tag === t.code ? `${t.code} – ${t.title}` : t.title);
+const themeLabel = (t) => t.label ?? (t.tag === t.code ? `${t.code} – ${t.title}` : t.title);
 const cardsByTheme = new Map();
 for (const c of deck.cards) cardsByTheme.set(c.t, [...(cardsByTheme.get(c.t) ?? []), c]);
+// a past test's text and items, by theme code and by card id
+const ecTexts = new Map(ecTests.flatMap((t) => t.texts).map((t) => [t.id, t]));
+const ecItems = new Map(Array.from(ecTexts.values()).flatMap((t) => t.items).map((i) => [i.id, i]));
 
 // ------------------------------------------------------------ helpers
 
@@ -58,13 +70,6 @@ const karticiek = (n) => `${n} ${plural(n, 'kartička', 'kartičky', 'kartičiek
 const tem = (n) => `${n} ${plural(n, 'téma', 'témy', 'tém')}`;
 const dni = (n) => `${n} ${plural(n, 'deň', 'dni', 'dní')}`;
 
-function dayKey(d = new Date()) {
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-}
-function addDays(key, n) {
-  const [y, m, d] = key.split('-').map(Number);
-  return dayKey(new Date(y, m - 1, d + n));
-}
 function intervalLabel(box) {
   return box === 1 ? 'denne' : `o ${dni(INTERVAL[box])}`;
 }
@@ -103,6 +108,8 @@ function streakOf(days, today) {
 // Cards from more than one subject are mixed hard instead: every subject gets
 // its turn in each compartment and among the new cards, and the dealt cards
 // are asked so that no two of one subject come in a row while another is left.
+// A round of past tests only keeps each text's items together, in test order,
+// so a text is read once.
 function buildSession(cards, progress, today, size, { all = false } = {}) {
   const due = [];
   const fresh = [];
@@ -116,7 +123,11 @@ function buildSession(cards, progress, today, size, { all = false } = {}) {
   const order = mixed ? (list) => roundRobin(list, subjectOfCard) : shuffle;
   const byBox = BOXES.flatMap((b) => order(due.filter((c) => progress.cards[c.id].b === b)));
   const dealt = [...byBox, ...(mixed ? order(fresh) : fresh)].slice(0, size);
-  return (mixed ? spread(dealt, subjectOfCard) : dealt).map((c) => ({
+  const place = new Map(dealt.map((c) => c.t).reverse().map((t, i) => [t, -i])); // first turn of each text
+  const asked = mixed ? spread(dealt, subjectOfCard)
+    : dealt.every((c) => c.ec) ? dealt.sort((a, b) => place.get(a.t) - place.get(b.t) || ecItems.get(a.id).n - ecItems.get(b.id).n)
+      : dealt;
+  return asked.map((c) => ({
     card: c,
     retry: false,
     mode: pickMode(progress.mode, progress.cards[c.id]?.b ?? 0),
@@ -141,6 +152,11 @@ function countBoxes(cards, progress, today) {
 const option = (c, correct) => ({ html: c.a, masked: maskOption(c.a, sharedTerms(c)), correct, from: c });
 function makeView(item) {
   const { card } = item;
+  const ec = ecItems.get(card.id);
+  if (ec?.o) {
+    return { kind: 'choice', question: card.q, ec, options: shuffle(ec.o).map((o) => ({ html: o.h, masked: o.h, correct: Boolean(o.ok), why: o.why })) };
+  }
+  if (ec) return { kind: 'type', question: card.q, ec, accepted: ec.k };
   if (item.mode === 'choice') {
     const wrong = distractors(card, deck.cards, subjectOf);
     if (wrong.length === 3) {
@@ -197,33 +213,69 @@ function MiniBar({ counts, total }) {
   );
 }
 
-// Why the answer is what it is: the section of the note it comes from, and
-// for a wrong pick, the question that pick actually answers.
-function Why({ card, view, pick }) {
+// The reasons are a quarter of a megabyte, so they load after the page does.
+function useReasons() {
+  const [reasons, setReasons] = useState({});
+  useEffect(() => {
+    let live = true;
+    import('@site/src/data/reasons.json').then((m) => { if (live) setReasons(m.default); }, () => {});
+    return () => { live = false; };
+  }, []);
+  return reasons;
+}
+
+const placeOf = (c) => `${themeByCode.get(c.t).route}${c.w?.[1] ?? ''}`;
+
+// Why the answer is what it is, the section of the note it comes from and,
+// for a wrong pick, the note that pick comes from.
+function Why({ card, view, pick, reason }) {
   const theme = themeByCode.get(card.t);
   const picked = view.kind === 'choice' && pick != null && !view.options[pick].correct && view.options[pick].from;
-  const pickedTheme = picked && themeByCode.get(picked.t);
-  const where = (c, t) => `${t.route}${c.w?.[1] ?? ''}`;
   return (
     <div className={styles.why}>
       <span className={styles.whyLabel}>Prečo</span>
-      {picked && (
-        <p className={styles.whyWrong}>
-          <b>{LETTERS[pick]}</b> je odpoveď na inú otázku:{' '}
-          <Link to={where(picked, pickedTheme)}>
-            <span dangerouslySetInnerHTML={{ __html: picked.q }} />
-          </Link>
-          {' '}<small>({themeLabel(pickedTheme)}{picked.w && ` › ${picked.w[0]}`})</small>
-        </p>
-      )}
+      {reason && <p className={styles.whySource} dangerouslySetInnerHTML={{ __html: reason }} />}
       <p className={styles.whySource}>
-        Odpoveď stojí v poznámke{' '}
-        <Link to={where(card, theme)}>
+        V poznámke:{' '}
+        <Link to={placeOf(card)}>
           {themeLabel(theme)}{card.w && <> › <b>{card.w[0]}</b></>} ↗
         </Link>
+        {picked && <> · možnosť {LETTERS[pick]}: <Link to={placeOf(picked)}>{themeLabel(themeByCode.get(picked.t))} ↗</Link></>}
       </p>
     </div>
   );
+}
+
+// A wrong option is another card's answer: its reason is that card's question,
+// with the note's name when it comes from another one.
+function whyWrong(from, card) {
+  return (
+    <>
+      Patrí k otázke: <span dangerouslySetInnerHTML={{ __html: from.q }} />
+      {from.t !== card.t && ` (${themeLabel(themeByCode.get(from.t))})`}
+    </>
+  );
+}
+
+// The same for a past test's item: why the answer is right (each wrong option
+// says why on its own line), which theme covers it, where the note has it.
+function WhyEc({ ec, theme }) {
+  return (
+    <div className={styles.why}>
+      <span className={styles.whyLabel}>Prečo</span>
+      <p className={styles.whySource} dangerouslySetInnerHTML={{ __html: ec.e }} />
+      <p className={styles.whySource}>
+        {ec.ev.length > 0 && <>Miesto v ukážke je podčiarknuté zelenou. </>}
+        {ec.th && <>Téma: <Link to={ec.th[1]}>{ec.th[0]} ↗</Link> · </>}
+        <Link to={theme.route}>{themeLabel(theme)} ↗</Link>
+      </p>
+    </div>
+  );
+}
+
+function EcPassage({ text, evidence }) {
+  const [marks, setMarks] = useMarks(text.id);
+  return <Passage className={styles.passage} title={`Ukážka ${text.k} – ${text.title}`} html={text.html} marks={marks} onMarks={setMarks} evidence={evidence} />;
 }
 
 // The score as a stamp: the number, the rank, and below zero the date.
@@ -290,6 +342,7 @@ export default function Karticky() {
   const [session, setSession] = useState(null);
   const [bump, setBump] = useState(null);
   const [party, setParty] = useState({ burst: 0, size: 'big' });
+  const reasons = useReasons();
   const today = dayKey();
   const daily = useMemo(() => {
     // maturita themes only: a lesson note is not a "téma"
@@ -341,12 +394,19 @@ export default function Karticky() {
   }, [daily, start]);
 
   // /karticky?tema=E07 (the link under every theme's questions) starts that
-  // theme, /karticky?tema=dnes the téma dňa
+  // theme, /karticky?tema=dnes the téma dňa, /karticky?tema=EC26 a whole past test
   useEffect(() => {
     if (!progress || startedFromUrl.current) return;
     startedFromUrl.current = true;
     const code = new URLSearchParams(window.location.search).get('tema');
     if (code?.toLowerCase() === 'dnes') { startDaily(); return; }
+    const test = code && ecTests.find((t) => t.set === code.toUpperCase());
+    if (test) {
+      const all = test.texts.flatMap((t) => cardsByTheme.get(t.id));
+      const c = countBoxes(all, progress, today);
+      start(all, `EČ zo slovenčiny ${test.year}`, { size: all.length, all: c.due + c.fresh === 0 });
+      return;
+    }
     const theme = code && (themeByCode.get(code) ?? themeByCode.get(code.toUpperCase()));
     if (!theme) return;
     const cards = cardsByTheme.get(theme.code);
@@ -375,9 +435,10 @@ export default function Karticky() {
     let box = prev?.b ?? 1;
     const nextProgress = { ...progress };
     if (!retry) {
-      box = known ? Math.min(5, (prev ? prev.b : 1) + 1) : 1;
-      nextProgress.cards = { ...progress.cards, [card.id]: { b: box, d: addDays(today, INTERVAL[box]) } };
-      nextProgress.days = progress.days.includes(today) ? progress.days : [...progress.days.slice(-60), today];
+      const next = moved(prev, known, today);
+      box = next.b;
+      nextProgress.cards = { ...progress.cards, [card.id]: next };
+      nextProgress.days = withDay(progress.days, today);
       setBump(box);
       setTimeout(() => setBump(null), 450);
     }
@@ -428,7 +489,10 @@ export default function Karticky() {
       const { card } = s.queue[s.index];
       let result;
       if (!typed) result = { known: false, empty: true };
-      else {
+      else if (s.view.ec) {
+        const r = markShort(s.view.ec, typed);
+        result = { known: r.known, suggested: r.known, spelling: r.spelling, full: r.known };
+      } else {
         const r = scoreTyped(typed, card.a, sameMeaning);
         result = {
           known: r.known, suggested: r.known, score: r.score, hits: r.hits, near: r.near, synonyms: r.synonyms,
@@ -521,6 +585,7 @@ export default function Karticky() {
     const { view, phase, result } = session;
     const checked = phase === 'checked';
     const target = checked ? (result.known ? up : 1) : null;
+    const text = ecTexts.get(theme.code);
     main = (
       <div className={styles.session}>
         <div className={styles.sessionHead}>
@@ -545,6 +610,9 @@ export default function Karticky() {
         </div>
         <div className={styles.progress}><span style={{ width: `${(done / total) * 100}%` }} /></div>
 
+        <div className={clsx(text && styles.split)}>
+        {text && <EcPassage key={text.id} text={text} evidence={checked ? view.ec.ev : undefined} />}
+        <div>
         <div className={styles.stage}>
           {session.flash && (
             <span
@@ -592,6 +660,8 @@ export default function Karticky() {
                           >
                             <span className={styles.letter}>{LETTERS[i]}</span>
                             <span className={styles.optionText} dangerouslySetInnerHTML={{ __html: checked ? o.html : o.masked }} />
+                            {checked && !o.correct && o.from && <span className={styles.optionWhy}>{whyWrong(o.from, current.card)}</span>}
+                            {checked && o.why && <span className={styles.optionWhy} dangerouslySetInnerHTML={{ __html: o.why }} />}
                           </button>
                         </li>
                       ))}
@@ -632,6 +702,8 @@ export default function Karticky() {
                           ? (result.known ? 'Správne!' : 'Vedľa.')
                           : result.empty
                             ? 'Nevadí, tu je odpoveď.'
+                            : view.ec
+                              ? (result.known ? 'Správne!' : result.spelling ? 'Skoro. Tu sa počíta aj presný pravopis a tvar.' : 'Kľúč túto odpoveď neuznáva.')
                             : `${result.suggested ? 'Dobré' : 'Málo'} – trafil si ${Math.round(result.score * 100)} % kľúčových slov${
                               result.synonyms ? ` (${result.synonyms} ${result.synonyms === 1 ? 'synonymom' : 'synonymami'})` : ''}.`}
                       </p>
@@ -641,9 +713,10 @@ export default function Karticky() {
                             className={styles.answer}
                             dangerouslySetInnerHTML={{ __html: result.hits ? markAnswer(current.card.a, result.hits, result.near) : current.card.a }}
                           />
+                          {view.ec?.k.length > 1 && <p className={styles.accepted}>Kľúč uznáva aj: {view.ec.k.slice(1).join(' · ')}</p>}
                         </div>
                       )}
-                      <Why card={current.card} view={view} pick={session.pick} />
+                      {view.ec ? <WhyEc ec={view.ec} theme={theme} /> : <Why card={current.card} view={view} pick={session.pick} reason={reasons[current.card.id]} />}
                     </div>
                   )}
                 </>
@@ -701,6 +774,8 @@ export default function Karticky() {
           {checked && <><kbd>Enter</kbd> ďalej · </>}
           <kbd>Esc</kbd> koniec
         </p>
+        </div>
+        </div>
 
         <Shelf counts={counts} total={scopeCards.length} highlight={target} bump={bump} />
       </div>
@@ -761,7 +836,8 @@ export default function Karticky() {
             Kontrolné otázky z maturitných tém a otázky a pojmy z poznámok zo všetkých predmetov (aj NetAcad) ako
             kartičky. Odpovedáš výberom zo štyroch možností alebo napíšeš odpoveď; po odpovedi uvidíš, prečo je to
             tak a kde to stojí v poznámkach. Čo vieš, ide o priehradku vyššie a vráti sa neskôr; čo nevieš, padá späť do prvej.
-            Za každú odpoveď dostaneš alebo stratíš sociálny kredit (ABCD ±10, písanie +20/−15, séria a čisté
+            Otázky z externej maturity zo slovenčiny majú pri sebe ukážku so žltým zvýrazňovačom a vždy vlastné
+            možnosti z testu. Za každú odpoveď dostaneš alebo stratíš sociálny kredit (ABCD ±10, písanie +20/−15, séria a čisté
             kolo bonus). Pokrok sa ukladá len v tomto prehliadači.
           </p>
         </header>
@@ -792,7 +868,7 @@ export default function Karticky() {
               className={styles.primary}
               onClick={() => start(selectedCards, progress.selected.length === 1
                 ? themeLabel(themeByCode.get(progress.selected[0]))
-                : `Vybrané: ${progress.selected.map((c) => themeByCode.get(c).tag).join(', ')}`, { all: !pickedReady })}
+                : `Vybrané: ${Array.from(new Set(progress.selected.map((c) => themeByCode.get(c).tag))).join(', ')}`, { all: !pickedReady })}
             >
               Začať · {tem(progress.selected.length)} · {karticiek(Math.min(progress.size, pickedReady || selectedCards.length))}
             </button>
@@ -886,7 +962,7 @@ export default function Karticky() {
 
   return (
     <Layout title="Kartičky" description="Leitnerova krabica z kontrolných otázok maturitných tém a poznámok zo všetkých predmetov">
-      <main className={styles.page}>{main}</main>
+      <main className={clsx(styles.page, session && current?.card.ec && styles.pageWide)}>{main}</main>
       <Confetti burst={party.burst} size={party.size} />
     </Layout>
   );

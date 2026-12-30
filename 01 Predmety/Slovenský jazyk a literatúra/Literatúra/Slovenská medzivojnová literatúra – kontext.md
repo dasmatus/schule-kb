@@ -22,7 +22,7 @@ Vznik prvej Československej republiky znamenal pre slovenskú literatúru radik
 
 - **Geopolitická zmena:** Na rozdiel od priemyselne vyspelej západnej Európy (Francúzsko, UK), Slovensko po rozpade Rakúsko-Uhorska riešilo primárne budovanie vlastnej štátnosti.
 - **Kultúrna emancipácia:** Vznik ČSR v roku 1918 priniesol slobodu prejavu, používanie vlastného jazyka, štátne [[symbol|symboly]] a rozvoj školstva.
-- **Intelektuálny deficit:** Pred vznikom ČSR neexistovali slovenské stredné školy, čo spôsobilo extrémny nedostatok domácej inteligencie.
+- **Intelektuálny deficit:** V čase vzniku ČSR neexistovali slovenské stredné školy (gymnáziá v Revúcej, Martine a Kláštore pod Znievom boli zatvorené v rokoch 1874 – 1875), čo spôsobilo extrémny nedostatok domácej inteligencie.
 - **Literárny pluralizmus:** V medzivojnovom období nastáva rozmach smerov. V poézii dominuje vitalizmus, v próze sa presadzuje expresionizmus, naturalizmus a realizmus.
 
 **2. Literárne smery v medzivojnovej próze**
@@ -54,7 +54,7 @@ Román je rozsiahly epický žáner písaný prózou s viacerými dejovými lín
 | **Sociálny** | Zameraný na vrstvy (šľachtický, rytiersky, mestský, dedinský, proletársky). |
 | **Psychologický** | Dôraz na vnútro hrdinu a sentimentálne prežívanie. |
 | **Utopistický** | Predstavy o dokonalej, ale nedosiahnuteľnej spoločnosti. |
-| **Pikareský** | Parodický román s komickým hrdinom (napr. Don Quijote). |
+| **Pikareskný** | Putovanie prefíkaného hrdinu naprieč spoločnosťou (napr. Lazarillo z Tormesu). |
 | **Dievčenský** | Určený dospievajúcim dievčatám, zameraný na citovú stránku [ |
 | **Nový román** | Neguje základné princípy epiky (dej, postavy), vyzdvihuje dialóg a podtext |
 

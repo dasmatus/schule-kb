@@ -20,7 +20,7 @@ tags:
 > [!info] Obdobie
 > [[Realizmus|slovenský realizmus]]
 
-Božena Slančíková-Timrava (1867 – 1951) je najkritickejšia autorka slovenského [[Realizmus|realizmu]]. Poviedka [[Ťapákovci]] kritizuje lenivosť a zápecníctvo, [[novela]] Skon Paľa Ročku zosmiešňuje staromládenectvo a [[novela]] Hrdinovia zachytáva vytriezvenie z ilúzií o hrdinstve počas 1. svetovej vojny.
+Božena Slančíková-Timrava (1867 – 1951) je najkritickejšia autorka slovenského [[Realizmus|realizmu]]. Poviedka [[Ťapákovci]] kritizuje lenivosť a zápecníctvo, [[novela]] Skon Paľa Ročku zachytáva umierajúceho gazdu, ktorý si pred smrťou uvedomí, čo je v živote a v manželstve dôležité, a [[novela]] Hrdinovia zachytáva vytriezvenie z ilúzií o hrdinstve počas 1. svetovej vojny.
 
 ## Súvisí
 

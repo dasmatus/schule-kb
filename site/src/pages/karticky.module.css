@@ -994,7 +994,7 @@
   flex: 1;
 }
 
-/* why: where the answer comes from, and what a wrong pick answers */
+/* why: the reason, and where the answer comes from */
 
 .why {
   margin-top: 0.6rem;
@@ -1014,22 +1014,8 @@
   color: var(--ink-soft);
 }
 
-.whyWrong,
 .whySource {
   margin: 0.2rem 0 0;
-}
-
-.whyWrong {
-  color: var(--miss);
-}
-
-.whyWrong a {
-  color: inherit;
-  text-decoration: underline;
-}
-
-.whyWrong small {
-  color: var(--ink-soft);
 }
 
 .reference {
@@ -1207,6 +1193,57 @@
 
 .summaryActions {
   margin-top: 1.5rem;
+}
+
+/* ---------- past tests: the text beside the card ---------- */
+
+.pageWide { max-width: 82rem; }
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.passage {
+  position: sticky;
+  top: calc(var(--ifm-navbar-height) + 1rem);
+  max-height: calc(100vh - var(--ifm-navbar-height) - 2rem);
+}
+
+.split .question { font-size: clamp(1.1rem, 2vw, 1.3rem); text-wrap: pretty; }
+
+.question :global(.ec-quote) {
+  display: block;
+  margin-top: 0.5rem;
+  padding-left: 0.8rem;
+  border-left: 3px solid var(--paper-edge);
+  font-size: 0.95em;
+}
+
+.option:has(.optionWhy) { flex-wrap: wrap; row-gap: 0.1rem; }
+.optionDim:has(.optionWhy) { opacity: 0.85; } /* the reason is there to be read */
+.option:has(.optionWhy) .optionText { flex: 1; }
+
+.optionWhy {
+  flex: 0 0 100%;
+  padding-left: 2.35rem;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+
+.accepted {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 996px) {
+  .split { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .passage { position: static; max-height: 45vh; }
 }
 
 /* ---------- small screens & motion ---------- */

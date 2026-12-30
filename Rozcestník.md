@@ -22,6 +22,8 @@ aktualizované: 2026-12-30
 - [[Oficiálne požiadavky (ŠPÚ)]] — cieľové požiadavky a odkazy na zdroje
 - [[Zoznam tém – literatúra]] — 35 tém, všetky vypracované
 - [[Zoznam tém – slovenský jazyk]] — 30 tém, všetky vypracované
+- Externá časť zo slovenčiny: [[EČ SJL 2026]] · [[EČ SJL 2025]] ·
+  [[EČ SJL 2024]] — ukážky, úlohy a ku každej **prečo**; na webe aj ako kartičky
 - [[Zoznam tém – ekonomika]] — 33 tém, všetky vypracované
 - [[Zoznam tém – anglický jazyk]] — 30 tém, všetky vypracované
   (zoznam je odvodený zo zdrojov, nie od predmetovej komisie — pozri

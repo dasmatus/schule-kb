@@ -35,7 +35,7 @@ Cieľ modulu *Nebezpečenstvo*: pochopiť aktérov hrozieb, „vojnové príbehy
 
 Dokument uvádza tri typy dopadov:
 
-- **Unesené osoby** — kybernetický útok môže ohroziť aj bezpečnosť ľudí.
+- **Unesené osoby** — útočník prevezme účty a údaje obete, napr. cez falošnú otvorenú Wi-Fi.
 - **Vykúpené spoločnosti** — vydieranie (ransomware) a odstavenie prevádzky.
 - **Cielené národy** — útoky motivované politikou a národnou bezpečnosťou.
 

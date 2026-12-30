@@ -19,7 +19,7 @@ tags:
 
 - Výkon ekonomiky meria **HDP** (výdavkovo C + I + G + NX); skutočný rast ukazuje **reálny** HDP. Slovensko 2025: 136,8 mld. €, spotreba domácností ~59 %
 - Ekonomika sa vyvíja v cykloch: expanzia – vrchol – recesia – dno; Slovensko malo recesiu 2009 (−5,5 %) a 2020 (−2,6 %)
-- **Inflácia** = rast cenovej hladiny; meria sa CPI/HICP; príčiny dopytové, nákladové, peňažné a očakávania; Slovensko 2022–23 nad 11 %
+- **Inflácia** = rast cenovej hladiny; meria sa CPI/HICP; príčiny dopytové, nákladové, peňažné a očakávania; Slovensko 2022–23 nad 10 %
 - Inflácia škodí ľuďom s pevným príjmom a sporiteľom, pomáha dlžníkom; rozhoduje **reálny** úrok
 - **Nezamestnanosť** = nezamestnaní / pracovná sila; druhy frikčná, štrukturálna, cyklická, sezónna; Slovensko 2025: 5,4 % s veľkými regionálnymi rozdielmi
 - AD a AS určujú HDP a cenovú hladinu; šok ponuky spôsobuje **stagfláciu**

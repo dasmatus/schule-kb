@@ -330,8 +330,9 @@ Dióda usmerňuje; jednocestný usmerňovač využije jednu polvlnu, mostíkový
 > (stmievače, regulácia motorov).
 
 > [!question]- Ako funguje tranzistor ako spínač?
-> Malý prúd bázy (BJT) alebo napätie na gate (MOSFET) otvorí tranzistor do
-> saturácie a cez kolektor tečie veľký prúd záťaže. Bez riadenia je zatvorený.
+> Malý prúd bázy otvorí BJT do saturácie a záťaž napája prúd kolektorom.
+> Napätie na gate otvorí MOSFET do lineárnej (odporovej) oblasti a prúd tečie
+> cez drain. Bez riadenia je tranzistor zatvorený.
 
 > [!question]- Aký je rozdiel medzi termistorom NTC, PTC a varistorom?
 > NTC: odpor s teplotou klesá (meranie teploty). PTC: odpor s teplotou rastie

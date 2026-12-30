@@ -21,8 +21,8 @@ tags:
 - Výsledkom je:
     - deformácia
     - zmena pohybového stavu
-- Vzájomný styk telies sa môže uskutočniť:
-    - Vzájomným stzkom telies
+- Vzájomné pôsobenie telies sa môže uskutočniť:
+    - Priamym stykom telies
     - Prostredníctvom fyz. polí
 - Sila
     - Značka F

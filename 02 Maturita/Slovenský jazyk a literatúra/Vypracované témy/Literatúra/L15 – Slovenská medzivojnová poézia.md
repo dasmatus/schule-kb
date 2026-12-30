@@ -137,8 +137,10 @@ Vznik prvej ČSR v roku 1918 dal slovenskej kultúre slobodu, ktorú medzivojnov
 > štylizáciou, vracal sa k spoločenskej funkcii (proti fašizmu).
 
 > [!question]- Aké sú znaky angažovanej poézie DAV-u?
-> Straníckosť, ľudovosť, typizácia, idealizovaný hrdina, triedny boj;
-> Novomeský – Slúžka (sociálna balada).
+> Ľavicová angažovanosť, sociálna téma, triedny boj, zrozumiteľnosť pre ľud;
+> Novomeský ju spája s poetizmom – Slúžka (sociálna balada). Straníckosť,
+> typizácia a idealizovaný hrdina sú znaky socialistického realizmu, ku
+> ktorému táto poézia smerovala neskôr.
 
 > [!question]- Čo je oxymoron a paradox? Uveď príklad.
 > Oxymoron – spojenie protichodných výrazov („horiace ľady“). Paradox –

@@ -141,7 +141,7 @@ Príklady: prosba → \[prozba\] | mužský → \[mušský\] | súd → \[súd\]
 
 Pravidlo: za sebou nemôžu nasledovať dve dlhé [[slabika|slabiky]]. Výnimky:
 
-- Podstatné mená: výhier, hrádzí, horárí, lístie
+- Podstatné mená: výhier, hrádzí, horární, lístie
 - Prídavné mená: vzor páví
 - Zámená so časticami: niečí, ktoviekým, bárským
 - Slovesá: chvália, ľúbia, zvážnieť, vytriezvieť, chválievať

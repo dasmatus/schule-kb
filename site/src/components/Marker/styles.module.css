@@ -1,0 +1,109 @@
+/* A test's text on paper, with a yellow highlighter. */
+
+.passage {
+  --marker: rgb(255 221 0 / 0.62);
+  --found: #2e7d4f;
+  --line: rgb(35 33 28 / 0.25);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: #fffdf7;
+  color: #23211c;
+  border: 1px solid #e9e2d0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+[data-theme='dark'] .passage {
+  --marker: rgb(255 208 0 / 0.38);
+  --found: #6fcf97;
+  --line: rgb(236 231 218 / 0.25);
+  background: #26251f;
+  color: #ece7da;
+  border-color: #3a382f;
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.8rem;
+  padding: 0.4rem 0.8rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.85rem;
+}
+
+.title {
+  flex: 1 1 10rem;
+  font-weight: 700;
+}
+
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.pen,
+.clear {
+  font: inherit;
+  font-size: 0.8rem;
+  color: inherit;
+  background: none;
+  border: 1px solid transparent;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pen { border-color: var(--line); }
+.pen::before {
+  content: '';
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  margin-right: 0.4em;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+.penOn { font-weight: 600; background: var(--marker); }
+.penOn::before { background: #ffdd00; }
+
+.clear { padding: 0.2rem 0; text-decoration: underline; opacity: 0.75; }
+.clear:hover { opacity: 1; }
+
+.body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 0.9rem 1.1rem 1.2rem;
+  font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, serif;
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.body p,
+.body ul,
+.body ol { margin: 0 0 0.8rem; }
+
+.bodyOn { cursor: text; }
+.bodyOn::selection,
+.bodyOn ::selection { background: var(--marker); }
+
+.body mark {
+  background: var(--marker);
+  color: inherit;
+  padding: 0.1em 0;
+  border-radius: 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.bodyOn mark { cursor: pointer; }
+
+.body :global(.evidence) {
+  text-decoration: underline 3px var(--found);
+  text-underline-offset: 3px;
+  text-decoration-skip-ink: none;
+}

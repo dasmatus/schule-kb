@@ -77,8 +77,8 @@ ale oveľa rýchlejšie).
   **generovanie tepla** (viac tepla = chyby).
 - **FSB** (predná zbernica) spája CPU so severným mostíkom. Frekvencia CPU
   vzniká ako FSB × multiplikátor: napr. 3200 MHz = 400 MHz × 8.
-- **32-bit vs. 64-bit:** 64-bitový CPU spracuje viac inštrukcií za takt
-  a podporí viac pamäte; musia ho podporovať aj OS a aplikácie.
+- **32-bit vs. 64-bit:** 64-bitový CPU má širšie registre a podporí viac ako 4 GB pamäte;
+  musia ho podporovať aj OS a aplikácie.
 - Chladenie je **vzduchové** alebo **kvapalinové**, vždy s chladičom a
   ventilátorom. Procesor je jedna z najdrahších a najcitlivejších súčiastok.
 
@@ -138,7 +138,7 @@ x16** (od najkratšieho po najdlhší). Grafické karty často potrebujú
 Pamäťové karty sa používajú vo fotoaparátoch, telefónoch, tabletoch a
 prehrávačoch:
 
-- **SD** — až 2 TB, fotoaparáty, MP3, notebooky.
+- **SD** — SDXC do 2 TB, novšie SDUC do 128 TB; fotoaparáty, MP3, notebooky.
 - **microSD** — najmenšia verzia, telefóny a tablety.
 - **miniSD** — medzi SD a microSD, staršie mobilné telefóny.
 - **CompactFlash** — starší, ale rýchly formát, bežne do 128 GB, videokamery.

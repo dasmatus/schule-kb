@@ -30,13 +30,13 @@ tags:
   - **Motívy:** hraničná situácia, blízkosť smrti, samota, odcudzenie, strach, pocit marnosti, zistenie „to je lož!“ (život sa ukazuje ako konečný). Telo sa stáva cudzie („akoby to bolo telo niekoho iného“), predmety nadobúdajú nezvyčajný vzhľad.
 - **Dielo *S vylúčením verejnosti* (*Huis clos*, 1944, existenciálna dráma):**
   - **Prostredie:** „Peklo“ – salón druhého cisárstva bez zrkadiel, tri kreslá, busta, zvonček, nôž. Jednota miesta, času, deja.
-  - **Postavy:** Joseph Garcin (novinár, pacifista obvinený zo zbabelosti/dezertérstva), Inès Serrano (rozvrátila manželstvo priateľky, spáchala samovraždu), Estelle Rigault (erotomanka, zabila vlastné dieťa).
+  - **Postavy:** Joseph Garcin (novinár, pacifista obvinený zo zbabelosti/dezertérstva), Inès Serrano (rozvrátila vzťah svojho bratranca a Florence; Florence v noci pustila plyn a zahynuli obe), Estelle Rigault (erotomanka, zabila vlastné dieťa).
   - **Myšlienka:** „Peklo sú tí druhí.“ Kat nie je prítomný fyzicky – postavy sa navzájom mučia pohľadom, názorom, potrebou byť druhým potvrdené. Strácajú možnosť činu (už sú „doprojektované“). „Nikdy nebude noc.“ Komunikácia sa mení na manipuláciu a vzájomné mučenie.
 
 ## [[Leopold Lahola]] (1918 – 1968)
 
 - **Život:** Narodený v Prešove, židovského pôvodu. Počas 2. svetovej vojny nútené prerušenie štúdia, deportovaný do pracovného tábora v Novákoch, neskôr bojovník SNP, zranený, filmový režisér a scenárista. Po straníckej kritike drámy *Atentát* (1949) emigroval (Izrael, Nemecko), neskôr sa vrátil na Slovensko.
-- **Tvorba:** *Posledná vec* (zbierka noviel), drámy (*Bezvetrie v Zuele*, *Štyri strany sveta*, *Atentát*, *Inferno*), scenáre (*Biela tma*, *Vápené diery*, *Sladký čas Kalimagdory*).
+- **Tvorba:** *Posledná vec* (zbierka noviel), drámy (*Bezvetrie v Zuele*, *Štyri strany sveta*, *Atentát*, *Inferno*), scenáre (*Biela tma*, *Vlčie diery*, *Sladký čas Kalimagdory*).
 - **Novela *Vtáčí spev* (1949):**
   - **Situácia:** Židovský advokát Július Vogel sa vracia domov v čase perzekúcie. Zastavia ho vojaci, nútia ho „obhajovať svoje meno“ – vyliezť na strom a spievať ako vták. 
   - **Motívy:** ponižovanie, zverstvo, úloha pasívneho diváka, mlčanie okolia, strata dôstojnosti, absurdnosť nenávisti. Záver – Vogel zoskočí/zrúti sa z konára, keď sa mu prikáže odísť „spokojne domov“; vrabce sa rozchvália vreskom.

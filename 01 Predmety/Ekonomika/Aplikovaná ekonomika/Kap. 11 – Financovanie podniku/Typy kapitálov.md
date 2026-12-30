@@ -27,7 +27,7 @@ tags:
 
 **Vlastný kapitál** má podobu:
 - **základného kapitálu** - v kapitálových spoločnostiach (s. r. o., a. s.) sa tvorí povinne. Tvoria ho peňažné a nepeňažné vklady spoločníkov (s. r. o.) alebo vydané akcie pre akcionárov (a. s.),
-- **kapitálových fondov** – iba v akciovej spoločnosti (napríklad emisné ážio ako rozdiel medzi skutočne dosiahnutou predajnou cenu akcií a ich menovitou hodnotou),
+- **kapitálových fondov** – v kapitálových spoločnostiach: v s. r. o. z príspevkov spoločníkov, v a. s. z emisie akcií (emisné ážio ako rozdiel medzi skutočne dosiahnutou predajnou cenu akcií a ich menovitou hodnotou),
 - **fondov zo zisku** – tie sa tvoria povinne zo zákona na preklenutie menej priaznivého obdobia v podnikaní,
 - **nerozdeleného zisku** – zostáva firme po vytvorení fondov zo zisku a po vyplatení zakladateľov (podiely zo zisku, dividendy).
 **Cudzí kapitál** má najčastejšie podobu:

@@ -7,7 +7,7 @@ import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import routes from '@site/src/data/routes.json';
 import { DATES, PASS_EC, SOURCES } from './data';
-import MockExam from './MockExam';
+import MockExam, { EcLinks } from './MockExam';
 import { daysUntil, fmtPct, prettyDate } from './score';
 import styles from './styles.module.css';
 
@@ -85,7 +85,8 @@ function Blocks({ blocks }) {
   );
 }
 
-export default function SubjectPage({ subject }) {
+// ec: the past tests with texts and explanations, where the vault has them
+export default function SubjectPage({ subject, ec }) {
   return (
     <Layout title={`Externá maturita – ${subject.title}`} description={subject.blurb}>
       <main className={styles.page}>
@@ -97,7 +98,7 @@ export default function SubjectPage({ subject }) {
           <Countdown dateId={subject.date} />
         </header>
 
-        <MockExam subject={subject} />
+        <MockExam subject={subject} ec={ec} />
 
         <div className={styles.columns}>
           <Facts title="Externá časť (test)" rows={subject.facts} />
@@ -148,6 +149,7 @@ export default function SubjectPage({ subject }) {
                   <a href={t.test} target="_blank" rel="noopener noreferrer">test</a>
                   {t.audio && <a href={t.audio} target="_blank" rel="noopener noreferrer">nahrávka</a>}
                   <a href={t.key} target="_blank" rel="noopener noreferrer">kľúč</a>
+                  <EcLinks ec={ec} year={t.year} />
                 </span>
               </li>
             ))}
