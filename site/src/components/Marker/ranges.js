@@ -44,13 +44,13 @@ export function paint(html, marks = [], evidence = []) {
   if (!marks.length && !evidence.length) return html;
   const cuts = Array.from(new Set([...marks, ...evidence].flat())).sort((x, y) => x - y);
   let at = 0;
-  return html.replace(TOKEN, (all, tag, entity, text) => {
-    if (tag) return tag;
+  let out = '';
+  for (const [, tag, entity, text] of html.matchAll(TOKEN)) {
+    if (tag) { out += tag; continue; }
     const from = at;
     at += entity ? 1 : text.length;
-    if (!entity && !text.trim()) return text; // the line break between two blocks
+    if (!entity && !text.trim()) { out += text; continue; } // the line break between two blocks
     const stops = [from, ...cuts.filter((c) => c > from && c < at), at];
-    let out = '';
     for (let i = 0; i + 1 < stops.length; i++) {
       let piece = entity ?? text.slice(stops[i] - from, stops[i + 1] - from);
       const m = covering(marks, stops[i]);
@@ -58,6 +58,6 @@ export function paint(html, marks = [], evidence = []) {
       if (m >= 0) piece = `<mark data-mark="${m}">${piece}</mark>`;
       out += piece;
     }
-    return out;
-  });
+  }
+  return out;
 }
