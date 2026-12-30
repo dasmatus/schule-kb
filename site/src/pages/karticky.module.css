@@ -994,7 +994,7 @@
   flex: 1;
 }
 
-/* why: where the answer comes from, and what a wrong pick answers */
+/* why: the reason, and where the answer comes from */
 
 .why {
   margin-top: 0.6rem;
@@ -1014,22 +1014,8 @@
   color: var(--ink-soft);
 }
 
-.whyWrong,
 .whySource {
   margin: 0.2rem 0 0;
-}
-
-.whyWrong {
-  color: var(--miss);
-}
-
-.whyWrong a {
-  color: inherit;
-  text-decoration: underline;
-}
-
-.whyWrong small {
-  color: var(--ink-soft);
 }
 
 .reference {

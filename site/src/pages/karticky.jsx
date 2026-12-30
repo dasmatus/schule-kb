@@ -4,8 +4,9 @@
 // Cards climb five compartments (I–V) when you answer them and fall back to I
 // when you don't; compartment n comes back after INTERVAL[n] days. A card is
 // asked either as ABCD or as a typed answer (src/components/Karticky/quiz.js),
-// and once answered it shows why: the place in the note the answer comes from
-// and, for a wrong pick, the question that pick answers. Answers pay or cost
+// and once answered it shows why: the reason (reasons.json, written in the
+// vault), the place in the note it comes from and, under every wrong option,
+// the question that option answers. Answers pay or cost
 // social credit
 // (credit.js) with a jingle (sound.js). Every day one maturita theme is the
 // téma dňa (daily.js): its questions as one round, worth a bonus once a day.
@@ -212,32 +213,47 @@ function MiniBar({ counts, total }) {
   );
 }
 
-// Why the answer is what it is: the section of the note it comes from, and
-// for a wrong pick, the question that pick actually answers.
-function Why({ card, view, pick }) {
+// The reasons are a quarter of a megabyte, so they load after the page does.
+function useReasons() {
+  const [reasons, setReasons] = useState({});
+  useEffect(() => {
+    let live = true;
+    import('@site/src/data/reasons.json').then((m) => { if (live) setReasons(m.default); }, () => {});
+    return () => { live = false; };
+  }, []);
+  return reasons;
+}
+
+const placeOf = (c) => `${themeByCode.get(c.t).route}${c.w?.[1] ?? ''}`;
+
+// Why the answer is what it is, the section of the note it comes from and,
+// for a wrong pick, the note that pick comes from.
+function Why({ card, view, pick, reason }) {
   const theme = themeByCode.get(card.t);
   const picked = view.kind === 'choice' && pick != null && !view.options[pick].correct && view.options[pick].from;
-  const pickedTheme = picked && themeByCode.get(picked.t);
-  const where = (c, t) => `${t.route}${c.w?.[1] ?? ''}`;
   return (
     <div className={styles.why}>
       <span className={styles.whyLabel}>Prečo</span>
-      {picked && (
-        <p className={styles.whyWrong}>
-          <b>{LETTERS[pick]}</b> je odpoveď na inú otázku:{' '}
-          <Link to={where(picked, pickedTheme)}>
-            <span dangerouslySetInnerHTML={{ __html: picked.q }} />
-          </Link>
-          {' '}<small>({themeLabel(pickedTheme)}{picked.w && ` › ${picked.w[0]}`})</small>
-        </p>
-      )}
+      {reason && <p className={styles.whySource} dangerouslySetInnerHTML={{ __html: reason }} />}
       <p className={styles.whySource}>
-        Odpoveď stojí v poznámke{' '}
-        <Link to={where(card, theme)}>
+        V poznámke:{' '}
+        <Link to={placeOf(card)}>
           {themeLabel(theme)}{card.w && <> › <b>{card.w[0]}</b></>} ↗
         </Link>
+        {picked && <> · možnosť {LETTERS[pick]}: <Link to={placeOf(picked)}>{themeLabel(themeByCode.get(picked.t))} ↗</Link></>}
       </p>
     </div>
+  );
+}
+
+// A wrong option is another card's answer: its reason is that card's question,
+// with the note's name when it comes from another one.
+function whyWrong(from, card) {
+  return (
+    <>
+      Patrí k otázke: <span dangerouslySetInnerHTML={{ __html: from.q }} />
+      {from.t !== card.t && ` (${themeLabel(themeByCode.get(from.t))})`}
+    </>
   );
 }
 
@@ -326,6 +342,7 @@ export default function Karticky() {
   const [session, setSession] = useState(null);
   const [bump, setBump] = useState(null);
   const [party, setParty] = useState({ burst: 0, size: 'big' });
+  const reasons = useReasons();
   const today = dayKey();
   const daily = useMemo(() => {
     // maturita themes only: a lesson note is not a "téma"
@@ -643,6 +660,7 @@ export default function Karticky() {
                           >
                             <span className={styles.letter}>{LETTERS[i]}</span>
                             <span className={styles.optionText} dangerouslySetInnerHTML={{ __html: checked ? o.html : o.masked }} />
+                            {checked && !o.correct && o.from && <span className={styles.optionWhy}>{whyWrong(o.from, current.card)}</span>}
                             {checked && o.why && <span className={styles.optionWhy} dangerouslySetInnerHTML={{ __html: o.why }} />}
                           </button>
                         </li>
@@ -698,7 +716,7 @@ export default function Karticky() {
                           {view.ec?.k.length > 1 && <p className={styles.accepted}>Kľúč uznáva aj: {view.ec.k.slice(1).join(' · ')}</p>}
                         </div>
                       )}
-                      {view.ec ? <WhyEc ec={view.ec} theme={theme} /> : <Why card={current.card} view={view} pick={session.pick} />}
+                      {view.ec ? <WhyEc ec={view.ec} theme={theme} /> : <Why card={current.card} view={view} pick={session.pick} reason={reasons[current.card.id]} />}
                     </div>
                   )}
                 </>

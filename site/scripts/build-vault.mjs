@@ -11,7 +11,8 @@
 //
 // Output (all gitignored): docs/, static/attachments/, src/data/canvas/,
 // src/data/leitner.json, src/data/ecms-sjl.json (the past external maturita
-// tests, see ec-notes.mjs), src/data/synonyms.json, src/data/routes.json (note
+// tests, see ec-notes.mjs), src/data/reasons.json (why each card's answer is
+// right, see card-reasons.mjs), src/data/synonyms.json, src/data/routes.json (note
 // title -> route, for the React pages that link into the notes)
 
 import { execFileSync } from 'node:child_process';
@@ -22,6 +23,7 @@ import { slug as headingSlug } from 'github-slugger';
 import katex from 'katex';
 import { buildSynonyms } from './build-synonyms.mjs';
 import { EC_RE, parseEc } from './ec-notes.mjs';
+import { REASONS_DIR, readReasons } from './card-reasons.mjs';
 
 const SITE = path.resolve(import.meta.dirname, '..');
 const VAULT = path.resolve(process.env.VAULT_DIR ?? path.join(SITE, '..'));
@@ -30,6 +32,7 @@ const OUT_ATT = path.join(SITE, 'static', 'attachments');
 const OUT_CANVAS = path.join(SITE, 'src', 'data', 'canvas');
 const OUT_DECK = path.join(SITE, 'src', 'data', 'leitner.json');
 const OUT_EC = path.join(SITE, 'src', 'data', 'ecms-sjl.json');
+const OUT_REASONS = path.join(SITE, 'src', 'data', 'reasons.json');
 const OUT_SYNONYMS = path.join(SITE, 'src', 'data', 'synonyms.json');
 const OUT_ROUTES = path.join(SITE, 'src', 'data', 'routes.json');
 
@@ -150,6 +153,7 @@ for (const rel of allFiles.sort(collator.compare)) {
   const ext = path.extname(rel).toLowerCase();
   const relDir = rel.includes('/') ? rel.slice(0, rel.lastIndexOf('/')) : '';
   const base = path.basename(rel, path.extname(rel));
+  if (relDir === REASONS_DIR) continue; // shown on the cards; a page would only fill the search with answers
   if (ext === '.md') {
     const raw = fs.readFileSync(path.join(VAULT, rel), 'utf8');
     const { data, body } = parseFrontmatter(raw);
@@ -591,14 +595,20 @@ function cardInline(s) {
   return cardMarkup(s).replace(/\u0000(\d+)\u0000/g, (all, i) => math[i]);
 }
 
+// A code span is taken out first: "T == J and S == D" in one is no highlight.
 function cardMarkup(s) {
+  const code = [];
+  const rest = s.replace(/`([^`]+)`/g, (all, c) => `\u0001${code.push(`<code>${escHtml(c)}</code>`) - 1}\u0001`);
+  return textMarkup(rest).replace(/\u0001(\d+)\u0001/g, (all, i) => code[i]);
+}
+
+function textMarkup(s) {
   return escHtml(
     s.replace(/!?\[\[([^\]]+)\]\]/g, (all, inner) => {
       const { file, heading, label } = parseLinkInner(inner);
       return label || (heading ? `${file} › ${heading}` : file);
     }),
   )
-    .replace(/`([^`]+)`/g, '<code>$1</code>')
     .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
     .replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?![*\w])/g, '$1<em>$2</em>')
     .replace(/(^|[^\w])_([^_\s][^_]*?)_(?![\w])/g, '$1<em>$2</em>')
@@ -955,6 +965,10 @@ import data from '@site/src/data/canvas/${jsonName}';
 const deckJson = JSON.stringify({ subjects: SUBJECTS.filter((s) => deckThemes.some((t) => t.subject === s.id)), themes: deckThemes, cards: deckCards });
 fs.writeFileSync(OUT_DECK, deckJson);
 fs.writeFileSync(OUT_EC, JSON.stringify(ecTests));
+const { reasons, missing, orphans } = readReasons(VAULT, deckCards.filter((c) => !c.ec), cardMarkup);
+fs.writeFileSync(OUT_REASONS, JSON.stringify(reasons));
+if (missing.length) console.warn(`kartičky bez vysvetlenia: ${missing.length} (${missing.slice(0, 5).join(', ')}…)`);
+if (orphans.length) console.warn(`vysvetlenia bez kartičky: ${orphans.length} (${orphans.slice(0, 5).join(', ')}…)`);
 const synonyms = buildSynonyms(deckCards, VAULT);
 fs.writeFileSync(OUT_SYNONYMS, JSON.stringify(synonyms));
 fs.writeFileSync(OUT_ROUTES, JSON.stringify(Object.fromEntries([...notes.values()].map((n) => [n.base, n.route]))));
