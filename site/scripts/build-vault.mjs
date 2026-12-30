@@ -541,6 +541,7 @@ const SUBJECTS = [
   { id: 'F', label: 'Fyzika' },
   { id: 'O', label: 'Občianska náuka' },
   { id: 'P', label: 'Programovanie' },
+  { id: 'U', label: 'Prijímačky FIIT STU' },
 ];
 const THEME_RE = /^([ETJLA])(\d{2}) – (.+)$/;
 const PREDMETY = {
@@ -554,6 +555,7 @@ const PREDMETY = {
   'Fyzika': 'F',
   'Občianska náuka': 'O',
   'Programovanie': 'P',
+  'Prijímačky FIIT': 'U',
 };
 const QUESTION_RE = /^>[ \t]*\[!(?:question|help|faq)\][-+]?[ \t]*(.*)$/i;
 const HEADING_RE = /^(#{2,4})\s+(.+?)\s*#*\s*$/;

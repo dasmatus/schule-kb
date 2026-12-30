@@ -62,6 +62,9 @@ Elektrotechnická spôsobilosť (vyhláška 508/2009) a Odborný anglický jazyk
 nemajú v okruhoch TČOZ ani ekonomiky tému, preto sa z nich nič
 nepreberalo.
 
+Matematika tiež nie je maturitný predmet odboru. Jej osnova je porovnaná
+s okruhmi prijímacej skúšky v [[Prijímačky FIIT]].
+
 ## Originály
 
 - Sieťové technológie — [[19_Sietove_technologie_UO_SIE_IST.pdf|PDF]]
@@ -78,3 +81,4 @@ nepreberalo.
 - Ročníkový projekt — [[22_Rocnikovy_projekt_UO_RPJ_IST.pdf|PDF]]
 - Elektrotechnická spôsobilosť — [[11_Elektrotechnicka_sposobilost_UO_ELS_IST.pdf|PDF]]
 - Odborný anglický jazyk — [[10_Odborny_anglicky_jazyk_UO_OAJ_IST.pdf|PDF]]
+- Matematika — [[07_Matematika_UO_MAT.pdf|PDF]]

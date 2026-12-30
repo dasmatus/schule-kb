@@ -7,7 +7,7 @@ ročník_teraz: "IV.IST"
 tags:
   - rozcestník
   - domov
-aktualizované: 2026-12-18
+aktualizované: 2026-12-30
 ---
 
 # 🎓 Školský trezor — III.IST
@@ -32,6 +32,8 @@ aktualizované: 2026-12-18
 - [[PČOZ – maturitný projekt]] — čo komisia hodnotí pri obhajobe projektu
 - [[Online zdroje k maturite]] — bezplatné online materiály ku všetkým
   predmetom (nájdené cez [FMHY](https://fmhy.net), overené 11/2026)
+- [[Prijímačky FIIT]] — zadania 2023 – 2026, 21 tém a kartičky (skúška
+  22. 1. a 16. 4. 2027)
 
 ## 🧠 Prepojenia a mapy
 
@@ -56,6 +58,7 @@ aktualizované: 2026-12-18
 | [[Fyzika]] | — |
 | [[Občianska náuka]] | — |
 | [[Programovanie]] | — |
+| [[Prijímačky FIIT]] | prijímacia skúška |
 
 
 ## 🗂️ Ako je trezor usporiadaný
@@ -82,4 +85,5 @@ aktualizované: 2026-12-18
 > z merania, `tag:#rozbor-diela` rozbory literárnych diel.
 
 > [!info] Naposledy aktualizované
+> 2026-12-30 — Prijímačky na FIIT STU
 > 2026-12-18 — Požiadavky z učebných osnov IST doplnené do maturitných tém, PČOZ
