@@ -4,4 +4,5 @@ build/
 # generated from the vault by scripts/build-vault.mjs
 docs/
 static/attachments/
+static/grader-deck.json
 src/data/

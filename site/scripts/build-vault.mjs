@@ -23,6 +23,7 @@ import { slug as headingSlug } from 'github-slugger';
 import katex from 'katex';
 import { buildSynonyms } from './build-synonyms.mjs';
 import { EC_RE, parseEc } from './ec-notes.mjs';
+import { plainText } from '../src/components/Karticky/quiz.js';
 import { REASONS_DIR, readReasons } from './card-reasons.mjs';
 
 const SITE = path.resolve(import.meta.dirname, '..');
@@ -31,6 +32,7 @@ const OUT_DOCS = path.join(SITE, 'docs');
 const OUT_ATT = path.join(SITE, 'static', 'attachments');
 const OUT_CANVAS = path.join(SITE, 'src', 'data', 'canvas');
 const OUT_DECK = path.join(SITE, 'src', 'data', 'leitner.json');
+const OUT_GRADER = path.join(SITE, 'static', 'grader-deck.json');
 const OUT_EC = path.join(SITE, 'src', 'data', 'ecms-sjl.json');
 const OUT_REASONS = path.join(SITE, 'src', 'data', 'reasons.json');
 const OUT_SYNONYMS = path.join(SITE, 'src', 'data', 'synonyms.json');
@@ -964,6 +966,11 @@ import data from '@site/src/data/canvas/${jsonName}';
 
 const deckJson = JSON.stringify({ subjects: SUBJECTS.filter((s) => deckThemes.some((t) => t.subject === s.id)), themes: deckThemes, cards: deckCards });
 fs.writeFileSync(OUT_DECK, deckJson);
+// id → [question, answer] as text, published for the grading service (grader/).
+// Past tests are left out: NIVaM's key marks those.
+fs.writeFileSync(OUT_GRADER, JSON.stringify(Object.fromEntries(
+  deckCards.filter((c) => !c.ec).map((c) => [c.id, [plainText(c.q), plainText(c.a)]]),
+)));
 fs.writeFileSync(OUT_EC, JSON.stringify(ecTests));
 const { reasons, missing, orphans } = readReasons(VAULT, deckCards.filter((c) => !c.ec), cardMarkup);
 fs.writeFileSync(OUT_REASONS, JSON.stringify(reasons));

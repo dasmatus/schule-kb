@@ -990,6 +990,9 @@
 .verdictHit { color: var(--hit); }
 .verdictMiss { color: var(--miss); }
 
+.reading { margin: 0 0 0.6rem; }
+.reading small { opacity: 0.7; white-space: nowrap; }
+
 .thinking {
   flex: 1;
 }
