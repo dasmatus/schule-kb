@@ -1,0 +1,53 @@
+uvod: Pošleš správu na druhý koniec sveta. Koľkokrát ju počítač cestou zabalí?
+sceny:
+  - typ: vrstvy
+    nadpis: Sedem vrstiev modelu OSI
+    bod: 'OSI: fyzická, linková, sieťová, transportná, relačná …'
+    vrstvy:
+      - 7 Aplikačná | HTTP, DNS, DHCP
+      - 6 Prezentačná | formát, kompresia, šifrovanie
+      - 5 Relačná | začiatok a koniec relácie
+      - 4 Transportná | porty, TCP a UDP
+      - 3 Sieťová | IP adresy, router
+      - 2 Linková | MAC adresy, switch
+      - 1 Fyzická | bity, káble, rádio
+  - typ: tok
+    nadpis: Zapuzdrenie a jeho PDU
+    bod: 'PDU: dáta, segment, paket, rámec, bity'
+    kroky:
+      - Dáta | aplikačná vrstva
+      - Segment | pridá porty, transportná
+      - Paket | pridá IP adresy, sieťová
+      - Rámec | pridá MAC a FCS, linková
+      - Bity | signál na médiu, fyzická
+  - typ: spravy
+    nadpis: Ako TCP nadviaže spojenie
+    bod: 'TCP handshake: SYN, SYN-ACK, ACK'
+    ucastnici:
+      - Klient
+      - Server
+    spravy:
+      - Klient > Server | SYN | chcem spojenie
+      - Server > Klient | SYN-ACK | súhlasím a potvrdzujem
+      - Klient > Server | ACK | spojenie je hotové
+  - typ: porovnaj
+    nadpis: TCP alebo UDP
+    bod: TCP je spoľahlivé, UDP je rýchle a bez spojenia
+    stlpce:
+      - TCP
+      - UDP
+    riadky:
+      - Spojenie | nadväzuje | nenadväzuje
+      - Spoľahlivosť | potvrdzuje a opakuje | nie
+      - Hlavička | 20 B | 8 B
+      - Použitie | web, e-mail, súbory | DNS, VoIP, video, hry
+  - typ: pojmy
+    nadpis: Čo musí mať algoritmus
+    bod: 'Algoritmus: konečný, jednoznačný, hromadný, s výsledkom'
+    polozky:
+      - Konečnosť | skončí po konečnom počte krokov
+      - Jednoznačnosť | v každom kroku je jasné, čo ďalej
+      - Hromadnosť | rieši celú triedu úloh
+      - Rezultatívnosť | pre správny vstup dá výsledok
+otazka: Na čo slúži pole TTL v hlavičke IPv4?
+odpoved: Každý router ho zníži o jeden. Keď klesne na nulu, paket sa zahodí, takže nemôže blúdiť v sieti donekonečna.

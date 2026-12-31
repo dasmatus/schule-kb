@@ -1,0 +1,52 @@
+uvod: Kto si, čo smieš a čo si urobil. Prečo sa sieť pýta práve toto?
+sceny:
+  - typ: pojmy
+    nadpis: Tri ciele bezpečnosti
+    bod: 'Triáda CIA: dôvernosť, integrita, dostupnosť'
+    polozky:
+      - Dôvernosť | údaje vidí len oprávnený
+      - Integrita | údaje nikto neoprávnene nezmenil
+      - Dostupnosť | služba funguje, keď ju treba
+  - typ: tok
+    nadpis: Metóda AAA
+    bod: 'AAA: autentifikácia, autorizácia, účtovanie'
+    kroky:
+      - Autentifikácia | kto si? heslo, token, biometria
+      - Autorizácia | čo smieš? roly a oprávnenia
+      - Účtovanie | čo si urobil? záznam príkazov a zmien
+  - typ: pojmy
+    nadpis: Druhy malvéru
+    bod: 'Malvér: vírus, červ, trójsky kôň, ransomware, spyware'
+    polozky:
+      - Vírus | pripojí sa k súboru
+      - Červ | šíri sa sieťou sám
+      - Trójsky kôň | tvári sa ako užitočný program
+      - Ransomware | zašifruje dáta
+      - Spyware | sleduje používateľa
+  - typ: porovnaj
+    nadpis: Útoky v lokálnej sieti a obrana
+    bod: 'Obrana v LAN: port security, DHCP snooping, DAI'
+    stlpce:
+      - Čo sa stane
+      - Obrana
+    riadky:
+      - MAC flooding | switch posiela rámce všade | port security
+      - DHCP spoofing | falošný server dá falošnú bránu | DHCP snooping
+      - ARP spoofing | útočník sa vloží medzi obete | Dynamic ARP Inspection
+      - STP útok | útočník sa vyhlási za root bridge | BPDU Guard
+  - typ: kod
+    nadpis: Premenná v C#
+    bod: Premenná má typ, meno, hodnotu a rozsah platnosti
+    kod: |
+      int pokusy = 3;
+      double teplota = 21.5;
+      bool prihlaseny = false;
+      string meno = "admin";
+      const int MAX_POKUSOV = 5;
+    vysvetli:
+      - 1-2 | celé a desatinné číslo
+      - 3 | pravda alebo nepravda
+      - 4 | reťazec, odkaz na objekt
+      - 5 | konštanta sa už nezmení
+otazka: Aký je rozdiel medzi autentifikáciou a autorizáciou?
+odpoved: Autentifikácia overí, kto si. Autorizácia až potom určí, čo smieš robiť.

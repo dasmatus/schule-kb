@@ -1,0 +1,56 @@
+uvod: Počítač pozná len nulu a jednotku. Ako z nich poskladá číslo, súčet aj pamäť?
+sceny:
+  - typ: vypocet
+    nadpis: Číslo 45 v dvojkovej sústave
+    bod: 'Prevod na dvojkovú: delím dvoma, zvyšky čítam zdola'
+    riadky:
+      - '45 : 2 = 22 | zvyšok 1'
+      - '22 : 2 = 11 | zvyšok 0'
+      - '11 : 2 = 5 | zvyšok 1'
+      - '5 : 2 = 2 | zvyšok 1'
+      - '2 : 2 = 1 | zvyšok 0'
+      - '1 : 2 = 0 | zvyšok 1'
+      - Čítam zdola nahor | 45 = 101101
+  - typ: porovnaj
+    nadpis: Čo robia hradlá
+    bod: 'Hradlá: AND, OR, XOR; NAND a NOR sú univerzálne'
+    stlpce:
+      - A
+      - B
+      - AND
+      - OR
+      - NAND
+      - XOR
+    riadky:
+      - 0 | 0 | 0 | 0 | 1 | 0
+      - 0 | 1 | 0 | 1 | 1 | 1
+      - 1 | 0 | 0 | 1 | 1 | 1
+      - 1 | 1 | 1 | 1 | 0 | 0
+  - typ: porovnaj
+    nadpis: Obvod bez pamäti a s pamäťou
+    bod: Kombinačný obvod nemá pamäť, sekvenčný ju má
+    stlpce:
+      - Kombinačný
+      - Sekvenčný
+    riadky:
+      - Výstup závisí od | aktuálnych vstupov | vstupov aj predošlého stavu
+      - Hodiny | nemá | často áno
+      - Príklady | sčítačka, dekodér, multiplexor | register, čítač, klopný obvod
+  - typ: pojmy
+    nadpis: Klopný obvod si pamätá jeden bit
+    bod: 'Klopné obvody: SR, D, JK, T, každý drží jeden bit'
+    polozky:
+      - SR | S nastaví jednotku, R vynuluje
+      - D | na hrane hodín uloží hodnotu D
+      - JK | pri J = K = 1 stav preklopí
+      - T | pri T = 1 preklopí, pri T = 0 drží
+  - typ: vypocet
+    nadpis: Záporné číslo v ôsmich bitoch
+    bod: 'Dvojkový doplnok: invertujem bity a pripočítam 1'
+    riadky:
+      - Začnem číslom 5 | 00000101
+      - Všetky bity otočím | 11111010
+      - Pripočítam 1 | 11111011
+      - Výsledok je −5 | 11111011
+otazka: Koľko stavov má čítač z troch klopných obvodov?
+odpoved: Osem. Počíta od 0 do 2³ − 1, teda od 0 do 7. Volá sa čítač modulo 8.
