@@ -1,5 +1,5 @@
 nazov: Australia and New Zealand
-uvod: Christmas lunch on the beach, in thirty-degree heat. Which country are you in?
+uvod: Christmas lunch on the beach, in the summer heat. Which country are you in?
 sceny:
   - typ: porovnaj
     nadpis: Two countries
@@ -34,7 +34,7 @@ sceny:
     hlas: The animals are unique, because Australia was isolated for millions of years. / Marsupials, such as kangaroos and koalas, carry their babies in a pouch. / The platypus is a mammal, yet it lays eggs. / The emu is a bird that cannot fly. / Neither can the kiwi, the symbol of New Zealand.
   - typ: porovnaj
     nadpis: First inhabitants
-    bod: Aboriginal Australians and Maori
+    bod: Aboriginal Australians and Māori
     stlpce:
       - Aboriginal Australians
       - Māori

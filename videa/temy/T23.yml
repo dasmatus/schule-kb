@@ -25,19 +25,19 @@ sceny:
     nadpis: Zápis a čítanie v C#
     bod: StreamWriter a StreamReader v bloku using
     kod: |
-      using (StreamWriter sw = new StreamWriter(cesta, append: false))
+      using (var sw = new StreamWriter(cesta, false))
       {
         sw.WriteLine("R1;192.168.10.1");
       }
-      using (StreamReader sr = new StreamReader(cesta))
+      using (var sr = new StreamReader(cesta))
       {
         string riadok = sr.ReadLine();
       }
     vysvetli:
-      - '1 | append: false súbor prepíše, true pripojí na koniec'
+      - 1 | false súbor prepíše, true pripojí na koniec
       - 4 | using ho zavrie aj pri výnimke
       - 7 | na konci súboru vráti null
-    hlas: V C# zapisuje StreamWriter. / Append false súbor prepíše. True by pripájal na koniec. / Blok using ho zavrie, aj keď nastane výnimka. / StreamReader číta po riadkoch a na konci vráti null.
+    hlas: V C# zapisuje StreamWriter. / Hodnota false súbor prepíše. True by pripájal na koniec. / Blok using ho zavrie, aj keď nastane výnimka. / StreamReader číta po riadkoch a na konci vráti null.
   - typ: tok
     nadpis: Serializácia
     bod: 'Serializácia: objekt na text, deserializácia: späť'
