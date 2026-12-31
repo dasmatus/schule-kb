@@ -1,7 +1,7 @@
 // Grades typed flashcard answers with OpenCode, for the static site.
 // Starts `opencode serve` on loopback and answers POST /grade
 // { id, typed } → { verdict, reason }. Set-up: README.md.
-import { awakeAt, firstVerdict, limiter, modelsToTry, promptFor, readRequest, readVerdict } from './grade.mjs';
+import { JEV, awakeAt, firstVerdict, jevRequest, limiter, modelsToTry, promptFor, readJev, readRequest, readVerdict } from './grade.mjs';
 
 const env = process.env;
 const PORT = Number(env.PORT ?? 8080);
@@ -68,18 +68,29 @@ async function generate({ providerID, id }, prompt, until) {
   }
 }
 
+async function askJev(card, typed, until) {
+  const res = await fetch('https://opencode.ai/inference/systemone/v1/systemone', {
+    method: 'POST',
+    signal: AbortSignal.timeout(until - Date.now()),
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify(jevRequest(card, typed)),
+  });
+  if (!res.ok) throw Object.assign(new Error(`${res.status} ${(await res.text()).slice(0, 300)}`), { reason: res.status === 429 && 'rate_limit' });
+  return readJev(await res.json());
+}
+
 // A model that failed rests, so the next answer starts with one that works.
 const restUntil = new Map();
-const awake = () => models.filter((m) => !(restUntil.get(m.id) > Date.now()));
+const awake = (all) => all.filter((m) => !(restUntil.get(m.id) > Date.now()));
 
-function ask(card, typed) {
-  const prompt = promptFor(rules, card, typed);
+// Jev first: it answers in under a second. Then the chat models in turn.
+async function ask(card, typed) {
   const until = Date.now() + TIMEOUT;
-  return firstVerdict(awake(), async (model) => {
+  const tryOne = async (model, answer) => {
     if (until - Date.now() < 1000) throw new Error('no time left');
     if (!perDay('all')) throw new Error('daily limit');
     try {
-      const verdict = readVerdict(await generate(model, prompt, Math.min(until, Date.now() + TIMEOUT_ONE)));
+      const verdict = await answer(Math.min(until, Date.now() + TIMEOUT_ONE));
       if (!verdict) throw new Error('no verdict in the reply');
       return verdict;
     } catch (e) {
@@ -87,7 +98,11 @@ function ask(card, typed) {
       console.error(`${model.id}: ${e.message}`);
       throw e;
     }
-  });
+  };
+  const byJev = await firstVerdict(awake([{ id: JEV }]), (m) => tryOne(m, (end) => askJev(card, typed, end)));
+  if (byJev || !(await isReady())) return byJev;
+  const prompt = promptFor(rules, card, typed);
+  return firstVerdict(awake(models), (m) => tryOne(m, async (end) => readVerdict(await generate(m, prompt, end))));
 }
 
 // ---------------------------------------------------------------- deck
@@ -118,7 +133,7 @@ async function grade(req, ip) {
   if (!wanted) return [400, { error: 'bad request' }];
   const card = await cardOf(wanted.id);
   if (!card) return [404, { error: 'unknown card' }];
-  if (running >= MAX_AT_ONCE || !(await isReady()) || !awake().length) return [503, { error: 'busy' }];
+  if (running >= MAX_AT_ONCE) return [503, { error: 'busy' }];
   running++;
   const started = Date.now();
   try {
@@ -172,4 +187,4 @@ if (env.RENDER_EXTERNAL_URL) {
   }, Number(env.KEEPALIVE_MS ?? 600_000));
 }
 
-console.log(`grader on :${PORT}, first model ${MODEL}`);
+console.log(`grader on :${PORT}, models ${JEV}, then ${MODEL}`);
