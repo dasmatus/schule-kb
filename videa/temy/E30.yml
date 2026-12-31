@@ -1,0 +1,55 @@
+nazov: Kalkulácia počítačovej zostavy
+uvod: Súčiastky stoja 600 €. Prečo zákazník zaplatí takmer tisíc?
+sceny:
+  - typ: pojmy
+    nadpis: Čo má počítač zvládnuť
+    bod: Podľa použitia vyberiem komponenty
+    polozky:
+      - Filmy a hudba | nízke nároky
+      - Fotky a video | silnejší procesor, RAM, SSD
+      - Nenáročné hry | samostatná grafická karta
+    hlas: Najprv zistím, na čo počítač bude. Filmy a hudba veľa nepotrebujú. / Úprava videa chce silnejší procesor, pamäť a rýchly disk. / A hry samostatnú grafickú kartu.
+  - typ: stlpce
+    nadpis: Cena komponentov
+    bod: Priamy materiál spolu 600 €
+    jednotka: €
+    hodnoty:
+      - Grafická karta | 220
+      - Procesor | 120
+      - Základná doska | 90
+      - Zdroj a skriňa | 90
+      - Pamäť 16 GB | 45
+      - SSD disk | 35
+    hlas: Ceny sú modelové. Najdrahšia je grafická karta za dvestodvadsať eur. / Procesor stojí stodvadsať. / Doska deväťdesiat. / Zdroj so skriňou tiež deväťdesiat. / Pamäť štyridsaťpäť. / A disk tridsaťpäť, spolu šesťsto eur.
+  - typ: vypocet
+    nadpis: Vlastné náklady
+    bod: Materiál + mzda + réžia
+    riadky:
+      - Materiál | 600 €
+      - Mzda technika | 2 h · 15 € = 30 €
+      - Réžia 15 % | 630 · 0,15 = 94,50 €
+      - Vlastné náklady | 630 + 94,50 = 724,50 €
+    hlas: K materiálu pripočítam ostatné náklady. / Technik počítač skladal dve hodiny, to je tridsať eur. / Réžia, teda nájom a energie, je pätnásť percent. / Vlastné náklady sú vyše sedemstodvadsaťštyri eur.
+  - typ: vypocet
+    nadpis: Od nákladov k cene
+    bod: + zisk 10 %, + DPH 23 %
+    riadky:
+      - Zisk 10 % | 724,50 · 0,10 = 72,45 €
+      - Cena bez DPH | 724,50 + 72,45 = 796,95 €
+      - DPH 23 % | 796,95 · 0,23 = 183,30 €
+      - Predajná cena | 796,95 + 183,30 = 980,25 €
+    hlas: Firma si pridá zisk desať percent. / Cena bez dane je takmer sedemstodeväťdesiatsedem eur. / DPH je dvadsaťtri percent, vyše stoosemdesiattri eur. / Zákazník zaplatí približne deväťstoosemdesiat.
+  - typ: tok
+    nadpis: Kalkulačný vzorec
+    bod: Materiál, mzda, réžia, zisk, DPH
+    kroky:
+      - Materiál | komponenty
+      - Mzda | montáž
+      - Réžia | nájom, energie
+      - Zisk | prirážka
+      - DPH | odvedie sa štátu
+    hlas: Na skúške povedz celý vzorec. Materiál. / Mzda. / Réžia. / Zisk. / A až na koniec DPH, ktorú firma odvedie štátu.
+otazka: Akou metódou bola cena určená?
+odpoved: Nákladovou prirážkovou metódou. Vyčíslim náklady na jednu zostavu a pripočítam k nim percento zisku.
+hlasy:
+  uvod: Súčiastky stoja šesťsto eur. Prečo zákazník zaplatí takmer tisíc?

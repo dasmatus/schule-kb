@@ -1,0 +1,70 @@
+nazov: Kalkulácia tlače osvedčení
+uvod: Firma vytlačí 5 000 osvedčení ročne. Kúpiť tlačiareň, alebo to dať tlačiarni?
+sceny:
+  - typ: porovnaj
+    nadpis: Dve možnosti
+    bod: Externá bez fixných nákladov, vlastná lacnejšia na kus
+    stlpce:
+      - Externá tlač
+      - Vlastná tlač
+    riadky:
+      - Na začiatku | 0 € | 950 €
+      - Na kus | 0,60 € | 0,25 €
+      - Oplatí sa | pri malom počte | pri veľkom počte
+    hlas: Firma má dve možnosti, ceny sú modelové. / Tlačiareň a rezačka stoja deväťstopäťdesiat eur, externá tlač na začiatku nič. / Jeden kus však externe stojí šesťdesiat centov, doma dvadsaťpäť. / Vlastná tlač sa teda oplatí až pri väčšom počte.
+  - typ: vypocet
+    nadpis: Fixné náklady vlastnej tlače
+    bod: 'Fixné: tlačiareň a rezačka'
+    riadky:
+      - Farebná laserová tlačiareň | 800 €
+      - Rezačka papiera | 150 €
+      - Fixné náklady | 800 + 150 = 950 €
+    hlas: Farebná laserová tlačiareň stojí osemsto eur. / Rezačka stopäťdesiat. / Spolu je to deväťstopäťdesiat a nezávisí to od počtu kusov.
+  - typ: vypocet
+    nadpis: Kritický počet kusov
+    bod: 'Fixné : (externá cena − vlastná na kus)'
+    riadky:
+      - Ušetrím na kuse | 0,60 − 0,25 = 0,35 €
+      - 'Kritický počet | 950 : 0,35 = 2 714,3'
+      - Zaokrúhlim nahor | 2 715 kusov
+    hlas: Na každom kuse ušetrím tridsaťpäť centov. / Tým vydelím fixné náklady. / Kritický počet je dvetisícsedemstopätnásť kusov.
+  - typ: graf
+    nadpis: Kde sa to láme
+    bod: Nad 2 715 kusov je lacnejšia vlastná tlač
+    x: počet kusov
+    y: náklady
+    krivky:
+      - meno: Vlastná tlač
+        body:
+          - - 0.0
+            - 28.0
+          - - 90.0
+            - 66.0
+      - meno: Externá tlač
+        body:
+          - - 0.0
+            - 0.0
+          - - 90.0
+            - 90.0
+        ciarkovane: true
+    znacky:
+      - x: 49.0
+        y: 49.0
+        text: 2 715 kusov
+      - x: 90.0
+        y: 66.0
+        text: 5 000 kusov
+    hlas: Vlastná tlač začína vyššie, ale rastie pomaly. / Externá začína na nule a rastie rýchlo. / Priamky sa pretnú pri kritickom počte. / Päťtisíc je už za ním, vyhráva vlastná tlač.
+  - typ: vypocet
+    nadpis: Overenie pri 5 000 kusoch
+    bod: Vlastná tlač ušetrí 800 € v prvom roku
+    riadky:
+      - Externe | 5 000 · 0,60 = 3 000 €
+      - Vlastná tlač | 950 + 5 000 · 0,25 = 2 200 €
+      - Úspora | 3 000 − 2 200 = 800 €
+    hlas: Externe by firma zaplatila tritisíc eur. / Vo vlastnej réžii dvetisícdvesto. / Ušetrí osemsto eur, a to hneď v prvom roku.
+otazka: Čo by zmenilo rozhodnutie?
+odpoved: Menší počet osvedčení. Pod hranicou 2 715 kusov by bola výhodnejšia externá tlač, lebo by sa tlačiareň nezaplatila.
+hlasy:
+  uvod: Firma vytlačí päťtisíc osvedčení ročne. Kúpiť tlačiareň, alebo to dať tlačiarni?
+  odpoved: Menší počet osvedčení. Pod kritickým počtom by bola výhodnejšia externá tlač, lebo by sa tlačiareň nezaplatila.

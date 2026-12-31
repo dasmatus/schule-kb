@@ -1,0 +1,51 @@
+uvod: Kde berie štát peniaze na školy a čo urobí, keď mu nevyjdú?
+sceny:
+  - typ: strom
+    nadpis: Príjmy štátneho rozpočtu
+    bod: 'Príjmy: najmä dane, vyše 80 %'
+    koren: Príjmy
+    vetvy:
+      - Daňové | dane z príjmov; DPH; spotrebné dane
+      - Nedaňové | majetok štátu; dary; úroky
+      - Ostatné | splátky úverov; predaj akcií
+    hlas: Štátny rozpočet je bilancia príjmov a výdavkov štátu na jeden rok. / Najviac prinášajú dane, vyše osemdesiat percent. / Potom sú nedaňové príjmy, napríklad z majetku štátu. / A nakoniec splátky úverov a predaj akcií.
+  - typ: pojmy
+    nadpis: Kam peniaze idú
+    bod: Dotácie, verejná spotreba, transfery
+    polozky:
+      - Dotácie | podnikateľom
+      - Spotreba obyvateľstva | školstvo, kultúra
+      - Spotreba štátu | obrana, bezpečnosť, súdy
+      - Transfery | domácnostiam a obciam
+    hlas: Výdavky sú štyri. Dotácie podnikateľom. / Školstvo a kultúra. / Obrana, bezpečnosť a súdy. / A transfery, teda dávky domácnostiam a peniaze obciam.
+  - typ: tok
+    nadpis: Rozpočtový proces
+    bod: Návrh, schválenie, plnenie, záverečný účet
+    kroky:
+      - Návrh | pripraví ministerstvo financií
+      - Posúdenie | vláda
+      - Schválenie | parlament
+      - Plnenie | kontroluje sa počas roka
+      - Záverečný účet | schváli parlament
+    hlas: Návrh pripraví ministerstvo financií. / Posúdi ho vláda. / Schváli parlament. / Počas roka sa rozpočet plní a kontroluje. / A na konci parlament schváli záverečný účet.
+  - typ: vypocet
+    nadpis: Modelové saldo
+    bod: Saldo = príjmy − výdavky
+    riadky:
+      - Príjmy | 20 mld. €
+      - Výdavky | 21,5 mld. €
+      - Saldo | 20 − 21,5 = −1,5 mld. €
+    hlas: Modelový príklad. Príjmy sú dvadsať miliárd. / Výdavky dvadsaťjeden a pol. / Saldo je mínus jeden a pol miliardy, rozpočet je schodkový.
+  - typ: porovnaj
+    nadpis: Tri druhy rozpočtu
+    bod: Prebytkový, vyrovnaný, schodkový
+    stlpce:
+      - Vzťah
+      - Čo to znamená
+    riadky:
+      - Prebytkový | príjmy > výdavky | štát ušetril
+      - Vyrovnaný | príjmy = výdavky | saldo nula
+      - Schodkový | príjmy < výdavky | dlhopisy alebo úver
+    hlas: Podľa salda poznáme tri rozpočty. / Pri prebytkovom sú príjmy vyššie. / Pri vyrovnanom sa rovnajú. / Pri schodkovom chýbajúce peniaze štát získa predajom dlhopisov alebo úverom.
+otazka: Aký je rozdiel medzi schodkom a štátnym dlhom?
+odpoved: Schodok vznikne za jeden rok, keď výdavky prevýšia príjmy. Štátny dlh je súčet nesplatených záväzkov z minulých rokov.

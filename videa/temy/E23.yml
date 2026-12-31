@@ -1,0 +1,87 @@
+nazov: Hospodársky cyklus, inflácia a nezamestnanosť
+uvod: Dostal si o päť percent viac, no kúpiš si menej než vlani. Ako je to možné?
+sceny:
+  - typ: graf
+    nadpis: Hospodársky cyklus
+    bod: Recesia, dno, expanzia, vrchol
+    x: čas
+    y: reálny HDP
+    krivky:
+      - meno: Reálny HDP
+        body:
+          - - 0.0
+            - 62.0
+          - - 10.0
+            - 72.0
+          - - 18.0
+            - 66.0
+          - - 28.0
+            - 42.0
+          - - 38.0
+            - 24.0
+          - - 50.0
+            - 34.0
+          - - 62.0
+            - 58.0
+          - - 74.0
+            - 82.0
+          - - 84.0
+            - 88.0
+          - - 94.0
+            - 80.0
+          - - 100.0
+            - 72.0
+    znacky:
+      - x: 27.0
+        y: 44.0
+        text: recesia
+      - x: 38.0
+        y: 24.0
+        text: dno
+      - x: 62.0
+        y: 58.0
+        text: expanzia
+      - x: 84.0
+        y: 88.0
+        text: vrchol
+    hlas: Ekonomika nerastie rovnomerne, ale v cykloch. / V recesii výroba klesá a firmy prepúšťajú. / Dno je najnižší bod. / V expanzii rastie výroba aj mzdy. / Na vrchole je HDP najvyšší a ceny rastú.
+  - typ: stlpce
+    nadpis: Formy inflácie
+    bod: Mierna, cválajúca, hyperinflácia
+    jednotka: '% ročne'
+    hodnoty:
+      - Mierna, najviac | 9
+      - Cválajúca, napríklad | 100
+      - Hyperinflácia, nad | 1000
+    hlas: Inflácia je rast cenovej hladiny a pokles kúpnej sily. Mierna je do deväť percent. / Cválajúca má dve až tri cifry. / Hyperinflácia prekročí tisíc percent, typicky vo vojne alebo v kríze.
+  - typ: vypocet
+    nadpis: Miera inflácie
+    bod: '(nový index − starý) : starý · 100'
+    riadky:
+      - Index vlani | 210
+      - Index teraz | 216
+      - 'Miera inflácie | (216 − 210) : 210 · 100 = 2,86 %'
+    hlas: Index cien bol dvestodesať. / Teraz je dvestošestnásť. / Rozdiel vydelím pôvodnou hodnotou a vyjde takmer tri percentá, čiže mierna inflácia.
+  - typ: pojmy
+    nadpis: Druhy nezamestnanosti
+    bod: Frikčná, štrukturálna, cyklická, sezónna, skrytá
+    polozky:
+      - Frikčná | zmena práce, sťahovanie
+      - Štrukturálna | odvetvie zaniklo
+      - Cyklická | recesia
+      - Sezónna | poľnohospodárstvo, turizmus
+      - Skrytá | skrátený čas, nižšia mzda
+    hlas: Nezamestnanosť má päť druhov. Frikčná je dočasná, pri zmene práce. / Štrukturálna vzniká, keď zanikne odvetvie. / Cyklická rastie v recesii. / Sezónna závisí od ročného obdobia. / A skrytá sú skrátené úväzky.
+  - typ: vypocet
+    nadpis: Miera nezamestnanosti
+    bod: 'nezamestnaní : pracovná sila · 100'
+    riadky:
+      - Pracovná sila | 40 000 ľudí
+      - Nezamestnaní | 2 000 ľudí
+      - 'Miera | 2 000 : 40 000 · 100 = 5 %'
+    hlas: Pracovná sila sú zamestnaní aj nezamestnaní spolu, tu štyridsaťtisíc. / Bez práce je dvetisíc. / Miera je päť percent, čo je blízko plnej zamestnanosti.
+otazka: Mzda vzrástla o 5 %, ceny o 8 %. Čo sa stalo s reálnou mzdou?
+odpoved: Klesla, približne o 2,8 %. Nominálne dostávam viac, ale kúpim si menej tovaru.
+hlasy:
+  otazka: Mzda vzrástla o päť percent, ceny o osem. Čo sa stalo s reálnou mzdou?
+  odpoved: Klesla, približne o tri percentá. Nominálne dostávam viac, ale kúpim si menej tovaru.

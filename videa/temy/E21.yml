@@ -1,0 +1,48 @@
+uvod: Zamestnávateľ ti dá výpoveď desiateho septembra. Dokedy ešte pracuješ?
+sceny:
+  - typ: tok
+    nadpis: Ako pracovný pomer vzniká
+    bod: Vzniká zmluvou, odo dňa nástupu
+    kroky:
+      - Voľba alebo vymenovanie | iba pri niektorých funkciách
+      - Pracovná zmluva | vždy, písomne
+      - Deň nástupu | pomer vznikol
+    hlas: Pri niektorých vedúcich funkciách je najprv voľba alebo vymenovanie. / Vždy však treba písomnú pracovnú zmluvu. / A pomer vzniká dňom, ktorý je v nej dohodnutý ako deň nástupu.
+  - typ: pojmy
+    nadpis: Čo musí byť v zmluve
+    bod: Druh práce, miesto, deň nástupu, mzda
+    polozky:
+      - Druh práce | čo budem robiť
+      - Miesto výkonu | kde
+      - Deň nástupu | odkedy
+      - Mzdové podmienky | za koľko
+      - Skúšobná doba | nepovinná, najviac 3 mesiace
+    hlas: Zmluva má štyri podstatné náležitosti. Druh práce. / Miesto výkonu práce. / Deň nástupu. / A mzdové podmienky. / Skúšobná doba je dobrovoľná, bežne najviac tri mesiace, u vedúcich šesť.
+  - typ: strom
+    nadpis: Ako sa končí
+    bod: Dohoda, výpoveď, okamžite, skúšobná doba, uplynutie času
+    koren: Skončenie
+    vetvy:
+      - Spoločne | dohodou
+      - Jednostranne | výpoveďou; okamžite
+      - V skúšobnej dobe | aj bez dôvodu
+      - Samo | uplynutím doby
+    hlas: Skončiť sa dá viacerými spôsobmi. / Spoločne, dohodou. / Jednostranne výpoveďou, alebo okamžite, no iba z dôvodov v zákone. / V skúšobnej dobe aj bez dôvodu. / Zmluva na určitú dobu sa skončí uplynutím času.
+  - typ: stlpce
+    nadpis: Výpovedná doba z organizačných dôvodov
+    bod: '1 – 5 rokov: 2 mesiace, od 5 rokov: 3 mesiace'
+    jednotka: mesiace
+    hodnoty:
+      - Pomer 1 až 5 rokov | 2
+      - Pomer 5 a viac rokov | 3
+    hlas: Ak dáva výpoveď zamestnávateľ z organizačných dôvodov, po roku práce sú to najmenej dva mesiace. / Po piatich rokoch najmenej tri.
+  - typ: os
+    nadpis: Výpoveď po 6 rokoch
+    bod: Doba plynie od prvého dňa ďalšieho mesiaca
+    body:
+      - 10. september | doručená výpoveď
+      - 1. október | doba začína
+      - 31. december | pomer sa končí
+    hlas: Zamestnanec pracuje šesť rokov a výpoveď dostane desiateho septembra. / Doba začne plynúť až prvého októbra. / Trvá tri mesiace, pracuje teda do konca decembra.
+otazka: Zakladá pracovný pomer už voľba alebo vymenovanie?
+odpoved: Nie, sú to iba podmienky pre niektoré funkcie. Pracovný pomer vznikne až na základe pracovnej zmluvy.
