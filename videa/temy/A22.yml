@@ -1,0 +1,58 @@
+nazov: Multicultural Society
+uvod: In one London street you can hear ten languages. Is it one society, or ten?
+sceny:
+  - typ: porovnaj
+    nadpis: Two models
+    bod: Melting pot blends, mosaic keeps the pieces
+    stlpce:
+      - Melting pot
+      - Cultural mosaic
+    riadky:
+      - Country | the USA | Canada
+      - Idea | cultures blend into one | each keeps its identity
+      - Risk | losing your own culture | living side by side
+    hlas: There are two classic answers. / The American melting pot and the Canadian cultural mosaic. / In the first, cultures blend into one. In the second, each keeps its identity. / The first can make you lose your roots, the second can keep groups apart.
+  - typ: strom
+    nadpis: Why people move
+    bod: Work, study, love, safety
+    koren: Migration
+    vetvy:
+      - Work | better pay
+      - Study | exchange; university
+      - Love | marriage
+      - Safety | war; poverty; persecution
+    hlas: Why do people leave home? / Most often for work. / Some go to study. / Some fall in love with a foreigner. / And refugees escape war or persecution, they have no real choice.
+  - typ: tok
+    nadpis: Adapting to a new country
+    bod: Language, job, rules, friends
+    kroky:
+      - Language | the biggest barrier
+      - Job | qualifications must be recognised
+      - Rules | unwritten customs
+      - Friends | end of homesickness
+    hlas: Adapting takes time. First you have to learn the language. / Then find a job. / You learn the unwritten rules. / And when you make friends, homesickness slowly goes away.
+  - typ: porovnaj
+    nadpis: Similar words
+    bod: Immigrant comes in, emigrant goes out
+    stlpce:
+      - Meaning
+      - Slovak
+    riadky:
+      - immigrant | comes to live here | prisťahovalec
+      - emigrant | leaves their country | vysťahovalec
+      - refugee | escapes danger | utečenec
+      - minority | smaller group | menšina
+    hlas: These words look similar. / An immigrant comes into a country. / An emigrant leaves it. / A refugee escapes danger. / And a minority is a smaller group in a country. In Slovakia these are, for example, Hungarians, Roma and Ruthenians.
+  - typ: porovnaj
+    nadpis: Stereotype, prejudice, discrimination
+    bod: From an idea to an action
+    stlpce:
+      - What it is
+      - Example
+    riadky:
+      - Stereotype | a fixed idea | They are all the same.
+      - Prejudice | a negative feeling | I don't trust them.
+      - Discrimination | an unfair action | They don't get the job.
+    hlas: Three problems, step by step. / A stereotype is a fixed idea about a whole group. / Prejudice is a negative feeling without knowing the person. / And discrimination is an action, for example when somebody does not get a job because of their origin.
+otazka: What rights do minorities in Slovakia have?
+odpoved: They can use their language, be educated in it and develop their culture, and the law protects them from discrimination.

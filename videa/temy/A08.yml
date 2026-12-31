@@ -1,0 +1,57 @@
+nazov: Education
+uvod: In Britain most pupils wear a uniform. What else is different from your school?
+sceny:
+  - typ: os
+    nadpis: The Slovak school system
+    bod: Nursery, primary, secondary, maturita, university
+    body:
+      - 3 to 6 | nursery school
+      - from 6 | primary school
+      - from 15 | secondary school
+      - maturita | school-leaving exam
+      - then | university
+    hlas: Go through the system in order. Children from three to six go to nursery school. / Primary school follows. / At about fifteen they start secondary school, grammar, technical or vocational. / It ends with the school-leaving exam. / After that they can go to university.
+  - typ: porovnaj
+    nadpis: Slovakia and Britain
+    bod: Uniforms, marks, exams
+    stlpce:
+      - Slovakia
+      - Britain
+    riadky:
+      - Clothes | your own | usually a uniform
+      - Marks | 1 to 5, one is best | grades
+      - Final exams | maturita | GCSE, then A levels
+      - School year | two terms | three terms
+    hlas: Now compare it with Britain. / We wear our own clothes, British pupils usually wear a uniform. / Our best mark is one, they get grades. / We take the maturita, they take GCSEs and later A levels. / And their school year has three terms.
+  - typ: pojmy
+    nadpis: Exam verbs
+    bod: take, pass, fail, retake, revise
+    polozky:
+      - take an exam | robiť skúšku
+      - pass an exam | urobiť, zložiť skúšku
+      - fail an exam | neurobiť skúšku
+      - retake an exam | opakovať skúšku
+      - revise for an exam | učiť sa na skúšku
+    hlas: Be careful with these verbs. To take an exam only means you sit there and do it. / To pass means you were successful. / To fail is the opposite. / To retake means to try again. / And before that, you revise.
+  - typ: strom
+    nadpis: Subjects
+    bod: Humanities, sciences, technical, PE
+    koren: Subjects
+    vetvy:
+      - Humanities | Slovak; English; history
+      - Sciences | maths; physics; chemistry
+      - Technical | networks; programming; electronics
+      - Other | PE; civics
+    hlas: Put your subjects into groups. / Humanities, such as English and history. / Sciences, such as maths and physics. / Technical subjects, such as networks and programming. / And others, such as physical education.
+  - typ: pojmy
+    nadpis: Your school
+    bod: classrooms, workshops, staff room, timetable
+    polozky:
+      - workshop | dielňa
+      - staff room | zborovňa
+      - timetable | rozvrh
+      - compulsory, optional | povinný, voliteľný
+      - graduation ball | stužková
+    hlas: Describe your own school too. We have workshops with machines. / Teachers meet in the staff room. / The timetable has about seven lessons a day. / Some subjects are compulsory, some are optional. / And in the last year there is the graduation ball.
+otazka: Which subject do you like most, and why?
+odpoved: For example information technology, because it is practical and useful for my future job.

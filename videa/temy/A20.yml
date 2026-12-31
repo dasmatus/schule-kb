@@ -1,0 +1,56 @@
+nazov: Travelling
+uvod: Your flight leaves in forty minutes, and you are still at security. What is the word on the board you hope for?
+sceny:
+  - typ: strom
+    nadpis: Means of transport
+    bod: By land, by water, by air
+    koren: Transport
+    vetvy:
+      - By land | car; train; coach
+      - By water | ferry; ship
+      - By air | plane; helicopter
+      - In the city | tram; underground
+    hlas: Delayed. Start with the ways we travel. / By land we go by car, train or coach. / By water there are ferries and ships. / By air there are planes. / And in the city we use trams and the underground. But remember, we go on foot.
+  - typ: porovnaj
+    nadpis: Car, train or plane
+    bod: Freedom, comfort, speed
+    stlpce:
+      - Advantage
+      - Disadvantage
+    riadky:
+      - Car | stop where you want | traffic jams, parking
+      - Train | you can read or sleep | you may have to change
+      - Plane | the fastest | delays, pollution
+      - Bus | the cheapest | less comfortable
+    hlas: Compare the options. / A car gives you freedom, but you can get stuck in a traffic jam. / A train is comfortable, though you may have to change. / A plane is the fastest, but it pollutes the air. / And a bus is cheap, but less comfortable.
+  - typ: tok
+    nadpis: At the airport
+    bod: Check-in, security, gate, flight, baggage reclaim
+    kroky:
+      - Check-in | luggage and boarding card
+      - Security | bags are screened
+      - Gate | wait and board
+      - Flight | fasten your seatbelt
+      - Baggage reclaim | pick up your suitcase
+    hlas: Now the airport, step by step. At check-in they weigh your luggage and give you a boarding card. / At security your bags are screened. / You wait at the gate. / On the plane you fasten your seatbelt. / And after landing you go to baggage reclaim.
+  - typ: pojmy
+    nadpis: Before you go
+    bod: Documents, booking, insurance, packing
+    polozky:
+      - Documents | ID card in the EU, passport elsewhere
+      - Booking | tickets, accommodation
+      - Insurance | in case you get ill
+      - Packing | clothes, charger, first-aid kit
+    hlas: What must you arrange? Check your documents. An ID card is enough in the European Union. / Book tickets and accommodation in advance. / Take out travel insurance. / And pack your clothes, charger and a first-aid kit.
+  - typ: pojmy
+    nadpis: Travel words
+    bod: return ticket, platform, aisle seat, jet lag
+    polozky:
+      - return ticket | spiatočný lístok
+      - platform | nástupište
+      - aisle seat | miesto pri uličke
+      - customs | colnica
+      - jet lag | únava z časového posunu
+    hlas: Five words you will need. A return ticket takes you there and back. / A train leaves from a platform. / On a plane choose a window seat or an aisle seat. / Customs officers may check your bags. / And after a long flight you can suffer from jet lag.
+otazka: Why do people travel?
+odpoved: To relax, see new places and cultures, improve a language, visit friends, or for work. Travelling broadens the mind.

@@ -1,0 +1,52 @@
+nazov: Learning Languages
+uvod: You understand every word of the film, but in London you can't order a coffee. Why?
+sceny:
+  - typ: strom
+    nadpis: Four skills
+    bod: Listening, reading, speaking, writing
+    koren: Language skills
+    vetvy:
+      - Receptive | listening; reading
+      - Productive | speaking; writing
+    hlas: Because a language has four skills. / Listening and reading are receptive, you only understand. / Speaking and writing are productive, you have to create something. That needs practice.
+  - typ: pojmy
+    nadpis: Why learn a language
+    bod: Job, travel, culture, confidence
+    polozky:
+      - Job | international companies
+      - Travel | talk to local people
+      - Culture | films, songs, books in the original
+      - Confidence | you feel proud
+    hlas: Why do we learn? For a better job. / For travelling, because you can talk to local people. / For films and books in the original. / And for self-confidence.
+  - typ: pojmy
+    nadpis: What decides success
+    bod: Motivation, age, talent, practice
+    polozky:
+      - Motivation | internal or external
+      - Age | children copy sounds easily
+      - Aptitude | talent helps
+      - Environment | contact with the language
+    hlas: Four things matter. The most important is motivation, internal or external. / Age, because small children copy pronunciation easily. / Talent helps. / And so does contact with the language, best of all abroad.
+  - typ: tok
+    nadpis: How to learn a new word
+    bod: Hear, say, use, repeat
+    kroky:
+      - Hear it | in a sentence
+      - Say it | out loud
+      - Use it | in your own example
+      - Repeat it | after a day, after a week
+    hlas: Try this with new words. Hear the word in a sentence. / Say it out loud. / Use it in your own example. / And repeat it after a day and after a week.
+  - typ: porovnaj
+    nadpis: British and American
+    bod: flat, apartment, lift, elevator
+    stlpce:
+      - British
+      - American
+    riadky:
+      - byt | flat | apartment
+      - výťah | lift | elevator
+      - jeseň | autumn | fall
+      - farba | colour | color
+    hlas: English is a world language with many varieties. / The British say flat, the Americans apartment. / Lift, elevator. / Autumn, fall. / And colour is spelled without the letter u in America.
+otazka: Why are people afraid to speak a foreign language?
+odpoved: They are afraid of mistakes and of being laughed at. But mistakes are a normal part of learning.

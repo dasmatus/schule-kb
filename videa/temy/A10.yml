@@ -1,0 +1,57 @@
+nazov: Human Relationships
+uvod: You are in trouble at two in the morning. Who picks up the phone?
+sceny:
+  - typ: strom
+    nadpis: Kinds of relationships
+    bod: Family, friends, love, formal
+    koren: Relationships
+    vetvy:
+      - Family | parents; siblings; grandparents
+      - Friends | best friend; classmates
+      - Love | partner; husband, wife
+      - Formal | teacher; employer; doctor
+    hlas: Relationships can be informal or formal. / The first ones are in the family. / Then come friends and classmates. / Later, love and partners. / And formal ones, for example with a teacher or an employer.
+  - typ: pojmy
+    nadpis: A real friend
+    bod: loyal, honest, there for you
+    polozky:
+      - is there for you | je tu pre teba
+      - keeps secrets | udrží tajomstvo
+      - isn't jealous | nezávidí
+      - forgives | odpustí
+      - gives you a hand | pomôže ti
+    hlas: A friend in need is a friend indeed. A real friend is always there for you. / Keeps your secrets. / Is not jealous of your success. / Can forgive. / And gives you a hand when you need it.
+  - typ: tok
+    nadpis: A love story in verbs
+    bod: Meet, go out, fall in love, get engaged, get married
+    kroky:
+      - meet | spoznať sa
+      - go out | chodiť spolu
+      - fall in love | zaľúbiť sa
+      - get engaged | zasnúbiť sa
+      - get married | zosobášiť sa
+    hlas: Tell a love story with five verbs. They meet. / They go out together. / They fall in love. / They get engaged. / And they get married. Remember, you get married to somebody, not with somebody.
+  - typ: porovnaj
+    nadpis: Good and bad relationships
+    bod: Trust and respect against jealousy
+    stlpce:
+      - Good
+      - Bad
+    riadky:
+      - Feeling | trust, respect | jealousy, selfishness
+      - Problems | solve them together | argue, ignore
+      - Result | stay in touch | split up, divorce
+    hlas: What makes the difference? / Good relationships are built on trust, bad ones suffer from jealousy. / Good partners solve problems together, others argue or stay silent. / Some people stay in touch for life, some split up.
+  - typ: porovnaj
+    nadpis: Men and women then and now
+    bod: From staying at home to equal rights
+    stlpce:
+      - In the past
+      - Today
+    riadky:
+      - Work | women stayed at home | women have careers
+      - Rights | could not vote | equal by law
+      - Housework | women only | shared, at least in theory
+    hlas: Relationships between men and women have changed. / Women used to stay at home, today they have careers. / They could not vote, today the law treats them equally. / And housework should be shared.
+otazka: How can people get to know each other?
+odpoved: At school or work, through hobbies and friends, at parties, or online, where you should be careful.

@@ -1,0 +1,56 @@
+nazov: Mass Media
+uvod: Two websites report the same event, and the stories don't match. Which one do you trust?
+sceny:
+  - typ: pojmy
+    nadpis: Four functions
+    bod: Inform, educate, entertain, advertise
+    polozky:
+      - Inform | news, weather
+      - Educate | documentaries
+      - Entertain | films, series, quizzes
+      - Advertise | commercials
+    hlas: Mass media have four functions. They inform us. / They educate us with documentaries. / They entertain us. / And they advertise.
+  - typ: porovnaj
+    nadpis: Broadsheet and tabloid
+    bod: Serious news against gossip
+    stlpce:
+      - Broadsheet
+      - Tabloid
+    riadky:
+      - Tone | serious | sensational
+      - Topics | politics, economy | celebrities, scandals
+      - Headlines | factual | huge, emotional
+    hlas: Newspapers come in two types. / Broadsheets are serious, tabloids look for sensation. / One writes about politics and the economy, the other about celebrities. / And you will recognise a tabloid by its huge headlines.
+  - typ: porovnaj
+    nadpis: Press, radio, TV, internet
+    bod: The internet is fastest but least reliable
+    stlpce:
+      - Strong side
+      - Weak side
+    riadky:
+      - Press | detailed | slow
+      - Radio | you can drive and listen | no picture
+      - Television | picture and sound | adverts
+      - Internet | immediate, interactive | fake news
+    hlas: Compare the four media. / The press is detailed but slow. / Radio is perfect in the car. / Television has pictures, but also lots of adverts. / The internet is immediate, but full of fake news.
+  - typ: tok
+    nadpis: How to check the news
+    bod: Source, date, second source, facts
+    kroky:
+      - Source | Who wrote it?
+      - Date | Is it old?
+      - Second source | Do others say the same?
+      - Facts or opinion | Is there evidence?
+    hlas: So, how do you check a story? Look at the source. / Look at the date. / Find a second source. / And separate facts from opinions.
+  - typ: pojmy
+    nadpis: Media words
+    bod: headline, broadcast, viewer, commercial
+    polozky:
+      - headline | titulok
+      - broadcast live | vysielať naživo
+      - viewer | divák
+      - commercial | reklama
+      - public opinion | verejná mienka
+    hlas: Useful words. A headline is the title of an article. / To broadcast live means to show it as it happens. / A viewer watches television. / A commercial is an advert on TV. / And the media influence public opinion.
+otazka: Which medium do you use most, and why?
+odpoved: The internet, because it is fast, available everywhere and I can choose what I want to read or watch.

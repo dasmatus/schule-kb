@@ -1,0 +1,57 @@
+nazov: Communication
+uvod: You say, I'm fine. Your face says something else. Which one do people believe?
+sceny:
+  - typ: tok
+    nadpis: How communication works
+    bod: Sender, message, receiver, feedback
+    kroky:
+      - Sender | encodes the message
+      - Message | words, picture, gesture
+      - Receiver | decodes the message
+      - Feedback | shows it was understood
+    hlas: Usually your face. Communication means exchanging information. The sender encodes a message. / The message can be words, a picture or a gesture. / The receiver decodes it. / And feedback shows it was understood.
+  - typ: porovnaj
+    nadpis: Formal and informal
+    bod: Polite forms or slang
+    stlpce:
+      - Formal
+      - Informal
+    riadky:
+      - With whom | teacher, officer, customer | friends, family
+      - Language | polite, correct | slang, short forms
+      - Example | Could you help me, please? | Give me a hand.
+    hlas: Choose the right style. / Formal with a teacher or a customer, informal with friends. / Formal language is polite and correct, informal is full of slang. / Compare. Could you help me, please? And, give me a hand.
+  - typ: porovnaj
+    nadpis: Spoken and written
+    bod: Speaking is fast, writing is careful
+    stlpce:
+      - Spoken
+      - Written
+    riadky:
+      - Speed | immediate | slower
+      - Feedback | at once | later
+      - Mistakes | can't take it back | can correct it
+      - Feelings | voice, tone | harder to show
+    hlas: Each form has its strong side. / Speaking is fast, writing is slower. / In conversation you get feedback at once. / But you cannot take your words back, while a text can be corrected. / Feelings are easier to show with your voice.
+  - typ: pojmy
+    nadpis: Without a word
+    bod: nod, shake, shrug, frown
+    polozky:
+      - nod | prikývnuť
+      - shake your head | pokrútiť hlavou
+      - shrug your shoulders | mykať plecami
+      - frown | mračiť sa
+      - eye contact | očný kontakt
+    hlas: Learn some body language. We nod to agree. / We shake our head to disagree. / We shrug our shoulders when we do not know. / We frown when we are angry. / And good eye contact shows interest.
+  - typ: os
+    nadpis: From caves to smartphones
+    bod: Paintings, alphabet, press, telephone, internet
+    body:
+      - Prehistory | cave paintings
+      - Antiquity | the alphabet
+      - 15th century | printing press
+      - 19th century | telegraph, telephone
+      - Today | internet, smartphone
+    hlas: People have always wanted to send messages. First with cave paintings. / Then with letters of the alphabet. / Later with printed books. / In the nineteenth century by telegraph and telephone. / And today online.
+otazka: How do deaf and blind people communicate?
+odpoved: Deaf people use sign language. Blind people read Braille with their fingers.

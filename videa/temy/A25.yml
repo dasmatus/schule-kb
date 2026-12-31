@@ -1,0 +1,58 @@
+nazov: Role Models and Idols
+uvod: Millions of people follow them. Would you want to be like them, or just look like them?
+sceny:
+  - typ: porovnaj
+    nadpis: Role model or idol
+    bod: A role model shows how to live, an idol shines
+    stlpce:
+      - Role model
+      - Idol
+    riadky:
+      - We admire | values and actions | fame and looks
+      - We want | to follow their example | to be near them
+      - Example | a parent, a teacher | a singer, an actor
+    hlas: There is a difference. / We respect a role model for values, an idol for fame. / We want to follow a role model's example. We just want to be near an idol. / A role model can be your teacher, an idol is usually a celebrity.
+  - typ: strom
+    nadpis: Where we find them
+    bod: Family, school, celebrities, history
+    koren: Role models
+    vetvy:
+      - Family | parents; siblings
+      - School | teachers; classmates
+      - Celebrities | singers; athletes
+      - History | national heroes
+      - Books | literary heroes
+    hlas: Where do we find role models? / First in the family. / Then at school. / Teenagers often choose celebrities. / History gives us heroes. / And so do books.
+  - typ: porovnaj
+    nadpis: Celebrity influence
+    bod: Talent and charity against a false picture
+    stlpce:
+      - Positive
+      - Negative
+    riadky:
+      - Work | talent, hard work | fame for nothing
+      - Behaviour | help charities | drugs, arrogance
+      - Online | encourage people | an edited, false life
+    hlas: Celebrities influence us in two ways. / Some are talented and work hard, others are famous for nothing. / Some help charities, others take drugs or behave arrogantly. / And online we often see an edited picture of life.
+  - typ: pojmy
+    nadpis: Qualities of a hero
+    bod: brave, honest, modest, determined
+    polozky:
+      - brave | statočný
+      - honest | čestný
+      - modest | skromný
+      - determined | odhodlaný
+      - reliable | spoľahlivý
+    hlas: Which qualities should a hero have? Brave. / Honest. / Modest, which means not talking about your success. / Determined, never giving up. / And reliable.
+  - typ: pojmy
+    nadpis: Useful verbs
+    bod: look up to, admire, imitate, set an example
+    polozky:
+      - look up to somebody | vzhliadať k niekomu
+      - admire | obdivovať
+      - imitate | napodobňovať
+      - set a good example | ísť príkladom
+      - let somebody down | sklamať niekoho
+    hlas: Finish with verbs. I look up to my grandfather. / I admire his patience. / Children imitate adults. / Parents should set a good example. / And a good role model does not let you down.
+otazka: Can an ordinary person be a hero?
+odpoved: Yes. Doctors, firefighters or volunteers help others every day, and nobody asks for their autograph.

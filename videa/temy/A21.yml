@@ -1,0 +1,57 @@
+nazov: Towns and Places
+uvod: A tourist stops you and asks the way to the castle. Can you explain it in three sentences?
+sceny:
+  - typ: tok
+    nadpis: Giving directions
+    bod: Go straight, turn, cross, it's next to
+    kroky:
+      - Go straight on | rovno
+      - Take the first turning | prvá odbočka
+      - Cross the street | prejdite cez ulicu
+      - It's next to the church | vedľa kostola
+    hlas: You can. Go straight on. / Take the first turning on the left. / Cross the street at the traffic lights. / The castle is next to the church. You can't miss it.
+  - typ: porovnaj
+    nadpis: City or village
+    bod: Opportunities against peace
+    stlpce:
+      - City
+      - Village
+    riadky:
+      - Good | jobs, culture, transport | clean air, quiet, community
+      - Bad | noise, crime, high prices | few services, commuting
+    hlas: Next, compare a city and a village. / A city offers jobs, culture and transport, a village clean air and a real community. / But a city is noisy and expensive, and from a village you have to commute.
+  - typ: strom
+    nadpis: What is in a town
+    bod: Sights, culture, services, transport
+    koren: A town
+    vetvy:
+      - Sights | castle; cathedral; statue
+      - Culture | theatre; museum; library
+      - Services | hospital; post office
+      - Transport | railway station; bus station
+    hlas: Describe your home town in four groups. / Sights, such as a castle or a cathedral. / Culture, for example a theatre and a library. / Services, such as a hospital and a post office. / And transport, the railway station and the bus station.
+  - typ: pojmy
+    nadpis: Better than nice
+    bod: picturesque, lively, well-preserved
+    polozky:
+      - picturesque | malebný
+      - lively | rušný, plný života
+      - well-preserved | dobre zachovaný
+      - surrounded by | obklopený
+      - worth seeing | hodný videnia
+    hlas: Do not say the town is nice. Say it is picturesque. / Say it is lively. / The old centre is well-preserved. / The town is surrounded by mountains. / And the castle is worth seeing.
+  - typ: porovnaj
+    nadpis: Places worth seeing
+    bod: New York, London, Paris, Rome, Tatras
+    stlpce:
+      - Country
+      - Famous for
+    riadky:
+      - New York | the USA | Statue of Liberty
+      - London | the UK | Tower Bridge, Big Ben
+      - Paris | France | Eiffel Tower, Louvre
+      - Rome | Italy | Colosseum
+      - High Tatras | Slovakia | hiking, lakes
+    hlas: Have a few places ready. / New York has the Statue of Liberty. / London has Tower Bridge and Big Ben. / Paris has the Eiffel Tower. / Rome has the Colosseum. / And we have the High Tatras.
+otazka: Which place in Slovakia would you recommend?
+odpoved: The High Tatras for hiking, or Banská Štiavnica, a well-preserved historic town.

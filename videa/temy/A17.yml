@@ -1,0 +1,55 @@
+nazov: Young People
+uvod: They all want to be different. So why do they all wear the same trainers?
+sceny:
+  - typ: pojmy
+    nadpis: What teenagers are like
+    bod: independent, curious, rebellious, moody
+    polozky:
+      - independent | samostatný
+      - curious | zvedavý
+      - open-minded | otvorený novému
+      - rebellious | vzdorovitý
+      - moody | náladový
+    hlas: Because they want to belong. Describe young people from both sides. They want to be independent. / They are curious. / They are open-minded. / But they can also be rebellious. / And moody.
+  - typ: porovnaj
+    nadpis: Being young
+    bod: Energy and time, but little money
+    stlpce:
+      - Advantages
+      - Disadvantages
+    riadky:
+      - Life | everything is ahead of you | pressure to decide
+      - Money | parents pay | little of your own
+      - Mistakes | you can start again | not taken seriously
+    hlas: Being young has two sides. / Your whole life is ahead of you, but everybody wants you to decide what to do with it. / Your parents pay, but you have little money of your own. / You can make mistakes, but adults may not take you seriously.
+  - typ: pojmy
+    nadpis: Problems
+    bod: Peer pressure, bullying, addiction, disorders
+    polozky:
+      - peer pressure | tlak rovesníkov
+      - bullying | šikanovanie
+      - eating disorder | porucha príjmu potravy
+      - addiction | závislosť
+    hlas: Know the names of the problems. Peer pressure means doing something because others do it. / Bullying happens at school and online. / Eating disorders are linked to appearance. / And addiction can mean alcohol, drugs or even a phone.
+  - typ: porovnaj
+    nadpis: The generation gap
+    bod: Same life stage, different world
+    stlpce:
+      - Parents then
+      - Teenagers now
+    riadky:
+      - Free time | outside with friends | online and outside
+      - Contact | a phone at home | social networks
+      - Travel | limited | study and work abroad
+    hlas: Compare two generations. / Parents spent their free time outside, today a lot of it happens online. / They had one phone at home, we have social networks. / And we can study or work abroad much more easily.
+  - typ: pojmy
+    nadpis: Phrases
+    bod: hang out, be into, stand out, grow up
+    polozky:
+      - hang out with friends | tráviť čas s kamarátmi
+      - be into music | mať rád, zaujímať sa
+      - stand out | odlišovať sa
+      - grow up | dospievať
+    hlas: Four natural phrases. I hang out with my friends. / I am into music. / Teenagers want to stand out. / And growing up is not easy.
+otazka: What are the most common worries of young people?
+odpoved: Exams, finding a job, relationships, their appearance and the future of the planet.

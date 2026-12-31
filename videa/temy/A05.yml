@@ -1,0 +1,53 @@
+nazov: Food and Eating
+uvod: A burger takes five minutes. Why might your body remember it much longer?
+sceny:
+  - typ: os
+    nadpis: A day of eating in Slovakia
+    bod: Breakfast, snack, lunch, dinner
+    body:
+      - Breakfast | bread, ham, tea
+      - Snack | sandwich, fruit
+      - Lunch | soup and a main dish
+      - Dinner | often something cold
+    hlas: Go through a typical day. Breakfast is bread with butter and ham, and a cup of tea. / Between breakfast and lunch we have a snack. / Lunch is the main meal, a soup and a main dish. / Dinner is light, and often cold.
+  - typ: pojmy
+    nadpis: Ways of cooking
+    bod: fry, boil, bake, roast, steam
+    polozky:
+      - fry | vyprážať
+      - boil | variť vo vode
+      - bake | piecť chlieb, koláč
+      - roast | piecť mäso
+      - steam | variť v pare
+    hlas: Know your cooking verbs. You fry a schnitzel. / You boil potatoes. / You bake a cake. / But you roast meat. / And you steam vegetables, which is the healthy way.
+  - typ: tok
+    nadpis: Scrambled eggs in five steps
+    bod: Chop, melt, pour, stir, serve
+    kroky:
+      - Chop | an onion
+      - Melt | some butter
+      - Pour | in the eggs
+      - Stir | for two minutes
+      - Serve | with bread
+    hlas: You may have to give a recipe. Chop an onion. / Melt some butter in a frying pan. / Pour in the eggs. / Stir for about two minutes. / And serve with fresh bread.
+  - typ: porovnaj
+    nadpis: Healthy and unhealthy
+    bod: Regular meals beat fast food
+    stlpce:
+      - Do
+      - Avoid
+    riadky:
+      - Food | fruit, vegetables, fish | too much salt and fat
+      - Drink | plenty of water | sweet fizzy drinks
+      - Habit | small regular portions | eating late at night
+    hlas: How do you eat well? / Eat fruit, vegetables and fish, and avoid too much salt and fat. / Drink water, not sweet fizzy drinks. / And eat small portions regularly, not late at night.
+  - typ: pojmy
+    nadpis: Why fast food?
+    bod: Quick, tasty, cheap, but fatty
+    polozky:
+      - For | quick, tasty, easy to find
+      - Against | too much fat, salt and calories
+      - Result | obesity
+    hlas: Finally, fast food. People like it because it is quick, tasty and everywhere. / But it has too much fat, salt and too many calories. / Eaten regularly, it leads to obesity.
+otazka: Which meal is the most important, and why?
+odpoved: Breakfast, because it gives you energy for the whole morning.

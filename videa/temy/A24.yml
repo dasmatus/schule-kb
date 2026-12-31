@@ -1,0 +1,59 @@
+nazov: Books and Reading
+uvod: You promised to stop after one more chapter. It is three in the morning. What do you call such a book?
+sceny:
+  - typ: strom
+    nadpis: Fiction and non-fiction
+    bod: Fiction is invented, non-fiction informs
+    koren: Books
+    vetvy:
+      - Prose | novel; short story; fairy tale
+      - Poetry | ballad; sonnet
+      - Drama | tragedy; comedy
+      - Non-fiction | biography; textbook; guidebook
+    hlas: Hard to put down. Books are fiction or non-fiction. / Fiction has three genres. Prose, for example a novel. / Poetry, for example a ballad. / And drama, written for the stage. / Non-fiction informs you, for example a biography or a textbook.
+  - typ: tok
+    nadpis: How to talk about a book
+    bod: Author, setting, characters, plot, message
+    kroky:
+      - Author | It was written by...
+      - Setting | The story is set in...
+      - Characters | The main character is...
+      - Plot | It is about...
+      - Message | It shows that...
+    hlas: Use five sentences. It was written by. / The story is set in. / The main character is. / It is about. / And it shows that. With these beginnings you can describe any book.
+  - typ: porovnaj
+    nadpis: borrow and lend
+    bod: You borrow from, you lend to
+    stlpce:
+      - borrow
+      - lend
+    riadky:
+      - Meaning | take for some time | give for some time
+      - Preposition | from a library | to a friend
+      - Example | I borrowed a book. | She lent me a book.
+    hlas: Two verbs students mix up. / If you borrow, you take. If you lend, you give. / You borrow from a library, you lend to a friend. / I borrowed a book. She lent me a book.
+  - typ: porovnaj
+    nadpis: Writers in English
+    bod: Shakespeare, Dickens, Austen, Doyle, Twain
+    stlpce:
+      - Country
+      - Work
+    riadky:
+      - Shakespeare | England | Hamlet
+      - Charles Dickens | England | Oliver Twist
+      - Jane Austen | England | Pride and Prejudice
+      - A. C. Doyle | Scotland | Sherlock Holmes
+      - Mark Twain | the USA | Tom Sawyer
+    hlas: Remember five writers. / Shakespeare wrote Hamlet. / Dickens described poverty in Oliver Twist. / Jane Austen wrote about society and marriage. / Doyle created Sherlock Holmes. / And Mark Twain wrote The Adventures of Tom Sawyer.
+  - typ: porovnaj
+    nadpis: Paper or screen
+    bod: Paper feels better, e-books weigh nothing
+    stlpce:
+      - Printed book
+      - E-book
+    riadky:
+      - Good | real pages, no battery | a library in your pocket
+      - Bad | heavy, takes up space | needs charging
+    hlas: Finally, paper or screen? / A printed book has real pages and no battery. An e-book reader holds a whole library. / But paper is heavy, and a reader needs charging.
+otazka: Why do people read less today?
+odpoved: They have less time and more screens. Series and social networks are easier, but reading trains imagination and vocabulary.

@@ -1,0 +1,56 @@
+nazov: Science and Technology
+uvod: Imagine one day without electricity. What would stop working first?
+sceny:
+  - typ: os
+    nadpis: Inventions that changed the world
+    bod: Wheel, press, steam, bulb, internet
+    body:
+      - Prehistory | tools, the wheel
+      - 15th century | printing press, Gutenberg
+      - 18th century | steam engine, Watt
+      - 19th century | light bulb, Edison
+      - 20th century | computer, internet
+    hlas: Go through history. First came stone tools and the wheel. / In the fifteenth century Gutenberg invented the printing press. / Then James Watt improved the steam engine. / Edison is credited with the practical light bulb. / And the twentieth century gave us the computer and the internet.
+  - typ: porovnaj
+    nadpis: Invent or discover
+    bod: You invent new things, you discover existing ones
+    stlpce:
+      - Invent
+      - Discover
+    riadky:
+      - Meaning | make something new | find what was already there
+      - Example | the telephone | penicillin
+      - Person | inventor | scientist, explorer
+    hlas: Do not mix up these two verbs. / You invent something new, you discover something that already existed. / The telephone was invented, penicillin was discovered. / The first is the work of an inventor, the second of a scientist or an explorer.
+  - typ: pojmy
+    nadpis: Where technology helps
+    bod: Home, medicine, work, communication
+    polozky:
+      - Home | washing machine, fridge
+      - Medicine | X-rays, antibiotics, lasers
+      - Work | robots, computers
+      - Communication | smartphone, video calls
+    hlas: Technology is everywhere. At home it saves time. / In medicine it saves lives. / At work robots do dangerous jobs. / And we can talk to anybody in the world.
+  - typ: porovnaj
+    nadpis: Two sides of progress
+    bod: Comfort and health against misuse
+    stlpce:
+      - Advantages
+      - Disadvantages
+    riadky:
+      - Life | easier, longer | less movement
+      - People | connected | less privacy
+      - World | better medicine | weapons, pollution
+    hlas: Every invention has two sides. / Life is easier and longer, but we move less. / We are connected, but we lose privacy. / Science brings better medicine, but also weapons and pollution.
+  - typ: pojmy
+    nadpis: Useful words
+    bod: device, develop, launch, artificial intelligence
+    polozky:
+      - device | zariadenie
+      - develop | vyvinúť
+      - launch | uviesť na trh, vypustiť
+      - conduct research | robiť výskum
+      - artificial intelligence | umelá inteligencia
+    hlas: Five words worth learning. A device is a machine or a tool. / Engineers develop it. / A company launches it. / Scientists conduct research. / And today everybody talks about artificial intelligence.
+otazka: Which invention could you not live without?
+odpoved: My smartphone. It is a phone, a camera, a map, a bank and a library in one, although I use it too much.

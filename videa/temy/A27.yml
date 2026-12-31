@@ -1,0 +1,56 @@
+nazov: The USA
+uvod: Fifty stars and thirteen stripes. What does the American flag count?
+sceny:
+  - typ: pojmy
+    nadpis: Basic facts
+    bod: 50 states, Washington, dollar, 1776
+    polozky:
+      - States | 50, one star each
+      - Stripes | 13 original colonies
+      - Capital | Washington, D.C.
+      - Neighbours | Canada and Mexico
+      - Oceans | Atlantic and Pacific
+    hlas: Each star is one state. / And the stripes are the thirteen original colonies. / The capital is Washington D C, not New York. / The country borders on Canada and Mexico. / And it lies between the Atlantic and the Pacific.
+  - typ: strom
+    nadpis: Three powers
+    bod: Congress, President, Supreme Court
+    koren: US government
+    vetvy:
+      - Congress | Senate; House of Representatives
+      - President | head of state and government
+      - Supreme Court | highest court
+    hlas: Power is divided into three parts. / Congress makes the laws. It has the Senate and the House of Representatives. / The President is the head of state and also of the government. / And the Supreme Court is the highest court.
+  - typ: os
+    nadpis: History in five dates
+    bod: 1492, 1620, 1776, 1861, 1969
+    body:
+      - 1492 | Columbus reaches America
+      - 1620 | the Mayflower
+      - 1776 | independence
+      - 1861 to 1865 | the Civil War
+      - 1969 | men on the Moon
+    hlas: History in five dates. In fourteen ninety-two Columbus reached America, where Native Americans already lived. / In sixteen twenty the Pilgrim Fathers arrived. / In seventeen seventy-six came independence. / In the eighteen sixties the Civil War ended slavery. / And in nineteen sixty-nine Americans landed on the Moon.
+  - typ: porovnaj
+    nadpis: From east to west
+    bod: Appalachians, Plains, Rockies
+    stlpce:
+      - Nature
+      - Known for
+    riadky:
+      - East | Appalachian Mountains | New York, Washington
+      - Middle | Great Plains, Mississippi | wheat, tornadoes
+      - West | Rocky Mountains, deserts | Hollywood, Silicon Valley
+      - Alaska | Denali, highest peak | arctic cold
+    hlas: Cross the country. / In the east there are the Appalachians and the oldest cities. / In the middle the Great Plains, wheat and tornadoes. / In the west the Rocky Mountains, Hollywood and Silicon Valley. / And Alaska has the highest peak, Denali.
+  - typ: pojmy
+    nadpis: Places and customs
+    bod: Liberty, Grand Canyon, Yellowstone, tips
+    polozky:
+      - New York | Statue of Liberty, Broadway
+      - Washington, D.C. | White House, Capitol
+      - National parks | Grand Canyon, Yellowstone
+      - Customs | tipping, Thanksgiving
+      - American Dream | success through hard work
+    hlas: What should you see? In New York the Statue of Liberty. / In Washington the White House and the Capitol. / In nature the Grand Canyon and Yellowstone. / Do not forget to tip in a restaurant. / And many people still believe in the American Dream.
+otazka: Why does the USA have such a varied climate?
+odpoved: Because it is huge. Northern Alaska is arctic, Florida is subtropical and the south-west is a desert.
