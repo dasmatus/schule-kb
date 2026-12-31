@@ -5,6 +5,7 @@ nahrá zvlášť, takže je presne známe, kedy zaznie. Uloží <sha>.flac a <sh
 """
 import json
 import os
+import re
 import sys
 
 import numpy as np
@@ -13,6 +14,7 @@ from supertonic import TTS
 
 d = json.load(sys.stdin)
 n = d["nastavenia"]
+NAJVIAC = 21  # znakov za sekundu
 tts = TTS(model=d["model"], intra_op_num_threads=1, inter_op_num_threads=1)
 sr = tts.sample_rate
 hlasy = {h: tts.get_voice_style(h) for h in {u["hlas"] for u in d["useky"]}}
@@ -30,13 +32,25 @@ def orez(w):
     return w
 
 
+def precitaj(text, u):
+    text = re.sub("[„“”]", '"', text)  # model nepozná slovenské úvodzovky
+    rychlost = n["rychlost"]
+    for _ in range(3):
+        w, _ = tts.synthesize(text, voice_style=hlasy[u["hlas"]], lang=u["jazyk"], total_steps=n["kroky"], speed=rychlost)
+        w = orez(np.asarray(w).ravel())
+        tempo = len(text) / max(0.1, len(w) / sr - 0.15)
+        if tempo <= NAJVIAC:
+            break
+        rychlost = max(0.7, rychlost * 0.93 * NAJVIAC / tempo)  # krátke vety model odbije tak rýchlo, že sa nedajú rozoznať
+    return w
+
+
 for u in d["useky"]:
     # Šum modelu je odvodený z odtlačku textu, aby opakované nahrávanie dalo rovnaký zvuk.
     np.random.seed(int(u["sha"][:8], 16))
     kusy, casy, t = [], [], 0
     for i, cast in enumerate(u["casti"]):
-        w, _ = tts.synthesize(cast, voice_style=hlasy[u["hlas"]], lang=u["jazyk"], total_steps=n["kroky"], speed=n["rychlost"])
-        w = orez(np.asarray(w).ravel())
+        w = precitaj(cast, u)
         if i:
             kusy.append(np.zeros(int(n["pauza"] * sr), np.float32))
             t += len(kusy[-1])

@@ -12,13 +12,20 @@ export const NASTAVENIE = JSON.parse(readFileSync(join(import.meta.dir, '../hlas
 /** HLAS=skusobny: ticho s odhadnutou dĺžkou, na kontrolu časovania bez nahrávania. */
 export const SKUSOBNY = process.env.HLAS === 'skusobny';
 
+/** Skratky s číslicami a znakmi, ktoré by model prečítal zle. Platí iba pre slovenské témy. */
+const VYSLOVNOST: [RegExp, string][] = [
+  [/IPv4/g, 'IP vé štyri'], [/IPv6/g, 'IP vé šesť'], [/TCP\/IP/g, 'TCP IP'], [/C#/g, 'C šarp'],
+  [/\b3MF/g, 'tri MF'], [/\bL3\b/g, 'L tri'], [/28 až 29/g, 'dvadsaťosem až dvadsaťdeväť'],
+];
+const vyslov = (x: string, jazyk: string) => (jazyk === 'sk' ? VYSLOVNOST.reduce((a, [z, na]) => a.replace(z, na), x) : x);
+
 export type Usek = { casti: string[]; text: string; jazyk: 'sk' | 'en'; sha: string };
 /** Úseky v poradí: úvod, scény, otázka, odpoveď. V texte scény oddeľuje „ / “ slová k jednotlivým prvkom. */
 export function useky(t: Tema): Usek[] | null {
   if (t.sceny.some((s) => !s.hlas)) return null;
   const jazyk = t.predmet === 'A' ? 'en' : 'sk';
   return [t.hlasy?.uvod ?? t.uvod, ...t.sceny.map((s) => s.hlas!), t.hlasy?.otazka ?? t.otazka, t.hlasy?.odpoved ?? t.odpoved].map((x) => {
-    const casti = x.replaceAll('\u00a0', ' ').split(' / ').map((c) => c.trim()).filter(Boolean);
+    const casti = vyslov(x.replaceAll('\u00a0', ' '), jazyk).split(' / ').map((c) => c.trim()).filter(Boolean);
     const text = casti.join(' ');
     const sha = createHash('sha1').update(JSON.stringify([SKUSOBNY ? 'skusobny' : [NASTAVENIE.model, NASTAVENIE.hlas[jazyk], NASTAVENIE.nastavenia], casti])).digest('hex').slice(0, 20);
     return { casti, text, jazyk, sha };
