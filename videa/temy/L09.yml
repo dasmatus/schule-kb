@@ -1,0 +1,57 @@
+nazov: Slovenský romantizmus
+uvod: Je vás hŕstka a proti vám stojí celá rímska légia. Vzdáte sa?
+sceny:
+  - typ: porovnaj
+    nadpis: Svetový a slovenský romantizmus
+    bod: Vo svete jednotlivec, u nás národ
+    stlpce:
+      - Svetový
+      - Slovenský
+    riadky:
+      - Hrdina | osamelý jedinec | bojuje za národ
+      - Cieľ | osobná sloboda | sloboda národa
+      - Zdroj | exotika, história | ľudová slovesnosť
+    hlas: Náš romantizmus je iný než svetový. / Vo svete je hrdina osamelý, u nás bojuje za národ. / Nejde mu o seba, ale o spoločnú slobodu. / A inšpiráciou je ľudová tvorba.
+  - typ: porovnaj
+    nadpis: Štúrovci
+    bod: Chalupka, Botto, Kráľ, Sládkovič, Matúška
+    stlpce:
+      - Dielo
+      - O čom
+    riadky:
+      - Samo Chalupka | Mor ho! | boj za slobodu
+      - Ján Botto | Smrť Jánošíkova | zbojník ako symbol
+      - Janko Kráľ | Zakliata panna vo Váhu a divný Janko | osamelý hrdina
+      - Andrej Sládkovič | Marína, Detvan | láska, krása, ľud
+      - Janko Matúška | Nad Tatrou sa blýska | hymna
+    hlas: Básnikov spája Ľudovít Štúr. / Chalupka napísal Mor ho. / Botto Smrť Jánošíkovu. / Janko Kráľ baladu o divnom Jankovi. / Sládkovič Marínu a Detvana. / A Matúška text dnešnej hymny.
+  - typ: dej
+    nadpis: Mor ho!
+    bod: Dary, pýcha, výzva, boj, mravné víťazstvo
+    body:
+      - Príchod | poslovia nesú mier
+      - Pýcha | cár žiada podrobenie
+      - Výzva | „Mor ho!“
+      - Boj | padnú do jedného
+      - Koniec | cár sa hanbí
+    hlas: Slovanskí poslovia prídu k rímskemu cárovi s mierom. / Cár ich odmietne a žiada podrobenie. / Zaznie výkrik mor ho. / Všetci bojovníci padnú. / No cár sa nad vlastnými mŕtvymi hanbí, morálne prehral.
+  - typ: pojmy
+    nadpis: Rozbor
+    bod: Kolektívny hrdina, gradácia, mravné víťazstvo
+    polozky:
+      - Druh | lyricko-epická báseň
+      - Hrdina | kolektívny, bez mena
+      - Kompozícia | stupňuje sa k výkriku
+      - Myšlienka | sloboda je viac než život
+    hlas: Je to lyricko-epická báseň. / Hrdinom je celá družina, nikto nemá meno. / Napätie sa stupňuje až k výkriku. / A myšlienka znie, že sloboda má väčšiu cenu než život.
+  - typ: os
+    nadpis: Dôležité roky
+    bod: 1843 jazyk, 1844 odchod do Levoče, 1848 revolúcia
+    body:
+      - 1843 | Štúr kodifikuje slovenčinu
+      - 1844 | študenti odchádzajú do Levoče
+      - 1846 | Náuka reči slovenskej
+      - 1848 | revolúcia
+    hlas: Pridaj aj roky. Tisícosemstoštyridsaťtri, nová spisovná slovenčina. / O rok študenti na protest odchádzajú z Bratislavy do Levoče, vtedy vzniká hymna. / Štyridsaťšesť, Štúrova gramatika. / A štyridsaťosem je rok revolúcie.
+otazka: Čo je balada?
+odpoved: Lyricko-epický žáner s pochmúrnym dejom a tragickým koncom. Má rýchly spád, dialógy a často nadprirodzené bytosti.

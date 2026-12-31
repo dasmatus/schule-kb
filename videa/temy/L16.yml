@@ -1,0 +1,55 @@
+nazov: Próza stratenej generácie
+uvod: V deň, keď zomrel, hlásenie znelo, že na fronte je pokoj. Komu na ňom záležalo?
+sceny:
+  - typ: pojmy
+    nadpis: Kto je stratená generácia
+    bod: Vrátili sa z vojny, ale nie do života
+    polozky:
+      - Zážitok | front prvej svetovej vojny
+      - Pocit | odcudzenie, sklamanie
+      - Hodnoty | frázy o hrdinstve stratili zmysel
+      - Meno | pripisuje sa Gertrude Steinovej
+    hlas: Tak voláme autorov, ktorí prežili front. / Do bežného života sa už nevedeli vrátiť. / Vlastenecké frázy pre nich stratili zmysel. / Pomenovanie sa pripisuje Gertrude Steinovej.
+  - typ: porovnaj
+    nadpis: Autori a diela
+    bod: Remarque, Hemingway, Barbusse, Fitzgerald
+    stlpce:
+      - Dielo
+      - Krajina
+    riadky:
+      - Remarque | Na západe nič nové, 1929 | Nemecko
+      - Hemingway | Zbohom, zbraniam, 1929 | USA
+      - Barbusse | Oheň, 1916 | Francúzsko
+      - Fitzgerald | Veľký Gatsby, 1925 | USA
+    hlas: Zapamätaj si štyri diela. / Remarque, Na západe nič nové. / Hemingway, Zbohom, zbraniam. / Barbusse, Oheň, napísaný ešte počas vojny. / A Fitzgerald, Veľký Gatsby, o rozčarovaní po vojne.
+  - typ: dej
+    nadpis: Na západe nič nové
+    bod: Škola, výcvik, front, straty, smrť
+    body:
+      - Škola | učiteľ Kantorek nahovára žiakov
+      - Výcvik | ponižovanie
+      - Front | hlad, plyn, smrť
+      - Straty | spolužiaci umierajú
+      - Koniec | Paul padne v pokojný deň
+    hlas: Učiteľ Kantorek nahovorí celú triedu, aby narukovala. / Vo výcviku ich ponižujú. / Na fronte spoznajú hlad, plyn a smrť. / Spolužiaci umierajú jeden po druhom. / Paul Bäumer padne v deň, keď hlásenie znie, na západe nič nové.
+  - typ: pojmy
+    nadpis: Rozbor
+    bod: Protivojnový román, ich-forma, irónia názvu
+    polozky:
+      - Žáner | protivojnový román
+      - Rozprávač | Paul Bäumer, prvá osoba
+      - Hrdina | kolektívny, skupina vojakov
+      - Kompozícia | chronologická so spomienkami
+      - Názov | irónia, smrť nestojí za zmienku
+    hlas: Je to protivojnový román. / Rozpráva vojak Paul v prvej osobe. / Hrdinom je celá skupina. / Dej ide podľa času, no Paul spomína na školu. / A názov je irónia, jeden mŕtvy pre velenie nič neznamená.
+  - typ: pojmy
+    nadpis: Expresionizmus
+    bod: Úzkosť, zveličenie, kontrast
+    polozky:
+      - Vnútro | cit je dôležitejší než fakt
+      - Hyperbola | zveličený, desivý obraz
+      - Kontrast | fráza a skutočnosť
+      - Témy | smrť, utrpenie, rozklad hodnôt
+    hlas: V tom istom čase vzniká expresionizmus. Dôležitý je vnútorný zážitok. / Skutočnosť zveličuje. / Kladie vedľa seba protiklady. / A píše o smrti a rozpade hodnôt.
+otazka: Aký je rozdiel medzi fabulou a sujetom?
+odpoved: Fabula je sled udalostí tak, ako sa stali v čase. Sujet je poradie, v akom ich autor podá, napríklad so spomienkami.

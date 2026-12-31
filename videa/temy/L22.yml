@@ -1,0 +1,56 @@
+nazov: Totalitná a protitotalitná literatúra
+uvod: Revolucionár chcel svet zlepšiť. Čo z neho po rokoch pri moci zostalo?
+sceny:
+  - typ: porovnaj
+    nadpis: Dve línie
+    bod: S režimom alebo proti nemu
+    stlpce:
+      - S režimom
+      - Proti režimu
+    riadky:
+      - Hrdina | kladný, bez chýb | človek pod tlakom
+      - Úloha | vychovávať, chváliť | odhaľovať
+      - Prostriedok | jasné heslá | irónia, absurdita, alegória
+    hlas: Po štyridsiatom ôsmom vznikli dve línie. / Oficiálna má hrdinu bez chýb, kritická človeka pod tlakom. / Prvá chváli, druhá odhaľuje. / Prvá používa heslá, druhá sa schováva za iróniu a alegóriu.
+  - typ: porovnaj
+    nadpis: Autori a diela
+    bod: Jašík, Mňačko, Bednár, Lasica a Satinský
+    stlpce:
+      - Dielo
+      - O čom
+    riadky:
+      - Rudolf Jašík | Námestie svätej Alžbety | láska a holokaust
+      - Ladislav Mňačko | Ako chutí moc | moc kazí človeka
+      - Alfonz Bednár | Kolíska | pravda bez schémy
+      - Lasica a Satinský | Soirée | satira, slovná hra
+    hlas: Štyri mená. / Jašík, Námestie svätej Alžbety, láska v čase holokaustu. / Mňačko, Ako chutí moc. / Bednár, Kolíska. / A Lasica so Satinským, ktorí kritizovali humorom.
+  - typ: tok
+    nadpis: 'Ako chutí moc: premena'
+    bod: Ideál, funkcia, výhody, cynizmus, samota
+    kroky:
+      - Ideály | verí v spravodlivosť
+      - Funkcia | dostane moc
+      - Výhody | zvykne si na ne
+      - Cynizmus | ľudí už len používa
+      - Koniec | umiera sám, prichádza pohreb
+    hlas: Mňačko ukazuje, ako moc človeka mení. Na začiatku má ideály. / Dostane vysokú funkciu. / Zvykne si na výhody. / Ľudí napokon iba používa. / Na pohrebe si jeho život pripomína fotograf, bývalý priateľ.
+  - typ: pojmy
+    nadpis: Rozbor
+    bod: Politický román, spätná rekonštrukcia
+    polozky:
+      - Žáner | spoločensko-kritický román
+      - Kompozícia | od pohrebu späť k mladosti
+      - Téma | psychológia moci
+      - Osud diela | stiahli ho z obehu
+    hlas: Je to spoločensko-kritický román. / Začína sa pohrebom a vracia sa späť. / Témou je psychológia moci. / Režim ho pochopil ako kritiku, preto ho stiahol z obehu.
+  - typ: pojmy
+    nadpis: Ako kritizovať cez cenzúru
+    bod: Satira, irónia, čierny humor, alegória
+    polozky:
+      - Satira | zosmieši chyby spoločnosti
+      - Irónia | povie opak
+      - Čierny humor | smiech nad vážnou vecou
+      - Alegória | príbeh s druhým významom
+    hlas: Priama kritika by neprešla. Satira chyby zosmieši. / Irónia povie opak toho, čo myslí. / Čierny humor sa smeje nad smrťou či násilím. / A alegória skryje výpoveď do iného príbehu.
+otazka: Čo je angažovaná literatúra?
+odpoved: Literatúra, ktorá sa vedome hlási k spoločenskému alebo politickému programu. V socializme mala najmä vychovávať a presviedčať.

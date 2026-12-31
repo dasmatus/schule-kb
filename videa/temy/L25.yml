@@ -1,0 +1,59 @@
+nazov: Lyrika
+uvod: Báseň nemá dej, a predsa ťa rozplače. Čím to robí?
+sceny:
+  - typ: pojmy
+    nadpis: Znaky lyriky
+    bod: Pocit, lyrický subjekt, obraz, rytmus, bez deja
+    polozky:
+      - Subjektívnosť | city, nálady, myšlienky
+      - Lyrický subjekt | hlas v básni, nie autor
+      - Dej | chýba alebo je len naznačený
+      - Obraznosť | metafory a iné trópy
+      - Hudobnosť | rytmus a rým
+    hlas: Lyrika vyjadruje city a myšlienky. / Hovorí v nej lyrický subjekt, a to nie je autor. / Dej chýba. / Pracuje s obrazmi. / A veľa povie zvukom, rytmom a rýmom.
+  - typ: strom
+    nadpis: Druhy lyriky
+    bod: Osobná, prírodná, reflexívna, spoločenská, duchovná
+    koren: Lyrika
+    vetvy:
+      - Osobná | city; láska
+      - Prírodná | krajina; ročné obdobia
+      - Reflexívna | úvaha; zmysel života
+      - Spoločenská | vojna; politika
+      - Duchovná | viera; Boh
+    hlas: Lyriku delíme podľa témy. / Osobná hovorí o citoch a láske. / Prírodná o krajine. / Reflexívna sa zamýšľa nad životom. / Spoločenská reaguje na dianie. / A duchovná hľadá Boha.
+  - typ: pojmy
+    nadpis: Žánre lyriky
+    bod: Óda, hymna, elégia, pieseň, sonet, epigram
+    polozky:
+      - Óda | oslavná báseň
+      - Hymna | slávnostná pieseň
+      - Elégia | žalospev
+      - Pieseň | spevná, často ľudová
+      - Sonet | štrnásť veršov
+      - Epigram | krátky, vtipný, s pointou
+    hlas: Šesť žánrov. Óda oslavuje. / Hymna je slávnostná pieseň. / Elégia je žalospev. / Pieseň je spevná. / Sonet má štrnásť veršov. / A epigram je krátky vtip s pointou.
+  - typ: porovnaj
+    nadpis: Štyri druhy rýmu
+    bod: Združený, striedavý, obkročný, prerývaný
+    stlpce:
+      - Schéma
+      - Rýmuje sa
+    riadky:
+      - Združený | a a b b | susedné verše
+      - Striedavý | a b a b | každý druhý
+      - Obkročný | a b b a | prvý so štvrtým
+      - Prerývaný | a b c b | iba druhý a štvrtý
+    hlas: Rým musíš vedieť určiť. / Pri združenom sa rýmujú susedné verše. / Pri striedavom každý druhý. / Pri obkročnom prvý so štvrtým a druhý s tretím. / A pri prerývanom iba druhý so štvrtým.
+  - typ: pojmy
+    nadpis: 'Rozbor: Krvavé sonety'
+    bod: Hviezdoslav proti vojne
+    polozky:
+      - Autor | Pavol Országh Hviezdoslav
+      - Forma | cyklus sonetov, viazaný verš
+      - Druh | spoločenská a reflexívna lyrika
+      - Téma | hrôza prvej svetovej vojny
+      - Myšlienka | ľudstvo zlyhalo, má sa prebudiť
+    hlas: Príkladom sú Krvavé sonety. / Hviezdoslav ich napísal ako cyklus sonetov. / Je to spoločenská a reflexívna lyrika. / Odsudzuje vojnu. / A vyčíta ľudstvu, že ju dopustilo.
+otazka: Aký je rozdiel medzi trópom a figúrou?
+odpoved: Tróp mení význam slova, napríklad metafora. Figúra pracuje so zvukom a s usporiadaním slov, napríklad anafora.

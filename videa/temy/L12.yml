@@ -1,0 +1,59 @@
+nazov: Vývin slovenskej drámy
+uvod: Bohatá rodina ti sľúbi majetok, ak sa oženíš s ich vyvolenou. Vyjde to?
+sceny:
+  - typ: porovnaj
+    nadpis: Tri etapy, traja autori
+    bod: Chalupka, Palárik, Tajovský
+    stlpce:
+      - Hra
+      - Ako rieši konflikt
+    riadky:
+      - Chalupka | Kocúrkovo, 1830 | výsmechom
+      - Palárik | Dobrodružstvo pri obžinkoch, 1862 | zmierením
+      - Tajovský | Statky-zmätky, 1909 | nezmieri ich
+    hlas: Vývin ukážu traja autori. / Ján Chalupka v Kocúrkove vysmieva malomeštiakov. / Ján Palárik v Dobrodružstve pri obžinkoch všetkých zmieri. / A Tajovský v Statkoch-zmätkoch konflikt nechá nevyriešený.
+  - typ: vztahy
+    nadpis: 'Statky-zmätky: postavy'
+    bod: Majetok proti láske
+    uzly:
+      - Palčíkovci | bohatí, bezdetní
+      - Ďuro | chudobný mládenec
+      - Zuzka | nevesta
+      - Beta | bývalá láska
+    hrany:
+      - Palčíkovci > Ďuro | sľúbia majetok
+      - Ďuro > Beta | vracia sa k nej
+      - Ďuro > Zuzka | ožení sa bez lásky
+    hlas: Palčíkovci majú majetok, no nemajú deti. / Ďurovi sľúbia dedičstvo. / On však ľúbi Betu. / Napriek tomu si vezme Zuzku, ktorú mu vybrali.
+  - typ: dej
+    nadpis: Dej
+    bod: Dohoda, svadba, hádky, nevera, rozchod
+    body:
+      - Dohoda | syn za majetok
+      - Svadba | bez lásky
+      - Hádky | krčma a zanedbaná robota
+      - Nevera | Ďuro sa vráti k Bete
+      - Koniec | Zuzka sa postaví za seba
+    hlas: Dej trvá jeden rok, od Vianoc do Vianoc. Rodičia sa dohodnú. / Mladí sa vezmú z vypočítavosti. / Ďuro chodí po krčmách. / A vracia sa k Bete. / Zuzka, na začiatku poslušná, sa napokon postaví sama za seba.
+  - typ: pojmy
+    nadpis: Stavba drámy
+    bod: Dejstvo, výstup, replika, monológ
+    polozky:
+      - Dejstvo | veľká časť, po nej je prestávka
+      - Výstup | príde alebo odíde postava
+      - Replika | reč jednej postavy
+      - Dialóg a monológ | rozhovor a samostatná reč
+    hlas: Dráma nemá rozprávača, dej nesú postavy. Delí sa na dejstvá. / Výstup sa zmení, keď niekto príde alebo odíde. / Replika je reč jednej postavy. / Z replík vzniká dialóg, dlhá samostatná reč je monológ.
+  - typ: porovnaj
+    nadpis: Žánre drámy
+    bod: Tragédia, komédia, činohra
+    stlpce:
+      - Konflikt
+      - Koniec
+    riadky:
+      - Tragédia | vážny, neriešiteľný | smrť hrdinu
+      - Komédia | smiešny | šťastný
+      - Činohra | vážny | nemusí byť tragický
+    hlas: Dráma má tri hlavné žánre. / Tragédia končí smrťou hrdinu. / Komédia, u nás veselohra, šťastne. / A činohra je vážna, no nemusí skončiť tragicky.
+otazka: Čo vysmieva Chalupkovo Kocúrkovo?
+odpoved: Malomestskosť, nevzdelanosť a odrodilstvo. Mešťania sa pretvarujú, že sú viac, než naozaj sú, a hanbia sa za svoj pôvod.

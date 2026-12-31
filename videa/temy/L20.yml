@@ -1,0 +1,60 @@
+nazov: Svetová literatúra po roku 1945
+uvod: Vyhodia ťa zo štvrtej školy. Prečo miliónom čitateľov pripadá Holden ako oni sami?
+sceny:
+  - typ: porovnaj
+    nadpis: Hlavné smery
+    bod: Existencializmus, beatnici, absurdná dráma, magický realizmus, postmoderna
+    stlpce:
+      - Myšlienka
+      - Dielo
+    riadky:
+      - 'Existencializmus | zmysel si musím vytvoriť sám | Camus: Cudzinec'
+      - 'Beat generation | vzbura proti konzumu | Kerouac: Na ceste'
+      - 'Absurdná dráma | reč stratila zmysel | Beckett: Čakanie na Godota'
+      - 'Magický realizmus | zázrak je bežný | Márquez: Sto rokov samoty'
+      - 'Postmoderna | hra so žánrami | Eco: Meno ruže'
+    hlas: Po vojne vzniklo viac smerov. / Existencializmus tvrdí, že zmysel si človek musí vytvoriť sám. / Beatnici sa búria proti konzumu. / Absurdná dráma ukazuje, že reč stratila zmysel. / Magický realizmus berie zázrak ako samozrejmosť. / A postmoderna sa hrá so žánrami.
+  - typ: vztahy
+    nadpis: 'Kto chytá v žite: postavy'
+    bod: Holden chráni detskú nevinnosť
+    uzly:
+      - Holden | hrdina a rozprávač
+      - Phoebe | mladšia sestra
+      - Allie | mŕtvy brat
+      - Dospelí | podľa neho falošní
+    hrany:
+      - Holden > Phoebe | chce ju chrániť
+      - Holden > Allie | nevie sa zmieriť s jeho smrťou
+      - Holden > Dospelí | odmieta ich pretvárku
+    hlas: Holden Caulfield je citlivý chlapec, ktorý sa tvári drsne. / Ľúbi sestru Phoebe. / Nevie sa zmieriť so smrťou brata Allieho. / A dospelí sú preňho samí pokrytci.
+  - typ: dej
+    nadpis: Dej
+    bod: Vylúčenie, útek, New York, Phoebe, zrútenie
+    body:
+      - Vylúčenie | štvrtá škola
+      - Útek | odíde o tri dni skôr
+      - New York | hotel, bary, samota
+      - Phoebe | tajne ju navštívi
+      - Zrútenie | rozpráva zo sanatória
+    hlas: Holdena vylúčia zo školy. / Domov sa bojí, preto odíde skôr do New Yorku. / Blúdi po baroch a hoteloch. / Tajne navštívi sestru. / A napokon sa zrúti, celý príbeh rozpráva zo sanatória.
+  - typ: pojmy
+    nadpis: Rozbor
+    bod: Generačný román, ich-forma, slang
+    polozky:
+      - Autor | J. D. Salinger, 1951
+      - Rozprávač | prvá osoba, nespoľahlivý
+      - Kompozícia | spomienka po roku
+      - Jazyk | slang mladých
+      - Názov | chytač zachraňuje deti pred pádom
+    hlas: Napísal ho J. D. Salinger. / Rozpráva sám Holden, preto mu nemôžeš vždy veriť. / Spomína s odstupom roka. / Hovorí slangom. / A chce byť tým, kto v žite chytá deti, aby nespadli do sveta dospelých.
+  - typ: pojmy
+    nadpis: Ďalšie mená na skúšku
+    bod: Orwell, Solženicyn, Steinbeck, Pasternak
+    polozky:
+      - George Orwell | 1984, Zvieracia farma
+      - Alexander Solženicyn | Jeden deň Ivana Denisoviča
+      - Boris Pasternak | Doktor Živago
+      - John Steinbeck | O myšiach a ľuďoch
+    hlas: Pridaj ešte štyri mená. Orwell varoval pred totalitou. / Solženicyn opísal sovietsky tábor. / Pasternaka prinútili odmietnuť Nobelovu cenu. / A Steinbeck písal o chudobných Američanoch.
+otazka: Čo je divadlo absurdna?
+odpoved: Dráma bez klasického deja, v ktorej sa rozhovory točia v kruhu. Ukazuje, že svet aj komunikácia stratili zmysel, napríklad Čakanie na Godota.

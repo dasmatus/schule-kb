@@ -1,0 +1,57 @@
+nazov: Komické v literatúre
+uvod: Zeman zaútočí na veterné mlyny, lebo si myslí, že sú to obri. Smejeme sa mu, alebo ho obdivujeme?
+sceny:
+  - typ: pojmy
+    nadpis: Odkiaľ sa berie smiech
+    bod: Smiech vzniká z nesúladu
+    polozky:
+      - Nesúlad | očakávam jedno, stane sa druhé
+      - Situačná komika | omyl, zámena osôb
+      - Charakterová komika | prehnaná vlastnosť
+      - Jazyková komika | dvojzmysel, slovná hračka
+    hlas: Komické vzniká z nesúladu medzi očakávaním a skutočnosťou. / Situačná komika stojí na omyle. / Charakterová na prehnanej vlastnosti. / A jazyková na slovnej hračke.
+  - typ: porovnaj
+    nadpis: Od láskavého po ostré
+    bod: Humor, irónia, satira, sarkazmus
+    stlpce:
+      - Ako pôsobí
+      - Znak
+    riadky:
+      - Humor | láskavo | smeje sa s človekom
+      - Irónia | jemne štipľavo | hovorí opak
+      - Satira | útočne | kritizuje spoločnosť
+      - Sarkazmus | zraňujúco | tvrdá irónia
+    hlas: Formy zoraď podľa ostrosti. / Humor je láskavý. / Irónia hovorí opak toho, čo myslí. / Satira útočí na chyby spoločnosti. / A sarkazmus je irónia, ktorá má zabolieť.
+  - typ: pojmy
+    nadpis: Ďalšie formy
+    bod: Paródia, čierny humor, groteska
+    polozky:
+      - Paródia | smiešne napodobní vážne dielo
+      - Čierny humor | žartuje o smrti a chorobe
+      - Groteska | smiešne aj desivé zároveň
+    hlas: Tri ďalšie formy. Paródia napodobní vážne dielo tak, aby bolo smiešne. / Čierny humor žartuje o smrti či vojne. / A groteska spája smiešne s desivým.
+  - typ: porovnaj
+    nadpis: Diela ku každej forme
+    bod: Don Quijote, Lakomec, Kocúrkovo, Ťapákovci
+    stlpce:
+      - Autor
+      - Forma
+    riadky:
+      - Don Quijote | Cervantes | paródia
+      - Lakomec | Molière | satira na lakomstvo
+      - Kocúrkovo | Ján Chalupka | satira na malomesto
+      - Ťapákovci | Timrava | irónia na lenivosť
+    hlas: Ku každej forme si priprav dielo. / Don Quijote je paródia. / Lakomec satira na lakomstvo. / Kocúrkovo satira na malomestských ľudí. / A Ťapákovci ironicky kritizujú lenivosť.
+  - typ: porovnaj
+    nadpis: Don Quijote a Sancho Panza
+    bod: Ideál proti skutočnosti
+    stlpce:
+      - Don Quijote
+      - Sancho Panza
+    riadky:
+      - Kto je | starý zeman | jeho sluha
+      - Vidí | obrov | veterné mlyny
+      - Zastupuje | ideál | zdravý rozum
+    hlas: Rozbor urob na dvojici. / Don Quijote je zeman, ktorý sa pomiatol z rytierskych románov, Sancho jeho sluha. / Jeden vidí obrov, druhý mlyny. / Jeden je ideál, druhý zdravý rozum. Smejeme sa mu, no jeho vernosť ideálu aj obdivujeme.
+otazka: Čo je komédia charakterov?
+odpoved: Komédia, v ktorej smiech vyplýva z jednej prehnanej vlastnosti postavy, napríklad z Harpagonovho lakomstva.

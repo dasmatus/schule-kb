@@ -1,0 +1,58 @@
+nazov: Riešenie konfliktu v diele
+uvod: Dvaja bratia, jeden statok a choré dieťa. Podajú si ruky?
+sceny:
+  - typ: pojmy
+    nadpis: Tri typy konfliktu
+    bod: Sám so sebou, s druhým, so spoločnosťou
+    polozky:
+      - Vnútorný | intrapersonálny, sám so sebou
+      - Medzi postavami | interpersonálny
+      - Spoločenský | jednotlivec proti spoločnosti
+    hlas: Konflikt je motorom deja. Vnútorný vedie postava sama so sebou. / Interpersonálny je medzi postavami. / A v spoločenskom stojí jednotlivec proti celej spoločnosti.
+  - typ: porovnaj
+    nadpis: Dve riešenia
+    bod: Harmonické zmieri, neharmonické rozdelí
+    stlpce:
+      - Harmonické
+      - Neharmonické
+    riadky:
+      - Koniec | zmierenie, rovnováha | rozchod, smrť
+      - Pocit | úľava | bolesť, katarzia
+      - Príklad | Drak sa vracia | Dva bratia
+    hlas: Konflikt sa môže skončiť dvoma spôsobmi. / Harmonicky zmierením, neharmonicky rozchodom alebo smrťou. / Prvé prinesie úľavu, druhé bolesť. / Príkladom prvého je Drak sa vracia, druhého Dva bratia.
+  - typ: vztahy
+    nadpis: 'Dva bratia: postavy'
+    bod: Vendel chce majetok, Jozef solidaritu
+    uzly:
+      - Vendel | brat na statku
+      - Jozef | brat z mesta
+      - Tereza | Vendelova žena
+      - Hana | Jozefova žena
+    hrany:
+      - Vendel > Jozef | bojí sa o majetok
+      - Tereza > Vendel | podporuje ho
+      - Hana > Jozef | stojí pri ňom
+    hlas: Novelu napísal Peter Jilemnický. Vendel žije na statku, Jozef pracoval v meste. / Keď sa Jozef vráti bez práce, Vendel sa bojí o majetok. / Tereza ho v tom podporuje. / Hana, Jozefova žena, si na dedinu nevie zvyknúť.
+  - typ: dej
+    nadpis: Dej
+    bod: Návrat, spory, smrť dieťaťa, oheň, odchod
+    body:
+      - Návrat | Jozef príde o prácu
+      - Spory | hádky o statok
+      - Tragédia | dieťa zomrie bez lekára
+      - Oheň | Vendel chce poistku
+      - Odchod | Jozef odíde bez zmierenia
+    hlas: Jozef príde o prácu a vráti sa domov. / Začnú sa hádky. / Vendel odmietne zaplatiť lekára a dieťa zomrie. / Potom chce podpáliť statok kvôli poistke, Jozef ho odhalí. / A napokon odíde, bratia sa nezmieria.
+  - typ: pojmy
+    nadpis: Pojmy na skúšku
+    bod: Protagonista, antagonista, gradácia, katarzia
+    polozky:
+      - Protagonista | hlavná postava, Jozef
+      - Antagonista | jeho protivník, Vendel
+      - Gradácia | napätie sa stupňuje
+      - Katarzia | očistenie silným zážitkom
+    hlas: Protagonista je hlavná postava, tu Jozef. / Antagonista jeho protivník, Vendel. / Gradácia stupňuje napätie. / A katarzia je očistenie, ktoré prežije divák tragédie.
+otazka: Je koniec Mor ho! harmonický?
+odpoved: Nie, hrdinovia padnú. Mravne však zvíťazia, preto hovoríme o hrdinskom, no tragickom riešení.
+hlasy:
+  otazka: Je koniec básne Mor ho harmonický?

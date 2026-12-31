@@ -201,6 +201,9 @@ export const Vztahy = ({ uzly, hrany }: { uzly: string[]; hrany: string[] }) => 
     const [a, b] = kto.split('>').map((u) => d.findIndex(([m]) => m === u.trim()));
     return { a, b, t };
   });
+  // dve uhlopriečky sa krížia v strede, ich popisy preto patria bližšie k začiatku šípky
+  const uhl = ({ a, b }: { a: number; b: number }) => n === 4 && a + b === 3;
+  const kriz = hr.some((x) => uhl(x) && x.a * x.b === 0) && hr.some((x) => uhl(x) && x.a * x.b !== 0);
   const okraj = (a: number, b: number, od: number): [number, number] => {
     const cx = poz[a].x + w / 2, cy = poz[a].y + h / 2;
     const dx = poz[b].x + w / 2 - cx, dy = poz[b].y + h / 2 - cy;
@@ -220,10 +223,11 @@ export const Vztahy = ({ uzly, hrany }: { uzly: string[]; hrany: string[] }) => 
       {hr.map(({ a, b, t }, i) => {
         if (a < 0 || b < 0) return null;
         const [x1, y1] = okraj(a, b, 6), [x2, y2] = okraj(b, a, 12);
+        const kde = kriz && uhl({ a, b }) ? 0.27 : 0.5;
         const lw = Math.abs(y1 - y2) < 60 ? Math.min(440, Math.abs(x1 - x2) - 60) : 330;
-        const ly = Math.abs(y1 - y2) < 60 ? (y1 + y2) / 2 - 62 : (y1 + y2) / 2;
+        const ly = Math.abs(y1 - y2) < 60 ? (y1 + y2) / 2 - 62 : y1 + (y2 - y1) * kde;
         return (
-          <Kus key={i} od={k[i + 1] + 8} y={0} style={{ left: (x1 + x2) / 2 - lw / 2, top: ly - 42 }}>
+          <Kus key={i} od={k[i + 1] + 8} y={0} style={{ left: x1 + (x2 - x1) * kde - lw / 2, top: ly - 42 }}>
             <Text max={34} min={24} riadkovanie={1.12} style={{ width: lw, height: 84, ...stred, color: C.krieda }}>
               <span style={{ background: C.tabula, boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone', padding: '2px 8px' }}>{t}</span>
             </Text>

@@ -1,0 +1,62 @@
+nazov: Naturizmus
+uvod: Muž, ktorého celá dedina nenávidí, sa po rokoch vracia. Pomôže jej, keď horí les?
+sceny:
+  - typ: porovnaj
+    nadpis: Naturizmus a naturalizmus
+    bod: Naturizmus príroda a lyrika, naturalizmus surovosť
+    stlpce:
+      - Naturizmus
+      - Naturalizmus
+    riadky:
+      - Zobrazuje | prírodu a mýtus | biedu a pudy
+      - Štýl | básnický | vecný, surový
+      - Človek | čistý, blízky prírode | určený pôvodom
+    hlas: Najprv si nepopleť dve slová. / Naturizmus hovorí o prírode, naturalizmus o biede. / Prvý je básnický, druhý surový. / V prvom je človek blízky prírode, v druhom ho určuje pôvod a prostredie.
+  - typ: porovnaj
+    nadpis: Autori a diela
+    bod: Chrobák, Figuli, Švantner, Ondrejov
+    stlpce:
+      - Dielo
+      - Rok
+    riadky:
+      - Dobroslav Chrobák | Drak sa vracia | 1943
+      - Margita Figuli | Tri gaštanové kone | 1940
+      - František Švantner | Nevesta hôľ | 1946
+      - Ľudo Ondrejov | Zbojnícka mladosť | 1937
+    hlas: Štyria autori. / Chrobák, Drak sa vracia. / Figuli, Tri gaštanové kone. / Švantner, Nevesta hôľ. / A Ondrejov, Zbojnícka mladosť.
+  - typ: vztahy
+    nadpis: 'Drak sa vracia: postavy'
+    bod: Eva medzi Drakom a Šimonom
+    uzly:
+      - Eva | rozprávačka
+      - Drak | tajomný samotár
+      - Šimon | Evin manžel
+    hrany:
+      - Eva > Drak | stará láska
+      - Šimon > Eva | trpezlivo ju ľúbi
+      - Drak > Šimon | súper, potom spojenec
+    hlas: Príbeh stojí na trojuholníku. / Eva kedysi milovala Draka, tajomného samotára. / Vydala sa však za Šimona, ktorý ju trpezlivo ľúbi. / Šimon v Drakovi vidí súpera, no spojí ich nebezpečná cesta.
+  - typ: dej
+    nadpis: Dej
+    bod: Odchod, návrat, oheň, cesta, voľba
+    body:
+      - Odchod | Drak zmizne
+      - Návrat | dedina ho viní zo zla
+      - Úloha | stádo v horiacich horách
+      - Cesta | Drak a Šimon idú spolu
+      - Voľba | Eva čaká na Šimona
+    hlas: Drak odíde a Eva zostane sama. / Po rokoch sa vráti a dedina ho viní zo všetkého zlého. / V horách však horí a treba zachrániť stádo. / Vydajú sa tam obaja muži. / A keď sa vracajú, Eva zistí, že čakala na Šimona.
+  - typ: pojmy
+    nadpis: Rozbor
+    bod: Rámec, lyrizácia, mýtus
+    polozky:
+      - Rámcová kompozícia | babka rozpráva vnukovi
+      - Pointa | babka je Eva
+      - Lyrizácia | metafory, oživená príroda
+      - Čas | meria ho príroda, nie kalendár
+      - Mýtus | drak ako rozprávková bytosť
+    hlas: Príbeh má rámec, stará mama ho rozpráva vnukovi. / Až na konci zistíme, že je to Eva. / Jazyk je plný metafor a príroda žije. / Čas meria príroda. / A meno Drak pridáva rozprávkový, mýtický rozmer.
+otazka: Prečo naturisti utekali do prírody?
+odpoved: Reagovali na krízu a nástup fašizmu v 30. rokoch. Namiesto politiky hľadali čistého človeka a trvalé hodnoty v prírode.
+hlasy:
+  odpoved: Reagovali na krízu a nástup fašizmu v tridsiatych rokoch. Namiesto politiky hľadali čistého človeka a trvalé hodnoty v prírode.

@@ -1,0 +1,60 @@
+nazov: Medzivojnová poézia
+uvod: Jeden básnik kričí od radosti, druhý trpí láskou. Píšu v tej istej krajine a v tom istom čase.
+sceny:
+  - typ: porovnaj
+    nadpis: Smery a básnici
+    bod: Vitalizmus, neosymbolizmus, katolícka moderna, nadrealizmus, DAV
+    stlpce:
+      - O čom
+      - Kto
+    riadky:
+      - Vitalizmus | radosť zo života | Ján Smrek
+      - Neosymbolizmus | smútok, pochybnosti | E. B. Lukáč
+      - Katolícka moderna | viera a krása | Rudolf Dilong
+      - Nadrealizmus | sen, podvedomie | Rudolf Fabry
+      - Proletárska poézia | boj robotníkov | okruh DAV
+    hlas: Po roku osemnásť vzniká naraz päť smerov. / Vitalizmus sa teší zo života, Ján Smrek. / Neosymbolizmus smúti, Emil Boleslav Lukáč. / Katolícka moderna spája vieru a krásu, Rudolf Dilong. / Nadrealizmus čerpá zo sna, Rudolf Fabry. / A okruh časopisu DAV píše o boji robotníkov.
+  - typ: porovnaj
+    nadpis: Smrek a Lukáč
+    bod: Smrek sa narodil ako básnik, Lukáč sa ním stal
+    stlpce:
+      - Ján Smrek
+      - E. B. Lukáč
+    riadky:
+      - Typ | poeta natus, rodený | poeta doctus, učený
+      - Zbierka | Cválajúce dni | O láske neláskavej
+      - Nálada | radosť, zmysly | rozpor, bolesť
+      - Prostriedok | jednoduchý, spevný verš | paradox, oxymoron
+    hlas: Smreka a Lukáča vždy porovnaj. / Smrek je rodený básnik, Lukáč učený. / Cválajúce dni stoja proti zbierke O láske neláskavej. / Smrek je radostný, Lukáč rozpoltený. / A Lukáč miluje paradox.
+  - typ: citat
+    nadpis: Ako znie vitalizmus
+    bod: Mladosť, pohyb, radosť zo života
+    text: |
+      Hurrá, hurrá!
+    autor: 'Ján Smrek: Cválajúce dni'
+    vyznam: Výkrik mladej generácie, ktorá sa nevie dočkať života.
+    hlas: V básni zaznie obyčajné hurá. / Je z titulnej básne Smrekovej zbierky Cválajúce dni. / Kričí tak generácia, ktorá po vojne chce konečne žiť.
+  - typ: porovnaj
+    nadpis: Surrealizmus a nadrealizmus
+    bod: Slovenský nadrealizmus rozum celkom neodmietol
+    stlpce:
+      - Francúzsky
+      - Slovenský
+    riadky:
+      - Čas | od 20. rokov | koniec 30. a 40. roky
+      - Rozum | odmieta ho | celkom nie
+      - Pre autorov | životný postoj | iba etapa tvorby
+    hlas: Nadrealizmus je slovenská obdoba surrealizmu. / Prišiel neskôr. / Rozum celkom neodmietol. / A pre našich básnikov bol iba etapou, nie životným postojom.
+  - typ: pojmy
+    nadpis: Katolícka moderna
+    bod: Čistá poézia, viera, asociácie
+    polozky:
+      - Ideál | čistá poézia bez poučovania
+      - Témy | viera, pokora, domov
+      - Forma | voľný verš, symbol, pásmo
+      - Autori | Dilong, Silan, Hlbina
+    hlas: Katolícka moderna chcela čistú poéziu. / Hovorí o viere, pokore a domove. / Používa však moderné prostriedky, symbol aj pásmo. / Popri Dilongovi do nej patrí Janko Silan a Pavol Gašparovič Hlbina.
+otazka: Čo je oxymoron?
+odpoved: Spojenie slov, ktoré si odporujú, napríklad láska neláskavá. Lukáč ním vyjadruje vnútorný rozpor.
+hlasy:
+  uvod: Jeden básnik kričí od radosti, druhý trpí láskou. Píšu v tej istej krajine a v tom istom čase. Ako je to možné?
