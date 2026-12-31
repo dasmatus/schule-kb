@@ -42,7 +42,7 @@ sceny:
       - Vzhľad | iba výrazné znaky
       - Povaha | vlastnosť a dôkaz
       - Záver | môj vzťah k nemu
-    hlas: V úvode predstavím osobu. / V jadre najprv vzhľad. / Potom povahu, ku každej vlastnosti pridám dôkaz. / A v závere poviem, aký k nej mám vzťah.
+    hlas: V úvode predstavím osobu. / V jadre najprv opíšem, ako vyzerá. / Potom jej povahu. Ku každej vlastnosti pridám dôkaz. / A v závere poviem, aký k nej mám vzťah.
   - typ: veta
     nadpis: Prirovnania pomáhajú
     bod: Prirovnanie povie viac než prídavné meno
