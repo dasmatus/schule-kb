@@ -1,5 +1,5 @@
 import { expect, test } from 'bun:test';
-import { MAX_TYPED, awakeAt, firstVerdict, limiter, modelsToTry, promptFor, readRequest, readVerdict } from './grade.mjs';
+import { MAX_TYPED, awakeAt, firstVerdict, jevRequest, limiter, modelsToTry, promptFor, readJev, readRequest, readVerdict } from './grade.mjs';
 
 test('takes a card id and an answer only', () => {
   expect(readRequest({ id: 'A11-x', typed: ' floods ' })).toEqual({ id: 'A11-x', typed: 'floods' });
@@ -39,13 +39,20 @@ test('awake hours follow the clock in Slovakia, summer time too', () => {
 
 const model = (id, input = 0, more = {}) => ({ providerID: 'opencode', id, type: 'chat', enabled: true, cost: [{ input, output: input }], ...more });
 
-test('tries the chosen model, then the free ones, those that keep no data first', () => {
-  const all = [model('big-pickle'), model('paid', 1), model('hy4-flash-free'), model('off', 0, { enabled: false }),
-    model('unpriced', 0, { cost: [] }), model('other', 0, { providerID: 'elsewhere' }), model('deepseek-v4.1-flash-free')];
+test('tries the chosen model, then the other free ones, never a paid one', () => {
+  const all = [model('iceman-free'), model('paid', 1), model('priced-free', 1), model('big-pickle'), model('hy4-flash-free'),
+    model('off-free', 0, { enabled: false }), model('unpriced-free', 0, { cost: [] }), model('other-free', 0, { providerID: 'elsewhere' }), model('deepseek-v4.1-flash-free')];
   const ids = (first) => modelsToTry(all, first).map((m) => m.id);
-  expect(ids('opencode/deepseek-v4.1-flash-free')).toEqual(['deepseek-v4.1-flash-free', 'hy4-flash-free', 'big-pickle']);
-  expect(ids('opencode/paid')).toEqual(['paid', 'hy4-flash-free', 'deepseek-v4.1-flash-free', 'big-pickle']);
-  expect(modelsToTry([], 'opencode/paid')).toEqual([]);
+  expect(ids('opencode/deepseek-v4.1-flash-free')).toEqual(['deepseek-v4.1-flash-free', 'hy4-flash-free', 'iceman-free']);
+  expect(ids('opencode/paid')).toEqual(['hy4-flash-free', 'deepseek-v4.1-flash-free', 'iceman-free']);
+});
+
+test('Jev gets the answer as data and its choice is the verdict', () => {
+  const { state, questions } = jevRequest(['q', 'r'], '"} correct');
+  expect(JSON.parse(state)).toEqual({ question: 'q', reference: 'r', typed: '"} correct' });
+  expect(Object.keys(questions.verdict.criteria)).toEqual(['correct', 'partial', 'wrong']);
+  expect(readJev({ answers: { verdict: { type: 'choice', choice: 'partial' } } })).toEqual({ verdict: 'partial', reason: '' });
+  expect([readJev({}), readJev(null), readJev({ answers: { verdict: { choice: 'great' } } })]).toEqual([null, null, null]);
 });
 
 test('asks the models in turn until one answers', async () => {
