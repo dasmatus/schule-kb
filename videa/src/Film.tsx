@@ -152,6 +152,11 @@ export const Obraz = ({ tema, f }: { tema: Tema; f: number }) => {
           {i >= 0 && <Nadpis key={i} text={tema.sceny[i].nadpis} od={plan.sceny[i].od} do={plan.sceny[i].do} />}
           {f >= o.od && f < o.do && <Nadpis text={en ? 'The examiner asks' : 'Skúšajúci sa spýta'} od={o.od} do={o.do} />}
           <Listok tema={tema} plan={plan} />
+          {tema.nahravky && f >= plan.zaver.od && ( // licencia modelu žiada priznať, že hlas nie je ľudský
+            <div style={{ position: 'absolute', left: ZAVER.x, top: ZAVER.y + ZAVER.h + 24, width: ZAVER.w, fontSize: 28, textAlign: 'right', color: C.tlmena, opacity: prog(f, plan.zaver.od + 14, 0.4, E.smooth) }}>
+              {en ? 'Narration: computer-generated voice, Supertonic 3' : 'Komentár číta počítačový hlas Supertonic 3'}
+            </div>
+          )}
           {i >= 0 && <Bod text={tema.sceny[i].bod} od={plan.sceny[i].bod} let={plan.sceny[i].let} />}
           {f >= o.od && f < o.do && (
             <div style={{ position: 'absolute', left: PLOCHA.x, top: PLOCHA.y, width: PLOCHA.w, height: H - PLOCHA.y - 70, opacity: 1 - prog(f, o.do - 7, 0.22, E.exit) }}>

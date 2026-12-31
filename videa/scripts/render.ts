@@ -61,7 +61,7 @@ for (let t = rad.shift(); t; t = rad.shift()) {
   writeFileSync(wav, zvuk(t));
   // S komentárom ide hudba do úzadia a pod hlasom sa ešte stiahne.
   const nahr = SKUSOBNY ? [] : (t.nahravky ?? []);
-  const vstupy = nahr.flatMap((x) => ['-i', join(NAHRAVKY, `${x.sha}.mp3`)]);
+  const vstupy = nahr.flatMap((x) => ['-i', join(NAHRAVKY, `${x.sha}.flac`)]);
   const zaciatky = naplanuj(t).hlas;
   const mix = nahr.length
     ? `${nahr.map((_, i) => `[${i + 2}:a]aresample=48000,aformat=channel_layouts=stereo,adelay=${Math.round((zaciatky[i] / fps) * 1000)}:all=1[h${i}]`).join(';')};` +
