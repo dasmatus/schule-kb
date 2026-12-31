@@ -31,6 +31,30 @@ export function readVerdict(text) {
   }
 }
 
+// The models to ask, in order: `first` ("provider/model"), then OpenCode's
+// other free ones. Those whose provider keeps no data go before the rest
+// (https://opencode.ai/docs/zen/). A paid one is asked only when it is `first`.
+const KEEP_NO_DATA = ['deepseek-v4.1-flash-free', 'hy4-flash-free', 'mimo-v2.6-flash-free'];
+const isFree = (m) => m.providerID === 'opencode' && m.type === 'chat' && m.enabled
+  && m.cost.length > 0 && m.cost.every((c) => c.input === 0 && c.output === 0);
+export function modelsToTry(all, first) {
+  const rank = (m) => (`${m.providerID}/${m.id}` === first ? 0 : KEEP_NO_DATA.includes(m.id) ? 1 : 2);
+  return all.filter((m) => rank(m) === 0 || isFree(m)).sort((a, b) => rank(a) - rank(b));
+}
+
+// Asks one model after another until one gives a verdict: { model, verdict },
+// or null when none does.
+export async function firstVerdict(models, ask) {
+  for (const model of models) {
+    try {
+      return { model, verdict: await ask(model) };
+    } catch {
+      // the next one
+    }
+  }
+  return null;
+}
+
 // At most `max` calls per key in each window of `ms`.
 export function limiter(max, ms, now = Date.now) {
   let start = now();

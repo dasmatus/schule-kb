@@ -1,16 +1,17 @@
 // Grades typed flashcard answers with OpenCode, for the static site.
 // Starts `opencode serve` on loopback and answers POST /grade
 // { id, typed } → { verdict, reason }. Set-up: README.md.
-import { awakeAt, limiter, promptFor, readRequest, readVerdict } from './grade.mjs';
+import { awakeAt, firstVerdict, limiter, modelsToTry, promptFor, readRequest, readVerdict } from './grade.mjs';
 
 const env = process.env;
 const PORT = Number(env.PORT ?? 8080);
 const ORIGINS = (env.ORIGINS ?? 'https://abitur.dasmat.us').split(',');
 const DECK_URL = env.DECK_URL ?? 'https://abitur.dasmat.us/grader-deck.json';
-const [providerID, ...rest] = (env.MODEL ?? 'opencode/deepseek-v4.1-flash-free').split('/');
-const model = { providerID, id: rest.join('/') };
+const MODEL = env.MODEL ?? 'opencode/deepseek-v4.1-flash-free';
 const TIMEOUT = 25_000;
+const TIMEOUT_ONE = 10_000;
 const REST_AFTER_FAILURE = 60_000;
+const REST_AFTER_LIMIT = 900_000;
 const DECK_RETRY = 60_000;
 const MAX_AT_ONCE = 2;
 
@@ -36,37 +37,57 @@ async function opencode(path, timeout, body) {
     body: body && JSON.stringify(body),
   });
   const json = await res.json();
-  if (!res.ok) throw Object.assign(new Error(`${res.status} ${json.reason ?? json._tag}: ${json.message}`), { tag: json._tag });
+  if (!res.ok) throw Object.assign(new Error(`${res.status} ${json.reason ?? json._tag}: ${json.message}`), { tag: json._tag, reason: json.reason });
   return json.data;
 }
 
-// OpenCode listens before it has loaded its models, and refuses them until then.
-let ready = false;
+// OpenCode listens before it has loaded its models, and has none until then.
+let models = [];
 async function isReady() {
-  ready ||= await opencode('model', 3000)
-    .then((all) => all.some((m) => m.providerID === model.providerID && m.id === model.id), () => false);
-  return ready;
+  if (!models.length) {
+    const found = modelsToTry(await opencode('model', 3000).catch(() => []), MODEL);
+    if (found.length && !models.length) {
+      models = found;
+      console.log(`models: ${models.map((m) => m.id).join(', ')}`);
+    }
+  }
+  return models.length > 0;
 }
 
 // One stateless generation: no session, no agent and no tools. It loads its
 // models apart from the list above, so just after a start it can still miss
-// one that is listed; that is asked again until TIMEOUT.
+// one that is listed; that is asked again until `until`.
 const rules = await Bun.file(new URL('./prompt.md', import.meta.url)).text();
-async function generate(prompt, until = Date.now() + TIMEOUT) {
+async function generate({ providerID, id }, prompt, until) {
   try {
-    return (await opencode('experimental/generate/text', until - Date.now(), { model, prompt })).text;
+    return (await opencode('experimental/generate/text', until - Date.now(), { model: { providerID, id }, prompt })).text;
   } catch (e) {
     if (e.tag !== 'ModelNotFoundError' || until - Date.now() < 1000) throw e;
     await Bun.sleep(500);
-    return generate(prompt, until);
+    return generate({ providerID, id }, prompt, until);
   }
 }
 
-async function ask(card, typed) {
-  const text = await generate(promptFor(rules, card, typed));
-  const verdict = readVerdict(text);
-  if (!verdict) throw new Error('no verdict in the reply');
-  return verdict;
+// A model that failed rests, so the next answer starts with one that works.
+const restUntil = new Map();
+const awake = () => models.filter((m) => !(restUntil.get(m.id) > Date.now()));
+
+function ask(card, typed) {
+  const prompt = promptFor(rules, card, typed);
+  const until = Date.now() + TIMEOUT;
+  return firstVerdict(awake(), async (model) => {
+    if (until - Date.now() < 1000) throw new Error('no time left');
+    if (!perDay('all')) throw new Error('daily limit');
+    try {
+      const verdict = readVerdict(await generate(model, prompt, Math.min(until, Date.now() + TIMEOUT_ONE)));
+      if (!verdict) throw new Error('no verdict in the reply');
+      return verdict;
+    } catch (e) {
+      restUntil.set(model.id, Date.now() + (e.reason === 'rate_limit' ? REST_AFTER_LIMIT : REST_AFTER_FAILURE));
+      console.error(`${model.id}: ${e.message}`);
+      throw e;
+    }
+  });
 }
 
 // ---------------------------------------------------------------- deck
@@ -90,7 +111,6 @@ async function cardOf(id) {
 // ---------------------------------------------------------------- HTTP
 
 let running = 0;
-let restUntil = 0;
 
 async function grade(req, ip) {
   if (!perMinute(ip)) return [429, { error: 'slow down' }];
@@ -98,18 +118,14 @@ async function grade(req, ip) {
   if (!wanted) return [400, { error: 'bad request' }];
   const card = await cardOf(wanted.id);
   if (!card) return [404, { error: 'unknown card' }];
-  if (Date.now() < restUntil || running >= MAX_AT_ONCE || !(await isReady())) return [503, { error: 'busy' }];
-  if (!perDay('all')) return [429, { error: 'daily limit' }];
+  if (running >= MAX_AT_ONCE || !(await isReady()) || !awake().length) return [503, { error: 'busy' }];
   running++;
   const started = Date.now();
   try {
-    const verdict = await ask(card, wanted.typed);
-    console.log(`graded ${wanted.id} ${verdict.verdict} ${Date.now() - started}ms`);
-    return [200, verdict];
-  } catch (e) {
-    restUntil = Date.now() + REST_AFTER_FAILURE;
-    console.error(`failed ${wanted.id}: ${e.message}`);
-    return [502, { error: 'no verdict' }];
+    const found = await ask(card, wanted.typed);
+    if (!found) return [502, { error: 'no verdict' }];
+    console.log(`graded ${wanted.id} ${found.verdict.verdict} ${found.model.id} ${Date.now() - started}ms`);
+    return [200, found.verdict];
   } finally {
     running--;
   }
@@ -156,4 +172,4 @@ if (env.RENDER_EXTERNAL_URL) {
   }, Number(env.KEEPALIVE_MS ?? 600_000));
 }
 
-console.log(`grader on :${PORT}, model ${model.providerID}/${model.id}`);
+console.log(`grader on :${PORT}, first model ${MODEL}`);
