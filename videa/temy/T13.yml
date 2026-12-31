@@ -1,0 +1,58 @@
+uvod: Switch práve zapojíš a o chvíľu vie, kto je na ktorom porte. Kto mu to povedal?
+sceny:
+  - typ: tok
+    nadpis: Ako sa switch učí
+    bod: Switch sa učí zdrojovú MAC, neznámy cieľ zaplaví
+    kroky:
+      - Rámec z PC-A | príde na port 1
+      - Zapíše si zdroj | MAC-A je na porte 1
+      - Cieľ nepozná | pošle rámec na ostatné porty
+      - PC-B odpovie | MAC-B je na porte 3
+      - Odteraz | rámce idú len medzi 1 a 3
+    hlas: Nikto, naučí sa to sám. Na port jeden príde rámec. / Switch si zapíše, odkiaľ prišiel. / Cieľ ešte nepozná, tak rámec pošle na všetky ostatné porty. / Druhý počítač odpovie a switch si zapíše aj jeho. / Ďalšie rámce už idú priamo.
+  - typ: veta
+    nadpis: Ethernetový rámec
+    bod: 'Rámec: cieľová MAC, zdrojová MAC, tag, typ, dáta, FCS'
+    slova:
+      - Cieľová MAC | 6 B
+      - Zdrojová MAC | 6 B
+      - 802.1Q | 4 B, len trunk
+      - Typ | 2 B
+      - Dáta | 46 – 1500 B
+      - FCS | 4 B, kontrola
+    hlas: Rámec sa začína cieľovou MAC adresou. / Nasleduje zdrojová. / Na trunku pribudne značka VLAN. / Typ povie, čo je vnútri. / Potom sú dáta, najviac tisícpäťsto bajtov. / A na konci kontrolný súčet.
+  - typ: porovnaj
+    nadpis: Prístup na spoločné médium
+    bod: CSMA/CD kolíziu zistí, CSMA/CA jej predchádza
+    stlpce:
+      - CSMA/CD
+      - CSMA/CA
+    riadky:
+      - Kde | starší half-duplex Ethernet | Wi-Fi
+      - Pred vysielaním | počúva médium | počká náhodný čas
+      - Kolízia | zistí ju a skúsi znova | predchádza jej
+      - Potvrdenie | netreba | príjemca pošle ACK
+    hlas: Na spoločnom médiu nemôžu vysielať všetci naraz. / Starší Ethernet používal metódu s detekciou kolízie, Wi-Fi metódu s predchádzaním. / Obe najprv počúvajú. / Ethernet kolíziu zistil a skúsil to znova, vo vzduchu sa spoľahlivo zistiť nedá. / Preto Wi-Fi čaká na potvrdenie.
+  - typ: pojmy
+    nadpis: Spôsoby preposielania rámcov
+    bod: Store-and-forward, cut-through, fragment-free
+    polozky:
+      - Store-and-forward | prijme celý rámec a overí FCS
+      - Cut-through | posiela hneď po prečítaní cieľovej MAC
+      - Fragment-free | počká na prvú časť rámca
+    hlas: Switch môže rámec poslať tromi spôsobmi. Store and forward ho prijme celý a skontroluje. / Cut through ho posiela hneď, ako prečíta cieľ. Je rýchly, ale prepustí aj chybný. / A fragment free je kompromis medzi nimi.
+  - typ: tok
+    nadpis: STP proti slučke
+    bod: 'STP: root bridge, root port, designated port, blokovaný'
+    kroky:
+      - Root bridge | najnižšie Bridge ID
+      - Root port | najlacnejšia cesta k rootu
+      - Designated port | jeden na každom segmente
+      - Blokovaný port | preruší slučku
+      - Výpadok linky | port sa odblokuje
+    hlas: Pri viacerých switchoch treba STP. Najprv sa zvolí root bridge, vyhrá najnižšie Bridge ID. / Ostatné si nájdu najlacnejšiu cestu k nemu. / Na každom segmente sa určí jeden port, ktorý posiela dáta. / Zvyšné sa zablokujú. / A keď linka vypadne, náhradná sa otvorí.
+otazka: Koľko kolíznych a broadcastových domén má switch s 24 portami a jednou VLAN?
+odpoved: 24 kolíznych domén, lebo každý port je samostatná, a jednu broadcastovú, lebo všetky porty sú v jednej VLAN.
+hlasy:
+  otazka: Koľko kolíznych a broadcastových domén má switch s dvadsiatimi štyrmi portami a jednou VLAN?
+  odpoved: Dvadsaťštyri kolíznych, lebo každý port je samostatná doména. A jednu broadcastovú, lebo všetky sú v jednej VLAN.

@@ -1,0 +1,66 @@
+uvod: Zapneš počítač a o chvíľu svieti prihlásenie. Kto si medzitým podal štafetu?
+sceny:
+  - typ: strom
+    nadpis: Bloková schéma počítača
+    bod: Procesor, pamäť, vstup, výstup a zbernice
+    koren: Zbernice
+    vetvy:
+      - Procesor | riadiaca jednotka; ALU; registre; cache
+      - Pamäť | RAM; ROM
+      - Vstup | klávesnica
+      - Výstup | monitor
+    hlas: Časti počítača spájajú zbernice. / Procesor má riadiacu jednotku, aritmeticko-logickú jednotku, registre a cache. / Pamäť je RAM a ROM. / Vstupom je napríklad klávesnica. / A výstupom monitor.
+  - typ: porovnaj
+    nadpis: Tri zbernice
+    bod: 'Zbernice: dátová, adresová, riadiaca'
+    stlpce:
+      - Smer
+      - Čo prenáša
+    riadky:
+      - Dátová | obojsmerne | dáta a inštrukcie
+      - Adresová | z procesora | adresu miesta v pamäti
+      - Riadiaca | obojsmerne | čítaj, zapíš, hodiny, prerušenia
+    hlas: Zbernice sú tri. / Dátová nesie samotné dáta a inštrukcie oboma smermi. / Adresová ide z procesora a určuje miesto v pamäti. / Riadiaca prenáša signály ako čítaj, zapíš alebo prerušenie.
+  - typ: tok
+    nadpis: Cyklus procesora
+    bod: Fetch, decode, execute, write back
+    cyklus: true
+    kroky:
+      - Fetch | načíta inštrukciu z adresy v PC
+      - Decode | riadiaca jednotka ju dekóduje
+      - Execute | ALU ju vykoná
+      - Write back | zapíše výsledok, PC sa posunie
+    hlas: Procesor stále opakuje ten istý cyklus. / Fetch načíta inštrukciu z pamäte. / Decode zistí, čo znamená. / Execute ju vykoná. / A write back zapíše výsledok.
+  - typ: tok
+    nadpis: Od tlačidla po prihlásenie
+    bod: 'Štart: POST, UEFI, bootloader, jadro, služby'
+    kroky:
+      - POST | test hardvéru
+      - UEFI alebo BIOS | nájde zavádzač
+      - Bootloader | napríklad GRUB
+      - Jadro OS | potom služby
+      - Prihlásenie | systém je pripravený
+    hlas: Po zapnutí prebehne POST, test hardvéru. / UEFI alebo BIOS nájde zavádzač. / Bootloader spustí systém. / Naštartuje jadro a po ňom služby. / A objaví sa prihlásenie.
+  - typ: kod
+    nadpis: Trieda a objekt v C#
+    bod: Trieda je predloha, objekt konkrétna inštancia
+    kod: |
+      class Pocitac {
+        public string Nazov;
+        public int RamGB;
+      }
+
+      Pocitac pc1 = new Pocitac();
+      pc1.Nazov = "Učebňa 12";
+      pc1.RamGB = 16;
+    vysvetli:
+      - 1 | trieda opisuje, čo má každý počítač
+      - 2-3 | atribúty uchovávajú stav
+      - 5 | new vytvorí objekt
+      - 6-7 | tento objekt má vlastné hodnoty
+    hlas: Do témy patrí aj objektové programovanie. / Trieda je predloha, povie, čo má každý počítač. / Atribúty sú názov a veľkosť pamäte. / Slovom new vytvorím konkrétny objekt. / A ten dostane vlastné hodnoty.
+otazka: Prečo 32-bitový systém nevyužije viac než 4 GB RAM?
+odpoved: Šírka adresovej zbernice určuje počet adries. S 32 bitmi ich je 2³², teda 4 GB pamäte.
+hlasy:
+  otazka: Prečo tridsaťdvabitový systém nevyužije viac než štyri gigabajty pamäte RAM?
+  odpoved: Šírka adresovej zbernice určuje počet adries. S tridsiatimi dvoma bitmi ich je dva na tridsiatu druhú, teda štyri gigabajty.

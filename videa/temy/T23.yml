@@ -1,0 +1,61 @@
+uvod: Program skončí a objekty v pamäti zmiznú. Ako ich ráno dostaneš späť?
+sceny:
+  - typ: porovnaj
+    nadpis: Textový a binárny súbor
+    bod: Textový súbor nesie znaky, binárny bajty
+    stlpce:
+      - Textový
+      - Binárny
+    riadky:
+      - Obsah | znaky v kódovaní, napríklad UTF-8 | bajty podľa štruktúry programu
+      - Čitateľnosť | prečíta ho človek | číta ho program
+      - Príklady | CSV, JSON, log | obrázok, zvuk, program
+    hlas: Súbory sú dvojaké. / Textový obsahuje znaky v nejakom kódovaní, binárny bajty podľa štruktúry programu. / Textový prečíta človek. / Patrí sem CSV a JSON, k binárnym obrázok alebo zvuk.
+  - typ: tok
+    nadpis: Bezpečný postup
+    bod: Overiť, otvoriť, čítať, spracovať, zavrieť
+    kroky:
+      - Overiť | cestu a oprávnenie
+      - Otvoriť | v správnom režime
+      - Čítať | po riadkoch alebo blokoch
+      - Spracovať | skontrolovať obsah
+      - Zavrieť | uvoľniť súbor
+    hlas: Bezpečná práca so súborom má päť krokov. Overím cestu a oprávnenie. / Otvorím ho v správnom režime. / Čítam po riadkoch. / Obsah skontrolujem a spracujem. / A súbor zavriem.
+  - typ: kod
+    nadpis: Zápis a čítanie v C#
+    bod: StreamWriter a StreamReader v bloku using
+    kod: |
+      using (StreamWriter sw = new StreamWriter(cesta, append: false))
+      {
+        sw.WriteLine("R1;192.168.10.1");
+      }
+      using (StreamReader sr = new StreamReader(cesta))
+      {
+        string riadok = sr.ReadLine();
+      }
+    vysvetli:
+      - '1 | append: false súbor prepíše, true pripojí na koniec'
+      - 4 | using ho zavrie aj pri výnimke
+      - 7 | na konci súboru vráti null
+    hlas: V C# zapisuje StreamWriter. / Append false súbor prepíše. True by pripájal na koniec. / Blok using ho zavrie, aj keď nastane výnimka. / StreamReader číta po riadkoch a na konci vráti null.
+  - typ: tok
+    nadpis: Serializácia
+    bod: 'Serializácia: objekt na text, deserializácia: späť'
+    cyklus: true
+    kroky:
+      - Objekt v pamäti | meno Eva, vek 18
+      - Serializácia | hodnoty a názvy vlastností
+      - JSON súbor | {"meno":"Eva","vek":18}
+      - Deserializácia | overí štruktúru, vytvorí objekt
+    hlas: Objekt v pamäti prežije iba do konca programu. / Serializácia ho premení na text. / Ten uložím ako JSON. / A deserializácia z neho objekt znova vytvorí.
+  - typ: pojmy
+    nadpis: Čo sa môže pokaziť
+    bod: 'Chyby: súbor chýba, bez oprávnenia, plný disk'
+    polozky:
+      - FileNotFoundException | súbor neexistuje
+      - UnauthorizedAccessException | chýba oprávnenie
+      - IOException | napríklad plný disk alebo zámok
+      - Zlý formát | obsah treba vždy overiť
+    hlas: S chybami treba rátať. Súbor nemusí existovať. / Môže mi chýbať oprávnenie. / Disk môže byť plný alebo súbor zamknutý. / A obsah môže mať zlý formát, preto ho vždy overím.
+otazka: Prečo je deserializácia nedôveryhodných dát nebezpečná?
+odpoved: Univerzálny deserializér môže podľa cudzích dát vytvoriť ľubovoľný objekt a spustiť kód. Bezpečnejší je obmedzený formát ako JSON s kontrolou.

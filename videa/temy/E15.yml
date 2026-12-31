@@ -1,0 +1,80 @@
+uvod: Grafická karta vyjde, vypredá sa a o pár rokov ju nikto nechce. V ktorej chvíli zarába najviac?
+sceny:
+  - typ: graf
+    nadpis: Krivka životného cyklu
+    bod: Os x je čas, os y obrat, krivka má tvar zvona
+    x: čas
+    y: obrat
+    krivky:
+      - meno: Obrat výrobku
+        body:
+          - - 0.0
+            - 2.0
+          - - 16.0
+            - 2.0
+          - - 26.0
+            - 8.0
+          - - 33.0
+            - 16.0
+          - - 42.0
+            - 42.0
+          - - 50.0
+            - 70.0
+          - - 58.0
+            - 86.0
+          - - 66.0
+            - 92.0
+          - - 74.0
+            - 91.0
+          - - 82.0
+            - 80.0
+          - - 90.0
+            - 48.0
+          - - 100.0
+            - 8.0
+    znacky:
+      - x: 33.0
+        y: 16.0
+        text: prah zisku, tržby pokryjú náklady
+      - x: 66.0
+        y: 92.0
+        text: vrchol obratu
+      - x: 90.0
+        y: 48.0
+        text: útlm
+    hlas: Životný cyklus sa kreslí ako krivka obratu v čase. / Na začiatku je prah zisku, tu tržby prvýkrát pokryjú náklady. / Potom obrat rastie až po vrchol. / A nakoniec prudko klesá.
+  - typ: tok
+    nadpis: Šesť fáz
+    bod: Vývoj, uvedenie, rast, zrelosť, nasýtenosť, útlm
+    kroky:
+      - Vývoj | obrat nula, iba náklady
+      - Uvedenie na trh | malý obrat, reklama
+      - Rast | obrat aj zisk stúpajú
+      - Zrelosť | rast sa spomaľuje
+      - Nasýtenosť | obrat stojí
+      - Útlm | prudký pokles
+    hlas: Fáz je šesť. Pri vývoji sa nepredáva nič. / Pri uvedení je obrat malý. / Potom rýchlo rastie. / V zrelosti sa rast spomalí. / V nasýtenosti zastane. / A v útlme klesne.
+  - typ: porovnaj
+    nadpis: Čo sa deje so ziskom a konkurenciou
+    bod: Zisk začne klesať skôr ako obrat
+    stlpce:
+      - Zisk
+      - Konkurencia
+    riadky:
+      - Uvedenie | záporný alebo nula | ešte nie je
+      - Rast | rýchlo rastie | vysoký zisk ju priláka
+      - Zrelosť | začína klesať | silnie, ceny idú nadol
+      - Nasýtenosť | klesá výrazne | súperí sa cenou
+      - Útlm | prudko klesá | prichádza lepší výrobok
+    hlas: Zisk má vlastný priebeh. / Pri uvedení je firma v strate. / V raste zisk stúpa a priláka konkurentov. / V zrelosti už klesá, hoci obrat ešte rastie. / V nasýtenosti sa bojuje cenou. / A v útlme prichádza niečo lepšie.
+  - typ: pojmy
+    nadpis: Čo robí firma
+    bod: 'V každej fáze iný krok: vývoj, reklama, inovácia, stiahnutie'
+    polozky:
+      - Vývoj | výskum a prototyp
+      - Uvedenie | silná reklama, zvodná cena
+      - Zrelosť | inovácie a akcie
+      - Útlm | výrobok zmeniť alebo stiahnuť
+    hlas: Firma podľa fázy koná inak. Najprv investuje do prototypu. / Pri uvedení do reklamy. / V zrelosti výrobok vylepšuje. / A v útlme ho zásadne zmení alebo stiahne z trhu.
+otazka: Kde na krivke leží prah zisku?
+odpoved: Na konci fázy uvedenia na trh. Tržby sa tam prvýkrát vyrovnajú nákladom, dovtedy podnik na výrobku prerába.

@@ -1,0 +1,63 @@
+uvod: Prečo sa cena v programe neukladá do typu double?
+sceny:
+  - typ: porovnaj
+    nadpis: Jednoduché typy v C#
+    bod: int, long, double, decimal, char, bool
+    stlpce:
+      - Veľkosť
+      - Na čo
+    riadky:
+      - int | 4 B | celé čísla do asi ±2,1 miliardy
+      - long | 8 B | veľmi veľké celé čísla
+      - double | 8 B | desatinné, 15 až 16 platných číslic
+      - decimal | 16 B | peniaze, presné desatinné
+      - char | 2 B | jeden znak Unicode
+      - bool | 1 B | true alebo false
+    hlas: Každý typ má svoju veľkosť. / Int má štyri bajty. / Long osem, na veľmi veľké čísla. / Double je desatinný, ale iba približný. / Decimal je presný, preto patrí k peniazom. / Char je jeden znak. / A bool je pravda alebo nepravda.
+  - typ: kod
+    nadpis: Práca s reťazcom
+    bod: Reťazec je nemenná postupnosť znakov
+    kod: |
+      string ip = "192.168.10.37";
+      ip.Length;            // 13
+      ip[0];                // '1'
+      ip.IndexOf('.');      // 3
+      ip.Substring(0, 7);   // "192.168"
+      ip.Split('.');        // 4 časti
+    vysvetli:
+      - 2 | počet znakov
+      - 3 | index začína nulou
+      - 4 | pozícia prvej bodky
+      - 5 | výrez od indexu 0, dĺžka 7
+      - 6 | rozdelí adresu na oktety
+    hlas: Reťazec je postupnosť znakov. / Length vráti ich počet. / Prvý znak má index nula. / IndexOf nájde pozíciu bodky. / Substring vyreže časť. / A Split rozdelí adresu na štyri oktety.
+  - typ: vypocet
+    nadpis: Pole v pamäti
+    bod: 'Pole: súvislý blok, pevná veľkosť, prístup O(1)'
+    riadky:
+      - new int[4] | 4 × 4 B = 16 B vcelku
+      - Platné indexy | 0 až 3
+      - Adresa prvku | základ + i · veľkosť prvku
+      - Prvok a[2] | základ + 2 · 4 B
+    hlas: Pole je v pamäti vcelku. Štyri čísla po štyroch bajtoch zaberú šestnásť bajtov. / Indexy idú od nuly po tri. / Adresa prvku je základ plus index krát veľkosť. / Preto sa k hociktorému prvku dostanem jedným výpočtom.
+  - typ: pojmy
+    nadpis: Kolekcie
+    bod: List, Set, Dictionary, Queue (FIFO), Stack (LIFO)
+    polozky:
+      - List | drží poradie, dovolí duplicity
+      - Set | každý prvok iba raz
+      - Dictionary | kľúč a k nemu hodnota
+      - Queue | prvý dnu, prvý von
+      - Stack | posledný dnu, prvý von
+    hlas: Kolekcie sú pružnejšie. List drží poradie. / Set má každý prvok iba raz. / Dictionary nájde hodnotu podľa kľúča. / Queue je front, prvý dnu, prvý von. / A Stack je zásobník, posledný dnu, prvý von.
+  - typ: tok
+    nadpis: Dual Stack
+    bod: 'Dual Stack: IPv4 aj IPv6 naraz na jednom rozhraní'
+    kroky:
+      - Otázka na DNS | adresa servera
+      - Odpoveď A a AAAA | IPv4 aj IPv6
+      - Skúsi IPv6 | ak funguje, použije ju
+      - Inak IPv4 | záložná cesta
+    hlas: Dual Stack znamená obe verzie IP naraz. Počítač sa opýta DNS. / Dostane adresu IPv4 aj IPv6. / Najprv skúsi IPv6. / A keď zlyhá, použije IPv4.
+otazka: Prečo sa na peniaze používa decimal a nie double?
+odpoved: Double ukladá desatinné čísla iba približne. Decimal má 28 až 29 číslic a je presný, takže súčty cien sedia na cent.

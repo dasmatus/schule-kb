@@ -1,0 +1,58 @@
+uvod: Klikneš na tlačidlo. Čo všetko sa stane, kým sa zmení text v okne?
+sceny:
+  - typ: porovnaj
+    nadpis: Druhy grafických prostredí
+    bod: 'GUI: desktopové, webové, mobilné'
+    stlpce:
+      - Kde beží
+      - Technológie
+    riadky:
+      - Desktopové | v operačnom systéme | WinForms, WPF, Qt
+      - Webové | v prehliadači | HTML, CSS, JavaScript
+      - Mobilné | v telefóne, na dotyk | Kotlin, Swift
+    hlas: Grafické rozhranie môže bežať na troch miestach. / Desktopové v operačnom systéme. / Webové v prehliadači. / A mobilné v telefóne, prispôsobené dotyku.
+  - typ: tok
+    nadpis: Práca v návrhovom režime
+    bod: Návrh, vlastnosti, udalosti, zostavenie, test
+    kroky:
+      - Toolbox | ťahám komponent na formulár
+      - Properties | nastavím vlastnosti
+      - Dvojklik | vznikne obsluha udalosti
+      - Form1.cs | dopíšem logiku
+      - F5 | spustím s ladením
+    hlas: Vo Visual Studiu začnem v Toolboxe a komponent pretiahnem na formulár. / V Properties mu nastavím vlastnosti. / Dvojklikom vznikne obsluha udalosti. / Do nej dopíšem logiku. / A klávesom F päť program spustím.
+  - typ: pojmy
+    nadpis: Základné komponenty
+    bod: Button, Label, TextBox, CheckBox, RadioButton, ComboBox
+    polozky:
+      - Button | tlačidlo, vlastnosť Text a Enabled
+      - TextBox | vstup, vlastnosť Text
+      - CheckBox | zaškrtnutie, vlastnosť Checked
+      - RadioButton | v skupine iba jeden
+      - ComboBox | výber zo zoznamu, SelectedItem
+      - DataGridView | tabuľka s dátami
+    hlas: Komponenty, ktoré treba poznať. Tlačidlo. / Textové pole na vstup. / Zaškrtávacie políčko. / Prepínač, v skupine platí iba jeden. / ComboBox na výber zo zoznamu. / A tabuľka na dáta.
+  - typ: tok
+    nadpis: Čo robí obsluha udalosti
+    bod: Prečítať, overiť, spracovať, zobraziť
+    kroky:
+      - Udalosť Click | používateľ klikol
+      - Prečíta vstup | z textového poľa
+      - Overí ho | formát a rozsah
+      - Zavolá logiku | dlhá úloha beží asynchrónne
+      - Zobrazí výsledok | alebo jasnú chybu
+    hlas: Keď kliknem, vznikne udalosť. / Jej obsluha prečíta vstup. / Overí formát a rozsah. / Zavolá logiku, a ak je dlhá, tak asynchrónne, aby okno nezamrzlo. / A zobrazí výsledok alebo chybu.
+  - typ: porovnaj
+    nadpis: Transportná vrstva
+    bod: TCP spoľahlivo, UDP rýchlo, porty rozlišujú aplikácie
+    stlpce:
+      - TCP
+      - UDP
+    riadky:
+      - Spojenie | nadviaže ho vopred | bez spojenia
+      - Strata dát | opakuje prenos | neopakuje
+      - Réžia | väčšia | menšia
+      - Použitie | HTTP požiadavka | časovo citlivé dáta
+    hlas: Dáta po sieti nesie transportná vrstva. / TCP nadviaže spojenie, UDP nie. / TCP stratené dáta pošle znova. / Má preto väčšiu réžiu. / Webová požiadavka ide cez TCP, časovo citlivé dáta cez UDP.
+otazka: Akú úlohu má relačná vrstva OSI?
+odpoved: Vytvára, udržiava, synchronizuje a ukončuje reláciu medzi aplikáciami. V modeli TCP/IP jej funkcie patria do aplikačnej vrstvy.

@@ -1,0 +1,52 @@
+uvod: Dve učebne na jednom switchi, a predsa sa navzájom nevidia. Ako je to možné?
+sceny:
+  - typ: porovnaj
+    nadpis: Siete podľa rozsahu
+    bod: 'Rozsah: PAN, LAN, MAN, WAN'
+    stlpce:
+      - PAN
+      - LAN
+      - MAN
+      - WAN
+    riadky:
+      - Rozsah | asi 10 m | budova, areál | mesto | krajina, svet
+      - Správa | používateľ | organizácia | operátor alebo mesto | poskytovateľ
+      - Technológie | Bluetooth, USB | Ethernet, Wi-Fi | metro Ethernet, optika | MPLS, DSL, 4G/5G
+    hlas: Siete delíme podľa rozsahu. / PAN má asi desať metrov, LAN budovu, MAN mesto a WAN celý svet. / LAN spravuje organizácia, WAN poskytovateľ. / V PAN sa používa Bluetooth, v LAN Ethernet a Wi-Fi, vo WAN optika alebo mobilná sieť.
+  - typ: pojmy
+    nadpis: Topológie
+    bod: 'Topológie: zbernica, hviezda, kruh, strom, mesh'
+    polozky:
+      - Zbernicová | jeden kábel, porucha chrbtice vyradí celú sieť
+      - Hviezdicová | všetko do switchu, ľahká správa
+      - Kruhová | každý uzol má dvoch susedov
+      - Stromová | viac hviezd vo vrstvách
+      - Mesh | viac ciest, redundancia, vyššia cena
+    hlas: Topológia hovorí, ako sú zariadenia zapojené. / Zbernica má jeden kábel a jeho porucha vyradí celú sieť. / Hviezda vedie všetko do switchu. / V kruhu má každý uzol dvoch susedov. / Strom spája viac hviezd. / A mesh má viac ciest, je spoľahlivá, ale drahá.
+  - typ: vrstvy
+    nadpis: Hierarchický model siete
+    bod: Prístupová vrstva, distribučná vrstva, jadro
+    vrstvy:
+      - Jadro | rýchly prenos medzi časťami siete
+      - Distribučná vrstva | smerovanie medzi VLAN, ACL, redundancia
+      - Prístupová vrstva | pripája zariadenia, VLAN, port security, PoE
+    hlas: Väčšia sieť má tri vrstvy. Jadro rýchlo prenáša dáta medzi jej časťami. / Distribučná vrstva smeruje medzi VLAN a riadi prístup. / A do prístupovej sa pripájajú počítače.
+  - typ: tok
+    nadpis: Prečo sa VLAN nevidia
+    bod: VLAN = samostatná broadcastová doména, medzi VLAN treba router
+    kroky:
+      - PC vo VLAN 10 | access port patrí do jednej VLAN
+      - Trunk | nesie viac VLAN s tagom 802.1Q
+      - Router alebo L3 switch | jediná cesta do inej VLAN
+      - PC vo VLAN 20 | odpoveď ide rovnako späť
+    hlas: Prečo sa teda učebne nevidia? Každá je v inej VLAN. / Porty switchu patria každý do jednej. / Trunk prenáša viac VLAN naraz a rozlíši ich značkou. / Z jednej do druhej sa dostanem iba cez router alebo L3 switch. / Potom paket dôjde aj do druhej učebne.
+  - typ: vypocet
+    nadpis: Koľko trvá prenos súboru
+    bod: Rýchlosť je v bitoch, veľkosť súboru v bajtoch
+    riadky:
+      - Zadanie | 1 GB cez linku 100 Mb/s
+      - Bajty na bity | 1 GB = 8 000 Mb
+      - Čas | 8 000 / 100 = 80 s
+    hlas: Ešte výpočet. Jeden gigabajt posielam linkou sto megabitov za sekundu. / Najprv bajty premením na bity, je to osemtisíc megabitov. / Vydelím stovkou a prenos trvá osemdesiat sekúnd.
+otazka: Aký je rozdiel medzi intranetom a extranetom?
+odpoved: Intranet je interná sieť iba pre zamestnancov. Extranet sprístupní vybranú časť partnerom či zákazníkom, chránenú prihlásením, firewallom alebo VPN.

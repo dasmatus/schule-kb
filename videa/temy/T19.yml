@@ -1,0 +1,64 @@
+uvod: Používateľ zadá do políčka „dvanásť“. Spadne program, alebo si s tým poradí?
+sceny:
+  - typ: kod
+    nadpis: Bezpečný vstup z konzoly
+    bod: ReadLine vráti text, TryParse ho bezpečne premení
+    kod: |
+      Console.Write("Zadaj vek: ");
+      string text = Console.ReadLine();
+      if (int.TryParse(text, out int vek))
+        Console.WriteLine($"Vek: {vek}");
+      else
+        Console.WriteLine("Neplatná hodnota.");
+    vysvetli:
+      - 1 | Write nepridá nový riadok
+      - 2 | vstup je vždy reťazec
+      - 3 | prevod bez pádu programu
+      - 6 | zlý vstup dostane zrozumiteľnú správu
+    hlas: Takto sa číta z konzoly. / Najprv vypíšem výzvu. / ReadLine vráti vždy text, aj keď používateľ napíše číslo. / TryParse sa ho pokúsi premeniť a pri chybe nespadne. / Vtedy vypíšem zrozumiteľnú správu.
+  - typ: tok
+    nadpis: To isté v okne
+    bod: GUI je riadené udalosťami
+    kroky:
+      - Textové pole | používateľ píše
+      - Klik na tlačidlo | vyvolá obsluhu
+      - Overenie | TryParse a rozsah
+      - Výpočet | Math.PI * Math.Pow(r, 2)
+      - Label | ukáže výsledok
+    hlas: V okne je to podobné. Používateľ píše do textového poľa. / Klikne na tlačidlo a tým vyvolá udalosť. / Program hodnotu overí. / Vypočíta obsah kruhu. / A výsledok zapíše do labelu.
+  - typ: vypocet
+    nadpis: Na čo si dať pozor pri výpočte
+    bod: Celočíselné delenie, radiány, definičný obor
+    riadky:
+      - 5 / 2 | 2, lebo delím celé čísla
+      - 5 % 2 | 1, zvyšok po delení
+      - Stupne na radiány | stupne · π / 180
+      - Math.Sqrt(x) | iba pre nezáporné x
+    hlas: Pri výpočtoch číhajú chyby. Päť delené dvoma sú dva, ak delím celé čísla. / Percento dá zvyšok, teda jedna. / Goniometrické funkcie chcú radiány, nie stupne. / A odmocnina platí iba pre nezáporné čísla.
+  - typ: porovnaj
+    nadpis: Druhy záloh
+    bod: Záloha plná, inkrementálna, diferenciálna, pravidlo 3-2-1
+    stlpce:
+      - Čo kopíruje
+      - Čo treba na obnovu
+    riadky:
+      - Plná | všetko | jednu zálohu
+      - Inkrementálna | zmeny od poslednej zálohy | plnú a všetky ďalšie
+      - Diferenciálna | zmeny od poslednej plnej | plnú a poslednú diferenciálnu
+    hlas: Zálohy sú trojaké. / Plná kopíruje všetko a na obnovu stačí sama. / Inkrementálna iba zmeny od poslednej zálohy, preto potrebujem celý reťazec. / Diferenciálna zmeny od poslednej plnej, takže stačia dve.
+  - typ: spravy
+    nadpis: DHCPv6
+    bod: Solicit, Advertise, Request, Reply, UDP 546 a 547
+    ucastnici:
+      - Klient
+      - Server
+    spravy:
+      - Klient > Server | Solicit | hľadá server cez multicast
+      - Server > Klient | Advertise | ponúkne parametre
+      - Klient > Server | Request | vyberie si ponuku
+      - Server > Klient | Reply | potvrdí pridelenie
+    hlas: DHCP pre IPv6 má iné správy. Klient pošle Solicit a hľadá server. / Server odpovie Advertise. / Klient si vyberie správou Request. / A server potvrdí správou Reply.
+otazka: Čo znamená pravidlo 3-2-1?
+odpoved: Tri kópie dát, na dvoch rôznych médiách a jedna mimo hlavného systému. A obnovu treba pravidelne skúšať.
+hlasy:
+  otazka: Čo znamená pravidlo tri dva jeden?

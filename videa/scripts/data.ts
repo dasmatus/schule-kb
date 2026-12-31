@@ -3,6 +3,7 @@ import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { basename, join } from 'node:path';
 import type { Tema } from '../src/typy';
 import type { Predmet } from '../src/znacka';
+import { nahravky } from './komentar';
 
 export const VIDEA = join(import.meta.dir, '..');
 export const TREZOR = join(VIDEA, '..');
@@ -35,7 +36,9 @@ export function nacitajTemy(): Tema[] {
     let d: any;
     try { d = Bun.YAML.parse(readFileSync(join(VIDEA, 'temy', s), 'utf8')); }
     catch (e) { throw new Error(`${s}: ${(e as Error).message}`); }
-    return { ...d, kod, predmet: n.predmet, nazov: d.nazov ?? n.nazov, poznamka: n.cesta };
+    const t: Tema = { ...d, kod, predmet: n.predmet, nazov: d.nazov ?? n.nazov, poznamka: n.cesta };
+    if (t.sceny && t.uvod && t.otazka && t.odpoved) t.nahravky = nahravky(t);
+    return t;
   });
 }
 

@@ -7,6 +7,7 @@ sceny:
       - Dôvernosť | údaje vidí len oprávnený
       - Integrita | údaje nikto neoprávnene nezmenil
       - Dostupnosť | služba funguje, keď ju treba
+    hlas: Bezpečnosť má tri ciele. / Dôvernosť znamená, že údaje vidí iba oprávnený. / Integrita, že ich nikto neoprávnene nezmenil. / A dostupnosť, že služba funguje, keď ju treba.
   - typ: tok
     nadpis: Metóda AAA
     bod: 'AAA: autentifikácia, autorizácia, účtovanie'
@@ -14,6 +15,7 @@ sceny:
       - Autentifikácia | kto si? heslo, token, biometria
       - Autorizácia | čo smieš? roly a oprávnenia
       - Účtovanie | čo si urobil? záznam príkazov a zmien
+    hlas: Prístup sa rieši v troch krokoch. / Autentifikácia sa pýta, kto si. Overí heslo, token alebo biometriu. / Autorizácia určí, čo smieš. / A účtovanie zaznamená, čo si urobil.
   - typ: pojmy
     nadpis: Druhy malvéru
     bod: 'Malvér: vírus, červ, trójsky kôň, ransomware, spyware'
@@ -23,6 +25,7 @@ sceny:
       - Trójsky kôň | tvári sa ako užitočný program
       - Ransomware | zašifruje dáta
       - Spyware | sleduje používateľa
+    hlas: Malvér je škodlivý softvér. Vírus sa pripojí k súboru. / Červ sa šíri sieťou sám. / Trójsky kôň sa tvári ako užitočný program. / Ransomware zašifruje dáta. / A spyware sleduje používateľa.
   - typ: porovnaj
     nadpis: Útoky v lokálnej sieti a obrana
     bod: 'Obrana v LAN: port security, DHCP snooping, DAI'
@@ -34,6 +37,7 @@ sceny:
       - DHCP spoofing | falošný server dá falošnú bránu | DHCP snooping
       - ARP spoofing | útočník sa vloží medzi obete | Dynamic ARP Inspection
       - STP útok | útočník sa vyhlási za root bridge | BPDU Guard
+    hlas: Útoky v lokálnej sieti majú svoju obranu. / MAC flooding zaplní tabuľku switchu, zastaví ho port security. / Falošný DHCP server zastaví DHCP snooping. / Proti ARP spoofingu pomáha Dynamic ARP Inspection. / A falošný root bridge zablokuje BPDU Guard.
   - typ: kod
     nadpis: Premenná v C#
     bod: Premenná má typ, meno, hodnotu a rozsah platnosti
@@ -48,5 +52,6 @@ sceny:
       - 3 | pravda alebo nepravda
       - 4 | reťazec, odkaz na objekt
       - 5 | konštanta sa už nezmení
+    hlas: Základom programu je premenná. / Celé číslo má typ int, desatinné double. / Typ bool pozná iba pravdu a nepravdu. / Text uloží string. / A konštanta sa už zmeniť nedá.
 otazka: Aký je rozdiel medzi autentifikáciou a autorizáciou?
 odpoved: Autentifikácia overí, kto si. Autorizácia až potom určí, čo smieš robiť.

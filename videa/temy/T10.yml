@@ -1,0 +1,64 @@
+uvod: Počítač pozná IP adresu suseda, ale rámec potrebuje MAC. Ako ju zistí?
+sceny:
+  - typ: spravy
+    nadpis: ARP nájde MAC adresu
+    bod: 'ARP: Request broadcastom, Reply unicastom, potom cache'
+    ucastnici:
+      - PC1
+      - Switch
+      - PC2
+    spravy:
+      - PC1 > Switch | ARP Request | kto má 192.168.1.20?
+      - Switch > PC2 | broadcast | na všetky porty vo VLAN
+      - PC2 > Switch | ARP Reply | to som ja, tu je moja MAC
+      - Switch > PC1 | unicast | PC1 si dvojicu uloží
+    hlas: Počítač jeden sa opýta celej siete, kto má túto adresu. / Switch otázku rozošle na všetky porty. / Ozve sa iba jej vlastník a pošle svoju MAC. / Prvý počítač si ju uloží do cache a môže odoslať rámec.
+  - typ: veta
+    nadpis: Z čoho je MAC adresa
+    bod: 'MAC: 48 bitov, prvé tri oktety označujú výrobcu'
+    slova:
+      - 00:1A:2B | výrobca, OUI
+      - 3C:4D:5E | konkrétne rozhranie
+    pod: Vo Wi-Fi ju systém môže kvôli súkromiu meniť, preto neoznačuje osobu.
+    hlas: MAC adresa má štyridsaťosem bitov. Prvé tri oktety pridelia výrobcovi. / Zvyšné tri označujú konkrétne rozhranie. / Telefón ju vo Wi-Fi môže meniť, takže osobu podľa nej spoľahlivo nespoznáš.
+  - typ: pojmy
+    nadpis: Typy sieťových adaptérov
+    bod: 'Adaptér: Ethernet, Wi-Fi, optický, celulárny, virtuálny'
+    polozky:
+      - Ethernetový | port RJ45 alebo modul SFP
+      - Bezdrôtový | Wi-Fi s anténami
+      - Optický | pre optické vlákno
+      - Celulárny | modem pre mobilnú sieť
+      - Virtuálny | loopback, tunel, virtuálny stroj
+    hlas: Do siete nás pripája sieťový adaptér. Ethernetový má port RJ štyridsaťpäť. / Bezdrôtový má antény. / Optický pracuje s vláknom. / Celulárny s mobilnou sieťou. / A virtuálny existuje iba v softvéri.
+  - typ: porovnaj
+    nadpis: Zapojenie RJ45
+    bod: 'T568A a T568B: vymenený zelený a oranžový pár'
+    stlpce:
+      - T568A
+      - T568B
+    riadky:
+      - Pin 1 | bielo-zelený | bielo-oranžový
+      - Pin 2 | zelený | oranžový
+      - Pin 3 | bielo-oranžový | bielo-zelený
+      - Pin 6 | oranžový | zelený
+      - Piny 4, 5, 7, 8 | modrý a hnedý pár | rovnako
+    hlas: Kábel sa zapája podľa dvoch noriem. / Líšia sa iba na štyroch pinoch. / Kde má prvá zelenú, druhá má oranžovú. / A naopak. / Rovnaké konce dajú priamy kábel, rôzne krížený. / Modrý a hnedý pár ostávajú na mieste.
+  - typ: kod
+    nadpis: Bezpečná podmienka
+    bod: 'Skrátené vyhodnotenie: druhá časť sa nemusí vykonať'
+    kod: |
+      bool dospely = vek >= 18;
+      bool moze = dospely && maPreukaz;
+      bool vikend = den == 6 || den == 7;
+
+      if (ip != null && ip.Length > 0)
+        Posli(ip);
+    vysvetli:
+      - 1 | relačný operátor vráti true alebo false
+      - 2 | musia platiť obe časti
+      - 3 | stačí jedna
+      - 5 | ak je ip null, dĺžka sa už nečíta
+    hlas: Ostávajú operátory. / Relačný porovná a vráti pravdu alebo nepravdu. / Pri a zároveň musia platiť obe časti. / Pri alebo stačí jedna. / A keď prvá časť rozhodne, druhá sa už nevykoná. Program tak nespadne.
+otazka: Aký je rozdiel medzi hubom a switchom?
+odpoved: Hub rozošle signál na všetky porty a tvorí jednu kolíznu doménu. Switch posiela rámec podľa MAC tabuľky iba tam, kam patrí.

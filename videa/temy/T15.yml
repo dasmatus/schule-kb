@@ -1,0 +1,66 @@
+uvod: Port je zapojený, kábel dobrý, a počítač sa na server nedostane. Chýba mu VLAN alebo smerovanie?
+sceny:
+  - typ: pojmy
+    nadpis: Typy VLAN
+    bod: 'Typy VLAN: dátová, predvolená, natívna, správcovská, hlasová'
+    polozky:
+      - Dátová | bežná prevádzka používateľov
+      - Predvolená | VLAN 1, po štarte v nej sú všetky porty
+      - Natívna | prevádzka bez tagu na trunku
+      - Správcovská | prístup na správu switchu
+      - Hlasová | IP telefóny s prioritou
+    hlas: VLAN má viac typov. Dátová je pre bežných používateľov. / Predvolená je VLAN jeden, po štarte sú v nej všetky porty. / Natívna ide po trunku bez značky. / Správcovská slúži na správu switchu. / A hlasová je pre IP telefóny.
+  - typ: kod
+    nadpis: Konfigurácia na switchi
+    bod: Access port nesie jednu VLAN, trunk viac
+    kod: |
+      vlan 10
+       name STUDENTI
+      interface f0/3
+       switchport mode access
+       switchport access vlan 10
+      interface g0/1
+       switchport mode trunk
+       switchport trunk allowed vlan 10,20
+    vysvetli:
+      - 1-2 | VLAN sa vytvorí a pomenuje
+      - 3-5 | port s počítačom patrí do VLAN 10
+      - 6-8 | trunk k ďalšiemu switchu pustí VLAN 10 a 20
+    hlas: Pozrime sa na nastavenie. / Najprv VLAN vytvorím a pomenujem. / Port s počítačom dám do režimu access a priradím mu VLAN desať. / Port k druhému switchu bude trunk a pustí obe VLAN.
+  - typ: stlpce
+    nadpis: Čísla VLAN
+    bod: Normálny rozsah 1 – 1005, rozšírený 1006 – 4094
+    hodnoty:
+      - Normálny rozsah | 1005 | posledné číslo, ukladá sa do vlan.dat
+      - Rozšírený rozsah | 4094 | posledné číslo, pre veľké siete
+    hlas: Čísla VLAN majú dva rozsahy. Normálny končí číslom tisícpäť. / Rozšírený pokračuje po štyritisícdeväťdesiatštyri a používajú ho veľké siete.
+  - typ: tok
+    nadpis: Router-on-a-stick
+    bod: 'Inter-VLAN routing: subrozhrania alebo SVI'
+    kroky:
+      - PC vo VLAN 10 | brána 192.168.10.1
+      - Trunk na router | rámec má tag 10
+      - Subrozhranie .10 | encapsulation dot1Q 10
+      - Subrozhranie .20 | router pošle paket s tagom 20
+      - Server vo VLAN 20 | brána 192.168.20.1
+    hlas: Medzi VLAN musí niekto smerovať. Počítač pošle paket svojej bráne. / Rámec ide po trunku so značkou desať. / Router ho prijme na subrozhraní pre VLAN desať. / Odošle ho druhým subrozhraním, už so značkou dvadsať. / A server ho dostane.
+  - typ: kod
+    nadpis: Konštruktor a prístupové metódy
+    bod: Konštruktor nastaví stav, getter a setter ho strážia
+    kod: |
+      trieda VLAN:
+        private id
+        konštruktor(id):
+          ak id < 1 alebo id > 4094: chyba
+          this.id = id
+        getId(): vráť id
+    vysvetli:
+      - 2 | atribút je zvonka neprístupný
+      - 3 | beží pri vytvorení objektu
+      - 4 | neplatná hodnota sa do objektu nedostane
+      - 6 | getter dovolí iba čítanie
+    hlas: Z programovania je tu konštruktor. / Trieda má súkromný atribút. / Konštruktor sa zavolá pri vytvorení objektu. / Skontroluje číslo VLAN a neplatné odmietne. / Prístupová metóda potom hodnotu dovolí prečítať, ale nie prepísať.
+otazka: Čo platí pre VLAN 1?
+odpoved: Je predvolená, po štarte v nej sú všetky porty. Nedá sa zmazať ani premenovať, preto sa správa aj používatelia presúvajú do iných VLAN.
+hlasy:
+  otazka: Čo platí pre VLAN jeden?

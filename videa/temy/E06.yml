@@ -1,0 +1,45 @@
+uvod: Prečo sa prvá strana podnikateľského plánu píše ako posledná?
+sceny:
+  - typ: pojmy
+    nadpis: Na čo plán slúži
+    bod: 'Plán: premyslieť, presvedčiť investora, kontrolovať'
+    polozky:
+      - Premyslieť podnikanie | nič podstatné nevynechám
+      - Presvedčiť investora | banka alebo spoločník vidí čísla
+      - Viesť firmu | porovnávam plán so skutočnosťou
+    hlas: Podnikateľský plán má tri úlohy. Núti ma premyslieť celé podnikanie. / Investorovi ukáže, do čoho dáva peniaze. / A neskôr podľa neho kontrolujem, či ideme správne.
+  - typ: tok
+    nadpis: Časti plánu
+    bod: Zhrnutie, firma, výrobok, trh, marketing, výroba, ľudia, financie
+    kroky:
+      - Zhrnutie | celý plán v skratke
+      - Opis firmy | forma, vlastníci
+      - Výrobok | v čom je lepší
+      - Trh | zákazníci, konkurencia
+      - Marketing | ako predávam
+      - Výroba a ľudia | proces, organizácia
+      - Financie | náklady, výnosy, úver
+      - Prílohy | dôkazy
+    hlas: Plán sa začína zhrnutím. / Nasleduje opis firmy. / Výrobok a jeho prednosti. / Trh a konkurencia. / Marketing. / Výroba, ľudia a vplyv na prostredie. / Finančné plány. / A na konci prílohy, ktoré tvrdenia dokazujú.
+  - typ: tok
+    nadpis: V akom poradí sa píše
+    bod: Zhrnutie stojí prvé, ale píše sa posledné
+    kroky:
+      - Informácie | trh, konkurencia, vlastné možnosti
+      - Vecné časti | firma, výrobok, marketing
+      - Finančné výkazy | náklady, výnosy, hotovosť
+      - Prílohy | dôkazy a zmluvy
+      - Zhrnutie | až keď viem všetko
+    hlas: Píše sa však inak. Najprv zbieram informácie. / Potom spracujem vecné časti. / Z nich zostavím financie. / Doplním prílohy. / A až nakoniec napíšem zhrnutie, lebo zhrnúť môžem iba hotovú vec.
+  - typ: pojmy
+    nadpis: 'Príklad: PC Forge s. r. o.'
+    bod: 'Na príklade: výrobok, trh, marketing, financie'
+    polozky:
+      - Výrobok | zostavy na mieru so záťažovým testom
+      - Trh | hráči, streameri, malé firmy
+      - Marketing | e-shop a sociálne siete
+      - Ľudia | dvaja konatelia a technik
+      - Financie | nájom, komponenty, mzdy, úver
+    hlas: Vezmime tri kamarátov, ktorí skladajú počítače. Ponúkajú zostavy na mieru. / Zákazníkmi sú hráči a malé firmy. / Predávajú cez e-shop. / Vedú to dvaja konatelia s technikom. / A vo financiách rátajú s nájmom, dielmi, mzdami a úverom.
+otazka: Prečo má v pláne väčšiu váhu číslo než opis?
+odpoved: Číslo sa dá overiť. Veľkosť trhu, očakávaný obrat a potrebný kapitál povedia investorovi viac než slová o výbornom nápade.

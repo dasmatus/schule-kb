@@ -1,0 +1,48 @@
+uvod: Firma hľadá správcu siete. Povýšiť vlastného technika, alebo hľadať vonku?
+sceny:
+  - typ: porovnaj
+    nadpis: Interné a externé zdroje
+    bod: Interné sú rýchle a lacné, externé prinesú nové nápady
+    stlpce:
+      - Interné
+      - Externé
+    riadky:
+      - Kto to je | vlastní zamestnanci | absolventi, ľudia z iných firiem
+      - Náklady | nižšie na nábor | vyššie na nábor
+      - Výhoda | rýchlosť, motivácia | širší výber, nové pohľady
+      - Nevýhoda | malý výber, treba doškoliť | dlhší výber a adaptácia
+    hlas: Uchádzačov možno hľadať na dvoch miestach. / Vo firme, alebo mimo nej. / Interný nábor je lacnejší. / Je rýchly a motivuje, externý dá širší výber a nové nápady. / Vlastného však treba doškoliť a cudzí si dlhšie zvyká.
+  - typ: pojmy
+    nadpis: Metódy oslovenia
+    bod: Internet, inzercia, agentúra, databáza, odporúčania, školy
+    polozky:
+      - Internet | portály ako Profesia.sk, rýchle
+      - Inzercia v médiách | známa, ale drahá
+      - Agentúra | headhunting na odborníkov
+      - Vlastná databáza | veľmi úsporná
+      - Odporúčania | od súčasných zamestnancov
+      - Školy a veľtrhy | absolventi
+    hlas: Spôsobov, ako ich osloviť, je viac. Najobľúbenejší je internet. / Inzercia v médiách je drahšia. / Agentúra pomôže s odborníkmi. / Vlastná databáza nestojí skoro nič. / Dobre fungujú odporúčania zamestnancov. / A cez školy sa hľadajú absolventi.
+  - typ: tok
+    nadpis: Postup výberu
+    bod: Analýza miesta, zdroj, metóda, predvýber, pohovor, zmluva
+    kroky:
+      - Analýza miesta | aké požiadavky
+      - Zdroj a metóda | kde a ako hľadať
+      - Životopisy | zber žiadostí
+      - Predvýber | formálne kritériá
+      - Pohovor | aj odborné testy
+      - Zmluva | písomne
+    hlas: Výber sa začína analýzou pracovného miesta. / Zvolím zdroj a metódu. / Zbieram životopisy. / Urobím predvýber. / Najlepších pozvem na pohovor. / A s vybraným podpíšem zmluvu.
+  - typ: pojmy
+    nadpis: Čo musí byť v zmluve
+    bod: Druh práce, miesto, deň nástupu, mzda
+    polozky:
+      - Druh práce | čo budem robiť
+      - Miesto výkonu | kde
+      - Deň nástupu | odkedy
+      - Mzdové podmienky | za koľko
+      - Skúšobná doba | najviac 3 mesiace, vedúci 6
+    hlas: Zmluva má štyri podstatné náležitosti. Druh práce. / Miesto výkonu. / Deň nástupu. / A mzdové podmienky. / Môže v nej byť aj skúšobná doba, najviac tri mesiace, pri vedúcich šesť.
+otazka: Čo je headhunting a čo personálny lízing?
+odpoved: Headhunting je cielené oslovovanie ľudí z iných firiem. Personálny lízing je dočasné pridelenie zamestnancov, ktorých firme požičia agentúra.

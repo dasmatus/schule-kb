@@ -10,6 +10,7 @@ sceny:
       - Sieť | 192.168.10.32
       - Broadcast | 192.168.10.63
       - Hostia, spolu 30 | .33 až .62
+    hlas: Prefix dvadsaťsedem znamená masku s posledným oktetom dvestodvadsaťštyri. / Odčítam ho od dvestopäťdesiatšesť a mám veľkosť bloku, tridsaťdva. / Bloky sa začínajú na nule, tridsiatich dvoch, šesťdesiatich štyroch. / Tridsaťsedem patrí do bloku, ktorý sa začína tridsaťdvojkou. / Posledná adresa bloku je broadcast. / Medzi nimi ostáva tridsať hostí.
   - typ: pojmy
     nadpis: Typy adries IPv4
     bod: Unicast, broadcast, multicast, anycast
@@ -18,6 +19,7 @@ sceny:
       - Broadcast | všetci v podsieti
       - Multicast | skupina, rozsah 224.0.0.0/4
       - Anycast | najbližší z viacerých uzlov
+    hlas: Adresy delíme podľa počtu príjemcov. / Unicast má jedného. / Broadcast ide všetkým v podsieti. / Multicast iba skupine. / A anycast najbližšiemu z viacerých uzlov.
   - typ: pojmy
     nadpis: Adresy, ktoré treba poznať
     bod: 'Súkromné: 10/8, 172.16/12, 192.168/16'
@@ -27,6 +29,7 @@ sceny:
       - 192.168.0.0/16 | súkromný rozsah
       - 127.0.0.0/8 | loopback, vlastný počítač
       - 169.254.0.0/16 | APIPA, keď DHCP neodpovie
+    hlas: Súkromné rozsahy sú tri. Prvý sa začína desiatkou. / Druhý číslami stosedemdesiatdva šestnásť. / Tretí poznáš z domu, stodeväťdesiatdva stošesťdesiatosem. / Stodvadsaťsedmička je vlastný počítač. / A stošesťdesiatdeväť dvestopäťdesiatštyri znamená, že DHCP neodpovedalo.
   - typ: vypocet
     nadpis: Skracujem IPv6
     bod: 'IPv6: vynechám úvodné nuly, dvojitú dvojbodku použijem raz'
@@ -34,6 +37,7 @@ sceny:
       - Celá adresa | 2001:0db8:0000:0000:0000:ff00:0042:8329
       - Bez úvodných núl | 2001:db8:0:0:0:ff00:42:8329
       - Nulové skupiny skrátim | 2001:db8::ff00:42:8329
+    hlas: IPv6 adresa je dlhá, preto ju skracujeme. / V každej skupine vynechám úvodné nuly. / Súvislé nulové skupiny nahradím dvojitou dvojbodkou. Smiem ju použiť iba raz.
   - typ: porovnaj
     nadpis: IPv4 a IPv6
     bod: IPv6 má 128 bitov a nemá broadcast ani ARP
@@ -45,5 +49,10 @@ sceny:
       - Zápis | štyri desiatkové oktety | osem hexadecimálnych skupín
       - Broadcast | áno | nie, iba multicast
       - Hľadanie suseda | ARP | Neighbor Discovery
+    hlas: Porovnajme obe verzie. / IPv4 má tridsaťdva bitov, IPv6 stodvadsaťosem. / Prvá sa píše desiatkovo, druhá hexadecimálne. / IPv6 nemá broadcast. / A suseda hľadá cez Neighbor Discovery, nie cez ARP.
 otazka: Koľko použiteľných hostí má podsieť /26?
 odpoved: Hostiteľských bitov je 32 − 26 = 6. Hostí je 2⁶ − 2 = 62, lebo prvá adresa je sieť a posledná broadcast.
+hlasy:
+  uvod: Adresa končí číslom tridsaťsedem a prefix je dvadsaťsedem. Do ktorej siete patrí?
+  otazka: Koľko použiteľných hostí má podsieť s prefixom dvadsaťšesť?
+  odpoved: Hostiteľských bitov je šesť. Dva na šiestu je šesťdesiatštyri, mínus dva je šesťdesiatdva. Prvá adresa je totiž sieť a posledná broadcast.

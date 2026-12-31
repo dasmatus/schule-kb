@@ -9,6 +9,7 @@ import { join } from 'node:path';
 import { $ } from 'bun';
 import { naplanuj } from '../src/casovanie';
 import { nacitajTemy, VIDEA } from './data';
+import { NAHRAVKY, SKUSOBNY } from './komentar';
 import { prehliadac } from './prehliadac';
 import { zmeny } from './snimky';
 import { zvuk } from './zvuk';
@@ -25,7 +26,7 @@ writeFileSync(join(VIDEA, 'src/temy.gen.json'), JSON.stringify(vsetky));
 
 // Odtlačok zdrojov: video sa kreslí znova, len keď sa zmenil kód alebo jeho téma.
 const kodovy = createHash('sha1');
-for (const d of ['src', 'src/sceny', 'scripts/zvuk.ts'])
+for (const d of ['src', 'src/sceny', 'scripts/zvuk.ts', 'scripts/render.ts'])
   for (const s of d.endsWith('.ts') ? [d] : readdirSync(join(VIDEA, d)).filter((x) => /\.tsx?$/.test(x)).sort().map((x) => `${d}/${x}`))
     kodovy.update(readFileSync(join(VIDEA, s)));
 const kod = kodovy.digest('hex');
@@ -58,7 +59,17 @@ for (let t = rad.shift(); t; t = rad.shift()) {
   const zoznam = snimky.map((f, j) => `file '${meno(j)}'\nduration ${((snimky[j + 1] ?? spolu) - f) / fps}`).join('\n');
   writeFileSync(join(dir, 'zoznam.txt'), `ffconcat version 1.0\n${zoznam}\nfile '${meno(snimky.length - 1)}'\n`);
   writeFileSync(wav, zvuk(t));
-  await $`ffmpeg -v error -y -f concat -safe 0 -i ${join(dir, 'zoznam.txt')} -i ${wav} -map 0:v -map 1:a -vf ${VF} -frames:v ${spolu} -c:v libx264 -preset veryfast -tune animation -crf 20 -color_primaries bt709 -color_trc bt709 -colorspace bt709 -af loudnorm=I=-18:TP=-2:LRA=9 -ar 48000 -c:a aac -b:a 128k -shortest -movflags +faststart ${hotove}`;
+  // S komentárom ide hudba do úzadia a pod hlasom sa ešte stiahne.
+  const nahr = SKUSOBNY ? [] : (t.nahravky ?? []);
+  const vstupy = nahr.flatMap((x) => ['-i', join(NAHRAVKY, `${x.sha}.mp3`)]);
+  const zaciatky = naplanuj(t).hlas;
+  const mix = nahr.length
+    ? `${nahr.map((_, i) => `[${i + 2}:a]aresample=48000,aformat=channel_layouts=stereo,adelay=${Math.round((zaciatky[i] / fps) * 1000)}:all=1[h${i}]`).join(';')};` +
+      `${nahr.map((_, i) => `[h${i}]`).join('')}amix=inputs=${nahr.length}:normalize=0,apad,asplit[hlas][kluc];` +
+      `[1:a]volume=0.4[hudba];[hudba][kluc]sidechaincompress=threshold=0.02:ratio=4:attack=30:release=400[pod];` +
+      `[pod][hlas]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=9[a]`
+    : '[1:a]loudnorm=I=-18:TP=-2:LRA=9[a]';
+  await $`ffmpeg -v error -y -f concat -safe 0 -i ${join(dir, 'zoznam.txt')} -i ${wav} ${vstupy} -filter_complex ${mix} -map 0:v -map [a] -vf ${VF} -frames:v ${spolu} -c:v libx264 -preset veryfast -tune animation -crf 20 -color_primaries bt709 -color_trc bt709 -colorspace bt709 -ar 48000 -c:a aac -b:a 128k -shortest -movflags +faststart ${hotove}`;
   renameSync(hotove, ciel);
   rmSync(dir, { recursive: true });
   writeFileSync(znamka, sha);

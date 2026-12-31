@@ -1,0 +1,52 @@
+uvod: Firma vyrába riadiace jednotky do áut. Pri koľkých kusoch prestane prerábať?
+sceny:
+  - typ: porovnaj
+    nadpis: Náklady a výnosy
+    bod: Výnosy − náklady = hospodársky výsledok
+    stlpce:
+      - Náklady
+      - Výnosy
+    riadky:
+      - Podstata | spotreba výrobných faktorov v peniazoch | výkony v peniazoch
+      - Príklad | materiál, mzdy, energia, odpisy | tržby za výrobky
+      - Cieľ | znižovať | zvyšovať
+    hlas: Postavme ich vedľa seba. / Náklady sú spotreba materiálu, práce a majetku v peniazoch, výnosy sú výkony podniku v peniazoch. / Nákladom je mzda či energia, výnosom tržba. / Rozdiel medzi nimi je hospodársky výsledok.
+  - typ: strom
+    nadpis: Ako sa delia náklady
+    bod: Druhové, podľa objemu výroby, kalkulačné
+    koren: Náklady
+    vetvy:
+      - Druhové | prvotné; druhotné
+      - Podľa objemu | fixné; variabilné
+      - Kalkulačné | priame; nepriame, režijné
+    hlas: Náklady delím trojako. / Podľa druhu na prvotné, ktoré prišli zvonka, a druhotné vnútri podniku. / Podľa objemu výroby na fixné a variabilné. / A pri kalkulácii na priame, ktoré viem priradiť výrobku, a režijné.
+  - typ: vypocet
+    nadpis: Kritický objem výroby
+    bod: 'Q = FN : (cena − VN na kus)'
+    riadky:
+      - Fixné náklady | 45 000 € mesačne
+      - Variabilné náklady | 28 € na kus
+      - Cena | 40 € na kus
+      - 'Kritický objem | 45 000 : (40 − 28) = 3 750 ks'
+    hlas: Fixné náklady sú štyridsaťpäťtisíc eur mesačne. / Variabilné dvadsaťosem eur na kus. / Jednotka sa predáva za štyridsať. / Na každej teda ostane dvanásť eur a na pokrytie fixných ich treba tritisícsedemstopäťdesiat.
+  - typ: vypocet
+    nadpis: Predá sa 5 000 kusov
+    bod: Nad kritickým objemom prináša každý kus zisk
+    riadky:
+      - Náklady | 45 000 + 28 · 5 000 = 185 000 €
+      - Výnosy | 40 · 5 000 = 200 000 €
+      - Hospodársky výsledok | 15 000 € zisk
+      - Kontrola | 1 250 · 12 = 15 000 €
+    hlas: Čo keď predá päťtisíc kusov? Náklady budú stoosemdesiatpäťtisíc. / Výnosy dvestotisíc. / Zisk je pätnásťtisíc. / Kontrola sedí. Tisícdvestopäťdesiat kusov navyše krát dvanásť eur.
+  - typ: pojmy
+    nadpis: Ako výsledok zlepšiť
+    bod: Znižovať náklady, zvyšovať objem predaja
+    polozky:
+      - Lepšia organizácia práce | menej prestojov
+      - Modernejšia technika | nižšia spotreba na kus
+      - Vyššia kvalita | menej reklamácií
+      - Marketing | vyšší predaj
+      - Zvýšenie ceny | menej vhodné, zákazník môže odísť
+    hlas: Výsledok zlepším z dvoch strán. Lepšou organizáciou práce. / Modernejšou technikou. / Vyššou kvalitou. / A marketingom, ktorý zvýši predaj. / Iba zvýšiť cenu je najmenej vhodné.
+otazka: Aký je rozdiel medzi priamymi a nepriamymi nákladmi?
+odpoved: Priame viem presne priradiť na jeden výrobok, napríklad materiál. Nepriame sú spoločné pre viac výrobkov, napríklad plat riaditeľa, a rozpočítavajú sa.

@@ -1,0 +1,71 @@
+uvod: Router aj switch dostanú ten istý príkaz a každý ho spraví inak. Ako to vyzerá v kóde?
+sceny:
+  - typ: pojmy
+    nadpis: Štyri princípy OOP
+    bod: Zapuzdrenie, abstrakcia, dedičnosť, polymorfizmus
+    polozky:
+      - Zapuzdrenie | skryje údaje, povolí iba kontrolované operácie
+      - Abstrakcia | ukáže podstatné, skryje detaily
+      - Dedičnosť | potomok rozšíri spoločný základ
+      - Polymorfizmus | rovnaké volanie, rôzna implementácia
+    hlas: Objektové programovanie stojí na štyroch princípoch. / Zapuzdrenie skryje údaje. / Abstrakcia ukáže iba podstatné. / Dedičnosť rozšíri spoločný základ. / A polymorfizmus dovolí to isté volanie s rôznym správaním.
+  - typ: porovnaj
+    nadpis: Prístupové modifikátory
+    bod: private, protected, public, internal
+    stlpce:
+      - Kto má prístup
+    riadky:
+      - private | iba samotná trieda
+      - protected | trieda a jej potomkovia
+      - internal | ten istý modul
+      - public | každý
+    hlas: Modifikátor určuje, kto člen vidí. / Private iba samotná trieda. / Protected aj jej potomkovia. / Internal celý modul. / A public každý.
+  - typ: strom
+    nadpis: Dedičnosť na zariadeniach
+    bod: Dedím tam, kde platí vzťah „je typom“
+    koren: Zariadenie
+    vetvy:
+      - Spoločné | Meno; Ip; Vrstva()
+      - Router | Vrstva() vráti L3
+      - Switch | Vrstva() vráti L2; navyše Porty
+    hlas: Základom je trieda Zariadenie. / Má meno, adresu a metódu, ktorá povie vrstvu. / Router z nej dedí a vráti L tri. / Switch vráti L dva a pridá počet portov.
+  - typ: kod
+    nadpis: Polymorfizmus v behu
+    bod: 'Virtuálna metóda: rozhodne skutočný typ objektu'
+    kod: |
+      abstract class Zariadenie {
+        public abstract string Vrstva();
+      }
+      class Router : Zariadenie {
+        public override string Vrstva() => "L3";
+      }
+      foreach (Zariadenie z in siet)
+        Console.WriteLine(z.Vrstva());
+    vysvetli:
+      - 2 | potomok ju musí doplniť
+      - 5 | router ju doplní po svojom
+      - 8 | volá sa verzia skutočného objektu
+    hlas: V kóde to vyzerá takto. / Abstraktná metóda nemá telo, potomok ju musí doplniť. / Router ju doplní po svojom. / A v cykle volám stále to isté. Vykoná sa verzia skutočného objektu.
+  - typ: kod
+    nadpis: Základná konfigurácia switchu
+    bod: hostname, heslo, IP, brána, SSH, uloženie
+    kod: |
+      hostname SW1
+      enable secret <silné-heslo>
+      interface Vlan 1
+       ip address 192.168.1.2 255.255.255.0
+       no shutdown
+      ip default-gateway 192.168.1.1
+      line vty 0 4
+       transport input ssh
+      copy running-config startup-config
+    vysvetli:
+      - 1-2 | meno a zašifrované heslo
+      - 3-6 | adresa na správu a brána
+      - 7-8 | vzdialene iba cez SSH
+      - 9 | bez uloženia sa po reštarte stratí
+    hlas: Základná konfigurácia switchu. / Začnem menom a zašifrovaným heslom. / Nastavím adresu na správu a bránu. / Vzdialený prístup povolím iba cez SSH. / A konfiguráciu uložím, inak sa po reštarte stratí.
+otazka: Aký je rozdiel medzi running-config a startup-config?
+odpoved: Running-config je bežiaca konfigurácia v RAM, startup-config je uložená v NVRAM. Zmenu treba uložiť príkazom copy running-config startup-config.
+hlasy:
+  odpoved: Running config je bežiaca konfigurácia v pamäti RAM. Startup config je uložená v NVRAM a načíta sa po štarte. Zmenu preto treba uložiť.

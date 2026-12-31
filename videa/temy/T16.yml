@@ -8,26 +8,31 @@ sceny:
       - Predvolená brána | cez koho idem von zo siete
       - DNS server | kto mi preloží mená na adresy
       - Doba prenájmu | dokedy mi adresa patrí
+    hlas: DHCP server dá klientovi všetko, čo potrebuje na komunikáciu. / Najprv IP adresu a masku, teda kto som a v akej sieti. / Potom predvolenú bránu, cez ktorú idem von. / DNS server, ktorý prekladá mená na adresy. / A dobu prenájmu, lebo adresa je iba požičaná.
   - typ: spravy
     nadpis: Štyri správy s menom DORA
-    bod: "DORA: Discover, Offer, Request, Acknowledge"
-    ucastnici: [Klient, DHCP server]
+    bod: 'DORA: Discover, Offer, Request, Acknowledge'
+    ucastnici:
+      - Klient
+      - DHCP server
     spravy:
       - Klient > DHCP server | Discover | hľadám server, broadcast
       - DHCP server > Klient | Offer | ponúkam adresu a parametre
       - Klient > DHCP server | Request | beriem túto ponuku, broadcast
       - DHCP server > Klient | Acknowledge | prenájom potvrdený
+    hlas: Celá výmena má štyri správy, skratka je DORA. / Klient vyšle Discover. Hľadá server, a keďže žiadny nepozná, pošle broadcast. / Server odpovie správou Offer a ponúkne adresu. / Klient si ju vypýta správou Request, znova broadcastom, aby o tom vedeli aj ostatné servery. / Server to potvrdí správou Acknowledge.
   - typ: os
     nadpis: Prenájom sa musí obnovovať
-    bod: "Obnova prenájmu: T1 pri 50 %, T2 pri 87,5 %"
+    bod: 'Obnova prenájmu: T1 pri 50 %, T2 pri 87,5 %'
     body:
       - 0 % | server potvrdí prenájom
       - T1 = 50 % | klient pošle unicast Request svojmu serveru
       - T2 = 87,5 % | broadcastom skúša akýkoľvek server
       - 100 % | adresu uvoľní alebo získa novú
+    hlas: Prenájom časom vyprší, preto ho klient obnovuje. / Začína sa potvrdením od servera. / V polovici, v čase T jeden, požiada svoj server o predĺženie. / Ak sa neozve, krátko pred koncom, v čase T dva, skúša broadcastom akýkoľvek server. / A keď prenájom skončí, klient musí adresu uvoľniť.
   - typ: kod
     nadpis: DHCP server na routeri Cisco
-    bod: "Konfigurácia: vylúčené adresy, pool, brána, DNS, relay"
+    bod: 'Konfigurácia: vylúčené adresy, pool, brána, DNS, relay'
     kod: |
       ip dhcp excluded-address 192.168.10.1 192.168.10.20
       ip dhcp pool STUDENTI
@@ -42,24 +47,34 @@ sceny:
       - 2-3 | pool, z ktorého prideľuje
       - 4-6 | brána, DNS a prenájom
       - 7-8 | relay pre sieť bez DHCP servera
+    hlas: Takto vyzerá DHCP server na routeri Cisco. / Najprv vylúčim adresy, ktoré server nesmie prideliť, napríklad tie pre servery a tlačiarne. / Potom vytvorím pool so sieťou. / Pridám bránu, DNS a dĺžku prenájmu. / A ak je server v inej sieti, na rozhranie dám príkaz IP helper address.
   - typ: spravy
     nadpis: Ako DNS nájde www.skola.sk
-    bod: "DNS: root, potom .sk, potom autoritatívny server"
-    ucastnici: [PC, Resolver, DNS servery]
+    bod: 'DNS: root, potom .sk, potom autoritatívny server'
+    ucastnici:
+      - PC
+      - Resolver
+      - DNS servery
     spravy:
       - PC > Resolver | Aká je IP adresa? | rekurzívny dotaz
       - Resolver > DNS servery | root | odkáže na server .sk
       - Resolver > DNS servery | .sk | odkáže na skola.sk
       - DNS servery > Resolver | skola.sk | vráti IP adresu
       - Resolver > PC | odpoveď | a uloží si ju do cache
+    hlas: DNS prekladá mená na adresy. Pozrime sa, čo sa stane, keď otvorím stránku školy. / Počítač sa opýta svojho resolvera. / Ten začne koreňovým serverom, ktorý ho pošle na doménu sk. / Server pre sk ho odkáže ďalej na server školy. / Až ten vráti IP adresu. / Resolver ju pošle počítaču a zapamätá si ju.
   - typ: porovnaj
     nadpis: Modifikátory prístupu v C#
-    bod: "Modifikátory: public, private, protected, internal"
-    stlpce: [Modifikátor, Kto má prístup]
+    bod: 'Modifikátory: public, private, protected, internal'
+    stlpce:
+      - Modifikátor
+      - Kto má prístup
     riadky:
       - public | ktokoľvek
       - private | len trieda, v ktorej je člen
       - protected | trieda a triedy z nej odvodené
       - internal | celý projekt, iné projekty nie
+    hlas: Z programovania sem patria modifikátory prístupu. / Public je pre každého. / Private iba pre triedu, v ktorej je člen. / Protected pridá aj odvodené triedy. / A internal platí v rámci jedného projektu.
 otazka: Na čo slúži ip helper-address?
 odpoved: Router funguje ako DHCP relay. Broadcast Discover z inej siete preposiela ako unicast na DHCP server.
+hlasy:
+  otazka: Na čo slúži príkaz IP helper address?

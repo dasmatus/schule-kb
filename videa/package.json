@@ -5,6 +5,7 @@
   "scripts": {
     "studio": "remotion studio src/index.ts",
     "skontroluj": "tsc --noEmit && bun scripts/skontroluj.ts",
+    "hlas": "bun scripts/hlas.ts",
     "render": "bun scripts/render.ts"
   },
   "dependencies": {

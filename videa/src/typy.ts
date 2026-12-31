@@ -1,7 +1,10 @@
 import type { Predmet } from './znacka';
 
 // Riadky so zvislou čiarou: "názov | vysvetlenie". Čo znamená každý typ, je v README.
-type Zaklad = { nadpis: string; bod: string };
+// hlas: čo povie rozprávač; „ / “ oddeľuje slová k jednotlivým prvkom scény.
+type Zaklad = { nadpis: string; bod: string; hlas?: string };
+/** sha = súbor v hlas/, dĺžka v sekundách, casy = kedy zaznie začiatok každej časti */
+export type Nahravka = { sha: string; dlzka: number; casy: number[] };
 export type Scena = Zaklad &
   (
     | { typ: 'pojmy'; polozky: string[] }
@@ -30,6 +33,8 @@ export type Tema = {
   sceny: Scena[];
   otazka: string;
   odpoved: string;
+  hlasy?: { uvod?: string; otazka?: string; odpoved?: string }; // iné znenie na čítanie nahlas
+  nahravky?: Nahravka[]; // úvod, scény, otázka, odpoveď
 };
 
 export const dva = (r: string): [string, string] => {

@@ -1,0 +1,57 @@
+uvod: Procesor na sklade a stroj v hale. Prečo ich účtovník dá do úplne iných skupín?
+sceny:
+  - typ: porovnaj
+    nadpis: Dlhodobý a krátkodobý majetok
+    bod: 'Rozhoduje čas: nad 1 rok alebo do 1 roka'
+    stlpce:
+      - Dlhodobý
+      - Krátkodobý
+    riadky:
+      - Doba použitia | nad 1 rok | do 1 roka
+      - Spotreba | postupne, opotrebením | naraz
+      - Hodnota do výrobku | cez odpisy | celá naraz
+      - Financovanie | dlhodobým kapitálom | krátkodobým kapitálom
+    hlas: Rozhoduje čas. / Dlhodobý majetok slúži viac ako rok, krátkodobý do jedného roka. / Prvý sa opotrebúva postupne, druhý sa spotrebuje naraz. / Preto sa hodnota stroja prenáša odpismi, hodnota procesora hneď celá. / Aj financovanie sa má riadiť týmto časom.
+  - typ: strom
+    nadpis: Dlhodobý majetok
+    bod: Hmotný, nehmotný, finančný, dlhodobé pohľadávky
+    koren: Dlhodobý majetok
+    vetvy:
+      - Hmotný | stroje; budovy; vozidlá
+      - Nehmotný | softvér; licencie
+      - Finančný | cenné papiere; pôžičky
+      - Pohľadávky | splatné nad 1 rok
+    hlas: Dlhodobý majetok má štyri časti. / Hmotný, to sú stroje a budovy. / Nehmotný, napríklad softvér. / Finančný, teda cenné papiere. / A dlhodobé pohľadávky.
+  - typ: strom
+    nadpis: Krátkodobý majetok
+    bod: Zásoby, krátkodobé pohľadávky, peniaze
+    koren: Krátkodobý majetok
+    vetvy:
+      - Zásoby | materiál; tovar; výrobky
+      - Pohľadávky | splatné do 1 roka
+      - Finančný | hotovosť; bežný účet; ceniny
+    hlas: Krátkodobý majetok má tri. / Zásoby na sklade. / Krátkodobé pohľadávky voči odberateľom. / A peniaze v pokladnici alebo na účte.
+  - typ: vypocet
+    nadpis: Zaradím dva počítače
+    bod: 'Hranica: hmotný nad 1 700 €, nehmotný nad 2 400 €'
+    riadky:
+      - Hranica pre hmotný | 1 700 € a viac ako 1 rok
+      - Počítač za 950 € | pod hranicou
+      - Zaradenie | drobný majetok, hneď do nákladov
+      - Stanica za 2 200 € | nad hranicou
+      - Zaradenie | dlhodobý majetok, odpisuje sa
+    hlas: Hranica pri hmotnom majetku je tisícsedemsto eur. / Bežný počítač za deväťstopäťdesiat je pod ňou. / Ide rovno do nákladov. / Pracovná stanica za dvetisícdvesto je nad ňou. / Je to dlhodobý majetok a firma ju odpisuje.
+  - typ: porovnaj
+    nadpis: Zlaté bilančné pravidlo
+    bod: Čas majetku má sedieť s časom peňazí
+    stlpce:
+      - Majetok
+      - Čím ho financovať
+    riadky:
+      - Výrobná hala | dlhodobý | vlastné imanie, dlhodobý úver
+      - Súčiastky na sklade | krátkodobý | krátkodobý úver
+    hlas: Zlaté bilančné pravidlo hovorí, že čas majetku a peňazí má sedieť. / Halu zaplatím vlastným imaním alebo dlhodobým úverom. / Súčiastky na sklade stačí krátkodobým.
+otazka: Čo je drobný hmotný majetok?
+odpoved: Vec, ktorá slúži dlhšie ako rok, ale stála menej než 1 700 €. Neodpisuje sa, jej cena ide jednorazovo do nákladov.
+hlasy:
+  odpoved: Vec, ktorá slúži dlhšie ako rok, ale stála menej než tisícsedemsto eur. Neodpisuje sa, jej cena ide jednorazovo do nákladov.

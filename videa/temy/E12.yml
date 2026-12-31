@@ -1,0 +1,53 @@
+uvod: Prečo je slovo platiť odvodené od plátna?
+sceny:
+  - typ: os
+    nadpis: Ako sa peniaze vyvíjali
+    bod: Barter, tovarové peniaze, drahé kovy, bankovky, účty
+    body:
+      - Barter | tovar priamo za tovar, motyka za rýľ
+      - Tovarové peniaze | kožušiny, soľ, plátno
+      - Drahé kovy | zlato a striebro
+      - Papierové peniaze | najprv ako náhrada zlata
+      - Depozitné peniaze | vklady na účtoch
+    hlas: Na začiatku sa menil tovar za tovar. / Potom sa jeden tovar stal platidlom, u nás napríklad plátno. / Nahradili ho zlato a striebro, lebo vydržia a dajú sa deliť. / Neskôr papierové peniaze. / A dnes sú väčšinou iba zápisom na účte.
+  - typ: pojmy
+    nadpis: Prečo práve zlato
+    bod: 'Zlato: trvanlivé, deliteľné, veľká hodnota v malom objeme'
+    polozky:
+      - Trvanlivosť | nekazí sa ako tovar
+      - Deliteľnosť | dá sa rozdeliť na menšie kusy
+      - Skladovateľnosť | zaberie málo miesta
+      - Hodnota | veľa v malom objeme
+    hlas: Dobytok sa rozdeliť nedá a soľ zvlhne. Zlato vydrží. / Dá sa deliť. / Ľahko sa skladuje. / A malý kúsok má vysokú hodnotu.
+  - typ: porovnaj
+    nadpis: Peniaze dnes
+    bod: Bankovky, mince, depozitné peniaze
+    stlpce:
+      - Čo to je
+      - Kto ich vydáva
+    riadky:
+      - Bankovky | hotovosť | ECB s národnými bankami
+      - Mince | hotovosť | štáty eurozóny, objem schvaľuje ECB
+      - Depozitné peniaze | vklady na účtoch | obchodné banky
+    hlas: Dnes máme tri formy. / Bankovky vydáva Európska centrálna banka spolu s národnými. / Mince jednotlivé štáty. / A peniaze na účtoch vytvárajú obchodné banky.
+  - typ: pojmy
+    nadpis: Funkcie peňazí
+    bod: Prostriedok výmeny, zúčtovacia jednotka, nositeľ hodnôt
+    polozky:
+      - Prostriedok výmeny | kúpim si zaň čokoľvek
+      - Zúčtovacia jednotka | cena, mzda, dlh v jednom čísle
+      - Nositeľ hodnôt | kúpnu silu prenesiem do budúcnosti
+    hlas: Peniaze majú tri funkcie. Sprostredkujú výmenu. / Meria sa nimi cena, mzda aj dlh. / A uchovajú hodnotu na neskôr, tým lepšie, čím sú stabilnejšie.
+  - typ: porovnaj
+    nadpis: Hotovosť a bezhotovosť
+    bod: Bezhotovostný styk je rýchlejší a bezpečnejší
+    stlpce:
+      - Hotovostný
+      - Bezhotovostný
+    riadky:
+      - Ako | bankovky a mince | prevod z účtu na účet
+      - Rýchlosť | pomalší | rýchlejší
+      - Riziko | ochrana pri preprave | bezpečnejší
+    hlas: Platiť možno dvoma spôsobmi. / Hotovosťou alebo prevodom. / Prevod je rýchlejší. / A netreba počítať ani strážiť bankovky.
+otazka: Aký je rozdiel medzi bimetalizmom a monometalizmom?
+odpoved: Pri bimetalizme platili dva kovy súčasne, zlato aj striebro. Pri monometalizme bol platidlom iba jeden z nich.

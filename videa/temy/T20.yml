@@ -1,0 +1,70 @@
+uvod: Kedy sa telo cyklu nevykoná ani raz a kedy aspoň raz vždy?
+sceny:
+  - typ: pojmy
+    nadpis: Podmienky
+    bod: 'Relačné a logické operátory: ==, !=, &&, ||, !'
+    polozky:
+      - '&& | platí, len ak platia obe časti'
+      - '|| | stačí, ak platí jedna'
+      - '! | obráti true na false'
+      - == | porovná, kým = priradí
+    hlas: Podmienky skladám z operátorov. Dva ampersandy znamenajú a zároveň, musia platiť obe časti. / Dve zvislé čiary znamenajú alebo, stačí jedna. / Výkričník hodnotu obráti. / A pozor, dve rovná sa porovnáva, jedno priraďuje.
+  - typ: kod
+    nadpis: if a switch
+    bod: if na rozsahy, switch na pevné hodnoty jednej premennej
+    kod: |
+      if (body >= 90) Pis("výborný");
+      else if (body >= 75) Pis("chválitebný");
+      else Pis("treba sa zlepšiť");
+
+      switch (den) {
+        case 6: case 7: Pis("víkend"); break;
+        default: Pis("pracovný deň"); break;
+      }
+    vysvetli:
+      - 1-3 | vetvy sa skúšajú zhora, vyberie sa prvá platná
+      - 5 | dva prípady s tým istým výsledkom
+      - 6 | default zachytí všetko ostatné
+    hlas: Pri if sa vetvy skúšajú zhora, preto začínam najvyššou hranicou. / Prvá platná vyhrá a ostatné sa preskočia. / Switch je na pevné hodnoty. Šestka a sedmička majú rovnaký výsledok. / A default zachytí všetko ostatné.
+  - typ: porovnaj
+    nadpis: Štyri cykly
+    bod: for, while, do-while, foreach
+    stlpce:
+      - Kedy testuje podmienku
+      - Kedy ho použijem
+    riadky:
+      - for | pred každým prechodom | poznám počet opakovaní
+      - while | na začiatku | telo nemusí prebehnúť ani raz
+      - do-while | na konci | telo prebehne aspoň raz
+      - foreach | kým sú prvky | prechádzam kolekciu
+    hlas: Cykly sú štyri. / For použijem, keď poznám počet opakovaní. / While testuje na začiatku, takže nemusí prebehnúť ani raz. / Do while testuje na konci, prebehne aspoň raz. / A foreach prejde celú kolekciu.
+  - typ: vypocet
+    nadpis: 'Trasovanie: s += i pre i od 1 do 3'
+    bod: break ukončí cyklus, continue preskočí prechod
+    riadky:
+      - i = 1 | s = 1
+      - i = 2 | s = 3
+      - i = 3 | s = 6
+      - i = 4 | podmienka neplatí, koniec
+      - Výsledok | s = 6
+    hlas: Prejdime cyklus krok za krokom. V prvom prechode je súčet jedna. / V druhom tri. / V treťom šesť. / Pri štvorke už podmienka neplatí. / Výsledok je šesť.
+  - typ: kod
+    nadpis: Smerovanie na L3 switchi
+    bod: 'MLS: ip routing a SVI pre každú VLAN'
+    kod: |
+      ip routing
+      vlan 10
+      vlan 20
+      interface Vlan10
+       ip address 192.168.10.1 255.255.255.0
+       no shutdown
+      interface Vlan20
+       ip address 192.168.20.1 255.255.255.0
+       no shutdown
+    vysvetli:
+      - 1 | bez tohto switch nesmeruje
+      - 4-6 | SVI je brána pre VLAN 10
+      - 7-9 | druhá brána, switch medzi nimi smeruje
+    hlas: Smerovať vie aj switch tretej vrstvy. / Smerovanie zapne príkaz IP routing. / Pre VLAN desať vytvorím virtuálne rozhranie s adresou, to je brána. / To isté pre VLAN dvadsať. Medzi nimi už switch smeruje sám.
+otazka: Aký je rozdiel medzi while a do-while?
+odpoved: While testuje podmienku na začiatku, telo nemusí prebehnúť ani raz. Do-while ju testuje na konci, telo prebehne aspoň raz.
