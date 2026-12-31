@@ -1,0 +1,53 @@
+uvod: Slovo „ale“ sa nezmení v žiadnej vete. Ktoré slovné druhy sú také tvrdohlavé?
+sceny:
+  - typ: pojmy
+    nadpis: Päť neohybných druhov
+    bod: Príslovky, predložky, spojky, častice, citoslovcia
+    polozky:
+      - 'Príslovky | okolnosti: dnes, tu, rýchlo'
+      - 'Predložky | vzťah a pád: v, na, počas'
+      - 'Spojky | spájajú: a, ale, že'
+      - 'Častice | postoj: vraj, azda, nech'
+      - 'Citoslovcia | city, zvuky: ach, buch'
+    hlas: Neohybných druhov je tiež päť. Príslovky vyjadrujú okolnosti. / Predložky vzťah a viažu sa s pádom. / Spojky spájajú slová a vety. / Častice vyjadrujú postoj. / Citoslovcia city a zvuky.
+  - typ: veta
+    nadpis: Rozbor vety
+    bod: Hľadaj slová, ktoré tvar nemenia
+    slova:
+      - Bežal rýchlo | príslovka spôsobu
+      - cez ulicu, | predložka s akuzatívom
+      - ale | spojka, odporovacia
+      - pred autom | predložka s inštrumentálom
+      - a zastal. | spojka, zlučovacia
+    hlas: Rýchlo je príslovka spôsobu. / Cez je predložka, viaže sa s akuzatívom. / Ale je odporovacia spojka. / Pred sa tu viaže s inštrumentálom. / A je zlučovacia spojka.
+  - typ: strom
+    nadpis: Spojky
+    bod: 'Priraďovacie: rovnocenné. Podraďovacie: vedľajšia veta'
+    koren: Spojky
+    vetvy:
+      - Priraďovacie | a, i, aj; ale, no; alebo; preto, teda
+      - Podraďovacie | že, aby; keď, ak; hoci; pretože
+    hlas: Spojky majú dve skupiny. / Priraďovacie spájajú rovnocenné vety alebo členy. / Podraďovacie pripájajú vedľajšiu vetu k hlavnej.
+  - typ: porovnaj
+    nadpis: Predložky
+    bod: Prvotné sú pôvodné, druhotné odvodené
+    stlpce:
+      - Prvotné
+      - Druhotné
+    riadky:
+      - Pôvod | neodvodené | z iných slov
+      - Príklady | v, na, do, k, s | počas, vďaka, kvôli
+    hlas: Aj predložky delíme na dve skupiny. / Prvotné sú pôvodné, druhotné vznikli z iných slov. / Porovnaj krátke v, na, do a dlhšie počas či vďaka.
+  - typ: pojmy
+    nadpis: Príslovky podľa otázky
+    bod: Miesto, čas, spôsob, príčina
+    polozky:
+      - Miesto | kde? kam? tu, hore
+      - Čas | kedy? dnes, často
+      - Spôsob | ako? pekne, potichu
+      - Príčina | prečo? naschvál
+    hlas: Príslovky rozlíšiš otázkou. Kde, je to miesto. / Kedy, je to čas. / Ako, je to spôsob. / Prečo, je to príčina.
+otazka: Ktorý neohybný slovný druh je plnovýznamový?
+odpoved: Príslovka. Má vlastný význam, je vetným členom a niektoré príslovky sa aj stupňujú, napríklad pekne, krajšie, najkrajšie.
+hlasy:
+  uvod: Slovo ale sa nezmení v žiadnej vete. Ktoré slovné druhy sú také tvrdohlavé?

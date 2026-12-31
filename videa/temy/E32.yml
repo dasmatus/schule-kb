@@ -1,0 +1,55 @@
+nazov: Účtovné výkazy
+uvod: Firma má zisk 8 000 €, a predsa nemá na výplaty. V ktorom výkaze to uvidíš?
+sceny:
+  - typ: porovnaj
+    nadpis: Tri hlavné výkazy
+    bod: Súvaha, výkaz ziskov a strát, cash flow
+    stlpce:
+      - Čo ukazuje
+      - Kedy
+    riadky:
+      - Súvaha | majetok a jeho zdroje | k jednému dňu
+      - Zisky a straty | náklady a výnosy | za obdobie
+      - Cash flow | príjmy a výdavky peňazí | za obdobie
+    hlas: Výkazy sú tri. / Súvaha ukazuje majetok a z čoho je zaplatený, k jednému dňu. / Výkaz ziskov a strát porovnáva náklady a výnosy za rok. / Cash flow sleduje skutočný pohyb peňazí. Práve tam uvidíš, že chýbajú.
+  - typ: porovnaj
+    nadpis: Súvaha malej IT firmy
+    bod: Aktíva = pasíva
+    stlpce:
+      - Aktíva
+      - Pasíva
+    riadky:
+      - 1 | stroje 25 000 € | základné imanie 20 000 €
+      - 2 | zásoby 12 000 € | nerozdelený zisk 5 000 €
+      - 3 | pohľadávky 6 000 € | úver 15 000 €
+      - 4 | peniaze 7 000 € | dodávatelia 10 000 €
+      - Spolu | 50 000 € | 50 000 €
+    hlas: Vľavo je majetok, vpravo jeho zdroje. / Stroje a základné imanie. / Zásoby a nerozdelený zisk. / Pohľadávky a úver. / Peniaze a záväzky voči dodávateľom. / Obe strany sa rovnajú, spolu päťdesiattisíc eur.
+  - typ: vypocet
+    nadpis: Výsledok hospodárenia
+    bod: Výnosy − náklady
+    riadky:
+      - Výnosy | 80 000 €
+      - Náklady | 72 000 €
+      - Zisk | 80 000 − 72 000 = 8 000 €
+    hlas: Firma mala výnosy osemdesiattisíc. / Náklady sedemdesiatdvatisíc. / Zisk je osemtisíc eur, no neznamená to, že sú na účte.
+  - typ: strom
+    nadpis: Cash flow
+    bod: Prevádzková, investičná a finančná činnosť
+    koren: Cash flow
+    vetvy:
+      - Prevádzková | platby od zákazníkov; mzdy
+      - Investičná | nákup strojov
+      - Finančná | úver; splátky
+    hlas: Pohyb peňazí delíme na tri činnosti. / Prevádzkovú, napríklad platby zákazníkov a mzdy. / Investičnú, teda nákup strojov. / A finančnú, čo sú úvery a splátky.
+  - typ: pojmy
+    nadpis: Dve podmienky zdravia
+    bod: Likvidita a rentabilita
+    polozky:
+      - Likvidita | včas platím záväzky
+      - Rentabilita | dosahujem zisk
+    hlas: Zdravá firma spĺňa dve podmienky. Likvidita znamená, že dokáže načas platiť. / Rentabilita, že prináša zisk. Bez nich je vo finančnej tiesni.
+otazka: Prečo sú odpisy nákladom, ale nie výdavkom?
+odpoved: Odpis vyjadruje opotrebenie, znižuje teda zisk. Peniaze však odišli už pri kúpe stroja, preto sa v cash flow ako výdavok neobjaví.
+hlasy:
+  uvod: Firma má zisk osemtisíc eur, a predsa nemá na výplaty. V ktorom výkaze to uvidíš?

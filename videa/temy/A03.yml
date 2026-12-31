@@ -1,0 +1,56 @@
+nazov: Sport and Games
+uvod: Is chess a sport or a game? The answer starts your whole talk.
+sceny:
+  - typ: porovnaj
+    nadpis: Sport and game
+    bod: Sport keeps you fit, a game has rules and players
+    stlpce:
+      - Sport
+      - Game
+    riadky:
+      - What it is | physical activity | contest with rules
+      - Who | anyone | two players or teams
+      - Example | jogging, swimming | football, chess
+    hlas: Start with the difference. / Sport is physical activity that keeps you fit. A game is a contest with rules. / You can do sport alone, but a game needs players or teams. / Jogging is a sport. Football is a game, and so is chess.
+  - typ: strom
+    nadpis: Kinds of sport
+    bod: Place, season, people, risk
+    koren: Sports
+    vetvy:
+      - Place | indoor; outdoor
+      - Season | winter; summer
+      - People | individual; team
+      - Risk | extreme sports
+    hlas: Then divide sports into groups. / By place, indoor and outdoor. / By season, winter and summer. / By people, individual and team sports. / And some are extreme, for example bungee jumping.
+  - typ: porovnaj
+    nadpis: Amateur and professional
+    bod: One plays for pleasure, the other for a living
+    stlpce:
+      - Amateur
+      - Professional
+    riadky:
+      - Why | pleasure, health | it is a job
+      - Good side | friends, relaxation | money, fame
+      - Bad side | less success | injuries, pressure, doping
+    hlas: Compare two kinds of athletes. / An amateur plays for pleasure, a professional earns a living. / Amateurs relax and meet friends, professionals can win money and fame. / But they also face injuries, pressure and doping.
+  - typ: pojmy
+    nadpis: Words from the pitch
+    bod: referee, coach, score, draw, pitch
+    polozky:
+      - referee | rozhodca
+      - coach | tréner
+      - score a goal | dať gól
+      - draw | remizovať
+      - pitch, court, rink | ihrisko, kurt, klzisko
+    hlas: Useful words. The referee makes sure players obey the rules. / The coach trains them. / A forward scores a goal. / If nobody wins, the teams draw. / And remember the places. A football pitch, a tennis court, an ice rink.
+  - typ: pojmy
+    nadpis: Protect yourself
+    bod: Helmet, knee pads, shin pads, goggles
+    polozky:
+      - helmet | prilba
+      - knee pads | chrániče kolien
+      - shin pads | chrániče holení
+      - goggles | ochranné okuliare
+    hlas: Sport can be dangerous, so name some protection. A helmet for your head. / Knee pads for skating. / Shin pads for football. / And goggles for skiing.
+otazka: Which sports are popular in Slovakia, and why?
+odpoved: Football, because you can play it almost anywhere, and ice hockey, because our national team has had great international successes.

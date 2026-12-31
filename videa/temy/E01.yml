@@ -1,0 +1,57 @@
+uvod: Vyrábaš napájacie zdroje v dielni a jeden zhorí zákazníkovi. Zaplatíš to zo svojho?
+sceny:
+  - typ: veta
+    nadpis: Čo je podnikanie
+    bod: 'Podnikanie: sústavne, samostatne, vo vlastnom mene, za ziskom'
+    slova:
+      - Sústavne | nie raz
+      - Samostatne | sám rozhodujem
+      - Vlastné meno | podpisujem sa ja
+      - Zodpovednosť | nesiem riziko
+      - Zisk | cieľ
+    hlas: Podnikanie definuje Obchodný zákonník. Je to sústavná činnosť. / Podnikateľ ju robí samostatne. / Vo vlastnom mene. / Na vlastnú zodpovednosť. / A s cieľom dosiahnuť zisk.
+  - typ: strom
+    nadpis: Ako sa delia právne formy
+    bod: Živnosť, osobné a kapitálové spoločnosti, družstvo
+    koren: Právne formy
+    vetvy:
+      - Živnosť | fyzická osoba
+      - Osobné spoločnosti | v. o. s.; k. s.
+      - Kapitálové spoločnosti | s. r. o.; a. s.
+      - Družstvo | min. 5 osôb; alebo 2 právnické
+    hlas: Právne formy majú štyri skupiny. / Živnosť je pre jednotlivca. / Osobné spoločnosti sú verejná obchodná a komanditná. / Kapitálové sú s ručením obmedzeným a akciová. / A samostatne stojí družstvo.
+  - typ: porovnaj
+    nadpis: Kto ručí a koľko vloží
+    bod: Živnostník ručí všetkým, spoločník s. r. o. do výšky vkladu
+    stlpce:
+      - Základné imanie
+      - Ručenie
+    riadky:
+      - Živnosť | žiadne | celým majetkom
+      - v. o. s. | žiadne | spoločníci celým majetkom
+      - s. r. o. | min. 5 000 € | do výšky nesplateného vkladu
+      - a. s. | min. 25 000 € | akcionár neručí
+    hlas: Toto je podstata témy. / Živnostník nepotrebuje kapitál, ale ručí celým svojím majetkom. / Rovnako ručia spoločníci verejnej obchodnej spoločnosti. / V eseročke treba aspoň päťtisíc eur, no spoločník ručí iba do výšky nesplateného vkladu. / Akcionár neručí vôbec, imanie je však dvadsaťpäťtisíc.
+  - typ: tok
+    nadpis: Od nápadu po firmu
+    bod: Spoločnosť vzniká až zápisom do obchodného registra
+    kroky:
+      - Predmet podnikania | výroba zdrojov
+      - Kapitál a riziko | stroje, reklamácie
+      - Výber formy | počet zakladateľov, ručenie
+      - Založenie | zmluva a vklady
+      - Vznik | zápis do registra
+    hlas: Pri výbere postupujem takto. Určím predmet podnikania. / Posúdim, koľko kapitálu treba a aké je riziko. / Podľa toho vyberiem formu. / Firmu založím zmluvou. / Vznikne však až zápisom do obchodného registra.
+  - typ: porovnaj
+    nadpis: Čo poradím výrobcovi zdrojov
+    bod: 'Sám a v malom: živnosť. Viacerí a sériovo: s. r. o.'
+    stlpce:
+      - Jednotlivec v dielni
+      - Traja spolužiaci
+    riadky:
+      - Rozsah | príležitostne | sériová výroba
+      - Výhoda | lacný a rýchly začiatok | obmedzené ručenie
+      - Voľba | živnosť | s. r. o.
+    hlas: Záver závisí od situácie. / Jeden vyrába príležitostne, traja chcú sériovú výrobu. / Jednotlivcovi stačí lacný začiatok, trojica potrebuje obmedziť riziko. / Preto prvému odporučím živnosť a trom spoločníkom eseročku.
+otazka: Aký je rozdiel medzi založením a vznikom spoločnosti?
+odpoved: Založená je podpísaním zmluvy alebo zakladateľskej listiny. Vznikne až zápisom do obchodného registra, vtedy sa stáva právnickou osobou.

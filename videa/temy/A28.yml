@@ -1,0 +1,56 @@
+nazov: Canada
+uvod: The second largest country in the world is named after a village. Which one is it?
+sceny:
+  - typ: pojmy
+    nadpis: Basic facts
+    bod: Ottawa, two languages, ten provinces
+    polozky:
+      - Name | kanata, a village
+      - Capital | Ottawa
+      - Languages | English and French
+      - Division | 10 provinces, 3 territories
+      - Currency | Canadian dollar
+    hlas: Canada. The name comes from the native word kanata, a village. / The capital is Ottawa, not Toronto. / There are two official languages, English and French. / The country has ten provinces and three territories. / And people pay with Canadian dollars.
+  - typ: porovnaj
+    nadpis: From west to east
+    bod: Mountains, prairies, lowlands, Arctic
+    stlpce:
+      - Landscape
+      - Remember
+    riadky:
+      - West | Rocky Mountains | Mount Logan, highest peak
+      - Middle | prairies | wheat
+      - East | Appalachians, lowlands | big cities
+      - North | arctic | few people
+    hlas: Look at the map. / In the west there are high mountains, the highest peak is Mount Logan. / In the middle there are prairies with wheat. / In the east lowlands and big cities. / And the north is arctic, almost nobody lives there.
+  - typ: strom
+    nadpis: Who governs
+    bod: British monarch, Prime Minister, provinces
+    koren: Canada
+    vetvy:
+      - Monarch | head of state; the British King
+      - Prime Minister | head of government
+      - Parliament | defence; trade; immigration
+      - Provinces | schools; health care
+    hlas: Canada is a constitutional monarchy. / The head of state is the British monarch. / The Prime Minister leads the government. / Parliament decides about defence and trade. / And the provinces look after schools and health care.
+  - typ: pojmy
+    nadpis: Cities and sights
+    bod: Toronto, Ottawa, Montreal, Niagara Falls
+    polozky:
+      - Toronto | largest city, CN Tower
+      - Ottawa | Parliament Hill
+      - Montreal | French-speaking city
+      - Vancouver | on the Pacific coast
+      - Niagara Falls | on the border with the USA
+    hlas: What can you visit? Toronto is the largest city and has the famous CN Tower. / In Ottawa you will find Parliament Hill. / In Montreal people speak French. / Vancouver lies on the Pacific coast. / And Niagara Falls are on the border with the USA.
+  - typ: pojmy
+    nadpis: Typically Canadian
+    bod: Maple syrup, ice hockey, forests, minerals
+    polozky:
+      - Maple | on the flag and on pancakes
+      - Ice hockey | national winter sport
+      - Forests | about a third of the country
+      - Raw materials | gold, nickel, uranium
+    hlas: And what is typical? The maple leaf is on the flag, and maple syrup on pancakes. / Ice hockey is the national winter sport. / Forests cover about a third of the country. / And the ground is rich in gold, nickel and uranium.
+otazka: Why is Canada less crowded than the USA?
+odpoved: Most of the country is too cold, with forests and tundra, so people live mainly in the south near the border.

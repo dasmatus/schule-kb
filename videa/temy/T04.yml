@@ -1,0 +1,55 @@
+uvod: Senzor zmeria teplotu a ventilátor sa zapne sám. Kadiaľ prešla tá správa?
+sceny:
+  - typ: vrstvy
+    nadpis: Päť vrstiev internetu vecí
+    bod: 'Vrstvy: zariadenie, sieť, brána, platforma, aplikácia'
+    vrstvy:
+      - Aplikácia | dashboard, mobilná aplikácia
+      - Platforma alebo cloud | databáza, analýza, pravidlá
+      - Brána a edge | preklad protokolov, rýchla reakcia
+      - Prístupová sieť | Wi-Fi, Bluetooth LE, Zigbee, LoRaWAN
+      - Zariadenie | senzor, akčný člen, mikrokontrolér
+    hlas: Systém má päť vrstiev. Navrchu je aplikácia, ktorú vidí používateľ. / Pod ňou platforma, kde sa dáta ukladajú a vyhodnocujú. / Brána prekladá protokoly a rýchlo reaguje. / Prístupová sieť dáta prenáša, napríklad cez Wi-Fi alebo LoRaWAN. / A celkom dole je zariadenie so senzorom.
+  - typ: spravy
+    nadpis: 'MQTT: publikuj a odoberaj'
+    bod: 'MQTT: zariadenie publikuje do témy, broker doručí'
+    ucastnici:
+      - Senzor
+      - Broker
+      - Aplikácia
+    spravy:
+      - Aplikácia > Broker | odber | dom/izba/teplota
+      - Senzor > Broker | publikuje | dom/izba/teplota
+      - Broker > Aplikácia | doručí | každému, kto tému odoberá
+    hlas: Protokol MQTT má uprostred brokera. / Aplikácia sa prihlási na odber témy. / Senzor do tej istej témy pošle nameranú teplotu. / A broker ju doručí každému, kto tému odoberá. Senzor a aplikácia o sebe nemusia vedieť.
+  - typ: porovnaj
+    nadpis: Ktorú technológiu vybrať
+    bod: LoRaWAN dosiahne kilometre, Wi-Fi je najrýchlejšie
+    stlpce:
+      - Dosah
+      - Spotreba
+      - Použitie
+    riadky:
+      - Wi-Fi | desiatky m | vysoká | kamery, domáce zariadenia
+      - Bluetooth LE | asi 10 m | veľmi nízka | nositeľná elektronika
+      - Zigbee | 10 – 100 m | nízka | inteligentná domácnosť
+      - LoRaWAN | kilometre | veľmi nízka | poľnohospodárstvo, odpočty
+    hlas: Technológiu vyberám podľa dosahu a spotreby. / Wi-Fi je na kamery, ale spotrebuje veľa. / Bluetooth LE sa hodí do náramkov a hodiniek. / Zigbee do inteligentnej domácnosti. / A LoRaWAN dosiahne kilometre s veľmi malou spotrebou, napríklad na poli.
+  - typ: vypocet
+    nadpis: Rezistor k LED z Ohmovho zákona
+    bod: 'Ohmov zákon: U = R · I'
+    riadky:
+      - Napájanie | 5 V
+      - Úbytok na LED | 2 V
+      - Požadovaný prúd | 10 mA = 0,01 A
+      - Rezistor | R = (5 − 2) / 0,01 = 300 Ω
+    hlas: Aký rezistor dám k LED dióde? / Napájam ju piatimi voltmi. / Dva volty ostanú na dióde. / Chcem prúd desať miliampérov. / Zvyšné tri volty vydelím prúdom a dostanem tristo ohmov.
+  - typ: pojmy
+    nadpis: Kirchhoffove zákony
+    bod: 'Uzol: súčet prúdov je nula. Slučka: súčet napätí je nula'
+    polozky:
+      - Prvý zákon, uzol | čo do uzla vtečie, to z neho aj vytečie
+      - Druhý zákon, slučka | napätie zdroja sa rovná súčtu úbytkov na prvkoch
+    hlas: Obvody opisujú dva Kirchhoffove zákony. / Prvý platí pre uzol. Čo doň vtečie, to z neho aj vytečie. / Druhý platí pre slučku. Napätie zdroja sa rovná súčtu úbytkov na prvkoch.
+otazka: Musí každé IoT riešenie používať cloud?
+odpoved: Nie. Pri citlivých alebo časovo kritických úlohách sa časť spracovania nechá lokálne, na bráne alebo priamo v zariadení.

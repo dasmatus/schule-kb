@@ -1,0 +1,57 @@
+nazov: Epika
+uvod: Ten istý príbeh môžeš povedať veršom aj bez neho. Čo sa zmení?
+sceny:
+  - typ: porovnaj
+    nadpis: Tri literárne druhy
+    bod: Lyrika cit, epika dej, dráma konanie
+    stlpce:
+      - Čo robí
+      - Kto hovorí
+    riadky:
+      - Lyrika | vyjadruje cit | lyrický subjekt
+      - Epika | rozpráva dej | rozprávač
+      - Dráma | predvádza dej | postavy
+    hlas: Najprv odlíš tri druhy. / Lyrika vyjadruje cit. / Epika rozpráva príbeh a má rozprávača. / Dráma dej predvádza, hovoria iba postavy.
+  - typ: strom
+    nadpis: Žánre epiky
+    bod: Veršovaná a neveršovaná
+    koren: Epika
+    vetvy:
+      - Veršovaná | epos; balada; básnická skladba
+      - Malá próza | bájka; rozprávka; povesť
+      - Stredná próza | poviedka; novela
+      - Veľká próza | román
+    hlas: Epiku delíme podľa formy a rozsahu. / Veršovaný je epos, balada a básnická skladba. / Malé žánre v próze sú bájka, rozprávka a povesť. / Stredná je poviedka a novela. / A najväčší je román.
+  - typ: porovnaj
+    nadpis: Poviedka, novela, román
+    bod: Jeden dej, silný zvrat, viac línií
+    stlpce:
+      - Rozsah
+      - Príklad
+    riadky:
+      - Poviedka | krátka, jeden dej | Maco Mlieč
+      - Novela | jeden konflikt, zvrat | Ťapákovci
+      - Román | viac línií, veľa postáv | Živý bič
+    hlas: Tieto tri si ľahko popletieš. / Poviedka je krátka a má jeden dej, napríklad Maco Mlieč. / Novela smeruje k prekvapivému zvratu, patria k nej Ťapákovci. / A román má viac dejových línií, ako Živý bič.
+  - typ: pojmy
+    nadpis: Prvky epiky
+    bod: Dej, rozprávač, postavy, fabula, sujet
+    polozky:
+      - Dej | reťaz udalostí v čase
+      - Rozprávač | v prvej alebo tretej osobe
+      - Postavy | hlavné a vedľajšie
+      - Fabula | ako sa udalosti stali
+      - Sujet | ako ich autor podal
+    hlas: Epika má dej. / Má rozprávača. / Má postavy. / Fabula je sled udalostí, ako sa naozaj stali. / A sujet je poradie, v akom nám ich autor podá.
+  - typ: pojmy
+    nadpis: 'Ukážka: Živý bič'
+    bod: Román v dvoch častiach, polosubjektívny rozprávač
+    polozky:
+      - Žáner | román, Milo Urban, 1927
+      - Kompozícia | Stratené ruky a Adam Hlavaj
+      - Rozprávač | tretia osoba, blízko k postave
+      - Hrdina | dedina Ráztoky
+      - Myšlienka | vojna ničí obyčajných ľudí
+    hlas: Na skúške ukáž znaky na diele. Živý bič je román Mila Urbana. / Má dve časti, Stratené ruky a Adam Hlavaj. / Rozprávač hovorí v tretej osobe, no približuje sa k postavám. / Hrdinom je celá dedina. / A myšlienka je protivojnová.
+otazka: Čím sa povesť líši od rozprávky?
+odpoved: Povesť sa viaže na skutočné miesto, osobu alebo udalosť. Rozprávka sa odohráva kdesi a dobro v nej zvíťazí.

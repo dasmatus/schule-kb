@@ -1,0 +1,55 @@
+nazov: Európsky klasicizmus
+uvod: Otec miluje truhlicu viac než vlastné deti. Prečo sa na tom Paríž smial?
+sceny:
+  - typ: pojmy
+    nadpis: Hlavné znaky
+    bod: Rozum, pravidlá, žánre, tri jednoty, typy
+    polozky:
+      - Racionalizmus | rozum nad citom
+      - Normatívnosť | pevné pravidlá, Boileau
+      - Hierarchia žánrov | vysoké a nízke
+      - Tri jednoty | miesto, čas, dej
+      - Typizácia | postava je jedna vlastnosť
+    hlas: Klasicizmus stavia rozum nad cit. / Tvorí podľa pravidiel, zapísal ich Nicolas Boileau. / Žánre delí na vysoké a nízke. / Dráma dodržiava jednotu miesta, času a deja. / A postava stelesňuje jednu vlastnosť.
+  - typ: strom
+    nadpis: Vysoké a nízke žánre
+    bod: Tragédia pre vážne, komédia pre bežné
+    koren: Žánre
+    vetvy:
+      - Vysoké | tragédia; epos; óda
+      - Nízke | komédia; bájka; satira
+    hlas: Vysoké žánre patrili šľachte a vážnym témam. / Tragédie písali Corneille a Racine. / Nízke zobrazovali bežný život. Komédie písal Molière, bájky La Fontaine.
+  - typ: vztahy
+    nadpis: 'Lakomec: postavy'
+    bod: Harpagon chce peniaze, deti lásku
+    uzly:
+      - Harpagon | lakomý otec
+      - Kleant | syn
+      - Elíza | dcéra
+      - Mariana | milované dievča
+    hrany:
+      - Harpagon > Elíza | bráni sobášu
+      - Harpagon > Mariana | chce si ju vziať
+      - Kleant > Mariana | ľúbi ju
+    hlas: V Molièrovom Lakomcovi je Harpagon bohatý a chorobne lakomý. / Dcére bráni v sobáši z lásky. / Sám sa chce oženiť s mladou Marianou. / Ibaže tú ľúbi jeho syn Kleant.
+  - typ: dej
+    nadpis: Dej
+    bod: Lakomstvo, zákaz, súperenie, krádež, rozuzlenie
+    body:
+      - Úvod | Harpagon stráži truhlicu
+      - Zápletka | chce dcéru výhodne vydať
+      - Spor | otec a syn ľúbia jednu
+      - Krádež | truhlica zmizne
+      - Koniec | deti majú lásku, on truhlicu
+    hlas: Harpagon stráži svoju truhlicu. / Dcéru chce výhodne vydať. / So synom súperí o jednu ženu. / Vtom truhlica zmizne a on takmer zošalie. / Nakoniec deti získajú lásku a jemu zostane iba truhlica.
+  - typ: pojmy
+    nadpis: Literárna teória
+    bod: Komédia charakterov, hovoriace meno, satira
+    polozky:
+      - Komédia charakterov | smiešna je vlastnosť
+      - Komédia intríg | smiešna je zápletka
+      - Hovoriace meno | Harpagon, z latinského hák
+      - Satira | výsmech, ktorý kritizuje
+    hlas: Lakomec je komédia charakterov, smejeme sa na vlastnosti. / V komédii intríg by nás bavila zápletka. / Harpagon je hovoriace meno, znamená hák. / A celá hra je satira, má diváka poučiť.
+otazka: Aký je hlavný konflikt klasicistickej tragédie?
+odpoved: Boj medzi citom a povinnosťou. Postava má dať prednosť rozumu a cti, vášeň ju privádza do záhuby.

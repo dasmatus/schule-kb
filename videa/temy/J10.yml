@@ -1,0 +1,51 @@
+uvod: Prečo po hodine na mobile v posteli nevieš zaspať? Vysvetliť to, to je výklad.
+sceny:
+  - typ: tok
+    nadpis: Reťazec príčin
+    bod: Najprv príčina, potom dôsledok
+    kroky:
+      - Mobil pred spaním | príčina
+      - Modré svetlo | potlačí melatonín
+      - Neskorší spánok | kratšia hlboká fáza
+      - Únava | horšia koncentrácia
+    hlas: Výklad sleduje príčiny a následky. Príčinou je mobil pred spaním. / Modré svetlo potlačí melatonín. / Zaspíš neskôr a hlboký spánok sa skráti. / Dôsledkom je únava.
+  - typ: pojmy
+    nadpis: Myšlienkové postupy
+    bod: Indukcia, dedukcia, analýza, syntéza, komparácia
+    polozky:
+      - Indukcia | od príkladov k pravidlu
+      - Dedukcia | od pravidla k príkladu
+      - Analýza | rozložím na časti
+      - Syntéza | spojím do celku
+      - Komparácia | porovnám
+    hlas: Pomáha mi päť postupov. Indukcia ide od príkladov k pravidlu. / Dedukcia naopak. / Analýza jav rozloží. / Syntéza poznatky spojí. / A komparácia javy porovná.
+  - typ: porovnaj
+    nadpis: Výklad a úvaha
+    bod: Výklad vysvetľuje, úvaha hodnotí
+    stlpce:
+      - Výklad
+      - Úvaha
+    riadky:
+      - Postoj | objektívny | subjektívny
+      - Opiera sa o | fakty a výskum | aj vlastnú skúsenosť
+      - Osoba | my, sa | ja
+    hlas: Toto býva najčastejšia chyba. / Výklad je objektívny, úvaha subjektívna. / Výklad stojí na faktoch, úvaha aj na skúsenosti. / Vo výklade nepíšem ja, ale my alebo skúma sa.
+  - typ: tok
+    nadpis: Kompozícia
+    bod: Úvod, jadro, záver
+    kroky:
+      - Úvod | vymedzím pojem
+      - Jadro | aspoň päť odsekov, v každom jedna myšlienka
+      - Záver | zhrnutie
+    hlas: Stavba je trojdielna. V úvode vymedzím pojem. / Jadro má mať ideálne aspoň päť odsekov a v každom jednu myšlienku. / Záver všetko zhrnie.
+  - typ: pojmy
+    nadpis: Jazyk výkladu
+    bod: Termíny, zložené súvetia, spojky príčiny
+    polozky:
+      - Lexika | termíny, neutrálne slová
+      - Spojky | pretože, keďže, preto, hoci
+      - Súvetia | zložené, presné
+      - Tvary | trpný rod, neurčitok
+    hlas: Jazyk je odborný a neutrálny. / Spojky ukazujú príčinu a dôsledok. / Súvetia sú zložitejšie. / A neosobnosť dodá trpný rod.
+otazka: Prečo sa výklad nazýva aj kauzálny postup?
+odpoved: Kauza je príčina. Základom výkladu je hľadať príčiny a dôsledky a usporiadať ich v logickom poradí.

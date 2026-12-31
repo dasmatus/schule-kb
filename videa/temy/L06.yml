@@ -1,0 +1,57 @@
+nazov: Slovenský klasicizmus
+uvod: Básnik stratí lásku a napíše stovky sonetov. Prečo v nich smúti za Slovanmi?
+sceny:
+  - typ: porovnaj
+    nadpis: Dva tábory
+    bod: Bernolákovci katolíci, evanjelici bibličtina
+    stlpce:
+      - Bernolákovčina
+      - Bibličtina
+    riadky:
+      - Kto | katolíci | evanjelici
+      - Jazyk | západoslovenský základ | biblická čeština
+      - Autori | Bernolák, Fándly, Hollý | Kollár, Šafárik
+    hlas: Slováci boli rozdelení na dva tábory. / Katolíci a evanjelici. / Jedni písali bernolákovčinou, druhí biblickou češtinou. / K prvým patrí Fándly a Hollý, k druhým Kollár a Šafárik.
+  - typ: porovnaj
+    nadpis: Autori a diela
+    bod: Bajza, Fándly, Hollý, Kollár
+    stlpce:
+      - Dielo
+      - Význam
+    riadky:
+      - Bajza | René mláďenca príhody a skúsenosti | prvý slovenský román
+      - Fándly | Dúverná zmluva medzi mníchom a diablom | satira
+      - Hollý | Svätopluk, Selanky | epos a idyly
+      - Kollár | Slávy dcera | sonetová skladba
+    hlas: Štyri mená si zapamätaj. / Bajza napísal prvý slovenský román. / Fándly satirický dialóg mnícha a diabla. / Hollý eposy a idyly podľa antiky. / A Kollár Slávy dceru.
+  - typ: tok
+    nadpis: 'Slávy dcera: cesta spevmi'
+    bod: Predspev, Sála, Labe, Dunaj, Léthe, Acheron
+    kroky:
+      - Predspev | nárek nad zánikom Slovanov
+      - Sála | láska k Míne
+      - Labe, Rén, Vltava | cesta Nemeckom a Čechami
+      - Dunaj | slovanský juh a Uhorsko
+      - Léthe | slovanské nebo
+      - Acheron | slovanské peklo
+    hlas: Skladba sa začína Predspevom, nárekom nad zaniknutými Slovanmi. / Prvý spev patrí láske k Míne. / Potom básnik putuje krajinou popri riekach. / Tretí spev je Dunaj. / V štvrtom je slovanské nebo. / A v piatom peklo, kde sú zradcovia a nepriatelia.
+  - typ: pojmy
+    nadpis: 'Rozbor: Slávy dcera'
+    bod: Mína je láska aj symbol Slovanstva
+    polozky:
+      - Druh a forma | lyrika, cyklus sonetov
+      - Mína | skutočná láska, Frederika Schmidtová
+      - Symbol | stratená slovanská sláva
+      - Myšlienka | slovanská vzájomnosť
+    hlas: Je to lyrika zložená zo sonetov. / Mína bola skutočná, volala sa Frederika Schmidtová. / V diele je však symbolom stratenej slávy. / Kollár preto vyzýva Slovanov na vzájomnosť a jednotu.
+  - typ: pojmy
+    nadpis: Znaky u nás
+    bod: Antické vzory, osveta, národ
+    polozky:
+      - Antika | hexameter, epos, idyla
+      - Rozum a pravidlá | presné žánre
+      - Osveta | proti poverám a zaostalosti
+      - Národ | jazyk ako obrana
+    hlas: Náš klasicizmus napodobňuje antiku. / Drží sa pravidiel. / Bojuje proti poverám. / A na rozdiel od európskeho bráni národ a jeho jazyk.
+otazka: Čo je idyla, čiže selanka?
+odpoved: Žáner, ktorý zobrazuje pokojný, harmonický život na vidieku. U nás ho pestoval Ján Hollý v zbierke Selanky.

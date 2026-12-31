@@ -1,0 +1,59 @@
+nazov: Slovenská próza po roku 1945
+uvod: Raz ho zachránila, hoci jej ublížil. Teraz počúva v rádiu, ako ho súdia. Čo cíti?
+sceny:
+  - typ: os
+    nadpis: Päť etáp
+    bod: 1945, 1948 schematizmus, 60. roky, 1968 normalizácia, 1989
+    body:
+      - 1945 | doznieva vojna a povstanie
+      - 1948 | schematizmus
+      - 60. roky | uvoľnenie, nová vlna
+      - 1968 | normalizácia
+      - 1989 | sloboda tvorby
+    hlas: Po vojne vývin zlomila politika. Najprv literatúra spomína na vojnu a povstanie. / V štyridsiatom ôsmom nastupuje schematizmus. / V šesťdesiatych rokoch príde uvoľnenie. / Po šesťdesiatom ôsmom normalizácia. / A od roku osemdesiatdeväť je tvorba slobodná.
+  - typ: porovnaj
+    nadpis: Schematizmus a nová vlna
+    bod: Z čiernobieleho sveta do vnútra človeka
+    stlpce:
+      - Schematizmus
+      - Nová vlna
+    riadky:
+      - Postavy | dobrí a zlí | rozporní ľudia
+      - Dej | priamy, budovateľský | spomienky, rozbitý čas
+      - Záver | šťastný | otvorený
+      - Úloha | propaganda | hľadanie pravdy
+    hlas: Tieto dva pojmy porovnaj. / Schematizmus delí ľudí na dobrých a zlých, nová vlna ukazuje rozporných. / Jeden má priamy dej, druhá rozbíja čas. / Jeden končí šťastne, druhá otvorene. / A propagandu vystriedalo hľadanie pravdy.
+  - typ: porovnaj
+    nadpis: Autori a diela
+    bod: Bednár, Mňačko, Dušek
+    stlpce:
+      - Dielo
+      - Čím je iný
+    riadky:
+      - Alfonz Bednár | Sklený vrch, Hodiny a minúty | rozbitý čas
+      - Ladislav Mňačko | Ako chutí moc | kritika moci
+      - Dušan Dušek | Kufor na sny | všedné okamihy, poetickosť
+    hlas: Zapamätaj si troch autorov. / Bednár v Sklenom vrchu a Hodinách a minútach rozbíja čas. / Mňačko v románe Ako chutí moc kritizuje mocných. / A Dušek v Kufri na sny hľadá krásu vo všedných okamihoch.
+  - typ: pojmy
+    nadpis: 'Rozbor: Kolíska'
+    bod: Novela, dve časové roviny, Zita a Majerský
+    polozky:
+      - Žáner | novela zo zbierky Hodiny a minúty
+      - Prítomnosť | Zita počúva v rádiu súd
+      - Minulosť | ukryla Majerského pred Nemcami
+      - Spôsob | spomienky a vnútorný pohľad
+      - Myšlienka | človek nie je iba dobrý alebo zlý
+    hlas: Kolíska je novela Alfonza Bednára. / Zita Černeková počúva v rádiu súdny proces s Majerským. / Vracia sa ku koncu vojny, keď ho napriek krivde ukryla pred Nemcami. / Pravdu skladáme zo spomienok. / A vychádza z nich, že človeka nemožno označiť len za dobrého či zlého.
+  - typ: pojmy
+    nadpis: Pojmy na skúšku
+    bod: Normalizácia, samizdat, exil, montáž
+    polozky:
+      - Oficiálna literatúra | vychádza so súhlasom režimu
+      - Samizdat | tajne rozmnožované texty
+      - Exilová literatúra | vychádza v zahraničí
+      - Montáž | striedanie časových rovín
+    hlas: Po roku šesťdesiatosem má literatúra tri prúdy. Oficiálna vychádza so súhlasom režimu. / Samizdat sa tajne rozmnožuje. / Exilová vychádza za hranicami. / A montáž je postup, pri ktorom sa striedajú časové roviny.
+otazka: Prečo bol rok 1956 dôležitý?
+odpoved: Začalo sa politické uvoľnenie. Autori sa mohli vrátiť k umeleckej hodnote a opustiť povinnú schému kladného hrdinu.
+hlasy:
+  otazka: Prečo bol rok päťdesiatšesť dôležitý?

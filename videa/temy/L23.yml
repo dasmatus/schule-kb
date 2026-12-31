@@ -1,0 +1,58 @@
+nazov: Slovenská poézia po roku 1945
+uvod: Dá sa svet spoznať dotykom? Mladý básnik na tom postavil celú zbierku.
+sceny:
+  - typ: os
+    nadpis: Vývin poézie
+    bod: Schematizmus, 1956 Rúfus, 1959 Válek, Feldek, Hevier
+    body:
+      - '1950 | Kostra: Za ten máj'
+      - '1956 | Rúfus: Až dozrieme'
+      - '1959 | Válek: Dotyky'
+      - '1961 | Feldek: Jediný slaný domov'
+      - '1974 | Hevier: Motýlí kolotoč'
+    hlas: Prejdi si debuty v čase. Po štyridsiatom ôsmom vládne schematizmus, prispôsobí sa mu aj Ján Kostra. / Milan Rúfus zbierkou Až dozrieme prináša ticho a pravdu. / Miroslav Válek vydá Dotyky. / Ľubomír Feldek Jediný slaný domov. / A v sedemdesiatych rokoch prichádza Daniel Hevier.
+  - typ: porovnaj
+    nadpis: Básnici a ich tón
+    bod: Rúfus, Válek, Feldek, Hevier, Urban
+    stlpce:
+      - Tón
+      - Zaradenie
+    riadky:
+      - Milan Rúfus | meditácia, domov, viera | reflexívna lyrika
+      - Miroslav Válek | zmysly, láska, neistota | moderna 60. rokov
+      - Ľubomír Feldek | hravosť, obraz | trnavská skupina
+      - Daniel Hevier | hra s jazykom, pre deti | mladšia generácia
+      - Jozef Urban | mesto, civilný jazyk | barbarská generácia
+    hlas: Každý má iný tón. / Rúfus rozjíma o domove a viere. / Válek hovorí zmyslami a o neistote. / Feldek je hravý a patrí k trnavskej skupine. / Hevier píše aj pre deti. / A Jozef Urban prináša mestský, civilný jazyk.
+  - typ: pojmy
+    nadpis: Trnavská skupina
+    bod: Feldek, Ondruš, Stacho, Mihalkovič
+    polozky:
+      - Členovia | Feldek, Ondruš, Stacho, Mihalkovič
+      - Iný názov | trnavskí konkretisti
+      - Senzualizmus | svet cez zmysly
+      - Válek | nebol členom, dal im priestor
+    hlas: Skupinu tvorili štyria básnici. / Volajú ich aj konkretisti. / Svet zachytávajú zmyslami, tomu sa hovorí senzualizmus. / Pozor, Válek členom nebol, no ako redaktor Mladej tvorby im dal priestor.
+  - typ: pojmy
+    nadpis: 'Rozbor: Dotyky'
+    bod: Voľný verš, zmysly, láska a samota
+    polozky:
+      - Autor a rok | Miroslav Válek, 1959
+      - Druh | lyrika, zbierka básní
+      - Téma | láska, samota, neistota
+      - Forma | voľný verš, asociácie
+      - Názov | dotyk je spojenie s človekom a svetom
+    hlas: Dotyky vydal Miroslav Válek. / Je to lyrika. / Hovorí o láske, samote a neistote. / Píše voľným veršom. / Dotyk v názve je metafora, znamená spojenie s druhým človekom aj so svetom.
+  - typ: porovnaj
+    nadpis: Viazaný a voľný verš
+    bod: Voľný verš nemá pravidelný rytmus ani rým
+    stlpce:
+      - Viazaný
+      - Voľný
+    riadky:
+      - Počet slabík | pravidelný | nepravidelný
+      - Rým | zvyčajne áno | nie je povinný
+      - Rytmus | striedanie prízvukov | rytmus myšlienky
+    hlas: K moderne patrí voľný verš. / Viazaný má pravidelný počet slabík, voľný nie. / Rým je pri ňom dobrovoľný. / A rytmus určuje sama myšlienka.
+otazka: Čím sa Rúfus líši od poézie schematizmu?
+odpoved: Neoslavuje a neprikazuje. Potichu rozjíma o domove, matke, práci a zodpovednosti človeka.

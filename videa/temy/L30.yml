@@ -1,0 +1,61 @@
+nazov: Typy postáv v dejinách literatúry
+uvod: Kráľ, zbojník, sedliak, nikto. Prečo si každá doba vyberie iného hrdinu?
+sceny:
+  - typ: os
+    nadpis: Hrdina sa mení
+    bod: Typ, výnimočný jedinec, bežný človek, človek – milión
+    body:
+      - Klasicizmus | typ s jednou vlastnosťou
+      - Romantizmus | výnimočný buričský jedinec
+      - Realizmus | bežný človek z dediny
+      - Medzivojnová próza | „človek – milión“
+      - Socializmus | kladný hrdina práce
+    hlas: Hrdina sa mení s dobou. V klasicizme je typ s jednou vlastnosťou. / V romantizme výnimočný burič. / V realizme bežný človek. / Medzi vojnami človek milión. / A socializmus chcel vzorného pracujúceho.
+  - typ: porovnaj
+    nadpis: Dielo ku každému typu
+    bod: Jánošík, Ťapákovci, Drak, Jozef Mak, Ráztoky
+    stlpce:
+      - Typ
+      - Dielo
+    riadky:
+      - Romantizmus | zbojník | Smrť Jánošíkova
+      - Realizmus | dedinský človek | Ťapákovci
+      - Naturizmus | tajomný samotár | Drak sa vracia
+      - Medzivojnová | človek – milión | Jozef Mak
+      - Medzivojnová | celá dedina | Živý bič
+    hlas: Ku každému typu maj dielo. / Zbojník je Jánošík. / Dedinský človek sú Ťapákovci. / Tajomný samotár blízky prírode je Drak. / Človek milión je Jozef Mak. / A kolektívnym hrdinom je dedina v Živom biči.
+  - typ: vztahy
+    nadpis: 'Jozef Mak: postavy'
+    bod: Jozef medzi Marušou a Julou
+    uzly:
+      - Jozef Mak | trpezlivý, obyčajný
+      - Jano | závistlivý brat
+      - Maruša | krásna, upadne
+      - Jula | postihnutá, obetavá
+    hrany:
+      - Jano > Jozef Mak | vezme mu, čo má
+      - Jozef Mak > Maruša | veľká láska
+      - Jozef Mak > Jula | manželka
+    hlas: Jozef Mak je obyčajný, trpezlivý človek. / Brat Jano ho o všetko pripraví. / Miluje krásnu Marušu, no tá postupne prepadne alkoholu. / Vezme si Julu, telesne postihnutú, ale čistú a obetavú.
+  - typ: porovnaj
+    nadpis: Kontrast Maruše a July
+    bod: Krása tela proti kráse duše
+    stlpce:
+      - Maruša
+      - Jula
+    riadky:
+      - Vzhľad | krásna | telesne postihnutá
+      - Vnútro | upadá | čisté, obetavé
+      - Pre Jozefa | bolesť | opora
+    hlas: Hronský postavil dve ženy do kontrastu. / Maruša je krásna, Jula postihnutá. / Maruša však vnútorne upadá, Jula zostáva čistá. / Jedna prinesie Jozefovi bolesť, druhá oporu.
+  - typ: pojmy
+    nadpis: Pojmy na skúšku
+    bod: Typ, hrdina, antihrdina, symbolická postava
+    polozky:
+      - Typ postavy | vzor, ktorý sa v smere opakuje
+      - Hrdina | odvaha, obeta
+      - Antihrdina | v strede deja, no bez týchto vlastností
+      - Symbolická postava | zastupuje viac než seba
+    hlas: Typ postavy je vzor, ktorý sa v danom smere opakuje. / Hrdina má odvahu a vie sa obetovať. / Antihrdinovi to chýba, hoci stojí v strede deja. / A symbolická postava zastupuje viac než len seba.
+otazka: Prečo je Jozef Mak symbolická postava?
+odpoved: Zastupuje milióny obyčajných ľudí. Osudu neujde, no vydrží, a v tom je jeho dôstojnosť.

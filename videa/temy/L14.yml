@@ -1,0 +1,57 @@
+nazov: Avantgarda
+uvod: Rozstriháš noviny, slová vytiahneš z klobúka a prečítaš ich. Je to báseň?
+sceny:
+  - typ: porovnaj
+    nadpis: Päť smerov
+    bod: Kubizmus, futurizmus, expresionizmus, dadaizmus, surrealizmus
+    stlpce:
+      - Podstata
+      - Meno
+    riadky:
+      - Kubizmus | viac pohľadov naraz | Apollinaire
+      - Futurizmus | technika a rýchlosť | Marinetti
+      - Expresionizmus | výkrik úzkosti | vojna, smrť
+      - Dadaizmus | náhoda a nezmysel | Tzara
+      - Surrealizmus | sen a podvedomie | Breton
+    hlas: Pre dadaistov áno. Avantgarda má päť smerov. / Kubizmus ukazuje vec z viacerých strán naraz. / Futurizmus oslavuje techniku. / Expresionizmus kričí úzkosťou. / Dadaizmus popiera zmysel. / A surrealizmus čerpá zo sna.
+  - typ: os
+    nadpis: Kedy vznikli
+    bod: Od roku 1909 po roku 1924
+    body:
+      - '1909 | Marinetti: manifest futurizmu'
+      - '1913 | Apollinaire: Alkoholy'
+      - 1916 | dadaizmus v Zürichu
+      - '1918 | Apollinaire: Kaligramy'
+      - '1924 | Breton: Manifest surrealizmu'
+    hlas: Všetko sa zmestí do pár rokov. V deviatom vychádza manifest futurizmu. / V trinástom Alkoholy s básňou Pásmo. / Počas vojny vzniká dadaizmus. / V osemnástom Kaligramy. / A v dvadsiatom štvrtom Manifest surrealizmu.
+  - typ: pojmy
+    nadpis: 'Rozbor: Pásmo'
+    bod: Voľný verš, bez čiarok, prúd asociácií
+    polozky:
+      - Autor | Guillaume Apollinaire
+      - Forma | voľný verš bez interpunkcie
+      - Kompozícia | obrazy idú, ako napadnú
+      - Témy | mesto, technika, viera, láska
+      - Význam | dalo meno novému žánru
+    hlas: Autorom je Guillaume Apollinaire. / Báseň nemá rým ani čiarky. / Obrazy nasledujú tak, ako mu napadajú. / Strieda sa mesto, technika, viera a láska. / Podľa básne sa volá celý žáner, pásmo.
+  - typ: porovnaj
+    nadpis: Pásmo a kaligram
+    bod: Pásmo prúdi, kaligram kreslí
+    stlpce:
+      - Pásmo
+      - Kaligram
+    riadky:
+      - Čo to je | dlhá báseň z asociácií | báseň v tvare obrázka
+      - Dôležité je | voľné spájanie | usporiadanie na strane
+    hlas: Apollinaire vytvoril dve novinky. / Pásmo je dlhý prúd asociácií, kaligram tvorí z písmen obrázok. / V prvom rozhoduje spájanie predstáv, v druhom miesto slov na strane.
+  - typ: tok
+    nadpis: Automatický text
+    bod: Píšem bez kontroly rozumu
+    kroky:
+      - Uvoľním sa | nič neplánujem
+      - Píšem rýchlo | čo mi napadne
+      - Neopravujem | bez logiky a morálky
+      - Výsledok | podvedomie na papieri
+    hlas: Surrealisti písali automaticky. Nič neplánovali. / Písali rýchlo, čo im napadlo. / Nič neopravovali. / Chceli tak zachytiť podvedomie.
+otazka: Čo je manifest?
+odpoved: Programový text, v ktorom umelecké hnutie vyhlási svoje zásady a ciele. Príkladom je Manifest surrealizmu Andrého Bretona.

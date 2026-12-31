@@ -1,0 +1,57 @@
+nazov: Slovakia, My Homeland
+uvod: A foreigner has one weekend in Slovakia. Where do you send them?
+sceny:
+  - typ: pojmy
+    nadpis: Basic facts
+    bod: Central Europe, five neighbours, 1993, euro
+    polozky:
+      - Location | Central Europe, landlocked
+      - Neighbours | Czech Republic, Poland, Ukraine, Hungary, Austria
+      - People | about 5.5 million
+      - Capital | Bratislava, on the Danube
+      - Member of | the EU and NATO
+    hlas: First the facts. Slovakia is a landlocked country in Central Europe. / It has five neighbours, the Czech Republic, Poland, Ukraine, Hungary and Austria. / About five and a half million people live here. / The capital is Bratislava, on the Danube. / And we belong to the European Union and NATO.
+  - typ: porovnaj
+    nadpis: Mountains and rivers
+    bod: Gerlach, Váh, Danube
+    stlpce:
+      - Name
+      - Remember
+    riadky:
+      - Highest peak | Gerlachovský štít | High Tatras
+      - Skiing | Chopok | Low Tatras
+      - Longest river | the Váh | many dams
+      - Largest river | the Danube | ports, ships
+    hlas: Then nature. / The highest peak is Gerlachovský štít in the High Tatras. / People ski on Chopok in the Low Tatras. / The longest river is the Váh. / And the largest is the Danube, which carries ships through Bratislava.
+  - typ: os
+    nadpis: History in six dates
+    bod: 863, 1918, 1948, 1989, 1993
+    body:
+      - 863 | Cyril and Methodius
+      - 1843 | Štúr's Slovak language
+      - 1918 | Czechoslovakia
+      - 1948 | communists take power
+      - 1989 | Velvet Revolution
+      - 1993 | independent Slovakia
+    hlas: Six dates. In eight sixty-three Cyril and Methodius came to Great Moravia. / In eighteen forty-three Štúr codified the Slovak language. / In nineteen eighteen Czechoslovakia was founded. / In forty-eight the communists took power. / In eighty-nine the Velvet Revolution ended their rule. / And in ninety-three Slovakia became independent.
+  - typ: strom
+    nadpis: Who governs
+    bod: President, Prime Minister, National Council
+    koren: Slovakia
+    vetvy:
+      - President | head of state; directly elected
+      - Prime Minister | head of government
+      - National Council | 150 members; makes laws
+    hlas: Slovakia is a parliamentary republic. / The President is the head of state, elected directly by the people. / The Prime Minister leads the government. / And the National Council has one hundred and fifty members and makes the laws.
+  - typ: pojmy
+    nadpis: Economy and sights
+    bod: Cars, castles, spas, caves
+    polozky:
+      - Cars | among the most per person in the world
+      - Spiš Castle | one of the largest castle complexes
+      - Košice | St Elizabeth's Cathedral
+      - Spa towns | Piešťany, Bardejov
+      - Caves | Domica, Demänovská Cave
+    hlas: What are we known for? For making cars, among the most per person in the world. / For Spiš Castle. / For the cathedral in Košice. / For spa towns, such as Piešťany. / And for caves. So for one weekend, I would choose the Tatras and Spiš Castle.
+otazka: What is the Slovak climate like?
+odpoved: Mild and continental, with four seasons. The south is the warmest, and it is much colder in the mountains.

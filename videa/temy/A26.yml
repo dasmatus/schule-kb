@@ -1,0 +1,56 @@
+nazov: The United Kingdom
+uvod: Scotland, Wales, England. All in Great Britain. Which part of the kingdom is missing?
+sceny:
+  - typ: porovnaj
+    nadpis: Four parts
+    bod: England, Scotland, Wales, Northern Ireland
+    stlpce:
+      - Capital
+      - Symbol
+    riadky:
+      - England | London | rose
+      - Scotland | Edinburgh | thistle
+      - Wales | Cardiff | daffodil, leek
+      - Northern Ireland | Belfast | shamrock
+    hlas: Northern Ireland. The United Kingdom has four parts. / England, with London. / Scotland, with Edinburgh. / Wales, with Cardiff. / And Northern Ireland, with Belfast. Great Britain is only the island with the first three.
+  - typ: strom
+    nadpis: Who governs
+    bod: The King reigns, the Prime Minister governs
+    koren: The UK
+    vetvy:
+      - Monarch | head of state; ceremonial role
+      - Prime Minister | head of government
+      - House of Commons | elected
+      - House of Lords | not elected
+    hlas: The country is a constitutional monarchy. / The monarch is the head of state, but the role is mostly ceremonial. / The Prime Minister leads the government. / Parliament has two houses. The House of Commons is elected. / The House of Lords is not.
+  - typ: os
+    nadpis: British history in five dates
+    bod: 43 London, 1066, 1666 fire, 19th century empire, 2016 Brexit
+    body:
+      - AD 43 | Romans, later Londinium
+      - 1066 | Battle of Hastings
+      - 1666 | Great Fire of London
+      - 19th century | industry, empire
+      - 2016 | vote for Brexit
+    hlas: Five moments in history. The Romans came and founded Londinium. / In ten sixty-six the Normans won the Battle of Hastings. / In sixteen sixty-six the Great Fire destroyed London. / In the nineteenth century Britain led the world in industry. / And in twenty sixteen it voted to leave the European Union.
+  - typ: pojmy
+    nadpis: London sights
+    bod: Parliament, Abbey, Palace, Tower, Museum
+    polozky:
+      - Houses of Parliament | the tower with Big Ben
+      - Westminster Abbey | monarchs are crowned here
+      - Buckingham Palace | Changing of the Guard
+      - Tower of London | the Crown Jewels
+      - British Museum | world history
+    hlas: Take a walk through London. The Houses of Parliament with Big Ben, which is really the bell. / Westminster Abbey, where monarchs are crowned. / Buckingham Palace. / The Tower of London with the Crown Jewels. / And the British Museum.
+  - typ: pojmy
+    nadpis: Typically British
+    bod: Tea, pubs, queues, driving on the left
+    polozky:
+      - Food | fish and chips, afternoon tea
+      - Habits | queuing, talking about the weather
+      - On the road | they drive on the left
+      - Outside London | Stonehenge, Loch Ness, Oxford
+    hlas: And what is typically British? Fish and chips and afternoon tea. / Patient queues and talking about the weather. / They drive on the left. / And outside London you should see Stonehenge, Loch Ness or Oxford.
+otazka: What is the British climate like?
+odpoved: Mild, rainy and changeable. Winters are not very cold and summers are not very hot.

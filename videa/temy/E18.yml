@@ -1,0 +1,44 @@
+uvod: Banka skrachuje a ty v nej máš 120 000 €. Koľko dostaneš späť?
+sceny:
+  - typ: pojmy
+    nadpis: Kto dohliada a prečo
+    bod: Dohľad robí NBS, nezávislá od vlády
+    polozky:
+      - Národná banka Slovenska | dohliada na celý finančný trh
+      - Ochrana vkladateľov | aby neprišli o peniaze
+      - Dôvera | aby ľudia bankám verili
+      - Prevencia | pád jednej nesmie strhnúť ďalšie
+    hlas: Na banky dohliada Národná banka Slovenska, a to aj na poisťovne a celý finančný trh. / Chráni vkladateľov. / Udržiava dôveru v banky. / A bráni tomu, aby problém jednej strhol ostatné.
+  - typ: porovnaj
+    nadpis: Dve formy dohľadu
+    bod: Na diaľku čítam výkazy, na mieste kontrolujem
+    stlpce:
+      - Na diaľku
+      - Na mieste
+    riadky:
+      - Ako | analýza povinných výkazov | kontrola priamo v banke
+      - Kedy | priebežne | pri podozrení alebo podľa plánu
+    hlas: Dohľad má dve formy. / Na diaľku analyzuje výkazy, na mieste príde priamo do banky. / Prvý beží stále, druhý podľa plánu alebo pri podozrení.
+  - typ: tok
+    nadpis: Opatrenia od najmiernejšieho
+    bod: Náprava, pokuta, obmedzenie, nútená správa, odobratie povolenia
+    kroky:
+      - Upozornenie | nápravné opatrenia
+      - Pokuta | peňažný trest
+      - Obmedzenie | pozastavené činnosti
+      - Nútená správa | banku riadi správca
+      - Odobratie povolenia | banka končí
+    hlas: Opatrenia sa stupňujú. Najprv upozornenie a náprava. / Potom pokuta. / Obmedzenie činnosti. / Nútená správa, keď namiesto vedenia riadi banku správca. / A napokon odobratie povolenia.
+  - typ: vypocet
+    nadpis: Koľko dostanem z fondu
+    bod: 'Fond ochrany vkladov: najviac 100 000 € na vkladateľa v jednej banke'
+    riadky:
+      - Môj vklad | 120 000 €
+      - Strop náhrady | 100 000 €
+      - Fond vyplatí | 100 000 €
+      - Zvyšok | 20 000 € iba cez konkurz
+    hlas: Vklad je stodvadsaťtisíc eur. / Strop náhrady je stotisíc na jedného vkladateľa v jednej banke. / Toľko fond aj vyplatí. / Zvyšných dvadsaťtisíc môžem žiadať iba v konkurze.
+otazka: Čo je nútená správa?
+odpoved: Najzávažnejší zásah do riadenia banky. Orgánom sa pozastaví výkon funkcií a riadenie prevezme správca, ktorého vymenuje NBS.
+hlasy:
+  uvod: Banka skrachuje a ty v nej máš stodvadsaťtisíc eur. Koľko dostaneš späť?

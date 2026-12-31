@@ -1,0 +1,58 @@
+nazov: Výrazné ženské postavy
+uvod: Kráľ zakáže pochovať tvojho brata. Poslúchneš zákon, alebo svedomie?
+sceny:
+  - typ: porovnaj
+    nadpis: Päť hrdiniek
+    bod: Antigona, Eva Hlavajová, Jula, Eva, Anna Kareninová
+    stlpce:
+      - Dielo
+      - Proti čomu stojí
+    riadky:
+      - 'Antigona | Sofokles: Antigona | zákon kráľa'
+      - 'Eva Hlavajová | Urban: Živý bič | vojna a odsúdenie'
+      - 'Jula | Hronský: Jozef Mak | chudoba, postihnutie'
+      - 'Eva | Chrobák: Drak sa vracia | tlak dediny'
+      - 'Anna | Tolstoj: Anna Kareninová | konvencie'
+    hlas: Priprav si hrdinky z rôznych období. / Antigona sa postaví zákonu kráľa. / Evu Hlavajovú ničí vojna a dedina. / Jula nesie chudobu aj postihnutie. / Chrobákovu Evu tlačí dedina do sobáša. / A Anna Kareninová narazí na spoločenské pravidlá.
+  - typ: strom
+    nadpis: Typy hrdiniek
+    bod: Mravná, trpiaca, upadajúca, vzbúrená
+    koren: Ženská postava
+    vetvy:
+      - Mravná | Antigona
+      - Trpiaca | Eva Hlavajová; Jula
+      - Upadajúca | Maruša
+      - Vzbúrená | Anna Kareninová
+    hlas: Rozdeľ ich do typov. / Antigona zastupuje mravný zákon. / Eva Hlavajová a Jula trpia a pracujú. / Maruša upadá pre vlastnú slabosť. / A Anna sa vzoprie konvencii.
+  - typ: dej
+    nadpis: Osud Evy Hlavajovej
+    bod: Sama, prosba, násilie, odsúdenie, smrť
+    body:
+      - Sama | muž je na fronte
+      - Prosba | chce jeho návrat
+      - Násilie | notár ju zneužije
+      - Odsúdenie | dedina viní ju
+      - Smrť | Eva sa utopí
+    hlas: Rozbor urob na Živom biči. Eva zostane sama. / Prosí o prepustenie muža z frontu. / Notár Okolický ju zneužije. / Dedina odsúdi ju, nie jeho. / Eva tú hanbu neunesie a zomrie. Vojna zabíja aj doma.
+  - typ: porovnaj
+    nadpis: Dvojice v kontraste
+    bod: Maruša a Jula, Tereza a Hana
+    stlpce:
+      - Prvá
+      - Druhá
+    riadky:
+      - Jozef Mak | Maruša, krásna, upadá | Jula, čistá, obetavá
+      - Dva bratia | Tereza, tvrdá, chce majetok | Hana, citlivá, pracovitá
+    hlas: Autori stavajú ženy do kontrastu. / V Jozefovi Makovi je to krásna Maruša a obetavá Jula. / V Dvoch bratoch tvrdá Tereza a citlivá Hana.
+  - typ: porovnaj
+    nadpis: Ako autor postavu opíše
+    bod: Priamo povie, nepriamo ukáže
+    stlpce:
+      - Čo robí
+      - Príklad
+    riadky:
+      - Priama | vlastnosť pomenuje | Jula bola dobrá.
+      - Nepriama | ukáže ju činom | Jula sa stará o deti.
+    hlas: Postavu možno charakterizovať dvoma spôsobmi. / Priama charakteristika vlastnosť pomenuje. / Nepriama ju ukáže konaním a rečou, vlastnosť si odvodíme sami.
+otazka: Prečo Antigona koná proti zákazu?
+odpoved: Mravný zákon je pre ňu vyšší než zákon kráľa. Vie, že ju to bude stáť život, a predsa brata pochová.

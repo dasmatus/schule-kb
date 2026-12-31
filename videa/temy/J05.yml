@@ -1,0 +1,50 @@
+uvod: V novinách sú vedľa seba správa a komentár. Ktorému môžeš veriť ako faktu?
+sceny:
+  - typ: veta
+    nadpis: Rozbor titulku
+    bod: 'Titulok: stručný, presný, pútavý'
+    slova:
+      - Explózia | silné, ale presné slovo
+      - 'v bratislavskej fabrike: | kde'
+      - traja zranení, | overiteľný údaj
+      - škoda milión eur | následok
+    hlas: Slovo explózia upúta, no je presné. / Hneď viem, kde sa to stalo. / Traja zranení sú overiteľný údaj. / A posledná časť uvádza následok.
+  - typ: vrstvy
+    nadpis: Obrátená pyramída
+    bod: Najdôležitejšie ide na začiatok
+    vrstvy:
+      - Kto, čo, kde, kedy | prvá veta
+      - Prečo a ako | ďalšie odseky
+      - Podrobnosti | na konci, dajú sa vynechať
+    hlas: Správa má stavbu obrátenej pyramídy. Na začiatku je kto, čo, kde a kedy. / Potom príčina a priebeh. / Podrobnosti sú na konci, takže sa dajú aj škrtnúť.
+  - typ: strom
+    nadpis: Tri skupiny útvarov
+    bod: Spravodajské, analytické, beletristické
+    koren: Publicistika
+    vetvy:
+      - Spravodajské | správa; oznámenie; interview
+      - Analytické | komentár; úvodník; recenzia; glosa
+      - Beletristické | reportáž; fejtón
+    hlas: Útvary majú tri skupiny. / Spravodajské iba informujú. / Analytické hodnotia, napríklad komentár a recenzia. / Beletristické majú blízko k umeniu, patrí sem reportáž a fejtón.
+  - typ: porovnaj
+    nadpis: Správa a komentár
+    bod: Správa sú fakty, komentár názor
+    stlpce:
+      - Správa
+      - Komentár
+    riadky:
+      - Obsah | fakty | hodnotenie faktov
+      - Autor | nevidno ho | hovorí svoj názor
+      - Funkcia | informovať | ovplyvniť
+    hlas: Ako faktu ver správe. / Obsahuje iba fakty, komentár ich hodnotí. / V správe autora nevidno, v komentári hovorí za seba. / Správa informuje, komentár ovplyvňuje.
+  - typ: pojmy
+    nadpis: Znaky štýlu
+    bod: Aktuálnosť, publicizmy, zrozumiteľnosť, grafika
+    polozky:
+      - Aktuálnosť | reaguje na dianie
+      - Publicizmy | „vysoko postavený zdroj“
+      - Zrozumiteľnosť | pre každého čitateľa
+      - Grafika | titulok, fotografia
+    hlas: Štýl je aktuálny. / Má vlastné ustálené spojenia, publicizmy. / Je zrozumiteľný pre každého. / A pomáha si titulkom a fotografiou.
+otazka: Prečo je fejtón blízky umeleckému štýlu?
+odpoved: Je krátky, subjektívny a často ironický či humorný. Používa obrazné prostriedky, no stále patrí do publicistiky.

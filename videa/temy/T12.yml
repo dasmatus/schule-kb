@@ -1,0 +1,64 @@
+uvod: Internet nejde. Kde začneš hľadať, aby si nehádal?
+sceny:
+  - typ: tok
+    nadpis: Postup pri poruche
+    bod: Opísať, fyzika, IP konfigurácia, testy, oprava, zápis
+    kroky:
+      - Opíš príznak | čo, kedy a komu nejde
+      - Fyzická vrstva | kábel, LED, stav portu
+      - IP konfigurácia | adresa, maska, brána, DNS
+      - Testy | brána, vzdialená IP, názov
+      - Jedna zmena naraz | a zapísať výsledok
+    hlas: Postupujem systematicky. Najprv presne opíšem, čo nejde. / Skontrolujem kábel a port. / Potom adresu, masku, bránu a DNS. / Otestujem bránu, vzdialenú adresu a názov. / A mením vždy iba jednu vec, aby som vedel, čo pomohlo.
+  - typ: porovnaj
+    nadpis: Príznak a príčina
+    bod: 169.254.x.x znamená nedostupný DHCP server
+    stlpce:
+      - Pravdepodobná príčina
+      - Čím overím
+    riadky:
+      - down/down | kábel alebo port | show ip interface brief
+      - administratively down | chýba no shutdown | show ip interface brief
+      - 169.254.x.x | nedostupný DHCP server | ipconfig /all
+      - IP ide, meno nie | DNS | nslookup
+    hlas: Príznak často ukáže príčinu. / Stav down na oboch miestach znamená kábel alebo port. / Administratively down iba to, že rozhranie nikto nezapol. / Adresa so začiatkom stošesťdesiatdeväť hovorí, že neodpovedal DHCP server. / A keď ide adresa, ale nie meno, chyba je v DNS.
+  - typ: pojmy
+    nadpis: Nástroje
+    bod: ping, traceroute, nslookup, arp, netstat, Wireshark
+    polozky:
+      - ping | dosiahnuteľnosť a odozva cez ICMP
+      - traceroute | jednotlivé skoky po ceste
+      - nslookup | overí DNS
+      - arp -a | susedia v lokálnej sieti
+      - netstat | spojenia a otvorené porty
+      - Wireshark | zachytí a rozoberie pakety
+    hlas: Nástroje, ktoré treba poznať. Ping overí, či cieľ odpovedá. / Traceroute ukáže každý router po ceste. / Nslookup overí DNS. / Arp zobrazí susedov. / Netstat spojenia a porty. / A Wireshark ukáže samotné pakety.
+  - typ: porovnaj
+    nadpis: Kryptovanie
+    bod: 'Symetrické: jeden kľúč, asymetrické: pár, hash: jednosmerný'
+    stlpce:
+      - Kľúč
+      - Príklad
+      - Použitie
+    riadky:
+      - Symetrické | jeden spoločný | AES | šifrovanie dát, VPN
+      - Asymetrické | verejný a súkromný | RSA, ECC | certifikáty, podpis
+      - Hash | žiadny, nedá sa vrátiť | SHA-256 | integrita, heslá
+    hlas: Pri ochrane dát rozlišujem tri veci. / Symetrické šifrovanie má jeden kľúč, je rýchle, ale kľúč treba bezpečne doručiť. / Asymetrické má dvojicu kľúčov. / A hash nie je šifrovanie, je to odtlačok, ktorý sa späť premeniť nedá.
+  - typ: kod
+    nadpis: Pole s odozvami pingu
+    bod: 'Pole: rovnaký typ, index od nuly, pevná dĺžka'
+    kod: |
+      int[] odozvy = { 12, 15, 11, 40, 13 };
+      int sucet = 0;
+      for (int i = 0; i < odozvy.Length; i++)
+        sucet += odozvy[i];
+      double priemer = (double)sucet / odozvy.Length;
+    vysvetli:
+      - 1 | päť meraní v milisekundách
+      - 3 | index od 0 po Length − 1
+      - 4 | sčítam všetky hodnoty
+      - 5 | priemer je 18,2 ms
+    hlas: Merania si uložím do poľa. / Mám ich päť. / Cyklus prejde indexy od nuly, posledný je štyri. / Hodnoty sčíta. / A súčet vydelím počtom, priemer je osemnásť celých dve desatiny milisekundy.
+otazka: Aký je rozdiel medzi šifrovaním a hashom?
+odpoved: Zašifrované dáta sa dajú s kľúčom vrátiť do pôvodnej podoby. Hash je jednosmerný odtlačok, slúži na kontrolu integrity a ukladanie hesiel.

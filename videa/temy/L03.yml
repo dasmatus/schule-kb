@@ -1,0 +1,60 @@
+nazov: Humanizmus a renesancia
+uvod: Vieš, že strýko zabil tvojho otca. Prečo Hamlet nekoná hneď?
+sceny:
+  - typ: porovnaj
+    nadpis: Stredovek a renesancia
+    bod: Z Boha na človeka, z typu na osobnosť
+    stlpce:
+      - Stredovek
+      - Renesancia
+    riadky:
+      - V strede | Boh | človek
+      - Hrdina | typ, svätec | jedinečná osobnosť
+      - Život | príprava na smrť | radosť zo sveta
+      - Vzor | Biblia | antika
+    hlas: Lebo pochybuje, a to je nové. / Stredovek dal do stredu Boha, renesancia človeka. / Hrdina už nie je typ, ale osobnosť. / Život na zemi má vlastnú cenu. / A vzorom sa stáva antika.
+  - typ: porovnaj
+    nadpis: Autori a diela
+    bod: Dante, Petrarca, Boccaccio, Cervantes, Shakespeare
+    stlpce:
+      - Dielo
+      - O čom
+    riadky:
+      - Dante | Božská komédia | cesta peklom, očistcom, rajom
+      - Petrarca | sonety pre Lauru | láska
+      - Boccaccio | Dekameron | sto noviel v čase moru
+      - Cervantes | Don Quijote | paródia na rytierov
+      - Shakespeare | Hamlet, Othello | moc, pomsta, žiarlivosť
+    hlas: Zapamätaj si päť autorov. / Dante opísal cestu peklom, očistcom a rajom. / Petrarca písal sonety pre Lauru. / Boccacciov Dekameron má sto noviel. / Cervantes si v Donovi Quijotovi uťahuje z rytierov. / A Shakespeare písal drámy.
+  - typ: vztahy
+    nadpis: 'Hamlet: postavy'
+    bod: Claudius zabil Hamletovho otca a vzal si Gertrúdu
+    uzly:
+      - Hamlet | dánsky princ
+      - Claudius | strýko, vrah
+      - Gertrúda | Hamletova matka
+      - Ofélia | Poloniova dcéra
+    hrany:
+      - Claudius > Gertrúda | vezme si ju
+      - Hamlet > Claudius | chce pomstu
+      - Ofélia > Hamlet | ľúbi ho
+    hlas: Hlavné postavy Hamleta sú štyri. / Claudius zabil brata, vzal si trón aj jeho ženu Gertrúdu. / Hamlet sa chce pomstiť. / Ofélia ho ľúbi, no on ju odmietne.
+  - typ: citat
+    nadpis: Najznámejší monológ
+    bod: Hamletovský hrdina rozmýšľa namiesto konania
+    text: |
+      Byť či nebyť
+    autor: 'William Shakespeare: Hamlet'
+    vyznam: Úvaha o zmysle života a o tom, či trpieť, alebo konať.
+    hlas: Najznámejšia veta sa pýta, byť či nebyť. / Zaznie v Hamletovom monológu. / Zvažuje v nej zmysel života a to, či má trpieť, alebo konať. Taký váhavý typ hrdinu voláme hamletovský.
+  - typ: pojmy
+    nadpis: Literárna teória
+    bod: Sonet, novela, rámcová kompozícia, blankvers
+    polozky:
+      - Sonet | 14 veršov
+      - Novela | jeden dej, prekvapivý záver
+      - Rámcová kompozícia | príbehy v príbehu, Dekameron
+      - Blankvers | nerýmovaný päťstopový jamb
+    hlas: Štyri pojmy. Sonet má štrnásť veršov. / Novela jednu dejovú líniu a prekvapivý koniec. / Rámcová kompozícia vkladá príbehy do príbehu. / A blankvers je nerýmovaný päťstopový jamb.
+otazka: Aký je rozdiel medzi talianskym a anglickým sonetom?
+odpoved: Taliansky má dve štvorveršia a dve trojveršia. Anglický, shakespearovský, má tri štvorveršia a záverečné dvojveršie.

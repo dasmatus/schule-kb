@@ -1,0 +1,62 @@
+uvod: Paket má na výber dve cesty do tej istej siete. Podľa čoho sa router rozhodne?
+sceny:
+  - typ: vypocet
+    nadpis: Vyhrá presnejší prefix
+    bod: Router vyberá najdlhší zhodný prefix
+    riadky:
+      - Cieľ paketu | 10.1.2.5
+      - Prvá trasa | 10.0.0.0/8 sa zhoduje
+      - Druhá trasa | 10.1.2.0/24 sa zhoduje
+      - Predvolená trasa | 0.0.0.0/0 až nakoniec
+      - Vyberie sa | 10.1.2.0/24, je presnejšia
+    hlas: Paket ide na túto adresu. / Zhoduje sa s ňou sieť s prefixom osem. / Zhoduje sa aj sieť s prefixom dvadsaťštyri. / Predvolená trasa sa použije, až keď sa nenájde nič iné. / Vyhrá dlhší prefix, lebo je presnejší.
+  - typ: stlpce
+    nadpis: Komu router verí viac
+    bod: 'Administratívna vzdialenosť: nižšia vyhráva'
+    hodnoty:
+      - RIP | 120 | dynamický protokol
+      - OSPF | 110 | dynamický protokol
+      - EIGRP | 90 | najmä siete Cisco
+      - eBGP | 20 | medzi autonómnymi systémami
+      - Statická trasa | 1 | zadal ju správca
+    hlas: Ak tú istú sieť ponúka viac zdrojov, rozhodne administratívna vzdialenosť. Najmenej router verí protokolu RIP. / O niečo viac OSPF. / Potom EIGRP. / Ešte viac externému BGP. / A statickej trase skoro najviac. Nižšie číslo vyhráva.
+  - typ: porovnaj
+    nadpis: Smerovacie protokoly
+    bod: 'RIP: počet skokov, OSPF: cena, BGP: politiky'
+    stlpce:
+      - Typ
+      - Metrika
+      - Použitie
+    riadky:
+      - RIP | distance-vector | počet skokov, max 15 | malé siete
+      - OSPF | link-state | cena zo šírky pásma | podnikové siete
+      - EIGRP | pokročilý distance-vector | šírka pásma a oneskorenie | siete Cisco
+      - BGP | path-vector | atribúty a politiky | internet
+    hlas: Protokoly sa líšia metrikou. / RIP počíta skoky, najviac pätnásť. / OSPF pozná celú oblasť a cenu počíta zo šírky pásma. / EIGRP pridá aj oneskorenie. / A BGP spája autonómne systémy na internete.
+  - typ: veta
+    nadpis: Čítam riadok zo show ip route
+    bod: 'Záznam: zdroj, sieť, AD a metrika, ďalší skok'
+    slova:
+      - O | zdroj, OSPF
+      - 192.168.20.0/24 | cieľová sieť
+      - '[110/2] | AD a metrika'
+      - via 10.0.0.2 | ďalší router
+      - S0/0/0 | výstupné rozhranie
+    hlas: Takto vyzerá riadok smerovacej tabuľky. Písmeno O znamená, že trasa prišla z OSPF. / Nasleduje cieľová sieť. / V zátvorke je administratívna vzdialenosť a metrika. / Via ukáže ďalší router. / A na konci je rozhranie, ktorým paket odíde.
+  - typ: kod
+    nadpis: Statická, predvolená a záložná trasa
+    bod: Plávajúca trasa má vyššiu AD a čaká na výpadok
+    kod: |
+      ip route 192.168.20.0 255.255.255.0 10.0.0.2
+      ip route 0.0.0.0 0.0.0.0 10.0.0.2
+      ip route 0.0.0.0 0.0.0.0 10.0.1.2 5
+
+      show ip route
+    vysvetli:
+      - 1 | cesta do jednej siete
+      - 2 | predvolená trasa pre všetko ostatné
+      - 3 | záložná s AD 5
+      - 5 | kontrola výsledku
+    hlas: Trasu môžem zadať aj ručne. / Prvý riadok vedie do jednej siete. / Druhý je predvolená trasa. / Tretí má vyššiu vzdialenosť, preto sa použije, až keď hlavná vypadne. / Výsledok overím výpisom tabuľky.
+otazka: Aký je rozdiel medzi routingom a forwardingom?
+odpoved: Routing je výber cesty a tvorba smerovacej tabuľky. Forwarding je samotné odovzdanie paketu na výstupné rozhranie.

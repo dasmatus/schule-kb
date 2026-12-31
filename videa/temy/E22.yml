@@ -1,0 +1,52 @@
+uvod: V zmluve máš 1 000 € v hrubom. Koľko príde na účet?
+sceny:
+  - typ: porovnaj
+    nadpis: Nominálna a reálna mzda
+    bod: Nominálna je suma, reálna je kúpna sila
+    stlpce:
+      - Nominálna
+      - Reálna
+    riadky:
+      - Čo to je | suma v eurách | čo si za ňu kúpim
+      - Keď rastú ceny | nezmení sa | klesne
+    hlas: Mzda je cena práce. Rozlišujeme nominálnu a reálnu. / Nominálna je suma na papieri, reálna hovorí, čo si za ňu kúpim. / Keď ceny rastú rýchlejšie než mzda, reálna mzda klesá.
+  - typ: strom
+    nadpis: Z čoho je hrubá mzda
+    bod: Základná, doplnková, zvýhodnenia, náhrady
+    koren: Hrubá mzda
+    vetvy:
+      - Základná | časová; úkolová; podielová
+      - Doplnková | prémie; odmeny
+      - Zvýhodnenia | nadčas; noc; sviatok
+      - Náhrady | dovolenka; prekážky
+    hlas: Hrubá mzda má štyri časti. / Základnú, napríklad časovú alebo úkolovú. / Doplnkovú, to sú prémie a odmeny. / Príplatky za nadčas, noc a sviatok. / A náhrady, napríklad za dovolenku.
+  - typ: stlpce
+    nadpis: Poistné v roku 2025
+    bod: Zamestnanec 13,40 %, zamestnávateľ 36,20 %
+    jednotka: '%'
+    hodnoty:
+      - Zamestnanec | 13.4
+      - Zamestnávateľ | 36.2
+    hlas: Z hrubej mzdy sa platí poistné. V roku dvetisícdvadsaťpäť zamestnanec trinásť celých štyri desatiny percenta. / Zamestnávateľ ďalších tridsaťšesť celých dve desatiny navyše k mzde.
+  - typ: vypocet
+    nadpis: Čistá mzda z 1 000 € (2025)
+    bod: Hrubá − poistné − daň = čistá
+    riadky:
+      - Poistné | 1 000 · 0,134 = 134 €
+      - Čiastkový základ | 1 000 − 134 = 866 €
+      - Bez nezdaniteľnej časti | 866 − 479,48 = 386,52 €
+      - Daň 19 % | 386,52 · 0,19 = 73,44 €
+      - Čistá mzda | 1 000 − 134 − 73,44 = 792,56 €
+    hlas: Poistné je stotridsaťštyri eur. / Zostane osemstošesťdesiatšesť. / Odčítam nezdaniteľnú časť, tá sa mení každý rok. / Zo zvyšku je daň devätnásť percent, teda vyše sedemdesiattri eur. / Čistá mzda je asi sedemstodeväťdesiattri eur.
+  - typ: pojmy
+    nadpis: Na čo si dať pozor
+    bod: Pri výpočte vždy uveď rok
+    polozky:
+      - Rok | sadzby aj nezdaniteľná časť sa menia
+      - Od roku 2026 | poistné zamestnanca 14,40 %
+      - Čiastka k výplate | čistá mzda mínus zrážky a preddavok
+    hlas: Pri výpočte vždy povedz rok. / Od roku dvetisícdvadsaťšesť platí zamestnanec na poistnom o percento viac. / A na účet príde čistá mzda mínus zrážky, napríklad exekúcia.
+otazka: Aké funkcie má mzda?
+odpoved: Sociálnu, lebo z nej zamestnanec žije. A ekonomickú, lebo motivuje pracovníkov a pre podnik je nákladom.
+hlasy:
+  uvod: V zmluve máš tisíc eur v hrubom. Koľko príde na účet?

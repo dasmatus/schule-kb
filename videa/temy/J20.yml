@@ -1,0 +1,55 @@
+uvod: Slovo „smartfón“ tvoja prababka nepoznala. Odkiaľ sa v jazyku berú nové slová?
+sceny:
+  - typ: strom
+    nadpis: Tri cesty
+    bod: Tvorenie, preberanie, zmena významu
+    koren: Nové slová
+    vetvy:
+      - Tvorenie | odvodzovanie; skladanie; skracovanie
+      - Preberanie | z cudzích jazykov
+      - Nový význam | metafora; metonymia
+    hlas: Slovná zásoba rastie tromi cestami. / Slová tvoríme z vlastných. / Preberáme ich z cudzích jazykov. / Alebo starému slovu dáme nový význam.
+  - typ: veta
+    nadpis: Odvodzovanie
+    bod: Predpona + základ + prípona
+    slova:
+      - spolu- | predpona
+      - prac | slovotvorný základ
+      - -ovník | prípona
+    pod: spolupracovník
+    hlas: Rozoberme slovo spolupracovník. Spolu je predpona. / Prac je základ, od slova práca. / Ovník je prípona. / Vzniklo predponovo-príponovým odvodzovaním.
+  - typ: pojmy
+    nadpis: Skladanie a skracovanie
+    bod: Vodovod, SND, Slovnaft, km
+    polozky:
+      - Skladanie | voda + viesť = vodovod
+      - Iniciálová skratka | SND, OSN
+      - Skratkové slovo | Slovenská nafta = Slovnaft
+      - Značka | km, kg, %
+    hlas: Skladaním spojíme dva základy, napríklad vodovod. / Iniciálová skratka berie prvé písmená, ako OSN. / Skratkové slovo spojí časti slov, Slovnaft. / A značky označujú jednotky.
+  - typ: porovnaj
+    nadpis: Prevzaté slová
+    bod: Latinčina a gréčtina, nemčina, angličtina
+    stlpce:
+      - Príklady
+      - Oblasť
+    riadky:
+      - Z latinčiny a gréčtiny | filozofia, demokracia | veda
+      - Z nemčiny | šachta, cech, farba | remeslá
+      - Z angličtiny | softvér, e-mail, gril | technika
+    hlas: Slová sme preberali z viacerých jazykov. / Z latinčiny a gréčtiny najmä do vedy. / Z nemčiny do remesiel. / Z angličtiny do techniky. Niektoré celkom zdomácneli, napríklad gril.
+  - typ: porovnaj
+    nadpis: Metafora a metonymia
+    bod: 'Metafora: podobnosť. Metonymia: súvislosť'
+    stlpce:
+      - Metafora
+      - Metonymia
+    riadky:
+      - Prenos podľa | podobnosti | vecnej súvislosti
+      - Príklad | hlava rodiny | čítať Hviezdoslava
+      - Prečo | hlava riadi | autor namiesto diela
+    hlas: Nový význam vzniká prenosom. / Metafora stojí na podobnosti, metonymia na súvislosti. / Hlava rodiny je metafora, čítať Hviezdoslava metonymia. / Hlava riadi telo, a pri Hviezdoslavovi hovoríme autora namiesto diela.
+otazka: Prečo je slovná zásoba najpremenlivejšia rovina jazyka?
+odpoved: Musí rýchlo pomenovať nové veci zo spoločnosti a techniky. Gramatika a zvuková stavba sa menia oveľa pomalšie.
+hlasy:
+  uvod: Slovo smartfón tvoja prababka nepoznala. Odkiaľ sa v jazyku berú nové slová?

@@ -1,0 +1,62 @@
+nazov: Slovenský realizmus
+uvod: Zeman ti dlhuje a sľubuje, že zaplatí, keď umrie strýko. Čo ak strýko vôbec nemá peniaze?
+sceny:
+  - typ: porovnaj
+    nadpis: Romantizmus a realizmus
+    bod: Výnimočný hrdina, potom bežný človek
+    stlpce:
+      - Romantizmus
+      - Realizmus
+    riadky:
+      - Hrdina | výnimočný | bežný človek
+      - Pohľad | citový, ideál | vecný, kritický
+      - Prostredie | história, hory | súčasná dedina
+      - Jazyk | vznešený | hovorový, nárečový
+    hlas: Realizmus zostúpil na zem. / Výnimočného hrdinu vystriedal bežný človek. / Ideál triezvy, kritický pohľad. / Históriu súčasná dedina. / A vznešený jazyk hovorová reč.
+  - typ: porovnaj
+    nadpis: Autori a diela
+    bod: Hviezdoslav, Kukučín, Timrava, Tajovský
+    stlpce:
+      - Diela
+      - Čím je iný
+    riadky:
+      - Hviezdoslav | Hájnikova žena, Krvavé sonety | poézia
+      - Kukučín | Rysavá jalovica, Dom v stráni | láskavý humor
+      - Timrava | Ťapákovci, Hrdinovia | ostrá kritika
+      - Tajovský | Maco Mlieč, Statky-zmätky | súcit s chudobou
+    hlas: Štyri mená. / Hviezdoslav je vrchol poézie, v Krvavých sonetoch odsúdil vojnu. / Kukučín píše o dedine s láskavým humorom. / Timrava je kritickejšia, v Ťapákovcoch ukázala lenivosť. / A Tajovský súcití s chudobnými.
+  - typ: dej
+    nadpis: Keď báčik z Chochoľova umrie
+    bod: Predaj, odklady, návšteva, pravda, vyrovnanie
+    body:
+      - Obchod | Aduš predá jačmeň, ktorý nemá
+      - Záloha | vezme peniaze
+      - Výhovorky | „až báčik umrie“
+      - Pravda | Tráva vidí jeho biedu
+      - Koniec | Aduš dlh vyrovná
+    hlas: Zeman Aduš Domanický predá jačmeň, ktorý nemá. / Vezme si zálohu. / Dlh odkladá, vraj zaplatí, až báčik z Chochoľova umrie. / Ondrej Tráva však zistí, v akej biede žije. / Aduš sa napokon spamätá a dlh vyrovná.
+  - typ: porovnaj
+    nadpis: Dva typy
+    bod: Zeman minulosť, gazda budúcnosť
+    stlpce:
+      - Aduš Domanický
+      - Ondrej Tráva
+    riadky:
+      - Kto je | zadlžený zeman | gazda, obchodník
+      - Povaha | ľahkomyseľný, lstivý | triezvy, pracovitý
+      - Zastupuje | zanikajúcu vrstvu | nastupujúcu vrstvu
+    hlas: Postavy sú typy. / Aduš je zadlžený zeman, Ondrej Tráva pracovitý gazda. / Jeden žije z minulosti, druhý z práce. / Prvý zastupuje vrstvu, ktorá zaniká, druhý tú, ktorá prichádza.
+  - typ: pojmy
+    nadpis: Znaky realizmu
+    bod: Vecnosť, typizácia, kritika, dedina, poviedka
+    polozky:
+      - Objektívnosť | svet, aký je
+      - Typizácia | postava zastupuje skupinu
+      - Kritickosť | lakomstvo, pretvárka, bieda
+      - Prostredie | dedina, mestá boli pomaďarčené
+      - Forma | najmä poviedka
+    hlas: Realizmus ukazuje svet, aký je. / Postavy sú typické. / Kritizuje lakomstvo, pretvárku aj biedu. / Odohráva sa na dedine, lebo mestá boli pomaďarčené. / A najčastejšou formou je poviedka.
+otazka: Kedy sa slovenský realizmus rozvíja a prečo práve vtedy?
+odpoved: Približne od 80. rokov 19. storočia do prvej svetovej vojny. Po zatvorení Matice a gymnázií treba riešiť skutočné problémy, nie snívať.
+hlasy:
+  odpoved: Približne od osemdesiatych rokov devätnásteho storočia do prvej svetovej vojny. Po zatvorení Matice a gymnázií treba riešiť skutočné problémy, nie snívať.

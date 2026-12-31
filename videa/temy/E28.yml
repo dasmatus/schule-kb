@@ -1,0 +1,51 @@
+uvod: Trh vyrobí mobil aj pizzu. Prečo nepostaví pouličné osvetlenie?
+sceny:
+  - typ: pojmy
+    nadpis: Kde trh zlyháva
+    bod: Verejné statky, externality, monopoly, nerovnosť
+    polozky:
+      - Verejné statky | nikto za ne nechce platiť
+      - Externality | škodu znáša niekto iný
+      - Monopoly | chýba konkurencia
+      - Nerovnosť | niekto ostane bez príjmu
+    hlas: Trh má svoje zlyhania. Osvetlenie svieti každému, preto zaň nikto nechce platiť. / Továreň znečistí vzduch a škodu znášajú iní. / Monopol si diktuje cenu. / A časť ľudí ostane bez príjmu.
+  - typ: pojmy
+    nadpis: Päť úloh štátu
+    bod: Chráni trh, dáva statky, rieši externality, prerozdeľuje, stabilizuje
+    polozky:
+      - Ochrana trhu | proti monopolom
+      - Verejné statky | školy, cesty, polícia
+      - Externality | pokuty za znečistenie
+      - Prerozdeľovanie | dávky, dôchodky
+      - Stabilizácia | inflácia, nezamestnanosť
+    hlas: Štát má preto päť úloh. Chráni konkurenciu. / Poskytuje verejné statky, napríklad školy a políciu. / Rieši externality. / Z daní pomáha tým, čo to potrebujú. / A tlmí infláciu a nezamestnanosť.
+  - typ: strom
+    nadpis: Ako rieši externality
+    bod: Presviedčanie, postihy, nariadenia, subvencie
+    koren: Externality
+    vetvy:
+      - Presviedčanie | osveta; kampane
+      - Postihy | pokuty; vyššie dane
+      - Nariadenia | normy; limity
+      - Subvencie | platby za užitočné veci
+    hlas: Na externality má štyri spôsoby. / Presviedča, napríklad kampaňou proti fajčeniu. / Trestá pokutou alebo vyššou daňou. / Nariaďuje limity škodlivých látok. / A užitočné správanie podporí subvenciou.
+  - typ: tok
+    nadpis: Peniaze sa vracajú
+    bod: Dane, rozpočet, výdavky, ekonomika
+    kroky:
+      - Dane | od ľudí a firiem
+      - Štátny rozpočet | tam sa zhromaždia
+      - Výdavky | dotácie, dávky, školy
+      - Ekonomika | peniaze sa vrátia
+    hlas: Štát vyberie dane. / Zhromaždí ich v rozpočte. / Rozdelí ich na dotácie, dávky a verejné statky. / A peniaze sa vrátia späť do ekonomiky.
+  - typ: pojmy
+    nadpis: Nástroje štátu
+    bod: Zákony, rozpočet, vlastné služby, osveta
+    polozky:
+      - Legislatívne | zákony, normy, licencie
+      - Fiškálne | dane, dotácie, rozpočet
+      - Priame poskytovanie | školstvo, zdravotníctvo
+      - Presviedčanie | kampane
+    hlas: Štát používa štyri druhy nástrojov. Zákony a licencie. / Dane a dotácie. / Vlastné služby, napríklad školstvo. / A presviedčanie.
+otazka: Čo je externalita?
+odpoved: Vplyv činnosti na niekoho, kto sa na nej nezúčastnil, a nie je zahrnutý v cene. Negatívna je znečistenie, pozitívna napríklad včely suseda.

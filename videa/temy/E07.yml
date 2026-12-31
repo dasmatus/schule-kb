@@ -1,0 +1,47 @@
+uvod: Do haly vojde procesor, doska a človek so skrutkovačom. Čo z nej vyjde a kto na tom zarobí?
+sceny:
+  - typ: tok
+    nadpis: Transformačný proces
+    bod: Vstupy, výroba, výstupy, odbyt, tržby
+    cyklus: true
+    kroky:
+      - Zásobovanie | nákup materiálu
+      - Výroba | premena vstupov na výrobok
+      - Odbyt | predaj zákazníkovi
+      - Tržby | zaplatia nové vstupy
+    hlas: Podnik premieňa vstupy na výstupy. Najprv nakúpi materiál. / Vo výrobe ho premení na výrobok. / Ten predá. / A z tržieb kúpi nové vstupy, takže kolobeh sa opakuje.
+  - typ: porovnaj
+    nadpis: Výrobné faktory a ich odmena
+    bod: Práca – mzda, pôda – renta, kapitál – úrok, podnikavosť – zisk
+    stlpce:
+      - Čo to je
+      - Odmena
+    riadky:
+      - Práca | fyzická a duševná činnosť človeka | mzda
+      - Pôda | prírodné zdroje | renta
+      - Kapitál | stroje, budovy, peniaze | úrok
+      - Podnikateľské schopnosti | spájať faktory, niesť riziko | zisk
+    hlas: Vstupom hovoríme výrobné faktory a každý má svoju odmenu. / Za prácu je mzda. / Za pôdu renta. / Za kapitál úrok. / A podnikateľ, ktorý ich spojí a nesie riziko, má zisk.
+  - typ: porovnaj
+    nadpis: Ako sa správa majetok
+    bod: Stroj slúži opakovane, materiál prejde do výrobku celý
+    stlpce:
+      - Dlhodobý majetok
+      - Krátkodobý majetok
+    riadky:
+      - Príklad | stroje, budovy | materiál, zásoby
+      - V procese | pôsobí opakovane | spotrebuje sa naraz
+      - Hodnota | prechádza postupne | prejde celá
+    hlas: Majetok sa v procese správa dvojako. / Dlhodobý sú stroje, krátkodobý materiál. / Stroj pracuje roky, procesor sa použije raz. / Hodnota stroja preto prechádza do výrobkov postupne, hodnota materiálu naraz.
+  - typ: pojmy
+    nadpis: Výrobca počítačov
+    bod: Každý faktor viem ukázať na príklade
+    polozky:
+      - Práca | montážnici skladajú a testujú
+      - Pôda | pozemok pod halou
+      - Hmotný kapitál | náradie a testovacie zariadenia
+      - Finančný kapitál | peniaze na komponenty
+      - Podnikateľské schopnosti | čo a od koho nakúpiť
+    hlas: Ukážme si to na firme, ktorá skladá počítače. Prácu robia montážnici. / Pôda je pozemok pod halou. / Hmotný kapitál sú náradie a testery. / Finančný sú peniaze na diely. / A manažment rozhoduje, čo sa bude vyrábať.
+otazka: Ako sa posudzuje efektívnosť transformačného procesu?
+odpoved: Pomerom výstupov k vstupom, teda produktivitou. Čím menej výrobných faktorov treba na jeden výrobok, tým je proces efektívnejší.

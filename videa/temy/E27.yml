@@ -1,0 +1,63 @@
+uvod: Vo vedľajšom obchode zlacneli slúchadlá. Kto to prikázal? Nikto. Ako teda cena vznikla?
+sceny:
+  - typ: graf
+    nadpis: Trhová rovnováha
+    bod: Dopyt klesá, ponuka rastie, pretnú sa v rovnováhe
+    x: množstvo
+    y: cena
+    krivky:
+      - meno: Ponuka
+        body:
+          - - 10.0
+            - 15.0
+          - - 90.0
+            - 85.0
+      - meno: Dopyt
+        body:
+          - - 10.0
+            - 85.0
+          - - 90.0
+            - 15.0
+        ciarkovane: true
+    znacky:
+      - x: 50.0
+        y: 50.0
+        text: rovnovážna cena
+    hlas: Ponuka rastie, lebo pri vyššej cene chce výrobca predať viac. / Dopyt klesá, lebo zákazník pri vyššej cene kúpi menej. / Kde sa krivky pretnú, tam vznikne rovnovážna cena.
+  - typ: porovnaj
+    nadpis: Keď cena nesedí
+    bod: Prebytok tlačí cenu dole, nedostatok hore
+    stlpce:
+      - Cena nad rovnováhou
+      - Cena pod rovnováhou
+    riadky:
+      - Prevyšuje | ponuka | dopyt
+      - Vznikne | prebytok | nedostatok
+      - Cena | klesá | rastie
+    hlas: Čo ak je cena iná? / Keď je privysoká, ponuka prevýši dopyt. Pri nízkej naopak. / Vtedy tovar ostáva, alebo chýba. / Predajcovia preto zlacnia, prípadne zdražia, kým sa trh nevyrovná.
+  - typ: pojmy
+    nadpis: Štyri prvky mechanizmu
+    bod: Dopyt, ponuka, cena, konkurencia
+    polozky:
+      - Dopyt | koľko chcú a môžu kúpiť
+      - Ponuka | koľko chcú predať
+      - Cena | hodnota tovaru v peniazoch
+      - Konkurencia | súťaž výrobcov aj kupujúcich
+    hlas: Mechanizmus má štyri prvky. Dopyt je to, čo ľudia chcú a môžu kúpiť. / Ponuka to, čo výrobcovia chcú predať. / Cena je hodnota tovaru v peniazoch. / A konkurencia núti výrobcov robiť lepšie a lacnejšie.
+  - typ: pojmy
+    nadpis: Čo robí cena
+    bod: Cena informuje a rozdeľuje zdroje
+    polozky:
+      - Informuje | čo sa oplatí vyrábať a kupovať
+      - Rozdeľuje | zdroje idú tam, kde sa zhodnotia
+    hlas: Cena má dve úlohy. Informuje výrobcu aj zákazníka, čo sa oplatí. / A rozdeľuje obmedzené zdroje medzi rôzne použitia.
+  - typ: pojmy
+    nadpis: Čo trh potrebuje
+    bod: Deľba práce, samostatní výrobcovia, súkromné vlastníctvo
+    polozky:
+      - Deľba práce | každý vyrába niečo iné
+      - Samostatní výrobcovia | sami rozhodujú
+      - Súkromné vlastníctvo | zisk aj strata sú moje
+    hlas: Trh funguje iba za troch podmienok. Ľudia sa špecializujú a tovar si vymieňajú. / Výrobcovia rozhodujú samostatne. / A majetok je súkromný.
+otazka: Prečo čistá trhová ekonomika v praxi neexistuje?
+odpoved: Trh sám nevyrieši napríklad znečistenie, monopoly ani verejné statky. Preto štát všade aspoň čiastočne zasahuje.

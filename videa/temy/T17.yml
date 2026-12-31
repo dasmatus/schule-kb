@@ -1,0 +1,67 @@
+uvod: Čo má spoločné robotická ruka vo fabrike a servo za pár eur?
+sceny:
+  - typ: strom
+    nadpis: Arduino a jeho časti
+    bod: 'Arduino: mikrokontrolér, piny, USB, napájanie'
+    koren: Arduino Uno
+    vetvy:
+      - Mikrokontrolér | ATmega328P; 16 MHz; 32 KB flash
+      - Piny | 14 digitálnych; z toho 6 PWM; 6 analógových
+      - Rozhranie | USB; sériová komunikácia
+      - Napájanie | pracuje na 5 V; konektor 7 – 12 V
+    hlas: Arduino je doska s mikrokontrolérom. / Ten má taktovaciu frekvenciu šestnásť megahertzov a tridsaťdva kilobajtov pamäte na program. / Má digitálne aj analógové piny. / Cez USB doň nahrám program. / A pracuje na piatich voltoch.
+  - typ: kod
+    nadpis: Prvý program
+    bod: setup() beží raz, loop() stále dokola
+    kod: |
+      void setup() {
+        pinMode(LED_BUILTIN, OUTPUT);
+      }
+      void loop() {
+        digitalWrite(LED_BUILTIN, HIGH);
+        delay(500);
+        digitalWrite(LED_BUILTIN, LOW);
+        delay(500);
+      }
+    vysvetli:
+      - 2 | pin nastavím ako výstup
+      - 5-6 | LED svieti 500 ms
+      - 7-8 | potom je 500 ms zhasnutá
+    hlas: Program má dve časti. / Funkcia setup prebehne raz a nastaví pin ako výstup. / Loop sa opakuje. LED zasvieti na pol sekundy. / A na pol sekundy zhasne.
+  - typ: tok
+    nadpis: Servomotor drží polohu
+    bod: Servo = motor, prevodovka a spätná väzba
+    cyklus: true
+    kroky:
+      - Šírka impulzu PWM | určí cieľový uhol
+      - Snímač | zmeria skutočnú polohu
+      - Regulátor | porovná odchýlku
+      - Motor | upraví pohyb
+    hlas: Servomotor vie, v akej je polohe. / Šírka impulzu určí cieľový uhol. / Snímač zmeria skutočný. / Regulátor ich porovná. / A motor odchýlku opraví. Potom sa meria znova.
+  - typ: porovnaj
+    nadpis: Kinematická štruktúra manipulátora
+    bod: Sériový, paralelný, kartézsky, SCARA, antropomorfný
+    stlpce:
+      - Stavba
+      - Na čo sa hodí
+    riadky:
+      - Sériový | články za sebou | veľký pracovný priestor
+      - Paralelný | viac ramien drží efektor | tuhosť a rýchlosť
+      - Kartézsky | lineárne osi X, Y, Z | pohyb po osiach
+      - SCARA | pohyb v rovine | rýchla montáž
+      - Antropomorfný | rotačné kĺby ako ruka | podobá sa ramenu človeka
+    hlas: Manipulátory majú rôznu stavbu. / Sériový má články za sebou a ďaleko dosiahne. / Paralelný drží efektor viacerými ramenami, je tuhý a rýchly. / Kartézsky sa hýbe po troch osiach. / SCARA rýchlo montuje v rovine. / A antropomorfný pripomína ľudskú ruku.
+  - typ: pojmy
+    nadpis: Podvozky
+    bod: 'Podvozok: diferenciálny, štvorkolesový, pásový, omni, kráčajúci'
+    polozky:
+      - Diferenciálny | zatáča rozdielom rýchlostí kolies
+      - Štvorkolesový | stabilnejší
+      - Pásový | drží v teréne, má väčšie trenie
+      - Omnidirekcionálny | mecanum kolesá idú aj do strán
+      - Kráčajúci | prekoná prekážky, zložito sa riadi
+    hlas: Aj podvozkov je viac. Diferenciálny zatáča rozdielom rýchlostí kolies. / Štvorkolesový je stabilnejší. / Pásový zvládne terén. / Omnidirekcionálny ide aj do strán. / A kráčajúci prekročí prekážky, ale ťažko sa riadi.
+otazka: Aký je rozdiel medzi robotom a manipulátorom?
+odpoved: 'Robot je programovateľný stroj, ktorý vníma okolie a koná. Manipulátor je jeho mechanická časť: články, kĺby, pohony a koncový efektor.'
+hlasy:
+  uvod: Čo má spoločné robotická ruka vo fabrike a servo za pár eur?

@@ -1,0 +1,58 @@
+nazov: Vývin eposu
+uvod: Najsilnejší bojovník sa urazí a odmietne bojovať. Čo to urobí s celou vojnou?
+sceny:
+  - typ: os
+    nadpis: Epos v čase
+    bod: Gilgameš, Homér, Roland, Svätopluk, Hájnikova žena
+    body:
+      - Mezopotámia | Epos o Gilgamešovi
+      - Antika | Ilias, Odysea
+      - Stredovek | Pieseň o Rolandovi
+      - 'Klasicizmus | Hollý: Svätopluk'
+      - 'Realizmus | Hviezdoslav: Hájnikova žena'
+    hlas: Epos sprevádza celé dejiny. Najstarší je o Gilgamešovi. / V antike Homér napísal Iliadu a Odyseu. / V stredoveku vznikol rytiersky epos o Rolandovi. / V klasicizme Hollého Svätopluk. / A v realizme Hviezdoslavova Hájnikova žena.
+  - typ: pojmy
+    nadpis: Znaky eposu
+    bod: Verš, spevy, hrdina, in medias res, epiteton
+    polozky:
+      - Forma | dlhá skladba vo veršoch a spevoch
+      - Hrdina | výnimočný, zastupuje národ
+      - In medias res | začne uprostred deja
+      - Invokácia | vzývanie múzy
+      - Epiteton | rýchlonohý Achilles
+    hlas: Epos je rozsiahly, vo veršoch a delí sa na spevy. / Hrdina zastupuje celé spoločenstvo. / Dej sa začína uprostred udalostí. / Básnik na začiatku vzýva múzu. / A postavy majú stály prívlastok, napríklad rýchlonohý Achilles.
+  - typ: dej
+    nadpis: Ilias
+    bod: Hnev, porážky, Patroklos, návrat, Hektor
+    body:
+      - Urážka | Agamemnón vezme zajatkyňu
+      - Hnev | Achilles nebojuje
+      - Smrť | padne Patroklos
+      - Návrat | Achilles chce pomstu
+      - Súboj | zabije Hektora
+    hlas: Ilias opisuje posledný rok trójskej vojny. Agamemnón vezme Achillovi zajatkyňu. / Achilles sa urazí a Gréci prehrávajú. / Potom padne jeho priateľ Patroklos. / Achilles sa vráti do boja. / A zabije trójskeho princa Hektora.
+  - typ: vztahy
+    nadpis: Hájnikova žena
+    bod: Obyčajní ľudia majú väčšiu česť než pán
+    uzly:
+      - Hanka | hájnikova žena
+      - Artuš | mladý gróf
+      - Michal | hájnik, jej muž
+    hrany:
+      - Artuš > Hanka | napadne ju
+      - Hanka > Artuš | zabije ho v obrane
+      - Michal > Hanka | vezme vinu na seba
+    hlas: U Hviezdoslava už nie je hrdinom kráľ, ale hájnik a jeho žena. / Gróf Artuš Hanku napadne. / Ona ho v sebaobrane zabije. / Michal vezme vinu na seba, no Hanka sa napokon na súde prizná.
+  - typ: porovnaj
+    nadpis: Veršové systémy
+    bod: Časomerný, sylabický, sylabotonický
+    stlpce:
+      - Na čom stojí
+      - Kde
+    riadky:
+      - Časomerný | dĺžka slabík | Homér, Hollý
+      - Sylabický | počet slabík | ľudová pieseň, štúrovci
+      - Sylabotonický | počet a prízvuk | Hviezdoslav
+    hlas: S eposom sa menil aj verš. / Časomerný stojí na dĺžke slabík. / Sylabický na ich počte. / A sylabotonický na počte a prízvuku, ten používa Hviezdoslav.
+otazka: Čím sa Hviezdoslavov epos líši od antického?
+odpoved: Hrdinom je obyčajný človek z dediny, nie bojovník. Bohovia do deja nezasahujú a dôležité sú spoločenské a mravné otázky.

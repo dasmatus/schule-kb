@@ -1,0 +1,60 @@
+uvod: Pošleš správu na druhý koniec sveta. Koľkokrát ju počítač cestou zabalí?
+sceny:
+  - typ: vrstvy
+    nadpis: Sedem vrstiev modelu OSI
+    bod: 'OSI: fyzická, linková, sieťová, transportná, relačná …'
+    vrstvy:
+      - 7 Aplikačná | HTTP, DNS, DHCP
+      - 6 Prezentačná | formát, kompresia, šifrovanie
+      - 5 Relačná | začiatok a koniec relácie
+      - 4 Transportná | porty, TCP a UDP
+      - 3 Sieťová | IP adresy, router
+      - 2 Linková | MAC adresy, switch
+      - 1 Fyzická | bity, káble, rádio
+    hlas: Model OSI má sedem vrstiev. Siedma, aplikačná, je najbližšie k programu. / Prezentačná rieši formát a šifrovanie. / Relačná reláciu. / Transportná porty, TCP a UDP. / Sieťová IP adresy. / Linková MAC adresy. / A fyzická posiela bity po kábli alebo vzduchom.
+  - typ: tok
+    nadpis: Zapuzdrenie a jeho PDU
+    bod: 'PDU: dáta, segment, paket, rámec, bity'
+    kroky:
+      - Dáta | aplikačná vrstva
+      - Segment | pridá porty, transportná
+      - Paket | pridá IP adresy, sieťová
+      - Rámec | pridá MAC a FCS, linková
+      - Bity | signál na médiu, fyzická
+    hlas: Cestou nadol sa dáta balia. Na začiatku sú to len dáta. / Transportná vrstva pridá porty a vznikne segment. / Sieťová pridá IP adresy, to je paket. / Linková pridá MAC adresy a kontrolný súčet, to je rámec. / A na médiu z neho ostanú bity.
+  - typ: spravy
+    nadpis: Ako TCP nadviaže spojenie
+    bod: 'TCP handshake: SYN, SYN-ACK, ACK'
+    ucastnici:
+      - Klient
+      - Server
+    spravy:
+      - Klient > Server | SYN | chcem spojenie
+      - Server > Klient | SYN-ACK | súhlasím a potvrdzujem
+      - Klient > Server | ACK | spojenie je hotové
+    hlas: TCP si najprv dohodne spojenie. / Klient pošle SYN. / Server odpovie SYN a ACK, teda súhlasí a zároveň potvrdzuje. / Klient potvrdí správou ACK a spojenie je hotové.
+  - typ: porovnaj
+    nadpis: TCP alebo UDP
+    bod: TCP je spoľahlivé, UDP je rýchle a bez spojenia
+    stlpce:
+      - TCP
+      - UDP
+    riadky:
+      - Spojenie | nadväzuje | nenadväzuje
+      - Spoľahlivosť | potvrdzuje a opakuje | nie
+      - Hlavička | 20 B | 8 B
+      - Použitie | web, e-mail, súbory | DNS, VoIP, video, hry
+    hlas: Kedy použiť ktorý protokol? / TCP spojenie nadväzuje, UDP nie. / TCP stratené dáta pošle znova. / Platí za to väčšou hlavičkou. / Preto web a súbory idú cez TCP, hovory, video a hry cez UDP.
+  - typ: pojmy
+    nadpis: Čo musí mať algoritmus
+    bod: 'Algoritmus: konečný, jednoznačný, hromadný, s výsledkom'
+    polozky:
+      - Konečnosť | skončí po konečnom počte krokov
+      - Jednoznačnosť | v každom kroku je jasné, čo ďalej
+      - Hromadnosť | rieši celú triedu úloh
+      - Rezultatívnosť | pre správny vstup dá výsledok
+    hlas: K téme patrí aj algoritmus. / Musí byť konečný, teda raz skončiť. / Jednoznačný, v každom kroku je jasné, čo ďalej. / Hromadný, rieši celú triedu úloh. / A rezultatívny, pre správny vstup dá výsledok.
+otazka: Na čo slúži pole TTL v hlavičke IPv4?
+odpoved: Každý router ho zníži o jeden. Keď klesne na nulu, paket sa zahodí, takže nemôže blúdiť v sieti donekonečna.
+hlasy:
+  otazka: Na čo slúži pole TTL v hlavičke protokolu IPv4?

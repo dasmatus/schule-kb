@@ -1,0 +1,56 @@
+nazov: Fashion and Clothing
+uvod: The jacket is your size and your colour, but your friend shakes their head. Which verb is missing?
+sceny:
+  - typ: porovnaj
+    nadpis: fit, suit, match
+    bod: fit is size, suit is style, match is colour
+    stlpce:
+      - Meaning
+      - Example
+    riadky:
+      - fit | right size | The jacket fits me.
+      - suit | looks good on you | Blue suits you.
+      - match | goes together | The tie matches the shirt.
+    hlas: It does not suit you. Learn these three verbs. / Fit is about size. / Suit is about how you look. / And match is about two things that go together, for example a tie and a shirt.
+  - typ: strom
+    nadpis: What we wear
+    bod: Clothes, footwear, accessories
+    koren: Clothing
+    vetvy:
+      - Tops | shirt; jumper; hoodie
+      - Bottoms | jeans; skirt; shorts
+      - Footwear | trainers; boots; sandals
+      - Accessories | scarf; belt; gloves
+    hlas: Sort your wardrobe. / On top a shirt, a jumper or a hoodie. / Below jeans, a skirt or shorts. / On your feet trainers or boots. / And accessories, such as a scarf or a belt.
+  - typ: pojmy
+    nadpis: Materials and patterns
+    bod: cotton, wool, striped, checked, plain
+    polozky:
+      - cotton | bavlna
+      - wool | vlna
+      - striped | pásikavý
+      - checked | kockovaný
+      - plain | jednofarebný
+    hlas: Add details. Cotton is good in summer. / Wool keeps you warm. / A pattern can be striped. / It can be checked. / Or the fabric is plain, with one colour only.
+  - typ: porovnaj
+    nadpis: What to wear when
+    bod: Formal, casual, sport
+    stlpce:
+      - Occasion
+      - Clothes
+    riadky:
+      - Formal | wedding, maturita | suit, dress
+      - Casual | school, free time | jeans, T-shirt
+      - Sportswear | gym | trainers, tracksuit
+    hlas: Clothes depend on the occasion. / For a wedding or the maturita, choose a suit or a dress. / For school, jeans are fine. / And for the gym, a tracksuit and trainers.
+  - typ: os
+    nadpis: A hundred years of fashion
+    bod: Corsets, short skirts, jeans, unisex
+    body:
+      - 1900 | corsets, long skirts
+      - 1920s | shorter skirts
+      - 1950s | jeans for the young
+      - Today | comfort, fewer rules
+    hlas: Fashion has changed a lot. A hundred years ago women wore corsets and long skirts. / In the nineteen twenties skirts got shorter. / Later, young people started wearing jeans. / Today comfort is more important, and women wear trousers and even ties.
+otazka: Is it good to follow fashion?
+odpoved: It can be fun, but it costs money, and fast fashion harms the environment. Your own style is more important.

@@ -1,0 +1,53 @@
+nazov: Family
+uvod: Four people share one flat, and nobody wants to do the dishes. How do they stay a family?
+sceny:
+  - typ: strom
+    nadpis: Types of family
+    bod: Nuclear, extended, single parent, step
+    koren: Family
+    vetvy:
+      - Nuclear | parents; children
+      - Extended | grandparents too
+      - Single parent | one parent; children
+      - Step family | new partner; step-siblings
+    hlas: Start with the type of family. / A nuclear family means parents and children. / An extended family includes grandparents as well. / In a single parent family, one parent raises the children. / In a step family, a new partner joins in.
+  - typ: tok
+    nadpis: Describe each person
+    bod: Appearance, character, hobbies, job
+    kroky:
+      - Appearance | tall, slim, curly hair
+      - Character | reliable, a bit moody
+      - Hobbies | swimming, reading
+      - Job or studies | nurse, student
+    hlas: Describe every person in the same order. First appearance. She is tall and slim and has curly hair. / Then character. She is reliable but a bit moody. / Then hobbies. / And finally a job or studies. That way you never get lost.
+  - typ: pojmy
+    nadpis: Household duties
+    bod: Say who is responsible for what
+    polozky:
+      - mow the lawn | kosiť trávnik
+      - do the ironing | žehliť
+      - take out the rubbish | vyniesť smeti
+      - wash up the dishes | umyť riad
+      - be responsible for | mať na starosti
+    hlas: Now the housework. Somebody mows the lawn. / Somebody does the ironing. / My brother takes out the rubbish. / I wash up the dishes. / And use this phrase. I am responsible for the vacuuming.
+  - typ: porovnaj
+    nadpis: The generation gap
+    bod: Teenagers want freedom, parents want control
+    stlpce:
+      - Teenagers
+      - Parents
+    riadky:
+      - They want | freedom | some control
+      - They say | It's my decision. | We worry about you.
+      - What helps | listening | explaining, not ordering
+    hlas: Then the generation gap. / Teenagers want freedom, parents want some control. / One side says, it is my decision. The other says, we worry about you. / It helps when both sides listen and look for a solution together.
+  - typ: pojmy
+    nadpis: Phrases that sound natural
+    bod: take after, get on well, share fairly
+    polozky:
+      - I take after my mother. | podobám sa na mamu
+      - We get on well. | dobre spolu vychádzame
+      - We share the duties fairly. | delíme sa spravodlivo
+    hlas: Learn three phrases. I take after my mother means I am like her. / We get on well means we have a good relationship. / And we share the duties fairly.
+otazka: What makes a happy, functional family?
+odpoved: Trust, respect and communication. Members spend time together, share the duties and solve problems by talking, not shouting.

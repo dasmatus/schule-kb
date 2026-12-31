@@ -1,0 +1,53 @@
+nazov: Rečnícky štýl
+uvod: Ten istý text jeden prečíta a sála zaspí, druhý povie a sála tlieska. V čom je rozdiel?
+sceny:
+  - typ: tok
+    nadpis: Päť fáz prejavu
+    bod: Látka, kompozícia, štylizácia, zapamätanie, prednes
+    kroky:
+      - Látka | podľa publika
+      - Kompozícia | úvod, jadro, záver
+      - Štylizácia | slová a figúry
+      - Zapamätanie | aspoň oporné body
+      - Prednes | hlas, pauzy, gestá
+    hlas: Rozdiel je v príprave. Najprv nájdem látku pre dané publikum. / Usporiadam ju. / Vyberiem slová a figúry. / Zapamätám si oporné body. / A nacvičím prednes.
+  - typ: veta
+    nadpis: Rečnícke figúry v prejave
+    bod: Oslovenie, otázka, trojčlenný výpočet
+    slova:
+      - Vážení priatelia! | oslovenie
+      - Koľkokrát sme nemali čas? | rečnícka otázka
+      - Odkiaľ sme vyšli, kam sme došli, kam ideme. | stupňovanie
+    hlas: Prejav začne oslovením. / Rečnícka otázka poslucháča zapojí, no odpoveď nečaká. / A trojica zakončená budúcnosťou stupňuje účinok.
+  - typ: pojmy
+    nadpis: Hlavné znaky
+    bod: Adresný, presvedčivý, zrozumiteľný, obrazný
+    polozky:
+      - Adresnosť | hovorím ku konkrétnym ľuďom
+      - Presvedčivosť | rozum aj city
+      - Zrozumiteľnosť | kratšie vety
+      - Obraznosť | prirovnania, metafory
+      - Hlas a telo | dôraz, pauza, pohľad
+    hlas: Hovorím ku konkrétnym ľuďom. / Chcem presvedčiť ich rozum aj city. / Vety sú kratšie, lebo poslucháč ich počuje iba raz. / Pomáhajú mi prirovnania. / A veľa urobí hlas, pauza a pohľad.
+  - typ: strom
+    nadpis: Útvary
+    bod: Agitačné, náučné, príležitostné
+    koren: Prejavy
+    vetvy:
+      - Agitačné | politická reč; súdna reč
+      - Náučné | prednáška; referát; diskusia; kázeň
+      - Príležitostné | slávnostný; uvítací; pohrebný
+    hlas: Prejavy majú tri skupiny. / Agitačné, napríklad politická a súdna reč. / Náučné, teda prednáška, referát alebo diskusný príspevok. / A príležitostné, napríklad slávnostný alebo pohrebný prejav.
+  - typ: os
+    nadpis: Rečníctvo v antike
+    bod: Démosthenes, Aristoteles, Cicero
+    body:
+      - Sokrates | dialóg
+      - Aristoteles | spis Rétorika
+      - Démosthenes | Filipiky
+      - Cicero | O rečníkovi
+    hlas: Rétorika vznikla v antike. Sokrates učil dialógom. / Aristoteles napísal spis Rétorika. / Démosthenes rečnil proti Filipovi Macedónskemu. / A Cicero napísal dielo O rečníkovi.
+otazka: Aký je rozdiel medzi prejavom, príhovorom a prívetom?
+odpoved: Najmä dĺžka. Prejav má 10 – 45 minút a pevnú kompozíciu, príhovor asi 5 minút, prívet je krátke uvítanie.
+hlasy:
+  odpoved: Najmä dĺžka. Prejav má desať až štyridsaťpäť minút a pevnú kompozíciu, príhovor asi päť minút, prívet je krátke uvítanie.

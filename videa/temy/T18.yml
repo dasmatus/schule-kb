@@ -1,0 +1,60 @@
+uvod: Dva káble medzi switchmi sú lepšie ako jeden. Prečo potom sieť spadne?
+sceny:
+  - typ: pojmy
+    nadpis: Značky vývojového diagramu
+    bod: Ovál, obdĺžnik, rovnobežník, kosoštvorec, šípka
+    polozky:
+      - Ovál | začiatok alebo koniec
+      - Obdĺžnik | spracovanie
+      - Rovnobežník | vstup alebo výstup
+      - Kosoštvorec | rozhodnutie, vetvy áno a nie
+      - Šípka | smer toku
+    hlas: Vývojový diagram kreslí algoritmus značkami. Ovál je začiatok alebo koniec. / Obdĺžnik spracovanie. / Rovnobežník vstup alebo výstup. / Kosoštvorec rozhodnutie. / A šípky ukazujú smer.
+  - typ: tok
+    nadpis: Väčšie z dvoch čísel
+    bod: Algoritmus je konečný, jednoznačný a vykonateľný
+    kroky:
+      - Začiatok
+      - Načítaj a, b | vstup
+      - a > b ? | rozhodnutie
+      - max = a, inak max = b | jedna z dvoch vetiev
+      - Vypíš max | výstup
+      - Koniec
+    hlas: Nájdime väčšie z dvoch čísel. / Načítam a, b. / Opýtam sa, či je a väčšie. / Podľa odpovede uložím do premennej max jedno z nich. / Vypíšem ho. / A algoritmus končí.
+  - typ: vztahy
+    nadpis: Slučka na druhej vrstve
+    bod: Redundancia na L2 vyrobí slučku, STP ju zablokuje
+    uzly:
+      - Switch A | koreňový bridge
+      - Switch B | druhá cesta
+      - Switch C | blokuje port
+    hrany:
+      - Switch A > Switch B | rámec
+      - Switch B > Switch C | kópia rámca
+      - Switch C > Switch A | STP cestu preruší
+    hlas: Tri switche zapojené do kruhu dajú náhradnú cestu. / Lenže rámec z prvého ide na druhý. / Z druhého na tretí. / A späť na prvý, stále dokola. Preto STP jednu cestu zablokuje a zapne ju, až keď iná vypadne.
+  - typ: porovnaj
+    nadpis: EtherChannel
+    bod: 'LACP: active a passive, PAgP: desirable a auto'
+    stlpce:
+      - Protokol
+      - Kanál vznikne
+      - Kanál nevznikne
+    riadky:
+      - LACP, otvorený | active – active, active – passive | passive – passive
+      - PAgP, Cisco | desirable – desirable, desirable – auto | auto – auto
+      - Bez protokolu | on – on | s vyjednávaním
+    hlas: EtherChannel spojí viac káblov do jednej linky. Závisí od režimov na oboch koncoch. / Pri LACP musí byť aspoň jedna strana active. / Pri PAgP aspoň jedna desirable. / Bez protokolu musia byť obe v režime on.
+  - typ: vypocet
+    nadpis: VLSM pre 192.168.10.0/24
+    bod: 'VLSM: zoradiť od najväčšej, zvoliť prefix, prideliť blok'
+    riadky:
+      - Pravidlo | 2^h − 2 musí pokryť hostiteľov
+      - 100 hostiteľov | /25, od .0 po .127
+      - 50 hostiteľov | /26, od .128 po .191
+      - 20 hostiteľov | /27, od .192 po .223
+      - 10 hostiteľov | /28, od .224 po .239
+      - Zvyšok | .240 – .255 ostáva voľný
+    hlas: Pri VLSM idem od najväčšej podsiete. / Počet hostiteľských bitov musí pokryť všetkých hostí. / Pre sto hostí stačí prefix dvadsaťpäť. / Pre päťdesiat dvadsaťšesť. / Pre dvadsať dvadsaťsedem. / Pre desať dvadsaťosem. / A zvyšok adries ostáva voľný.
+otazka: Aké výhody má EtherChannel?
+odpoved: Spojí viac liniek do jednej logickej. Zvýši kapacitu a dostupnosť a STP ho vidí ako jednu linku, takže žiadny port neblokuje.

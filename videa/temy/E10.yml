@@ -1,0 +1,72 @@
+uvod: Skladáš počítače po 620 €. Koľko ich musíš predať, aby si neprerábal?
+sceny:
+  - typ: porovnaj
+    nadpis: Fixné a variabilné náklady
+    bod: Fixné sa s objemom nemenia, variabilné áno
+    stlpce:
+      - Fixné
+      - Variabilné
+    riadky:
+      - Pri raste výroby | v súčte rovnaké | rastú
+      - Príklady | nájom, odpisy, úroky | materiál, úkolová mzda
+      - V príklade | 15 000 € mesačne | 380 € na kus
+    hlas: Najprv rozdelím náklady. / Fixné platím, aj keď nevyrobím nič, variabilné rastú s každým kusom. / Fixný je nájom, variabilný materiál. / V našom príklade je to pätnásťtisíc eur mesačne a tristoosemdesiat na kus.
+  - typ: vypocet
+    nadpis: Nulový bod
+    bod: 'Q = fixné náklady : (cena − variabilné na kus)'
+    riadky:
+      - Cena | 620 €
+      - Zostane z kusa | 620 − 380 = 240 €
+      - 'Nulový bod | 15 000 : 240 = 62,5'
+      - Zaokrúhlim nahor | 63 kusov
+    hlas: Počítač predávam za šesťstodvadsať eur. / Po odčítaní variabilných nákladov mi ostane dvestoštyridsať. / Fixné náklady touto sumou vydelím. / Vyjde šesťdesiatdva a pol, preto musím predať šesťdesiattri kusov.
+  - typ: graf
+    nadpis: Kde sa priamky pretnú
+    bod: Pod nulovým bodom strata, nad ním zisk
+    x: počet kusov
+    y: eurá
+    krivky:
+      - meno: Výnosy
+        body:
+          - - 0.0
+            - 0.0
+          - - 100.0
+            - 100.0
+      - meno: Náklady
+        body:
+          - - 0.0
+            - 24.0
+          - - 100.0
+            - 85.5
+        ciarkovane: true
+    znacky:
+      - x: 62.5
+        y: 62.5
+        text: nulový bod, 62,5 kusa
+      - x: 88.0
+        y: 88.0
+        text: 88 kusov, zisk
+    hlas: Výnosy idú od nuly. / Náklady sa začínajú až na výške fixných. / Kde sa priamky pretnú, tam je nulový bod. / Napravo od neho už firma zarába.
+  - typ: vypocet
+    nadpis: Chcem zisk 6 000 €
+    bod: Plánovaný zisk pripočítam k fixným nákladom
+    riadky:
+      - Fixné náklady a zisk | 15 000 + 6 000 = 21 000 €
+      - 'Počet kusov | 21 000 : 240 = 87,5'
+      - Zaokrúhlim nahor | 88 kusov
+      - Overenie | 54 560 − 48 440 = 6 120 €
+    hlas: Ak chcem aj zisk, pripočítam ho k fixným nákladom. / Znova delím dvestoštyridsiatimi. / Vyjde osemdesiatosem kusov. / Overenie sedí, zisk je mierne nad šesťtisíc.
+  - typ: pojmy
+    nadpis: Ciele podniku
+    bod: Zisk, rast, likvidita, kvalita, spokojní ľudia
+    polozky:
+      - Ekonomické | zisk, rast tržieb, likvidita
+      - Technické | kvalita, inovácie
+      - Sociálne | spokojnosť zamestnancov
+      - Spoločenské | životné prostredie
+    hlas: Zisk nie je jediný cieľ. K ekonomickým patrí aj rast a schopnosť platiť. / K technickým kvalita. / K sociálnym spokojnosť zamestnancov. / A k spoločenským ohľad na prostredie. Tieto ciele si môžu protirečiť.
+otazka: Prečo sa necelý kus zaokrúhľuje vždy nahor?
+odpoved: Pol počítača sa predať nedá a pri nižšom celom počte by výnosy náklady ešte nepokryli. Pri 62 kusoch je firma v strate, pri 63 už v zisku.
+hlasy:
+  uvod: Skladáš počítače po šesťstodvadsať eur. Koľko ich musíš predať, aby si neprerábal?
+  odpoved: Pol počítača sa predať nedá a pri nižšom celom počte by výnosy náklady ešte nepokryli.

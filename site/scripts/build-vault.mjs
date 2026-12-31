@@ -48,7 +48,7 @@ const BASE_URL = (process.env.BASE_URL ?? '/schule-kb/').replace(/\/$/, '');
 
 const EXCLUDED = new Set([
   '.git', '.github', '.obsidian', '.claude', '.trash', 'node_modules',
-  'www', 'tools', 'site', 'raw',
+  'www', 'tools', 'site', 'raw', 'videa',
 ]);
 const IMAGE_EXT = new Set(['.png', '.jpg', '.jpeg', '.gif', '.svg', '.webp', '.avif', '.bmp']);
 const HOME_NOTE = 'Rozcestník.md';

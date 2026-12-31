@@ -1,0 +1,71 @@
+uvod: Počítač za 2 400 € má po dvoch rokoch v účtovníctve polovičnú hodnotu. Kam sa podela druhá?
+sceny:
+  - typ: strom
+    nadpis: Druhy opotrebenia
+    bod: 'Opotrebenie: fyzické a morálne'
+    koren: Opotrebenie
+    vetvy:
+      - Fyzické aktívne | používaním
+      - Fyzické pasívne | starnutím; aj bez používania
+      - Morálne | technický pokrok; lacnejšia výroba
+    hlas: Opotrebenie znižuje úžitkovú hodnotu majetku. / Fyzické vzniká používaním. / Alebo aj samotným starnutím. / Morálne znamená, že vec funguje, ale predbehla ju lepšia. Pri počítačoch je to veľmi rýchle.
+  - typ: pojmy
+    nadpis: Základné pojmy
+    bod: Vstupná cena, odpis, oprávky, zostatková cena
+    polozky:
+      - Vstupná cena | koľko majetok stál
+      - Odpis | opotrebenie za rok v eurách
+      - Oprávky | súčet odpisov od začiatku
+      - Zostatková cena | vstupná cena mínus oprávky
+    hlas: Štyri pojmy treba rozlíšiť. Vstupná cena je, koľko majetok stál. / Odpis je opotrebenie za jeden rok. / Oprávky sú súčet všetkých odpisov. / A zostatková cena je to, čo ešte ostáva.
+  - typ: vypocet
+    nadpis: Odpisujem počítač rovnomerne
+    bod: 'Ročný odpis = vstupná cena : doba odpisovania'
+    riadky:
+      - Vstupná cena | 2 400 €
+      - Odpisová skupina 1 | 4 roky
+      - 'Ročný odpis | 2 400 : 4 = 600 €'
+      - Oprávky po 2 rokoch | 2 · 600 = 1 200 €
+      - Zostatková cena | 2 400 − 1 200 = 1 200 €
+    hlas: Pracovná stanica stála dvetisícštyristo eur. / Výpočtová technika je v prvej odpisovej skupine, odpisuje sa štyri roky. / Ročný odpis je šesťsto eur. / Po dvoch rokoch sú oprávky tisícdvesto. / A rovnako veľa je aj zostatková cena.
+  - typ: graf
+    nadpis: Zostatková cena v čase
+    bod: Po 4 rokoch je zostatková cena nula
+    x: roky
+    y: zostatková cena
+    krivky:
+      - meno: Rovnomerný odpis
+        body:
+          - - 0.0
+            - 95.0
+          - - 25.0
+            - 71.0
+          - - 50.0
+            - 48.0
+          - - 75.0
+            - 24.0
+          - - 100.0
+            - 0.0
+    znacky:
+      - x: 50.0
+        y: 48.0
+        text: po 2 rokoch 1 200 €
+      - x: 100.0
+        y: 0.0
+        text: po 4 rokoch 0 €
+    hlas: Zostatková cena klesá každý rok o rovnaký kus. / V polovici je tisícdvesto eur. / Po štyroch rokoch je nula, aj keď počítač môže ešte fungovať.
+  - typ: porovnaj
+    nadpis: Účtovné a daňové odpisy
+    bod: Účtovné ukazujú skutočnosť, daňové uzná zákon
+    stlpce:
+      - Účtovné
+      - Daňové
+    riadky:
+      - Čo vyjadrujú | skutočné opotrebenie | uznaný výdavok
+      - Kto ich určí | podnik | zákon o dani z príjmov
+      - Platnosť | v konkrétnom podniku | rovnako pre všetkých
+    hlas: Odpisy sú dvojaké. / Účtovné vyjadrujú skutočné opotrebenie, daňové výdavok, ktorý uzná štát. / Účtovné si určí podnik, daňové zákon. / A preto sú daňové pre všetkých rovnaké.
+otazka: Ktoré opotrebenie prevláda pri výpočtovej technike?
+odpoved: Morálne. Počítač môže byť fyzicky v poriadku, ale na trhu je už výkonnejší a lacnejší, takže ďalej ho používať sa neoplatí.
+hlasy:
+  uvod: Počítač za dvetisícštyristo eur má po dvoch rokoch v účtovníctve polovičnú hodnotu. Kam sa podela druhá?

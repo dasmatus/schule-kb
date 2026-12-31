@@ -1,0 +1,42 @@
+uvod: V obchode zaplatíš daň, no štátu ju pošle predavač. Kto je potom daňovník?
+sceny:
+  - typ: porovnaj
+    nadpis: Priame a nepriame dane
+    bod: Priamu platím sám, nepriama je v cene
+    stlpce:
+      - Priame
+      - Nepriame
+    riadky:
+      - Kto ju znáša | ten, kto ju platí | konečný spotrebiteľ
+      - Z čoho | príjem, majetok | cena tovaru
+      - Úrad ma pozná | áno | nie
+      - Príklad | daň z príjmov | DPH, spotrebné dane
+    hlas: Dane delíme na priame a nepriame. / Priamu znáša ten, kto ju platí, nepriamu zákazník. / Priama je z príjmu alebo majetku, nepriama z ceny tovaru. / Pri priamej úrad platcu pozná, pri nepriamej je zákazník anonymný. / Príkladom sú daň z príjmov a DPH.
+  - typ: strom
+    nadpis: Daňová sústava
+    bod: 'Priame: príjmy a majetok. Nepriame: DPH a spotrebné'
+    koren: Dane
+    vetvy:
+      - Z príjmov | fyzické osoby; právnické osoby
+      - Miestne | nehnuteľnosť; pes; ubytovanie
+      - DPH | takmer všetok tovar
+      - Spotrebné | alkohol; tabak; palivá
+    hlas: Celú sústavu tvoria tieto skupiny. / Dane z príjmov platia ľudia aj firmy. / Miestne dane vyberá obec, napríklad z nehnuteľnosti. / DPH je takmer vo všetkom. / Spotrebná daň iba vo vybraných tovaroch.
+  - typ: vypocet
+    nadpis: Cena s DPH
+    bod: Cena s DPH = cena · 1,23
+    riadky:
+      - Cena bez DPH | 800 €
+      - DPH 23 % | 800 · 0,23 = 184 €
+      - Cena s DPH | 800 + 184 = 984 €
+    hlas: Počítač stojí bez dane osemsto eur. / Základná sadzba je dvadsaťtri percent, teda stoosemdesiatštyri eur. / Zákazník zaplatí deväťstoosemdesiatštyri.
+  - typ: vypocet
+    nadpis: Koľko odvedie firma
+    bod: Daň na výstupe − daň na vstupe
+    riadky:
+      - Kúpi diely | 400 € + DPH 92 €
+      - Predá zostavu | 800 € + DPH 184 €
+      - Odvedie štátu | 184 − 92 = 92 €
+    hlas: Firma kúpila diely a v ich cene zaplatila deväťdesiatdva eur dane. / Pri predaji vybrala stoosemdesiatštyri. / Zaplatenú daň si odpočíta a odvedie iba rozdiel, deväťdesiatdva eur.
+otazka: Kto je pri DPH platiteľ a kto daňovník?
+odpoved: Platiteľom je podnikateľ, ktorý daň odvedie štátu. Daňovníkom je konečný spotrebiteľ, lebo ju znáša v cene.

@@ -1,0 +1,50 @@
+nazov: Man and Nature
+uvod: The rain falls on a forest, and the trees slowly die. What was in the rain?
+sceny:
+  - typ: pojmy
+    nadpis: Three kinds of pollution
+    bod: Air, water, soil
+    polozky:
+      - Air | smoke, exhaust fumes, dust
+      - Water | industrial waste, detergents, oil
+      - Soil | pesticides, fertilisers, rubbish
+    hlas: Our life depends on three things, and we pollute them all. Air, by smoke and exhaust fumes. / Water, by industrial waste, detergents and oil. / And soil, by pesticides and rubbish.
+  - typ: tok
+    nadpis: How acid rain works
+    bod: Chemicals, clouds, rain, damage
+    kroky:
+      - Chemicals | factories and cars
+      - Clouds | they mix with water
+      - Acid rain | falls far away
+      - Damage | forests, soil, buildings
+    hlas: That rain was acid rain. Factories and cars release chemicals. / In the clouds they mix with water. / Then they fall as acid rain, often far away. / It kills forests, damages buildings and makes the soil infertile.
+  - typ: tok
+    nadpis: The greenhouse effect
+    bod: Gases, heat, warming, melting, floods
+    kroky:
+      - Greenhouse gases | for example carbon dioxide
+      - Trapped heat | it can't escape
+      - Warming | temperatures rise
+      - Melting glaciers | sea level goes up
+      - Floods and droughts | extreme weather
+    hlas: The biggest problem is global. We produce greenhouse gases. / They trap heat in the atmosphere. / Temperatures rise. / Glaciers melt and the sea level goes up. / Some places are flooded, others suffer from drought.
+  - typ: pojmy
+    nadpis: Four seasons in a few words
+    bod: blossom, harvest, Indian summer, frost
+    polozky:
+      - Spring | the snow melts, trees blossom
+      - Summer | harvest, storms, holidays
+      - Autumn | leaves turn yellow, Indian summer
+      - Winter | snow, frost, icicles
+    hlas: You may get an easier question about seasons. In spring the snow melts and trees blossom. / Summer is the time of harvest. / In autumn leaves turn yellow, and warm days are called Indian summer. / Winter brings snow, frost and icicles.
+  - typ: pojmy
+    nadpis: What can we do?
+    bod: Sort, save, go green, plant
+    polozky:
+      - Sort | paper, plastic, glass
+      - Save | water and energy
+      - Travel | by bike or public transport
+      - Use | renewable energy
+    hlas: Always finish with solutions. Sort your waste. / Save water and energy. / Cycle or take the bus. / And use renewable energy, such as wind and sun.
+otazka: What are endangered species, and why do they die out?
+odpoved: Animals and plants that may disappear. People destroy their homes, hunt them and change the climate.

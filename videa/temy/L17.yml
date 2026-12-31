@@ -1,0 +1,59 @@
+nazov: Fantastická a detektívna próza
+uvod: Zobudíš sa ako chrobák. Čo povie rodina, keď zistí, že už nezarobíš?
+sceny:
+  - typ: porovnaj
+    nadpis: Dva žánre, dva princípy
+    bod: Fantastika porušuje realitu, detektívka verí logike
+    stlpce:
+      - Fantastická
+      - Detektívna
+    riadky:
+      - Svet | porušuje zákony reality | skutočný
+      - Kľúčom je | mágia, premena | logika, dôkazy
+      - Otázka | Čo ak? | Kto to urobil?
+    hlas: Tieto žánre stoja na opačných princípoch. / Fantastika zákony sveta porušuje, detektívka ich potrebuje. / V prvej platí mágia, v druhej logika. / Prvá sa pýta, čo ak, druhá, kto to urobil.
+  - typ: porovnaj
+    nadpis: Autori a diela
+    bod: Poe, Doyle, Christie, Kafka, Tolkien
+    stlpce:
+      - Dielo
+      - Postava
+    riadky:
+      - Poe | Vraždy v ulici Morgue | Dupin
+      - Doyle | Pes baskervillský | Sherlock Holmes
+      - Christie | Vražda v Orient exprese | Hercule Poirot
+      - Kafka | Premena | Gregor Samsa
+      - Tolkien | svet Stredozeme | fantasy
+    hlas: Päť autorov, päť svetov. / Poe založil detektívku, jeho detektív je Dupin. / Doyle vytvoril Sherlocka Holmesa. / Christie Hercula Poirota. / Kafka písal o odcudzení. / A Tolkien vybudoval celý svet Stredozeme.
+  - typ: dej
+    nadpis: 'Kafka: Premena'
+    bod: Premena, hanba, izolácia, smrť, úľava
+    body:
+      - Ráno | Gregor je hmyz
+      - Hanba | rodina ho skrýva
+      - Izolácia | ostáva sám v izbe
+      - Smrť | prestane jesť
+      - Úľava | rodina žije ďalej
+    hlas: Obchodný cestujúci Gregor Samsa sa zobudí ako obrovský hmyz. / Rodina sa zaňho hanbí. / Zavrie ho v izbe. / Gregor napokon zomrie. / A rodine sa uľaví. Človek mal pre ňu cenu iba dovtedy, kým zarábal.
+  - typ: tok
+    nadpis: Ako funguje detektívka
+    bod: Zločin, stopy, falošná stopa, dedukcia, pointa
+    kroky:
+      - Zločin | na začiatku vidím následok
+      - Stopy | čitateľ vie to, čo detektív
+      - Falošná stopa | odvedie ma inam
+      - Dedukcia | detektív spája dôkazy
+      - Pointa | prekvapivé riešenie
+    hlas: Detektívka ide odzadu, najprv vidíme zločin. / Dostaneme rovnaké stopy ako detektív. / Autor nás popletie falošnou stopou. / Detektív spojí dôkazy. / A príde prekvapivé riešenie.
+  - typ: pojmy
+    nadpis: Literárna teória
+    bod: Poviedka, novela, er-forma, alegória
+    polozky:
+      - Poviedka | krátka, jeden dej
+      - Novela | výrazný zvrat a pointa
+      - Sekundárny svet | vymyslený, má vlastné pravidlá
+      - Alegória | príbeh s druhým významom
+      - Watson | rozprávač, ktorý vie menej
+    hlas: Poviedka je krátka a má jeden dej. / Novela stojí na výraznom zvrate. / Sekundárny svet má vlastné pravidlá, ako Stredozem. / Alegória má druhý význam. / A watsonovský typ je spoločník, ktorý vie menej než detektív.
+otazka: Čo je hlavná myšlienka Kafkovej Premeny?
+odpoved: Odcudzenie človeka v spoločnosti, ktorá hodnotí iba úžitok. Keď Gregor nemôže pracovať, stratí pre rodinu hodnotu.

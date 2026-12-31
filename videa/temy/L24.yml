@@ -1,0 +1,58 @@
+nazov: Slovenská dráma po roku 1945
+uvod: Desať ľudí v pivnici. Do rána musia vybrať jedného, ktorý zomrie. Koho by si vybral?
+sceny:
+  - typ: porovnaj
+    nadpis: Vážna a satirická dráma
+    bod: Karvaš a Bukovčan vážne, Štepka a L+S humorom
+    stlpce:
+      - Vážna
+      - Satirická
+    riadky:
+      - Autori | Karvaš, Bukovčan | Štepka, Lasica a Satinský
+      - Otázka | vina, moc, svedomie | hlúposť a pomery
+      - Prostriedok | napätie, dialóg | slovná hra, naivita
+    hlas: Dráma po vojne ide dvoma cestami. / Vážnu píšu Karvaš a Bukovčan, satirickú Štepka a dvojica Lasica a Satinský. / Prvá sa pýta na vinu a svedomie, druhá sa smeje z pomerov. / Prvá stojí na napätí, druhá na slovnej hre.
+  - typ: porovnaj
+    nadpis: Autori a hry
+    bod: Bukovčan, Karvaš, Štepka, Lasica a Satinský
+    stlpce:
+      - Hra alebo divadlo
+      - Typ
+    riadky:
+      - Ivan Bukovčan | Kým kohút nezaspieva, 1969 | komorná dráma
+      - Peter Karvaš | Polnočná omša, 1959 | vážna dráma
+      - Stanislav Štepka | Radošinské naivné divadlo | ľudová satira
+      - Lasica a Satinský | Soirée | kabaret
+    hlas: Štyri mená. / Bukovčan, Kým kohút nezaspieva. / Karvaš, Polnočná omša. / Štepka a Radošinské naivné divadlo. / Lasica a Satinský so Soirée.
+  - typ: tok
+    nadpis: Kým kohút nezaspieva
+    bod: Zajatie, ultimátum, hádky, voľba, ráno
+    kroky:
+      - Zajatie | desať rukojemníkov v pivnici
+      - Ultimátum | do rána vyberú jedného
+      - Strach | hľadajú, kto má menšiu cenu
+      - Pravda | masky padajú
+      - Ráno | každý ukázal, kým je
+    hlas: November štyridsaťštyri, krátko po povstaní. Nemci zadržia desať ľudí. / Do rána majú sami vybrať jedného na popravu. / Zo strachu porovnávajú, koho život má menšiu cenu. / Padajú masky slušnosti. / Ráno už o sebe vedia pravdu.
+  - typ: pojmy
+    nadpis: Rozbor
+    bod: Jedno miesto, jedna noc, hraničná situácia
+    polozky:
+      - Miesto | zamknutá pivnica
+      - Čas | jedna noc
+      - Hraničná situácia | rozhodnutie o živote
+      - Gradácia | napätie rastie do rána
+      - Myšlienka | morálka sa ukáže v ohrození
+    hlas: Všetko sa deje v jednej pivnici. / Počas jednej noci. / Postavy sú v hraničnej situácii, rozhodujú o živote. / Napätie stále rastie. / A ukáže sa, že skutočnú morálku spoznáš až v ohrození.
+  - typ: tok
+    nadpis: Kompozícia drámy
+    bod: Expozícia, kolízia, kríza, peripetia, rozuzlenie
+    kroky:
+      - Expozícia | úvod, spoznáme postavy
+      - Kolízia | vznikne konflikt
+      - Kríza | vrchol napätia
+      - Peripetia | obrat
+      - Rozuzlenie | konflikt sa vyrieši
+    hlas: Zopakuj si päť častí drámy. Expozícia predstaví postavy. / Kolízia prinesie konflikt. / Kríza je vrchol. / Peripetia nečakaný obrat. / A rozuzlenie konflikt uzavrie, v tragédii ho voláme katastrofa.
+otazka: Čo je scénická poznámka?
+odpoved: Autorský text mimo dialógov. Určuje priestor, pohyb a gestá postáv na javisku.

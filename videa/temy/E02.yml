@@ -1,0 +1,56 @@
+uvod: Dva e-shopy predávajú rovnaký procesor za rovnakú cenu. Prečo jeden rastie a druhý nie?
+sceny:
+  - typ: pojmy
+    nadpis: Marketingový mix 4P
+    bod: '4P: product, price, place, promotion'
+    polozky:
+      - Product | výrobok, kvalita, dizajn, značka, záruka
+      - Price | cena, zľavy, platobné podmienky
+      - Place | cesta k zákazníkovi, predajňa, e-shop
+      - Promotion | reklama, podpora predaja, PR, online
+    hlas: Marketing stavia na štyroch nástrojoch. Product je výrobok aj s kvalitou a zárukou. / Price je cena a zľavy. / Place je cesta, ktorou sa výrobok dostane k zákazníkovi. / A promotion je propagácia.
+  - typ: pojmy
+    nadpis: Prístupy k zákazníkovi
+    bod: Nepredávať vyrobené, ale vyrábať predajné
+    polozky:
+      - Výrobný | nízka cena a dostupnosť
+      - Výrobkový | kvalita a modernosť
+      - Predajný | najprv vyrobím, potom presviedčam
+      - Marketingový | najprv prieskum, potom výroba
+      - Spoločenský | ráta aj so životným prostredím
+    hlas: Firma môže k zákazníkovi pristupovať rôzne. Výrobný prístup stavia na nízkej cene. / Výrobkový na kvalite. / Predajný najprv vyrobí a potom presviedča. / Marketingový sa najprv opýta trhu. / A spoločenský myslí aj na prostredie.
+  - typ: porovnaj
+    nadpis: Štyri stratégie
+    bod: Využitie trhu, rozšírenie trhu, diferenciácia, diverzifikácia
+    stlpce:
+      - Výrobok
+      - Trh
+      - Podstata
+    riadky:
+      - Využitie trhu | starý | starý | reklama, ceny, servis
+      - Rozšírenie trhu | starý | nový | export
+      - Diferenciácia | nový | starý | inovácia pre známych zákazníkov
+      - Diverzifikácia | nový | nový | najnákladnejšia, najväčšie riziko
+    hlas: Stratégia vznikne spojením výrobku a trhu. / So starým výrobkom na starom trhu posilňujem pozíciu. / So starým na novom trhu exportujem. / Nový výrobok pre známych zákazníkov je diferenciácia. / A nový na novom trhu je diverzifikácia, najdrahšia a najrizikovejšia.
+  - typ: tok
+    nadpis: Ako sa stratégia zostaví
+    bod: Prieskum, segmentácia, cieľový trh, positioning, 4P
+    kroky:
+      - Prieskum trhu | čo zákazníci chcú
+      - Segmentácia | rozdelím ich na skupiny
+      - Cieľový trh | vyberiem si jednu
+      - Positioning | čím sa odlíšim
+      - Marketingový mix | konkrétne 4P
+      - Kontrola | odbyt a zisk
+    hlas: Postup má šesť krokov. Prieskum trhu. / Rozdelenie zákazníkov na skupiny. / Výber tej, na ktorú sa zameriam. / Určenie, čím sa odlíšim. / Potom štyri P. / A nakoniec kontrola, či to prinieslo zisk.
+  - typ: pojmy
+    nadpis: E-shop s komponentmi
+    bod: Vlastný príklad na každé P
+    polozky:
+      - Product | overená kompatibilita, záruka
+      - Price | zľavy pre firmy, splátky
+      - Place | vlastný e-shop, výdajné boxy
+      - Promotion | SEO, recenzie, vernostný program
+    hlas: Na skúške pomôže príklad. E-shop ponúka diely s overenou kompatibilitou. / Firmám dá množstevnú zľavu. / Tovar pošle kuriérom alebo do výdajného boxu. / A zákazníkov si drží recenziami a vernostným programom.
+otazka: Ktorá marketingová stratégia je najrizikovejšia a prečo?
+odpoved: Diverzifikácia, lebo firma ide s novým výrobkom na nový trh. Krátkodobo býva stratová, dlhodobo môže priniesť vysoký zisk.

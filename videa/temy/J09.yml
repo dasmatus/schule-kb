@@ -1,0 +1,56 @@
+uvod: „Išiel som do obchodu a potom domov.“ Prečo to ešte nie je príbeh?
+sceny:
+  - typ: dej
+    nadpis: Stavba príbehu
+    bod: Úvod, zápletka, vyvrcholenie, obrat, rozuzlenie
+    body:
+      - Expozícia | postavy a prostredie
+      - Kolízia | vznikne konflikt
+      - Kríza | vyvrcholenie
+      - Peripetia | nečakaný obrat
+      - Rozuzlenie | záver
+    hlas: Chýba mu konflikt. Expozícia predstaví postavy a prostredie. / V kolízii vznikne problém. / Kríza je vyvrcholenie. / Potom príde nečakaný obrat. / A rozuzlenie príbeh uzavrie.
+  - typ: porovnaj
+    nadpis: Kto rozpráva
+    bod: 'Ich-forma: som v deji. Er-forma: stojím mimo'
+    stlpce:
+      - Ich-forma
+      - Er-forma
+    riadky:
+      - Osoba | prvá | tretia
+      - Rozprávač | postava v deji | stojí mimo deja
+      - Vie | iba to, čo zažil | môže vedieť všetko
+      - Príklad | Otvoril som dvere. | Peter otvoril dvere.
+    hlas: 'Rozprávač môže byť dvojaký. / Ich-forma je prvá osoba, er-forma tretia. / V prvej je rozprávač súčasťou deja, v druhej stojí mimo. / V ich-forme vie iba to, čo sám zažil. / Porovnaj: otvoril som dvere, Peter otvoril dvere.'
+  - typ: pojmy
+    nadpis: Ako zaznie postava
+    bod: Priama, nepriama, polopriama reč, vnútorný monológ
+    polozky:
+      - Priama reč | „Si tu?“ zašepkal.
+      - Nepriama reč | Spýtal sa, či je tam.
+      - Polopriama reč | Kde je? Už mala prísť!
+      - Vnútorný monológ | Čo ak odišla navždy?
+    hlas: Reč postavy sa dá podať štyrmi spôsobmi. Priamou rečou v úvodzovkách. / Nepriamou, keď ju prerozpráva rozprávač. / Polopriamou, kde sa jeho hlas spojí s postavou. / A vnútorným monológom, čo sú nevyslovené myšlienky.
+  - typ: pojmy
+    nadpis: Čas v rozprávaní
+    bod: Chronologicky alebo s návratom
+    polozky:
+      - Chronológia | od začiatku ku koncu
+      - Retrospektíva | návrat do minulosti
+      - Historický prézent | minulý dej v prítomnom čase
+      - Signály času | potom, zrazu, napokon
+    hlas: Dej väčšinou plynie od začiatku ku koncu. / Retrospektíva sa vráti do minulosti. / Historický prézent podá minulosť v prítomnom čase, pôsobí živšie. / A poradie ukazujú slová ako potom, zrazu, napokon.
+  - typ: strom
+    nadpis: Kde ho nájdeš
+    bod: Epika, bežný rozhovor, reportáž
+    koren: Rozprávanie
+    vetvy:
+      - Literatúra | poviedka; novela; román
+      - Spomienky | denník; memoáre
+      - Bežný život | zážitok; vtip
+      - Médiá | reportáž; cestopis
+    hlas: Tento postup má široké použitie. / Nájdeš ho v epike. / V denníku a memoároch. / V bežnom rozhovore, keď hovoríš zážitok. / Aj v reportáži a cestopise.
+otazka: Aký je rozdiel medzi dialógom a replikou?
+odpoved: Replika je jedna súvislá výpoveď jednej postavy. Dialóg je celý rozhovor, v ktorom sa repliky striedajú.
+hlasy:
+  uvod: Išiel som do obchodu a potom domov. Prečo to ešte nie je príbeh?

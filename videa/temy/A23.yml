@@ -1,0 +1,58 @@
+nazov: Public Holidays
+uvod: Boys pour water on girls and get painted eggs for it. How do you explain that to a foreigner?
+sceny:
+  - typ: porovnaj
+    nadpis: Christmas
+    bod: Slovakia 24 December, Britain and the USA 25 December
+    stlpce:
+      - Slovakia
+      - Britain and the USA
+    riadky:
+      - Main day | 24 December | 25 December
+      - Presents from | baby Jesus | Father Christmas, Santa Claus
+      - Food | cabbage soup, carp | turkey, Christmas pudding
+    hlas: Start with Christmas. / Our main day is Christmas Eve, theirs is Christmas Day. / Our presents come from baby Jesus, theirs from Father Christmas or Santa Claus. / We eat cabbage soup and carp, the British eat turkey and Christmas pudding.
+  - typ: porovnaj
+    nadpis: Easter
+    bod: Willow branches here, chocolate eggs there
+    stlpce:
+      - Slovakia
+      - Britain
+    riadky:
+      - Custom | water and willow branches | looking for chocolate eggs
+      - Meaning | health and beauty | the Easter Bunny brings them
+      - Food | ham, eggs | hot cross buns
+    hlas: Easter celebrates the resurrection of Jesus. / On Easter Monday our boys use water and willow branches, British children look for chocolate eggs. / The old custom should bring girls health and beauty. / We eat ham and eggs, the British hot cross buns.
+  - typ: os
+    nadpis: Holidays through the year
+    bod: Valentine, Patrick, July, Halloween, Bonfire Night
+    body:
+      - 14 February | St Valentine's Day
+      - 17 March | St Patrick's Day
+      - 4 July | Independence Day, USA
+      - 31 October | Halloween
+      - 5 November | Bonfire Night, UK
+    hlas: Go through the year. In February, Saint Valentine's Day. / In March, Saint Patrick's Day in Ireland. / On the fourth of July Americans celebrate independence. / At the end of October, Halloween. / And on the fifth of November the British light bonfires.
+  - typ: pojmy
+    nadpis: Thanksgiving
+    bod: Fourth Thursday in November, turkey, thanks
+    polozky:
+      - When | fourth Thursday in November
+      - Origin | Pilgrim Fathers and their first harvest
+      - Food | roast turkey, pumpkin pie
+      - Meaning | family and gratitude
+    hlas: One holiday is typically American. Thanksgiving is on the fourth Thursday in November. / It goes back to the Pilgrim Fathers. / Families eat roast turkey and pumpkin pie. / And they say what they are thankful for.
+  - typ: pojmy
+    nadpis: Words and wishes
+    bod: celebrate, commemorate, custom, day off
+    polozky:
+      - celebrate | oslavovať
+      - commemorate | pripomínať si
+      - custom | zvyk
+      - day off | voľný deň
+      - Many happy returns! | všetko najlepšie
+    hlas: Useful words. We celebrate a birthday. / We commemorate an event from history. / A custom is something people always do. / A public holiday is a day off. / And on somebody's birthday you can say, many happy returns.
+otazka: Why are public holidays in Britain called bank holidays?
+odpoved: Because banks were closed on those days, so other businesses could not work either.
+hlasy:
+  uvod: Boys pour water on girls, and get painted eggs for it. How do you explain that to a foreigner?

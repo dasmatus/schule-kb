@@ -1,0 +1,59 @@
+nazov: Rozprávač a postava
+uvod: Ten istý príbeh by vrah a svedok vyrozprávali inak. Komu uveríš?
+sceny:
+  - typ: strom
+    nadpis: Typy postáv
+    bod: Podľa miesta, hodnoty, vývinu a počtu
+    koren: Postava
+    vetvy:
+      - Miesto v deji | hlavná; vedľajšia; epizodická
+      - Hodnota | kladná; záporná
+      - Vývin | statická; dynamická
+      - Počet | individuálna; kolektívna
+    hlas: Postavu určíš štyrmi otázkami. / Aké má miesto v deji, je hlavná, vedľajšia alebo epizodická? / Je kladná či záporná? / Mení sa? Statická nie, dynamická áno. / A je to jednotlivec, alebo celá skupina?
+  - typ: porovnaj
+    nadpis: Kto rozpráva
+    bod: Vševediaci vie všetko, personálny iba svoje
+    stlpce:
+      - Osoba
+      - Čo vie
+    riadky:
+      - Vševediaci | tretia, er-forma | všetko o všetkých
+      - Personálny | tretia, er-forma | len to, čo postava
+      - Objektívny | tretia, er-forma | len to, čo vidno
+      - Priamy | prvá, ich-forma | vlastný zážitok
+    hlas: Rozprávač nie je autor. / Vševediaci pozná myšlienky všetkých. / Personálny vidí svet očami jednej postavy. / Objektívny iba zaznamenáva, čo vidno, ako kamera. / A priamy rozpráva v prvej osobe, čo sám zažil.
+  - typ: porovnaj
+    nadpis: Ako znie reč postavy
+    bod: Priama, nepriama, polopriama reč
+    stlpce:
+      - Príklad
+      - Znak
+    riadky:
+      - Priama | „Som unavený,“ povedal. | úvodzovky
+      - Nepriama | Povedal, že je unavený. | spojka že
+      - Polopriama | Bol unavený. Dokedy ešte? | myšlienka bez úvodzoviek
+      - Vnútorný monológ | Som unavený. Dokedy ešte? | prvá osoba
+    hlas: Jednu myšlienku môžeš podať štyrmi spôsobmi. / Priama reč má úvodzovky. / Nepriama ju prerozpráva cez spojku že. / Polopriama je v tretej osobe, no znie ako myšlienka postavy. / A vnútorný monológ je prúd myslenia v prvej osobe.
+  - typ: porovnaj
+    nadpis: Rozprávač v troch dielach
+    bod: Živý bič, Jozef Mak, Drak sa vracia
+    stlpce:
+      - Rozprávač
+      - Zvláštnosť
+    riadky:
+      - Živý bič | tretia osoba | blízko Eve Hlavajovej
+      - Jozef Mak | tretia osoba | vnútro namiesto dialógov
+      - Drak sa vracia | stará Eva | rámec, prezradí sa na konci
+    hlas: Ukáž to na troch dielach. / V Živom biči sa rozprávač približuje k Eve Hlavajovej. / V Jozefovi Makovi sleduje vnútro namiesto dialógov. / A v Drakovi rozpráva stará Eva, čo zistíme až na konci.
+  - typ: pojmy
+    nadpis: Postavy Živého biča
+    bod: Eva, Adam, Ondrej Koreň, dedina
+    polozky:
+      - Eva Hlavajová | hlavná, tragická
+      - Adam Hlavaj | dynamická, vedie vzburu
+      - Ondrej Koreň | vedľajšia, vojnový invalid
+      - Ráztoky | kolektívna, celá dedina
+    hlas: Zaraď si postavy. Eva Hlavajová je hlavná a tragická. / Adam sa mení, z vojaka je zbeh a vodca vzbury. / Ondrej Koreň je vedľajší, vrátil sa zmrzačený. / A dedina Ráztoky je kolektívna postava.
+otazka: Je rozprávač to isté čo autor?
+odpoved: Nie. Autor je skutočný človek, rozprávač je vymyslený hlas, ktorý dej sprostredkuje čitateľovi.

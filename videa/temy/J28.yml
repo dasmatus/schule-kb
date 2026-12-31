@@ -1,0 +1,60 @@
+nazov: Spisovné obdobie slovenčiny
+uvod: Štúr napísal „kuoň“. My píšeme „kôň“. Kto to zmenil?
+sceny:
+  - typ: os
+    nadpis: Päť etáp
+    bod: 1787 Bernolák, 1843 Štúr, 1851 reforma, 1902 Czambel, 1931 Pravidlá
+    body:
+      - 1787 | Bernolák
+      - 1843 | Štúr
+      - 1851 | hodžovsko-hattalovská reforma
+      - 1902 | Czambel
+      - 1931 | prvé Pravidlá
+    hlas: Spisovné obdobie má päť medzníkov. Tisícsedemstoosemdesiatsedem, Bernolák. / Tisícosemstoštyridsaťtri, Štúr. / Päťdesiatjeden, reforma. / Tisícdeväťstodva, Czambel. / A tridsaťjeden, prvé Pravidlá slovenského pravopisu.
+  - typ: porovnaj
+    nadpis: Bernolák a Štúr
+    bod: 'Bernolák: západ. Štúr: stred. Obaja foneticky'
+    stlpce:
+      - Bernolák
+      - Štúr
+    riadky:
+      - Nárečie | kultúrna západoslovenčina | stredoslovenské
+      - Pravopis | prevažne fonetický | dôsledne fonetický
+      - Gramatika | Grammatica Slavica, 1790 | Náuka reči slovenskej, 1846
+    hlas: Porovnaj prvé dve kodifikácie. / Bernolák vychádzal zo západu, Štúr zo stredného Slovenska. / Obaja písali foneticky, Štúr dôsledne. / Bernolákova gramatika sa volá Grammatica Slavica, Štúrova Náuka reči slovenskej.
+  - typ: porovnaj
+    nadpis: Čo zmenila reforma 1851
+    bod: Pribudlo ô, ä, y a koncovky -ý, -é
+    stlpce:
+      - Štúr
+      - Po reforme
+    riadky:
+      - Písmeno ô | kuoň | kôň
+      - Dvojhlásky | nárečja | nárečia
+      - Koncovky | slovenskuo | slovenské
+      - Ypsilon | ženi | ženy
+    hlas: Koňa zmenila reforma z roku päťdesiatjeden. / Zaviedla ô. / Dvojhlásky ia, ie, iu. / Koncovky prídavných mien. / A vrátila ypsilon. K fonetickému princípu pridala pôvod a stavbu slova.
+  - typ: pojmy
+    nadpis: Čo tomu predchádzalo
+    bod: Staroslovienčina, latinčina, čeština, kultúrne nárečia
+    polozky:
+      - Staroslovienčina | 9. storočie, hlaholika
+      - Latinčina | cirkev, školy, úrady
+      - Čeština | Žilinská kniha, bibličtina
+      - Kultúrne nárečia | Kamaldulská biblia, 1756
+    hlas: Pred Bernolákom bola najprv staroslovienčina. / Dlho vládla latinčina v cirkvi a úradoch. / Od neskorého stredoveku čeština s domácimi prvkami. / A vzdelanci písali aj kultúrnymi nárečiami.
+  - typ: pojmy
+    nadpis: Hlavné príručky
+    bod: Hattala 1852, Czambel 1902, Pravidlá 1931 až 2013
+    polozky:
+      - Krátka mluvnica slovenská | Hattala, 1852
+      - Rukoväť spisovnej reči slovenskej | Czambel, 1902
+      - Pravidlá 1931 | spor pre české prvky
+      - Pravidlá 1953 | výrazná reforma
+      - Pravidlá 2013 | dnes platné
+    hlas: Ku každému obdobiu patrí príručka. Hattala vydal Krátku mluvnicu. / Czambel Rukoväť. / Prvé Pravidlá vyvolali spor pre české prvky. / Rok päťdesiattri priniesol veľkú reformu. / A dnes platí vydanie z roku dvetisíctrinásť.
+otazka: Prečo dnešný pravopis nie je čisto fonetický?
+odpoved: Od reformy v roku 1851 sa pridáva pôvod a stavba slova. Preto píšeme y a i, hoci ich vyslovujeme rovnako.
+hlasy:
+  uvod: Štúr napísal kuoň. My píšeme kôň, s vokáňom. Kto to zmenil?
+  odpoved: Od reformy v polovici devätnásteho storočia sa pridáva pôvod a stavba slova. Preto píšeme ypsilon aj í, hoci ich vyslovujeme rovnako.

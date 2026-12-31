@@ -1,0 +1,58 @@
+uvod: „Mal modré oči a nosil okuliare.“ Vieš už, aký je to človek?
+sceny:
+  - typ: porovnaj
+    nadpis: Opis a charakteristika
+    bod: Opis ukáže vzhľad, charakteristika povahu
+    stlpce:
+      - Opis
+      - Charakteristika
+    riadky:
+      - Predmet | vec, miesto, dej | človek
+      - Zachytí | vonkajšie znaky | aj povahu
+      - Autor | skôr objektívny | hodnotí
+      - Prostriedky | prídavné mená | prirovnania, doklady
+    hlas: Ešte nevieš, bol to iba opis. / Opisujeme vec, miesto aj dej, charakterizujeme človeka. / Charakteristika pridá povahu. / Autor v nej hodnotí. / A vlastnosti dokladá prirovnaním alebo konaním.
+  - typ: porovnaj
+    nadpis: Priama a nepriama
+    bod: Vlastnosť pomenujem, alebo ukážem
+    stlpce:
+      - Priama
+      - Nepriama
+    riadky:
+      - Ako | pomenujem vlastnosť | ukážem konanie
+      - Lenivosť | Bol lenivý. | Tretí deň obchádzal neumytý hrnček.
+      - Odvaha | Bola odvážna. | Skočila za psom do rieky.
+    hlas: Povahu vyjadrím dvoma spôsobmi. / Priamo ju pomenujem, nepriamo ju ukážem. / Lenivosť ukáže neumytý hrnček. / Odvahu skok do rieky.
+  - typ: strom
+    nadpis: Druhy opisu
+    bod: Prostý, umelecký, odborný, návod, portrét
+    koren: Opis
+    vetvy:
+      - Prostý | veci v pokoji
+      - Umelecký | obrazy; dojem
+      - Odborný | termíny; presnosť
+      - Návod | kroky postupu
+      - Portrét | výzor osoby
+    hlas: Opis má viac druhov. / Prostý zachytí veci v pokoji. / Umelecký dojem. / Odborný je presný. / Návod opisuje kroky. / A portrét výzor osoby.
+  - typ: tok
+    nadpis: Stavba charakteristiky
+    bod: Kto to je, vzhľad, povaha, vzťah
+    kroky:
+      - Úvod | kto to je a odkiaľ ho poznám
+      - Vzhľad | iba výrazné znaky
+      - Povaha | vlastnosť a dôkaz
+      - Záver | môj vzťah k nemu
+    hlas: V úvode predstavím osobu. / V jadre najprv vzhľad. / Potom povahu, ku každej vlastnosti pridám dôkaz. / A v závere poviem, aký k nej mám vzťah.
+  - typ: veta
+    nadpis: Prirovnania pomáhajú
+    bod: Prirovnanie povie viac než prídavné meno
+    slova:
+      - Pokojný | vlastnosť
+      - ako hladina jazera, | prirovnanie
+      - no tvrdohlavý | protiklad
+      - ako mulica. | prirovnanie
+    hlas: Pozri na túto vetu. Najprv vlastnosť. / Hneď prirovnanie. / Potom protikladná vlastnosť. / A druhé prirovnanie. Človek je zrazu živý.
+otazka: Aké druhy charakteristiky poznáš?
+odpoved: Priamu a nepriamu, vonkajšiu a vnútornú. Podľa osoby ešte autocharakteristiku, skupinovú, porovnávaciu a literárnu.
+hlasy:
+  uvod: Mal modré oči a nosil okuliare. Vieš už, aký je to človek?

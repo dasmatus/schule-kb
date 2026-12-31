@@ -1,0 +1,55 @@
+uvod: Model na obrazovke, o pár hodín výrobok v ruke. Čo je medzi tým?
+sceny:
+  - typ: tok
+    nadpis: Od nápadu po výtlačok
+    bod: CAD model, STL, slicer, G-code, tlač
+    kroky:
+      - CAD | nakreslím model so správnymi rozmermi
+      - Export | STL alebo 3MF
+      - Slicer | nareže model na vrstvy
+      - G-code | príkazy pre pohyb a teplotu
+      - Tlač | vrstva na vrstvu
+    hlas: Cesta sa začína v programe CAD, kde nakreslím model. / Exportujem ho do formátu STL alebo 3MF. / Slicer ho rozreže na tenké vrstvy. / Vznikne G-code, príkazy pre pohyb a teplotu. / A tlačiareň ukladá vrstvu na vrstvu.
+  - typ: pojmy
+    nadpis: 3D tlačiareň ako stroj
+    bod: 'Tlačiareň: rám, motory, extrudér, dýza, podložka, doska'
+    polozky:
+      - Rám a osi X, Y, Z | držia presnosť pohybu
+      - Krokové motory | hýbu osami podľa G-code
+      - Extrudér | podáva filament
+      - Hotend s dýzou | materiál roztaví a nanáša
+      - Podložka | drží prvú vrstvu, často je vyhrievaná
+    hlas: Tlačiareň drží pohromade rám s osami X, Y a Z. / Osami hýbu krokové motory. / Extrudér podáva filament. / Hotend ho roztaví a dýza ho nanáša. / A podložka drží prvú vrstvu, preto je často vyhrievaná.
+  - typ: stlpce
+    nadpis: Ktorý filament potrebuje viac tepla
+    bod: PLA 190 – 220 °C, ABS až 230 – 260 °C
+    jednotka: °C
+    hodnoty:
+      - ABS | 260 | najviac, odolný teplu, výpary
+      - PETG | 250 | najviac, húževnatý
+      - TPU | 230 | najviac, pružný
+      - PLA | 220 | najviac, najľahšia tlač
+    hlas: Najviac tepla potrebuje ABS, až dvestošesťdesiat stupňov. Odolá teplu, ale pri tlači uvoľňuje výpary. / PETG je húževnatý. / TPU je pružný. / A najľahšie sa tlačí PLA, stačí mu do dvestodvadsať stupňov.
+  - typ: porovnaj
+    nadpis: R, L a C v obvode
+    bod: V DC je cievka skrat a kondenzátor rozpojený obvod
+    stlpce:
+      - Rezistor R
+      - Cievka L
+      - Kondenzátor C
+    riadky:
+      - Jednosmerný prúd | odpor R | skoro skrat | rozpojený obvod
+      - Keď rastie frekvencia | nemení sa | reaktancia rastie | reaktancia klesá
+      - Prúd voči napätiu | vo fáze | zaostáva o 90° | predbieha o 90°
+    hlas: Tri súčiastky, tri rôzne správania. / V jednosmernom obvode má rezistor svoj odpor, cievka je skoro skrat a kondenzátor obvod rozpojí. / S rastúcou frekvenciou reaktancia cievky rastie a kondenzátora klesá. / Prúd cievkou za napätím zaostáva, kondenzátorom ho predbieha.
+  - typ: vypocet
+    nadpis: Rezonancia v čísloch
+    bod: 'Rezonancia: reaktancie L a C sa vyrušia, ostane R'
+    riadky:
+      - Zadanie | 50 Hz, 10 Ω, 0,1 H, 100 µF
+      - Cievka | 2π · 50 · 0,1 ≈ 31,4 Ω
+      - Kondenzátor | 1 / (2π · 50 · 0,0001) ≈ 31,8 Ω
+      - Impedancia obvodu | √(10² + 0,4²) ≈ 10 Ω
+    hlas: Vyskúšajme to na číslach. / Frekvencia päťdesiat hertzov, odpor desať ohmov, k tomu cievka a kondenzátor. / Cievka má reaktanciu asi tridsaťjeden ohmov. / Kondenzátor skoro rovnako. / Reaktancie sa vyrušia a obvodu ostane iba odpor. To je rezonancia.
+otazka: Aký je rozdiel medzi STL a G-code?
+odpoved: 'STL nesie iba tvar, sieť trojuholníkov. G-code je postup príkazov pre konkrétnu tlačiareň: pohyby, rýchlosti a teploty.'

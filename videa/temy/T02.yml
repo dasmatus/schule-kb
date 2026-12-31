@@ -1,0 +1,87 @@
+uvod: Hlas je spojitá vlna. Ako sa z neho stane súbor plný čísel?
+sceny:
+  - typ: porovnaj
+    nadpis: Analógový a digitálny signál
+    bod: Analógový je spojitý, digitálny má konečný počet úrovní
+    stlpce:
+      - Analógový
+      - Digitálny
+    riadky:
+      - Čas | spojitý | vzorky
+      - Hodnoty | nekonečne veľa | konečný počet úrovní
+      - Šum | sčíta sa so signálom | úrovne možno obnoviť
+    hlas: Porovnajme oba signály. / Analógový je v čase spojitý, digitálny tvoria vzorky. / Analógový môže mať nekonečne veľa hodnôt, digitálny iba konečný počet úrovní. / Preto sa šum v digitálnom signáli dá odstrániť, úroveň sa jednoducho obnoví.
+  - typ: tok
+    nadpis: Tri kroky digitalizácie
+    bod: Vzorkovanie, kvantovanie, kódovanie
+    kroky:
+      - Vzorkovanie | odmeriam hodnotu v pravidelných okamihoch
+      - Kvantovanie | zaokrúhlim ju na najbližšiu úroveň
+      - Kódovanie | úroveň zapíšem bitmi
+    hlas: Premena má tri kroky. / Vzorkovanie odmeria signál v pravidelných okamihoch. / Kvantovanie každú hodnotu zaokrúhli na najbližšiu úroveň. / A kódovanie úroveň zapíše bitmi.
+  - typ: graf
+    nadpis: Nyquistovo pravidlo
+    bod: 'Nyquist: vzorkujem aspoň dvojnásobkom najvyššej frekvencie'
+    x: čas
+    y: napätie
+    krivky:
+      - meno: Pôvodný signál
+        body:
+          - - 0.0
+            - 50.0
+          - - 8.0
+            - 78.0
+          - - 16.0
+            - 90.0
+          - - 24.0
+            - 78.0
+          - - 32.0
+            - 50.0
+          - - 40.0
+            - 22.0
+          - - 48.0
+            - 10.0
+          - - 56.0
+            - 22.0
+          - - 64.0
+            - 50.0
+          - - 72.0
+            - 78.0
+          - - 80.0
+            - 90.0
+          - - 88.0
+            - 78.0
+          - - 96.0
+            - 50.0
+    znacky:
+      - x: 16.0
+        y: 90.0
+        text: vzorka na vrchole vlny
+      - x: 48.0
+        y: 10.0
+        text: druhá vzorka v tej istej perióde
+    hlas: Ako často treba merať? / Na jednu periódu potrebujem aspoň dve vzorky, prvú napríklad na vrchole. / Druhú v tej istej perióde. Ak vzoriek vezmem menej, pôvodný signál z nich už neposkladám.
+  - typ: vypocet
+    nadpis: Koľko dát má minúta CD zvuku
+    bod: Bitová rýchlosť = frekvencia × bity × kanály
+    riadky:
+      - Vzorkovacia frekvencia | 44 100 Hz
+      - Bity na vzorku | 16
+      - Kanály | 2
+      - Bitová rýchlosť | 44 100 · 16 · 2 = 1 411 200 b/s
+      - Minúta zvuku | 1 411 200 · 60 / 8 ≈ 10,6 MB
+    hlas: Spočítajme zvuk z cédečka. / Vzorkuje sa štyridsaťštyritisíc sto ráz za sekundu. / Každá vzorka má šestnásť bitov. / Kanály sú dva. / To je asi jeden celý štyri milióna bitov za sekundu. / Minúta teda zaberie vyše desať megabajtov.
+  - typ: vypocet
+    nadpis: Časovač na jednu milisekundu
+    bod: Časovač počíta tiky hodín vydelené deličkou
+    riadky:
+      - Hodiny mikrokontroléra | 16 MHz
+      - Delička 64 | 16 000 000 / 64 = 250 000 Hz
+      - Jeden tik | 4 µs
+      - Na 1 ms treba | 250 tikov
+    hlas: Časovač v mikrokontroléri počíta tiky hodín. / Hodiny bežia na šestnástich megahertzoch. / Delička šesťdesiatštyri ich spomalí. / Jeden tik potom trvá štyri mikrosekundy. / Na jednu milisekundu ich stačí napočítať dvestopäťdesiat.
+otazka: Aké je rozlíšenie 10-bitového prevodníka s rozsahom 5 V?
+odpoved: 5 V delené 1024 úrovňami, teda približne 4,88 mV na jeden krok.
+hlasy:
+  otazka: Aké je rozlíšenie desaťbitového prevodníka s rozsahom päť voltov?
+  odpoved: Päť voltov delím tisícdvadsiatimi štyrmi úrovňami. Vyjde približne štyri celé osemdesiatosem milivoltu na jeden krok.

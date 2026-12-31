@@ -1,0 +1,59 @@
+uvod: Turek povie „v mojich domoch“ jedným slovom. Ako sú vlastne jazyky postavené?
+sceny:
+  - typ: porovnaj
+    nadpis: Jazyk a reč
+    bod: Jazyk je systém, reč jeho použitie
+    stlpce:
+      - Jazyk (langue)
+      - Reč (parole)
+    riadky:
+      - Patrí | celej spoločnosti | jednotlivcovi
+      - Povaha | abstraktný systém | konkrétny prejav
+      - Mení sa | pomaly | pri každom prejave
+    hlas: Najprv rozlíš jazyk a reč, tak to urobil Ferdinand de Saussure. / Jazyk patrí spoločnosti, reč jednotlivcovi. / Jazyk je systém pravidiel, reč konkrétny prejav. / Jazyk je stály, reč zakaždým iná.
+  - typ: porovnaj
+    nadpis: Typy jazykov podľa stavby
+    bod: Izolačné, aglutinačné, flektívne, polysyntetické
+    stlpce:
+      - Ako vyjadrí gramatiku
+      - Príklad
+    riadky:
+      - Izolačné | slovosledom | čínština
+      - Aglutinačné | reťazou prípon | turečtina, maďarčina
+      - Flektívne | jednou koncovkou | slovenčina
+      - Polysyntetické | celá veta v slove | jazyky Ameriky
+    hlas: Jazyky majú štyri typy stavby. / Čínština slová nemení, rozhoduje slovosled. / Turečtina a maďarčina reťazia prípony. / Slovenčina má koncovku s viacerými významami naraz. / A v niektorých jazykoch Ameriky je veta jedným slovom.
+  - typ: strom
+    nadpis: Slovanské jazyky
+    bod: 'Slovenčina: indoeurópska, slovanská, západoslovanská'
+    koren: Slovanské
+    vetvy:
+      - Západné | slovenčina; čeština; poľština; lužická srbčina
+      - Východné | ruština; ukrajinčina; bieloruština
+      - Južné | bulharčina; srbčina; chorvátčina; slovinčina
+    hlas: Slovenčina patrí do indoeurópskej rodiny a slovanskej vetvy. / Presnejšie k západným jazykom, spolu s češtinou a poľštinou. / Východné sú ruština, ukrajinčina a bieloruština. / Južné napríklad bulharčina a chorvátčina.
+  - typ: pojmy
+    nadpis: Teórie vzniku jazyka
+    bod: Božská, zvukomalebná, citoslovcová, dohody, pracovná
+    polozky:
+      - Božského pôvodu | dar vyššej moci
+      - Zvukomalebná | napodobnenie zvukov
+      - Citoslovcová | z výkrikov
+      - Dohody | ľudia sa dohodli
+      - Pracovná | potreba spolupracovať
+    hlas: Ako jazyk vznikol, sa dokázať nedá. Podľa jednej teórie je darom boha. / Podľa druhej napodobnením zvukov. / Podľa tretej z výkrikov. / Podľa ďalšej z dohody. / A podľa pracovnej z potreby spolupracovať.
+  - typ: porovnaj
+    nadpis: Hovorená a písaná podoba
+    bod: Hovorená je prvotná, písmo trvalé
+    stlpce:
+      - Hovorená
+      - Písaná
+    riadky:
+      - Vznik | staršia, prvotná | mladšia, druhotná
+      - Kto ju má | každý jazyk | iba niektoré jazyky
+      - Výhoda | rýchla | trvalá
+    hlas: Jazyk má dve podoby. / Hovorená je staršia. / Má ju každý jazyk, písmo nie. / Písaná zato vydrží a prenesie sa v čase.
+otazka: Aký je rozdiel medzi fylogenézou a ontogenézou reči?
+odpoved: Fylogenéza je vývin reči v dejinách ľudstva. Ontogenéza je vývin reči u jedného človeka od narodenia.
+hlasy:
+  uvod: Turek povie, v mojich domoch, jedným slovom. Ako sú vlastne jazyky postavené?

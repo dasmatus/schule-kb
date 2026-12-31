@@ -1,0 +1,54 @@
+uvod: Prečo sa žiadosť začína slovom „dolupodpísaný“ a nie „ahoj“?
+sceny:
+  - typ: veta
+    nadpis: Rozbor žiadosti
+    bod: Formulka, adresát, predmet žiadosti
+    slova:
+      - Dolupodpísaný Ján Novák | ustálená formulka
+      - žiadam | vecný tón
+      - riaditeľstvo školy | presný adresát
+      - o vydanie potvrdenia | predmet žiadosti
+    hlas: Dolupodpísaný je ustálená formulka. / Žiadam je vecné, bez citu. / Adresát je pomenovaný presne. / A hneď je jasné, čo chcem.
+  - typ: pojmy
+    nadpis: Hlavné znaky
+    bod: Vecný, stručný, ustálený, neosobný, presný
+    polozky:
+      - Vecnosť | žiadne city ani obrazy
+      - Stručnosť | priamo k veci
+      - Ustálenosť | „Vec:“, „v zmysle zákona“
+      - Neosobnosť | žiada sa, žiadateľ predkladá
+      - Presné údaje | dátumy, čísla, paragrafy
+    hlas: Administratívny štýl je vecný. / Stručný. / Používa ustálené formulky. / Je neosobný, namiesto ja píše žiadateľ. / A uvádza presné dátumy, čísla a paragrafy.
+  - typ: strom
+    nadpis: Útvary
+    bod: Osobné a úradné dokumenty
+    koren: Dokumenty
+    vetvy:
+      - Osobné | žiadosť; životopis; splnomocnenie
+      - Úradné | zákon; zmluva; zápisnica; faktúra
+    hlas: Útvary majú dve skupiny. / Osobné, napríklad žiadosť, životopis alebo splnomocnenie. / A úradné, teda zákon, zmluva, zápisnica či faktúra.
+  - typ: tok
+    nadpis: Ako vyzerá žiadosť
+    bod: Hlavička, vec, text, dátum, podpis
+    kroky:
+      - Hlavička | kto a komu
+      - Vec | o čo ide
+      - Text | žiadosť a dôvod
+      - Miesto a dátum | kedy
+      - Podpis | vlastnou rukou
+    hlas: Aj grafická podoba je znakom štýlu. V hlavičke je odosielateľ a adresát. / Potom vec. / Text s dôvodom. / Miesto a dátum. / A podpis.
+  - typ: porovnaj
+    nadpis: Administratívny a náučný
+    bod: Oba vecné, úradný však niečo vybavuje
+    stlpce:
+      - Administratívny
+      - Náučný
+    riadky:
+      - Cieľ | vybaviť úradný úkon | odovzdať poznatok
+      - Forma | predpísaná | voľnejšia
+      - Príklad | žiadosť | učebnica
+    hlas: Ľahko si ho pomýliš s náučným, lebo oba sú vecné a neosobné. / Administratívny však niečo vybavuje, náučný vysvetľuje. / Úradný text má predpísanú formu. / Porovnaj si žiadosť a učebnicu.
+otazka: Patrí každý životopis do administratívneho štýlu?
+odpoved: Štruktúrovaný áno. Beletrizovaný životopis so súvislým rozprávaním má bližšie k umeleckému štýlu.
+hlasy:
+  uvod: Prečo sa žiadosť začína slovom dolupodpísaný a nie ahoj?

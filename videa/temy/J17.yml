@@ -1,0 +1,56 @@
+uvod: Vyslovuješ „prosba“ so „s“? Nie. A vieš prečo?
+sceny:
+  - typ: porovnaj
+    nadpis: Spodobovanie
+    bod: Spoluhláska sa prispôsobí tej, čo nasleduje
+    stlpce:
+      - Píšem
+      - Vyslovujem
+    riadky:
+      - Neznelá na znelú | prosba | [prozba]
+      - Znelá na neznelú | rozkopať | [roskopať]
+      - Koniec slova | osoh | [osoch]
+    hlas: Spoluhláska sa prispôsobí tej, ktorá ide po nej. / Prosba sa vyslovuje so z, lebo nasleduje znelé b. / V slove rozkopať sa naopak z zmení na s. / A na konci slova pred prestávkou znelá zaznie ako neznelá.
+  - typ: pojmy
+    nadpis: Kde spodobujeme
+    bod: Predpona, prípona, zloženina, dve slová, koniec
+    polozky:
+      - Predpona a základ | rozkopať [roskopať]
+      - Základ a prípona | prosba [prozba]
+      - Dve slová za sebou | plod slivky [plot slivki]
+      - Pred prestávkou | osoh [osoch]
+    hlas: Deje sa to na viacerých miestach. Medzi predponou a základom. / Medzi základom a príponou. / Medzi dvoma slovami, plod slivky počuť ako plot. / A na konci slova pred prestávkou.
+  - typ: porovnaj
+    nadpis: Mäkko, alebo tvrdo
+    bod: Domáce de, te, ne, le mäkko, cudzie tvrdo
+    stlpce:
+      - Domáce slovo
+      - Cudzie slovo
+    riadky:
+      - te | teplo [ťeplo] | telefón [telefón]
+      - de | deti [ďeťi] | demokracia [demokracia]
+    hlas: Slabiky de, te, ne, le majú vlastné pravidlo. / Teplo vyslovíš mäkko, telefón tvrdo. / Deti mäkko, demokraciu tvrdo, lebo je cudzieho pôvodu.
+  - typ: porovnaj
+    nadpis: Predložky so, zo, ku
+    bod: Samohláska pribudne kvôli výslovnosti
+    stlpce:
+      - Bez samohlásky
+      - So samohláskou
+    riadky:
+      - s, so | s babkou | so Samkom
+      - z, zo | z domu | zo stoličky
+      - k, ku | k domu | ku knižnici
+    hlas: Neslabičné predložky niekedy dostanú samohlásku. / S babkou, ale so Samkom. / Z domu, ale zo stoličky. / K domu, ale ku knižnici. Pribudne pred rovnakou alebo podobnou spoluhláskou.
+  - typ: pojmy
+    nadpis: Na čo ešte dbať
+    bod: Dĺžka, ä, skupiny spoluhlások
+    polozky:
+      - Dĺžka | krik a krík sú iné slová
+      - 'Hláska ä | iba po b, m, p, v: mäso, päť'
+      - Zdvojená | vinný vyslovím predĺžene
+      - Zjednodušená | mestský [meský]
+    hlas: Dodržuj dĺžku, krik a krík znamenajú niečo iné. / Hláska ä je iba po perných spoluhláskach. / Zdvojenú spoluhlásku predĺž. / A skupina v slove mestský sa zjednoduší.
+otazka: Kde je kodifikovaná spisovná výslovnosť?
+odpoved: V Pravidlách slovenskej výslovnosti. Skúma ju ortoepia, ktorá sa zaoberá hláskami a ich spájaním v spisovnom prejave.
+hlasy:
+  uvod: Vyslovuješ slovo prosba so s? Nie. A vieš prečo?

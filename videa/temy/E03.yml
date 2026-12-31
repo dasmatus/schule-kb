@@ -1,0 +1,51 @@
+uvod: Chceš po škole opravovať počítače aj ťahať elektriku. Stačí ti na oboje jedna živnosť?
+sceny:
+  - typ: pojmy
+    nadpis: Všeobecné podmienky
+    bod: 18 rokov, spôsobilosť na právne úkony, bezúhonnosť
+    polozky:
+      - 18 rokov | vek žiadateľa
+      - Spôsobilosť na právne úkony | môžem sa sám zaväzovať
+      - Bezúhonnosť | bez právoplatného odsúdenia
+    hlas: Každý žiadateľ musí splniť tri všeobecné podmienky. / Mať osemnásť rokov. / Byť spôsobilý na právne úkony. / A byť bezúhonný.
+  - typ: porovnaj
+    nadpis: Druhy živností
+    bod: Remeselné, viazané, voľné
+    stlpce:
+      - Čo treba
+      - Príklad
+    riadky:
+      - Remeselné | vyučenie v odbore | stolárstvo, kaderníctvo
+      - Viazané | odbornosť podľa osobitného predpisu | autoškola, cestovná kancelária
+      - Voľné | iba všeobecné podmienky | počítačové služby, obchod
+    hlas: Živnosti sa delia podľa odbornosti. / Na remeselnú treba vyučenie alebo maturitu v odbore. / Na viazanú osobitné osvedčenie. / Na voľnú stačia všeobecné podmienky.
+  - typ: strom
+    nadpis: Podľa predmetu podnikania
+    bod: Obchodné, výrobné, služby
+    koren: Živnosti
+    vetvy:
+      - Obchodné | nákup a predaj
+      - Výrobné | vlastné výrobky
+      - Služby | oprava, poradenstvo
+    hlas: Druhé delenie je podľa predmetu podnikania. / Obchodné živnosti predávajú. / Výrobné vyrábajú. / A ostatné poskytujú služby.
+  - typ: tok
+    nadpis: Ako živnosť vznikne
+    bod: Ohlásenie, posúdenie, osvedčenie do 3 pracovných dní, IČO
+    kroky:
+      - Ohlásenie | živnostenský úrad
+      - Posúdenie | sú splnené podmienky?
+      - Osvedčenie | najneskôr do 3 pracovných dní
+      - IČO | pridelí ho úrad
+      - Zápis | živnostenský register
+    hlas: Živnosť ohlásim na živnostenskom úrade. / Ten overí, či spĺňam podmienky. / Osvedčenie vydá najneskôr do troch pracovných dní. / Pridelí mi IČO. / A zapíše ma do registra.
+  - typ: pojmy
+    nadpis: Kedy oprávnenie zaniká
+    bod: Smrť, zánik firmy, uplynutie doby, rozhodnutie úradu
+    polozky:
+      - Smrť živnostníka | ak nepokračujú dedičia
+      - Zánik právnickej osoby | firma už neexistuje
+      - Uplynutie doby | ak bolo na dobu určitú
+      - Rozhodnutie úradu | živnostenský úrad ho zruší
+    hlas: Oprávnenie môže zaniknúť. Smrťou živnostníka, ak nepokračujú dedičia. / Zánikom firmy. / Uplynutím času. / Alebo rozhodnutím úradu.
+otazka: Akú živnosť potrebuje absolvent na počítačové služby a akú na elektrikárske práce?
+odpoved: Počítačové služby sú voľná živnosť, stačia všeobecné podmienky. Montáž a oprava elektrických zariadení je remeselná, treba doklad o vzdelaní v odbore.

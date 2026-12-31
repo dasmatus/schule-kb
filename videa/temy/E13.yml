@@ -1,0 +1,55 @@
+uvod: Zostava ťa stojí 395 €. Za koľko ju predáš a koľko môžeš zľaviť?
+sceny:
+  - typ: strom
+    nadpis: Kontraktačná politika
+    bod: Cenová politika a ďalšie obchodné podmienky
+    koren: Kontraktačná politika
+    vetvy:
+      - Cena | tvorba cien; prispôsobenie trhu
+      - Rabaty | množstvový; vernostný; časový
+      - Dodanie a platba | záruka; zľava za rýchlu platbu
+      - Financovanie dopytu | úver; faktoring; lízing
+    hlas: Cena nie je jediné, čo zákazníka presvedčí. / Prvou časťou je samotná cenová politika. / Ďalšou sú rabaty, teda zľavy. / Potom dodacie a platobné podmienky. / A možnosti, ako nákup zaplatiť neskôr.
+  - typ: porovnaj
+    nadpis: Tri metódy tvorby ceny
+    bod: Podľa nákladov, dopytu a konkurencie
+    stlpce:
+      - Čo určuje
+      - Ako
+    riadky:
+      - Náklady | dolnú hranicu | nulový bod alebo prirážka na zisk
+      - Dopyt | čo zákazník zaplatí | veľkosť a elasticita dopytu
+      - Konkurencia | hornú hranicu | na jej úrovni, nad ňou, pod ňou
+    hlas: Cenu možno určiť tromi spôsobmi. / Náklady dajú dolnú hranicu. / Dopyt povie, koľko je zákazník ochotný zaplatiť. / A konkurencia určí strop.
+  - typ: vypocet
+    nadpis: Minimálna cena
+    bod: 'Minimálna cena = FN : objem + VN na kus'
+    riadky:
+      - Fixné náklady | 3 000 € mesačne
+      - Plán | 200 kusov
+      - 'Fixné na kus | 3 000 : 200 = 15 €'
+      - Variabilné na kus | 380 €
+      - Minimálna cena | 15 + 380 = 395 €
+    hlas: Fixné náklady sú tritisíc eur. / Firma plánuje dvesto kusov. / Na jeden pripadne pätnásť eur. / Variabilné náklady sú tristoosemdesiat. / Pod tristodeväťdesiatpäť eur teda ísť nemôže.
+  - typ: vypocet
+    nadpis: Prirážka a rabat
+    bod: Aj po zľave musí cena ostať nad minimom
+    riadky:
+      - Prirážka 15 % | 395 · 1,15 = 454,25 €
+      - Rabat 5 % za odber 50 ks | 454,25 · 0,05 ≈ 22,71 €
+      - Cena po rabate | 431,54 €
+      - Nad minimom | 431,54 − 395 = 36,54 €
+    hlas: S pätnásťpercentnou prirážkou predávam za štyristopäťdesiatštyri eur. / Veľký odberateľ dostane päťpercentný rabat. / Zaplatí asi štyristotridsaťdva. / Stále je to nad minimom, takže zarobím.
+  - typ: pojmy
+    nadpis: Druhy rabatov
+    bod: 'Rabat: množstvový, funkčný, časový, vernostný'
+    polozky:
+      - Množstvový | za veľký odber
+      - Funkčný | partnerovi, ktorý predáva za výrobcu
+      - Časový | na obmedzený čas, mimo sezóny
+      - Vernostný | stálym zákazníkom
+    hlas: Rabaty sú štyri. Množstvový za veľký odber. / Funkčný pre obchodného partnera. / Časový, napríklad mimo sezóny. / A vernostný pre stálych zákazníkov.
+otazka: Čo je elasticita dopytu?
+odpoved: Citlivosť dopytu na zmenu ceny. Pri vysokej elasticite aj malé zdraženie odradí veľa zákazníkov.
+hlasy:
+  uvod: Zostava ťa stojí tristodeväťdesiatpäť eur. Za koľko ju predáš a koľko môžeš zľaviť?

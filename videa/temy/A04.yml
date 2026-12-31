@@ -1,0 +1,57 @@
+nazov: Housing and Home
+uvod: A house has four walls and a roof. What does a home have that a house doesn't?
+sceny:
+  - typ: porovnaj
+    nadpis: House and home
+    bod: A house is a building, a home is a feeling
+    stlpce:
+      - House
+      - Home
+    riadky:
+      - What it is | a building | a safe place
+      - Made of | walls, a roof | people, habits
+    hlas: A house is only a building. / A home is where you feel safe. / A house is made of walls, a home is made of the people who cook, eat and talk inside.
+  - typ: strom
+    nadpis: Types of dwelling
+    bod: Flat, detached, semi-detached, terraced
+    koren: Housing
+    vetvy:
+      - Flat | block of flats
+      - Detached | stands alone
+      - Semi-detached | two joined houses
+      - Terraced | a row of houses
+    hlas: Where do people live? / In a flat in a block of flats. / In a detached house, which stands alone. / In a semi-detached house, joined to one neighbour. / Or in a terraced house, one of a long row.
+  - typ: porovnaj
+    nadpis: House or flat
+    bod: More space against less work
+    stlpce:
+      - House
+      - Flat
+    riadky:
+      - Space | more, a garden | less
+      - Privacy | more | neighbours close by
+      - Price | expensive | cheaper
+      - Work | garden, many rooms | easy to clean
+    hlas: Compare a house and a flat. / A house gives you more space and a garden. / You have more privacy. / But it costs more. / And there is far more cleaning, while a flat is easy to look after.
+  - typ: porovnaj
+    nadpis: Town or countryside
+    bod: Opportunities against peace
+    stlpce:
+      - Town
+      - Countryside
+    riadky:
+      - Good | jobs, shops, transport | quiet, clean air
+      - Bad | noise, crime, pollution | poor bus connections
+    hlas: The examiner often asks about town and countryside. / In a town you have jobs, shops and good transport. The countryside is peaceful. / A town is noisy and polluted, but in a village you often have to commute.
+  - typ: pojmy
+    nadpis: Describing your room
+    bod: spacious, cosy, on the outskirts
+    polozky:
+      - spacious | priestranný
+      - cosy | útulný
+      - on the fourth floor | na štvrtom poschodí
+      - on the outskirts | na okraji mesta
+      - built-in wardrobe | vstavaná skriňa
+    hlas: Words for your own place. The living room is spacious. / My room is small but cosy. / Our flat is on the fourth floor. / We live on the outskirts of the city. / And I have a built-in wardrobe.
+otazka: Which room do you like best, and why?
+odpoved: My own room, because it is my private space. I can study, listen to music and relax there.

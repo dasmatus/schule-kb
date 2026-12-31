@@ -1,0 +1,57 @@
+uvod: Zaplatíš mobilom za sekundu. Čo sa medzitým stane s peniazmi na účte?
+sceny:
+  - typ: vztahy
+    nadpis: Účastníci platby
+    bod: Platiteľ, príjemca a inštitúcia medzi nimi
+    uzly:
+      - Platiteľ | má úbytok
+      - Banka | sprostredkuje
+      - Príjemca | má prírastok
+    hrany:
+      - Platiteľ > Banka | príkaz na úhradu
+      - Banka > Príjemca | pripíše sumu
+    hlas: Pri platbe sú traja účastníci. / Platiteľ dá banke príkaz a ubudne mu z účtu. / Banka prevod sprostredkuje a príjemcovi pribudne.
+  - typ: porovnaj
+    nadpis: Formy podľa organizácie
+    bod: Hotovostný, bezhotovostný, kombinovaný
+    stlpce:
+      - Ako
+      - Príklad
+    riadky:
+      - Hotovostný | bankovky a mince | nákup v predajni
+      - Bezhotovostný | prevod medzi účtami | úhrada faktúry
+      - Kombinovaný | časť tak, časť tak | výber z bankomatu
+    hlas: Rozlišujeme tri formy. / Hotovostnú, tá je zdĺhavá a riziková. / Bezhotovostnú, rýchlu a bezpečnú. / A kombinovanú, napríklad výber z bankomatu.
+  - typ: tok
+    nadpis: Úhrada cez internet banking
+    bod: IBAN, suma, variabilný symbol, potvrdenie
+    kroky:
+      - Prihlásenie | meno, heslo, druhé overenie
+      - Príkaz | IBAN, suma, symbol
+      - Potvrdenie | autorizačný kód
+      - Banka platiteľa | odpíše sumu
+      - Banka príjemcu | pripíše sumu
+    hlas: Prevod vyzerá takto. Prihlásim sa. / Vyplním číslo účtu, sumu a variabilný symbol. / Príkaz potvrdím kódom. / Moja banka sumu odpíše. / A banka príjemcu ju pripíše.
+  - typ: pojmy
+    nadpis: Nástroje elektronického bankovníctva
+    bod: Home, internet, e-mail, SMS, mobil, telefón banking
+    polozky:
+      - Home banking | softvér pre firmy
+      - Internet banking | cez web
+      - E-mail banking | posiela výpisy
+      - SMS banking | iba informácie o pohyboch
+      - Mobil banking | aj platobné príkazy
+      - Telefón banking | operátor alebo automat
+    hlas: Elektronických nástrojov je viac. Home banking používajú firmy. / Internet banking beží v prehliadači. / E-mailom chodia výpisy. / SMS správy iba informujú. / Cez mobil sa dá aj platiť. / A telefónom vybavím veci s operátorom.
+  - typ: porovnaj
+    nadpis: Debetná a kreditná karta
+    bod: 'Debetná: moje peniaze. Kreditná: peniaze banky'
+    stlpce:
+      - Debetná
+      - Kreditná
+    riadky:
+      - Čo čerpám | vlastné peniaze na účte | úverový rámec banky
+      - Vrátenie | nič nevraciam | bez úroku asi 30 – 50 dní
+    hlas: Karty sú dvojaké. / Debetnou míňam svoje, kreditnou si od banky požičiavam. / Ak peniaze vrátim včas, spravidla do tridsiatich až päťdesiatich dní, úrok neplatím.
+otazka: Aké sú výhody elektronického bankovníctva?
+odpoved: Funguje nepretržite a odkiaľkoľvek, dovolí platiť aj sledovať účet a poplatky sú nižšie než pri vybavovaní na pobočke.

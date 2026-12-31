@@ -1,0 +1,56 @@
+nazov: Hobbies and Leisure
+uvod: Five hours on the sofa, five hours on a bike. Both are free time, so what is the difference?
+sceny:
+  - typ: porovnaj
+    nadpis: Active and passive leisure
+    bod: Doing something against resting
+    stlpce:
+      - Active
+      - Passive
+    riadky:
+      - You | do something | rest
+      - Examples | hiking, playing the guitar | TV, scrolling
+      - Risk | little time to rest | it takes over
+    hlas: Free time can be active or passive. / In the first case you do something, in the second you rest. / Hiking is active, watching TV is passive. / Both are useful, but the passive part can easily take over.
+  - typ: strom
+    nadpis: Kinds of hobbies
+    bod: Collecting, crafts, sport, music, home
+    koren: Hobbies
+    vetvy:
+      - Collecting | coins; stamps
+      - Handicrafts | knitting; pottery
+      - Sport | cycling; climbing
+      - Arts | guitar; photography
+      - At home | baking; gardening; DIY
+    hlas: Put hobbies into groups. / Collecting coins or stamps. / Handicrafts, such as knitting. / Sport, such as cycling. / Arts, such as playing the guitar. / And hobbies at home, baking, gardening and DIY, which means do it yourself.
+  - typ: pojmy
+    nadpis: Why have a hobby?
+    bod: Relax, learn, meet people, feel proud
+    polozky:
+      - relax | after school or work
+      - develop a talent | get better at something
+      - make friends | people with the same interest
+      - sense of achievement | pocit úspechu
+    hlas: Give reasons. A hobby helps you relax. / You develop a talent. / You make new friends. / And you get a sense of achievement.
+  - typ: pojmy
+    nadpis: Don't repeat I like
+    bod: be keen on, be into, be good at
+    polozky:
+      - I'm keen on cycling. | mám rád bicyklovanie
+      - I'm into photography. | baví ma fotenie
+      - I'm good at chess. | som dobrý v šachu
+      - I enjoy reading. | rád čítam
+    hlas: Do not say I like all the time. I am keen on cycling. / I am into photography. / I am good at chess. / I enjoy reading. After these phrases use a noun or the I N G form.
+  - typ: porovnaj
+    nadpis: Summer and winter
+    bod: Outdoors in summer, indoors in winter
+    stlpce:
+      - Summer
+      - Winter
+    riadky:
+      - Outside | swimming, camping | skiing, skating
+      - Nature | picking mushrooms | walks in the snow
+      - Inside | too hot for that | board games, books
+    hlas: Hobbies change with the season. / In summer we swim and camp, in winter we ski and skate. / We pick mushrooms, or walk in the snow. / And long winter evenings are perfect for board games and books.
+otazka: How has free time changed because of technology?
+odpoved: We spend more time with screens and less outside. On the other hand, we can learn and meet people online.

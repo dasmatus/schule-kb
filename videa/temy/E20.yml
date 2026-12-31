@@ -1,0 +1,51 @@
+nazov: Podnik – funkcie a znaky
+uvod: Tvoja firma kúpi súčiastky, zloží počítač a predá ho. Stačí to, aby bola podnikom?
+sceny:
+  - typ: strom
+    nadpis: Z čoho sa podnik skladá
+    bod: Hmotné, nehmotné a osobné zložky
+    koren: Podnik
+    vetvy:
+      - Hmotné | stroje; budovy; majetkové práva
+      - Nehmotné | obchodné meno; povesť
+      - Osobné | pracovníci; ich kvalifikácia
+    hlas: Podnik tvoria tri zložky. / Hmotné, teda veci a majetkové práva. / Nehmotné, napríklad obchodné meno a povesť. / A osobné, čo sú ľudia a ich kvalifikácia.
+  - typ: tok
+    nadpis: Ekonomická funkcia
+    bod: Zásobovanie, výroba, odbyt
+    kroky:
+      - Zásobovanie | nákup materiálu
+      - Výroba | materiál na výrobok
+      - Odbyt | predaj výrobkov
+    hlas: Ekonomická funkcia má tri kroky. Podnik nakúpi materiál. / Premení ho na výrobok. / A výrobok predá.
+  - typ: pojmy
+    nadpis: Mimoekonomická funkcia
+    bod: Sociálna, bezpečnostná, ekologická, vzdelávacia
+    polozky:
+      - Sociálna | napríklad bývanie zamestnancov
+      - Bezpečnostná | BOZP, ochranné pomôcky
+      - Ekologická | čističky, recyklácia
+      - Vzdelávacia a kultúrna | kurzy, podujatia
+    hlas: Podnik však robí aj viac. Pomáha zamestnancom, napríklad s bývaním. / Stará sa o bezpečnosť pri práci. / Chráni životné prostredie. / A vzdeláva svojich ľudí.
+  - typ: porovnaj
+    nadpis: Dva základné znaky
+    bod: Ekonomická samostatnosť a právna subjektivita
+    stlpce:
+      - Ekonomická samostatnosť
+      - Právna subjektivita
+    riadky:
+      - Čo to je | sám rozhodujem | konám vo vlastnom mene
+      - Prakticky | nákup, výroba, zisk aj strata | zmluvy a zodpovednosť za ne
+      - Štát | určuje iba pravidlá | zapíše do registra
+    hlas: Podnik má dva základné znaky. / Sám rozhoduje a vo vlastnom mene uzatvára zmluvy. / Zisk aj strata sú jeho a za svoje záväzky zodpovedá. / Štát určuje pravidlá a zapíše ho do registra.
+  - typ: stlpce
+    nadpis: Veľkosť podľa EÚ
+    bod: Malý do 49, stredný 50 – 249, veľký od 250
+    jednotka: zamestnancov
+    hodnoty:
+      - Malý, najviac | 49
+      - Stredný, najviac | 249
+      - Veľký, aspoň | 250
+    hlas: Veľkosť sa určuje podľa počtu zamestnancov. Malý podnik ich má menej ako päťdesiat. / Stredný najviac dvestoštyridsaťdeväť. / Od dvestopäťdesiat je podnik veľký.
+otazka: Kedy podnik nadobúda právnu subjektivitu?
+odpoved: Obchodná spoločnosť zápisom do obchodného registra. Živnostník podniká na základe živnostenského oprávnenia.

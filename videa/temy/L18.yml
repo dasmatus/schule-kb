@@ -1,0 +1,56 @@
+nazov: Sociálno-psychologická próza
+uvod: Vojna je stovky kilometrov ďaleko. Ako môže zničiť dedinu, v ktorej nepadol jediný výstrel?
+sceny:
+  - typ: porovnaj
+    nadpis: Dva romány
+    bod: Živý bič kolektív, Jozef Mak jednotlivec
+    stlpce:
+      - Živý bič
+      - Jozef Mak
+    riadky:
+      - Autor | Milo Urban, 1927 | Jozef Cíger Hronský, 1933
+      - Hrdina | celá dedina Ráztoky | „človek – milión“
+      - Téma | vojna v zázemí | osud chudobného človeka
+    hlas: Téma stojí na dvoch románoch. / Živý bič napísal Milo Urban, Jozefa Maka Jozef Cíger Hronský. / V prvom je hrdinom celá dedina, v druhom jeden obyčajný človek. / Prvý hovorí o vojne v zázemí, druhý o osude chudobného.
+  - typ: dej
+    nadpis: Živý bič
+    bod: Odchod, bieda, zneužitie, zbeh, vzbura
+    body:
+      - Odchod | muži rukujú
+      - Bieda | ženy zastanú ich prácu
+      - Krivda | notár Okolický zneužije Evu
+      - Návrat | Adam Hlavaj zbehne z frontu
+      - Vzbura | dedina sa postaví moci
+    hlas: Vojna si vezme mužov. / Ženy robia za nich a hladujú. / Notár Okolický zneužije Evu Hlavajovú. / Jej muž Adam zbehne z frontu. / A dedina sa napokon proti moci vzbúri.
+  - typ: pojmy
+    nadpis: 'Rozbor: Živý bič'
+    bod: 'Unanimizmus: dedina je jedna duša'
+    polozky:
+      - Názov | živý bič je vojna
+      - Unanimizmus | celá dedina ako jedna duša
+      - Prvá časť | Stratené ruky
+      - Druhá časť | Adam Hlavaj
+    hlas: Živý bič je symbol vojny. / Unanimizmus znamená, že dedina cíti a koná ako jedna duša. / Prvá časť sa volá Stratené ruky, ukazuje, kto chýba. / Druhá Adam Hlavaj, prináša vzburu.
+  - typ: pojmy
+    nadpis: 'Rozbor: Jozef Mak'
+    bod: Fatalizmus, mlčanie, spomalený dej
+    polozky:
+      - Pôvod | nemanželské dieťa
+      - Fatalizmus | osudu sa neubráni
+      - Brat Jano | nenávidí ho
+      - Kompozícia | krátke kapitoly, pomalý dej
+      - Myšlienka | sila je v tom, čo vydrží
+    hlas: Jozef sa narodí ako nemanželské dieťa. / Verí, že osud nezmení. / Nenávidí ho aj vlastný brat. / Dej je spomalený, viac sa mlčí než hovorí. / A jeho sila je v tom, koľko dokáže zniesť.
+  - typ: pojmy
+    nadpis: Literárna teória
+    bod: Lyrizácia, retardácia, polopriama reč
+    polozky:
+      - Lyrizácia | básnické obrazy v próze
+      - Retardácia | zámerné spomalenie deja
+      - Polopriama reč | hlas postavy bez úvodzoviek
+      - Psychologický román | dôležité je vnútro
+    hlas: Lyrizácia prináša do prózy básnické obrazy. / Retardácia dej spomaľuje. / Polopriama reč spojí rozprávača s myšlienkami postavy. / A psychologický román sleduje vnútro človeka.
+otazka: Prečo Hronský hovorí o Jozefovi Makovi ako o človeku – milióne?
+odpoved: Lebo je obyčajný, jeden z množstva. Zastupuje všetkých chudobných ľudí, ktorí trpezlivo znášajú osud.
+hlasy:
+  odpoved: Lebo je obyčajný, jeden z miliónov. Zastupuje všetkých chudobných ľudí, ktorí trpezlivo znášajú osud.

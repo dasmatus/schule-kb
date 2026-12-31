@@ -1,0 +1,57 @@
+nazov: Culture and the Arts
+uvod: The curtain falls, and everybody stands up and claps. What do you call that?
+sceny:
+  - typ: strom
+    nadpis: Branches of art
+    bod: Fine arts, performing arts, literature, music
+    koren: The arts
+    vetvy:
+      - Fine arts | painting; sculpture; photography
+      - Performing arts | theatre; opera; ballet
+      - Literature | novels; poetry
+      - Music | classical; pop; folk
+    hlas: That is a standing ovation. Culture in the narrow sense means the arts. / Fine arts are painting, sculpture and photography. / Performing arts happen on a stage. / Literature means novels and poetry. / And music goes from classical to pop.
+  - typ: porovnaj
+    nadpis: Two meanings of culture
+    bod: Narrow means the arts, broad means a way of life
+    stlpce:
+      - Narrow
+      - Broad
+    riadky:
+      - Meaning | the arts | habits, beliefs, values
+      - Example | a play, a painting | youth culture
+    hlas: Culture has two meanings. / In the narrow sense it is the arts. In the broad sense it is the habits and values people share. / A play belongs to the first one, youth culture to the second.
+  - typ: tok
+    nadpis: A night at the theatre
+    bod: Book, cloakroom, seat, play, applause
+    kroky:
+      - Book | tickets in advance
+      - Cloakroom | leave your coat
+      - Seat | an attendant shows you
+      - Performance | the audience is quiet
+      - Applause | the curtain falls
+    hlas: Describe a visit step by step. You book tickets in advance. / You leave your coat in the cloakroom. / An attendant shows you to your seat. / During the performance the audience is quiet. / And at the end people applaud while the curtain falls.
+  - typ: porovnaj
+    nadpis: Cinema or theatre
+    bod: Cinema is relaxed, theatre is live
+    stlpce:
+      - Cinema
+      - Theatre
+    riadky:
+      - Atmosphere | relaxed | special, live
+      - Clothes | casual | smart
+      - Choice | very wide | smaller
+      - Tickets | online, last minute | book early
+    hlas: You will probably compare the two. / The cinema is relaxed, the theatre is live. / You can wear anything to the cinema, but people dress up for a play. / There are more films to choose from. / And theatre tickets should be booked early.
+  - typ: pojmy
+    nadpis: Words for your opinion
+    bod: gripping, moving, overrated
+    polozky:
+      - gripping | strhujúci
+      - moving | dojímavý
+      - thought-provoking | podnetný
+      - overrated | preceňovaný
+      - brilliantly directed | výborne režírovaný
+    hlas: Do not just say it was good. A film can be gripping. / It can be moving. / It can be thought-provoking. / It can also be overrated. / Or you can say it was brilliantly directed.
+otazka: How is cultural life different in a village?
+odpoved: The choice is limited. There is often only a community centre, so people travel to the nearest city for a play or a concert.

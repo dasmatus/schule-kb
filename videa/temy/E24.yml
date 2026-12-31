@@ -1,0 +1,55 @@
+nazov: Bankové operácie – aktívne a pasívne
+uvod: Uložíš si peniaze v banke. Kto je teraz komu dlžný?
+sceny:
+  - typ: porovnaj
+    nadpis: Pasívne a aktívne
+    bod: Vklad je pasívna, úver aktívna operácia
+    stlpce:
+      - Pasívne
+      - Aktívne
+    riadky:
+      - Banka je | dlžník | veriteľ
+      - Čo robí | prijíma peniaze | požičiava ich
+      - Úrok | náklad | výnos
+      - Príklad | vklad | úver
+    hlas: Dlžná je banka tebe. / Pri pasívnych operáciách je dlžníkom, pri aktívnych veriteľom. / Peniaze najprv prijme, potom ich požičia. / Úrok z vkladu platí, úrok z úveru dostáva. / Príkladom je vklad a úver.
+  - typ: pojmy
+    nadpis: Tri druhy vkladov
+    bod: Na požiadanie, úsporné, termínované
+    polozky:
+      - Na požiadanie | bežný účet, vyberiem kedykoľvek
+      - Úsporné | sporenie, vyšší úrok
+      - Termínované | nevyberiem do konca lehoty
+    hlas: Vklad na požiadanie vyberieš kedykoľvek, ale úrok je najnižší. / Úsporný slúži na dlhšie sporenie. / Pri termínovanom na peniaze do dohodnutého dňa nesiahaš, inak zaplatíš sankciu.
+  - typ: pojmy
+    nadpis: Krátkodobé úvery
+    bod: Kontokorentný, eskontný, lombardný, faktoringový
+    polozky:
+      - Kontokorentný | účet môžem mať v mínuse
+      - Eskontný | banka kúpi zmenku
+      - Lombardný | zálohou je hnuteľná vec
+      - Ručiteľský | ručí niekto iný
+      - Faktoringový | banka kúpi pohľadávku
+    hlas: Kontokorentný úver dovolí ísť na účte do mínusu. / Pri eskontnom banka odkúpi zmenku. / Pri lombardnom zakladám hnuteľnú vec. / Za ručiteľský ručí tretia osoba. / A pri faktoringovom banka odkúpi pohľadávku.
+  - typ: vypocet
+    nadpis: Úrok na tri mesiace
+    bod: 'Úrok = istina · sadzba · mesiace : 12'
+    riadky:
+      - Istina | 5 000 €
+      - Sadzba | 8 % ročne
+      - 'Úrok | 5 000 · 0,08 · 3 : 12 = 100 €'
+      - Vrátim | 5 000 + 100 = 5 100 €
+    hlas: Firma si požičia päťtisíc eur na tri mesiace. / Modelová sadzba je osem percent ročne. / Štvrtina ročného úroku je sto eur. / Vráti teda päťtisícsto.
+  - typ: vztahy
+    nadpis: Ako banka zarába
+    bod: 'Zisk banky: úrok z úverov mínus úrok z vkladov'
+    uzly:
+      - Vkladateľ | má voľné peniaze
+      - Banka | sprostredkuje
+      - Dlžník | potrebuje peniaze
+    hrany:
+      - Vkladateľ > Banka | vklad
+      - Banka > Dlžník | úver
+    hlas: Vkladateľ má peniaze, banka ich sprostredkuje a dlžník ich potrebuje. / Vkladateľovi platí nižší úrok. / Od dlžníka pýta vyšší a z rozdielu má zisk.
+otazka: Čo je hypotekárny úver?
+odpoved: Dlhodobý úver na bývanie alebo inú nehnuteľnosť. Je zabezpečený záložným právom, takže pri nesplácaní môže banka nehnuteľnosť predať.

@@ -1,0 +1,53 @@
+uvod: Výrobca počítačov potrebuje linku za 20 000 €. Odkiaľ vezme peniaze a kedy sa mu vrátia?
+sceny:
+  - typ: porovnaj
+    nadpis: Dva pohľady na zdroje
+    bod: Vlastné a cudzie, interné a externé
+    stlpce:
+      - Interné
+      - Externé
+    riadky:
+      - Vlastné | zisk, odpisy | vklady vlastníkov
+      - Cudzie | rezervy | úvery, dotácie, záväzky
+    hlas: Finančné zdroje triedim podľa dvoch otázok, čie sú a odkiaľ prišli. / Vlastné a interné sú zisk a odpisy, vlastné a externé vklady vlastníkov. / Cudzie zdroje sú najmä úvery a záväzky.
+  - typ: pojmy
+    nadpis: Externé zdroje
+    bod: Úver, dotácia, lízing, faktoring, forfaiting
+    polozky:
+      - Úver | musím ho vrátiť s úrokom
+      - Dotácia | nevracia sa, máva účel
+      - Lízing | prenájom za splátky
+      - Faktoring | predám krátkodobú pohľadávku
+      - Forfaiting | predám dlhodobejšiu, bez spätného postihu
+    hlas: Úver treba vrátiť. / Dotácia sa nevracia, ale býva na konkrétny účel. / Lízing je prenájom majetku za splátky. / Faktoring znamená, že predám faktúru skôr, ako je splatná. / Forfaiting to isté pri dlhších pohľadávkach a bez postihu.
+  - typ: vypocet
+    nadpis: Oplatí sa nová linka?
+    bod: 'Návratnosť = náklady : ročný čistý zisk'
+    riadky:
+      - Investícia | 20 000 €
+      - Čistý zisk za rok | 5 000 €
+      - 'Výnosnosť | 5 000 : 20 000 = 25 % ročne'
+      - 'Návratnosť | 20 000 : 5 000 = 4 roky'
+    hlas: Linka stojí dvadsaťtisíc eur. / Ročne prinesie päťtisíc čistého zisku. / Výnosnosť je teda dvadsaťpäť percent. / A investícia sa vráti za štyri roky.
+  - typ: pojmy
+    nadpis: Čo robí finančný manažér
+    bod: Financovanie, plánovanie, investovanie, analýza
+    polozky:
+      - Financovanie | získa kapitál
+      - Finančné plánovanie | určí ciele a kroky k nim
+      - Investovanie | rozhodne, kam peniaze vložiť
+      - Finančná analýza | sleduje likviditu a rentabilitu
+    hlas: Finančný manažér má štyri oblasti. Zháňa kapitál. / Plánuje. / Rozhoduje o investíciách. / A sleduje, či je firma schopná platiť a či zarába.
+  - typ: tok
+    nadpis: Ako linku zaplatí
+    bod: Dlhodobý majetok kryť dlhodobým kapitálom
+    kroky:
+      - Vlastný zisk | nerozdelený z minulých rokov
+      - Odpisy | náklad, ale nie výdavok
+      - Zvyšok | dlhodobý úver alebo lízing
+      - Hotovosť | faktúry vyplatí faktoring
+    hlas: Riešenie môže vyzerať takto. Časť zaplatí zo zisku. / Časť z odpisov, lebo tie sú nákladom, no peniaze z firmy neodchádzajú. / Na zvyšok si vezme dlhodobý úver alebo lízing. / A ak mu chýba hotovosť, pomôže faktoring.
+otazka: Čo je samofinancovanie?
+odpoved: Financovanie z interných zdrojov, ktoré si podnik vytvoril vlastnou činnosťou, najmä zo zisku po zdanení a z odpisov.
+hlasy:
+  uvod: Výrobca počítačov potrebuje linku za dvadsaťtisíc eur. Odkiaľ vezme peniaze a kedy sa mu vrátia?

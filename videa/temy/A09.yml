@@ -1,0 +1,54 @@
+nazov: Jobs and Employment
+uvod: The interviewer smiles and says, do you have any questions for us? What do you ask?
+sceny:
+  - typ: tok
+    nadpis: From advert to contract
+    bod: Advert, CV, cover letter, interview, contract
+    kroky:
+      - Advert | find a job vacancy
+      - CV | education, experience, skills
+      - Cover letter | why you want the job
+      - Interview | arrive on time
+      - Contract | permanent or temporary
+    hlas: Getting a job has five steps. You find a vacancy in an advertisement. / You write a CV with your education, experience and skills. / In the cover letter you explain why you want the job. / Then comes the interview. / And finally you sign a contract.
+  - typ: porovnaj
+    nadpis: Manual and intellectual work
+    bod: Hands or head, some jobs need both
+    stlpce:
+      - Manual
+      - Intellectual
+    riadky:
+      - Uses | hands, strength | knowledge
+      - Examples | plumber, bricklayer | lawyer, engineer
+      - Both | nurse | firefighter
+    hlas: Jobs are usually divided into two groups. / Manual work uses your hands, intellectual work your knowledge. / A plumber works with his hands, a lawyer with his head. / And some jobs, such as a nurse or a firefighter, need both.
+  - typ: pojmy
+    nadpis: Questions at the interview
+    bod: Hours, salary, duties, start
+    polozky:
+      - working hours | pracovný čas
+      - salary | mesačný plat
+      - duties | náplň práce
+      - probation period | skúšobná doba
+    hlas: So, what do you ask? What are the working hours? / What is the salary? / What would my duties be? / And how long is the probation period?
+  - typ: porovnaj
+    nadpis: Two pairs you mustn't mix up
+    bod: Employer gives, employee gets
+    stlpce:
+      - First
+      - Second
+    riadky:
+      - Who | employer, gives work | employee, does the work
+      - Money | salary, per month | wages, per hour
+    hlas: Two pairs are easy to mix up. / An employer gives work, an employee does it. / A salary is paid by the month, wages usually by the hour or week.
+  - typ: pojmy
+    nadpis: Losing a job
+    bod: quit, be fired, be made redundant
+    polozky:
+      - quit | odísť sám
+      - be fired | dostať výpoveď za chybu
+      - be made redundant | byť prepustený, lebo miesto zaniklo
+      - be unemployed | byť nezamestnaný
+    hlas: People lose jobs in different ways. If you quit, it is your decision. / If you are fired, you did something wrong. / If you are made redundant, your job no longer exists. / In all three cases you may be unemployed for a while.
+otazka: Why do people work? Is money the only reason?
+odpoved: Money is important, but people also want to use their talent, meet others and feel useful.

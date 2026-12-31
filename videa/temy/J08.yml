@@ -1,0 +1,54 @@
+uvod: Pozveš celú triedu a príde polovica. Čo v pozvánke chýbalo?
+sceny:
+  - typ: pojmy
+    nadpis: Otázky, na ktoré odpoviem
+    bod: Kto, čo, kde, kedy, ako
+    polozky:
+      - Čo | športový deň
+      - Kto | žiaci 1. až 4. ročníka
+      - Kde | telocvičňa školy
+      - Kedy | piatok 12. septembra, 9.00
+      - Ako | so športovým oblečením
+    hlas: Informačný text musí odpovedať na päť otázok. Čo sa koná, napríklad športový deň. / Pre koho. / Kde. / Kedy, teda deň aj hodina. / A ako, čiže čo si majú priniesť.
+  - typ: pojmy
+    nadpis: Hlavné znaky
+    bod: Objektívny, presný, stručný, aktuálny
+    polozky:
+      - Objektívnosť | bez hodnotenia
+      - Presnosť | dátumy, mená, čísla
+      - Stručnosť | iba nevyhnutné
+      - Aktuálnosť | viaže sa na čas
+      - Overiteľnosť | údaj viem skontrolovať
+    hlas: Text nehodnotí. / Uvádza presné údaje. / Je stručný. / Aktuálny. / A každý údaj sa dá overiť.
+  - typ: strom
+    nadpis: Útvary
+    bod: Správa, oznam, pozvánka, inzerát, zápisnica
+    koren: Informačný postup
+    vetvy:
+      - O tom, čo bolo | správa; zápisnica; tlačová správa
+      - O tom, čo bude | oznam; pozvánka; plagát
+      - Ponuka a dopyt | inzerát
+    hlas: Útvary si rozdeľ podľa času. / O tom, čo bolo, informuje správa a zápisnica. / Na to, čo bude, upozorní oznam, pozvánka a plagát. / Ponuku či dopyt má inzerát.
+  - typ: veta
+    nadpis: Neosobné vyjadrenie
+    bod: Čo sa koná je dôležitejšie než kto to hovorí
+    slova:
+      - Športový deň | téma
+      - sa uskutoční | zvratný tvar
+      - v piatok o 9.00 | presný čas
+      - v telocvični. | miesto
+    pod: 'Nie: „Dúfam, že prídete na super akciu!“'
+    hlas: Všimni si jazyk. Na začiatku je téma. / Sa uskutoční je neosobný tvar. / Nasleduje presný čas. / A miesto. / Slová ako super akcia do informácie nepatria.
+  - typ: porovnaj
+    nadpis: Informačný a výkladový
+    bod: Informačný oznámi, výkladový vysvetlí
+    stlpce:
+      - Informačný
+      - Výkladový
+    riadky:
+      - Čo robí | oznámi fakt | vysvetlí príčiny
+      - Otázka | čo, kde, kedy | prečo
+      - Príklad | „Prší od rána.“ | ako vzniká dážď
+    hlas: Nepleť si ho s výkladom. / Informačný postup fakt iba oznámi, výkladový ho vysvetlí. / Jeden odpovedá na čo a kedy, druhý na prečo. / Jeden povie, že prší, druhý, ako dážď vzniká.
+otazka: Prečo sa v informačných textoch používa trpný rod?
+odpoved: Dôležitý je fakt, nie autor ani pôvodca deja. „Bolo oznámené“ pôsobí neosobne a objektívne.

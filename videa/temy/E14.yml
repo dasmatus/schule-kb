@@ -1,0 +1,57 @@
+uvod: Procesory do počítačov vyrábajú prakticky iba dve firmy. Je to ešte konkurencia?
+sceny:
+  - typ: vztahy
+    nadpis: Kto sa stretáva na trhu
+    bod: 'Trhové subjekty: domácnosť, podnik, štát'
+    uzly:
+      - Domácnosť | kupuje tovar
+      - Podnik | vyrába
+      - Štát | určuje pravidlá
+    hrany:
+      - Domácnosť > Podnik | pracovná sila
+      - Podnik > Domácnosť | tovary a služby
+      - Štát > Podnik | zákony
+      - Štát > Domácnosť | rieši nezamestnanosť
+    hlas: Na trhu sú tri subjekty. / Domácnosť ponúka podniku prácu. / Podnik jej predáva tovary a služby. / Štát prijíma zákony, ktoré platia pre podniky. / A rieši dôsledky, napríklad nezamestnanosť.
+  - typ: pojmy
+    nadpis: Kto s kým súperí
+    bod: 'Konkurencia: dopyt s ponukou, na strane dopytu, na strane ponuky'
+    polozky:
+      - Dopyt a ponuka | kupujúci chce lacno, výrobca draho
+      - Na strane dopytu | súperia kupujúci, tovaru je málo
+      - Na strane ponuky | súperia výrobcovia, tovaru je veľa
+    hlas: Súperiť môže každý s každým. Kupujúci chce lacno, výrobca predať draho. / Keď je tovaru málo, súperia medzi sebou kupujúci. / Keď ho je priveľa, súperia výrobcovia.
+  - typ: porovnaj
+    nadpis: Cenová a necenová konkurencia
+    bod: 'Cenová: zníži cenu. Necenová: kvalita, servis, reklama'
+    stlpce:
+      - Cenová
+      - Necenová
+    riadky:
+      - Čím láka | nižšou cenou | kvalitou, dizajnom, servisom
+      - Čo to stojí | časť zisku, dočasne | investície do výrobku a reklamy
+    hlas: Zákazníka možno získať dvoma cestami. / Nižšou cenou, alebo niečím iným, kvalitou či servisom. / Pri prvej sa výrobca vzdá časti zisku, pri druhej investuje do výrobku a reklamy.
+  - typ: porovnaj
+    nadpis: Typy trhu
+    bod: Dokonalá, monopolistická, oligopol, monopol
+    stlpce:
+      - Koľko výrobcov
+      - Príklad
+    riadky:
+      - Dokonalá | veľa, nikto neovplyvní cenu | iba teória
+      - Monopolistická | veľa, výrobky sa líšia | jogurty
+      - Oligopol | niekoľko veľkých | autá, procesory
+      - Monopol | jediný, určuje cenu | dodávateľ plynu
+    hlas: Podľa počtu výrobcov sú štyri typy. / Dokonalá konkurencia existuje iba v teórii. / Monopolistická má veľa výrobcov a rôzne výrobky. / Oligopol iba niekoľko veľkých. / A monopol jediného, ktorý si určí cenu.
+  - typ: tok
+    nadpis: Prečo zdraželi grafické karty
+    bod: Dopyt nad ponukou cenu zdvihne, prebytok ju zníži
+    kroky:
+      - Dopyt prudko stúpne | nedostatok čipov
+      - Kariet je málo | kupujúci súperia
+      - Cena rastie | až po rovnováhu
+      - Výroba sa zvýši | ponuka dobehne dopyt
+      - Cena klesá | súperia výrobcovia
+    hlas: Ukážme si to na grafických kartách. Dopyt prudko stúpol. / Kariet bolo málo. / Cena preto rástla. / Výrobcovia pridali výrobu. / A keď ponuka dopyt prevýšila, cena klesla.
+otazka: Prečo je trh s procesormi oligopol?
+odpoved: Pôsobí na ňom iba pár veľkých výrobcov, najmä Intel a AMD. Vývoj a výroba stoja toľko, že nový konkurent sa na trh ťažko dostane.

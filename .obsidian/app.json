@@ -9,6 +9,7 @@
   "userIgnoreFilters": [
     "www/",
     "site/",
+    "videa/",
     "90 Prílohy/_index.json"
   ]
 }

@@ -1,0 +1,57 @@
+uvod: Hovoríš „dup“, ale píšeš „dub“. Prečo?
+sceny:
+  - typ: porovnaj
+    nadpis: Štyri princípy pravopisu
+    bod: Fonematický, morfologický, etymologický, gramatický
+    stlpce:
+      - Pravidlo
+      - Príklad
+    riadky:
+      - Fonematický | píšem, ako počujem | dom, les
+      - Morfologický | koreň ostáva rovnaký | dub, duba
+      - Etymologický | podľa pôvodu | vír a výr
+      - Gramatický | podľa rodu a životnosti | pekní chlapci
+    hlas: 'Pravopis stojí na štyroch princípoch. / Fonematický: píšem, ako počujem. / Morfologický: koreň píšem rovnako, preto dub, lebo je duba. / Etymologický: ypsilon sa píše podľa pôvodu. / A gramatický: koncovka ukazuje rod.'
+  - typ: porovnaj
+    nadpis: Vír a výr
+    bod: Rovnaká výslovnosť, iný význam
+    stlpce:
+      - Mäkké í
+      - Ypsilon
+    riadky:
+      - Slovo | vír | výr
+      - Význam | krúživý prúd vody | druh sovy
+      - Výslovnosť | rovnaká | rovnaká
+    hlas: Etymologický princíp vidíš na tejto dvojici. / Vír s mäkkým í, výr s ypsilonom. / Prvý je vo vode, druhý lieta v noci. / Vyslovujú sa rovnako, rozlíši ich iba písmo.
+  - typ: porovnaj
+    nadpis: Koncovky -í a -é
+    bod: Životný mužský rod má -í, ostatné -é
+    stlpce:
+      - Tvar
+      - Rod
+    riadky:
+      - vysokí chlapci | -í | mužský životný
+      - vysoké stromy | -é | mužský neživotný
+      - vysoké dievčatá | -é | stredný
+    hlas: Gramatický princíp ukazuje koncovka. / Vysokí chlapci majú mäkké í, lebo sú mužský životný rod. / Vysoké stromy sú neživotné, preto é. / A vysoké dievčatá tiež.
+  - typ: pojmy
+    nadpis: Rytmické krátenie
+    bod: Dve dlhé slabiky za sebou nebývajú
+    polozky:
+      - pekný, pekných | prvá slabika je krátka
+      - múdry, múdrych | prvá je dlhá, druhá sa skráti
+      - Výnimky | napríklad vtáčí, prútie
+    hlas: V slovenčine sa po dlhej slabike ďalšia skracuje. Pekných má ypsilon s dĺžňom. / Múdrych už nie, lebo dlhá je prvá slabika. / Pravidlo má aj výnimky, napríklad vtáčí.
+  - typ: pojmy
+    nadpis: Kde vznikajú chyby
+    bod: i/y, veľké písmená, čiarky, spodobovanie
+    polozky:
+      - i / y | po b, m, p, r, s, v, z, f
+      - Veľké písmená | mená, inštitúcie, sviatky
+      - Čiarka | súvetie, oslovenie, vsuvka
+      - Spodobovanie | počujem ho, ale nepíšem
+    hlas: Najviac chýb je v i a ypsilone po obojakých spoluhláskach. / Vo veľkých písmenách. / V čiarkach v súvetí a pri oslovení. / A v spodobovaní, ktoré počuť, ale nepíše sa.
+otazka: Čím sa líši ortografia od ortoepie?
+odpoved: Ortografia určuje správny zápis, kodifikujú ju Pravidlá slovenského pravopisu. Ortoepia určuje správnu výslovnosť.
+hlasy:
+  uvod: Hovoríš dup, ale píšeš dub. Prečo?

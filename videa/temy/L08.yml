@@ -1,0 +1,61 @@
+nazov: Svetový romantizmus
+uvod: Daroval si cudzincovi kožuch. O pár mesiacov ti ten človek drží v rukách život. Čo spraví?
+sceny:
+  - typ: porovnaj
+    nadpis: Klasicizmus a romantizmus
+    bod: Rozum a pravidlá, potom cit a sloboda
+    stlpce:
+      - Klasicizmus
+      - Romantizmus
+    riadky:
+      - Prednosť | rozum | cit a fantázia
+      - Tvorba | pravidlá | sloboda
+      - Vzor | antika | ľud, história, exotika
+      - Hrdina | typ | výnimočný jedinec
+    hlas: Romantizmus je opakom klasicizmu. / Rozum vystriedal cit. / Pravidlá sloboda. / Antiku ľudová tvorba, vlastná história a exotika. / A typ nahradil výnimočný, osamelý jedinec.
+  - typ: porovnaj
+    nadpis: Autori a diela
+    bod: Byron, Hugo, Poe, Puškin
+    stlpce:
+      - Dielo
+      - Čím je známe
+    riadky:
+      - Byron | Childe Haroldova púť | sklamaný pútnik
+      - Hugo | Chrám Matky Božej v Paríži | krása a škaredosť
+      - Poe | Vraždy v ulici Morgue, Havran | detektívka, hrôza
+      - Puškin | Kapitánova dcéra | historický román
+    hlas: Štyria autori. / Byron vytvoril sklamaného pútnika Harolda. / Hugo postavil vedľa seba škaredého Quasimoda a krásnu Esmeraldu. / Poe založil detektívku a modernú hrôzu. / A Puškin napísal Kapitánovu dcéru.
+  - typ: vztahy
+    nadpis: 'Kapitánova dcéra: postavy'
+    bod: Griňov verný, Švabrin zradca, Pugačov vďačný
+    uzly:
+      - Griňov | mladý dôstojník
+      - Máša | kapitánova dcéra
+      - Švabrin | rival, zradca
+      - Pugačov | vodca vzbury
+    hrany:
+      - Griňov > Máša | ľúbi ju
+      - Griňov > Švabrin | súperi
+      - Griňov > Pugačov | daroval mu kožuch
+    hlas: Hlavným hrdinom je dôstojník Griňov. / Zaľúbi sa do Máše, dcéry veliteľa pevnosti. / Jeho súper Švabrin prejde k vzbúrencom. / A cudzinec, ktorému kedysi daroval kožuch, je Pugačov, vodca povstania.
+  - typ: dej
+    nadpis: Dej
+    bod: Služba, láska, vzbura, milosť, záchrana
+    body:
+      - Cesta | daruje kožuch pocestnému
+      - Pevnosť | zaľúbi sa do Máše
+      - Vzbura | Pugačov dobyje pevnosť
+      - Milosť | Griňova ušetrí
+      - Koniec | zachráni Mášu
+    hlas: Griňov cestou daruje kožuch neznámemu. / V pevnosti spozná Mášu. / Pugačov pevnosť dobyje a dôstojníkov popravuje. / Griňova však spozná a ušetrí. / A ten napokon zachráni aj Mášu.
+  - typ: pojmy
+    nadpis: Literárna teória
+    bod: Poéma, grotesknosť, byronský hrdina, retrospektíva
+    polozky:
+      - Lyricko-epická skladba | dej a city spolu
+      - Grotesknosť | vznešené vedľa škaredého
+      - Byronský hrdina | osamelý, vzdorný
+      - Retrospektíva | starý Griňov spomína
+    hlas: Pojmy. Lyricko-epická skladba spája dej a city. / Grotesknosť, podľa Huga, kladie škaredé vedľa vznešeného. / Byronský hrdina je osamelý a vzdoruje svetu. / A Kapitánova dcéra je spomienka, čiže retrospektíva v ich-forme.
+otazka: Aká je hlavná myšlienka Kapitánovej dcéry?
+odpoved: Česť, vernosť slovu a ľudskosť obstoja aj v čase vzbury. Dobrý skutok sa Griňovovi vráti a ani Pugačov nie je iba zlý.

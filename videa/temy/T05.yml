@@ -1,0 +1,77 @@
+uvod: Kremík sám vedie zle. Prečo je potom v každom čipe?
+sceny:
+  - typ: porovnaj
+    nadpis: Vodič, polovodič, izolant
+    bod: Vodivosť polovodiča riadi teplota, svetlo a prímesi
+    stlpce:
+      - Vodič
+      - Polovodič
+      - Izolant
+    riadky:
+      - Voľné náboje | veľa | podľa podmienok | skoro žiadne
+      - Príklad | kovy | kremík, germánium | sklo, plast
+    hlas: Materiály delíme podľa vodivosti. / Vodič má voľných nábojov veľa, izolant skoro žiadne a polovodič podľa podmienok. / Vodiče sú kovy, polovodiče kremík a germánium, izolanty sklo a plasty.
+  - typ: porovnaj
+    nadpis: Typ N a typ P
+    bod: N má navyše elektróny, P má navyše diery
+    stlpce:
+      - Typ N
+      - Typ P
+    riadky:
+      - Prímes | donor s 5 elektrónmi | akceptor s 3 elektrónmi
+      - Príklad prímesi | fosfor, arzén | bór, gálium
+      - Väčšinové nosiče | elektróny | diery
+    hlas: Vodivosť zmením prímesou. / Pre typ N pridám prvok s piatimi valenčnými elektrónmi, pre typ P s tromi. / Napríklad fosfor alebo bór. / V type N preto prúd vedú najmä elektróny, v type P diery.
+  - typ: graf
+    nadpis: PN priechod a prahové napätie
+    bod: Kremíková dióda sa otvára pri 0,6 – 0,7 V
+    x: napätie na dióde
+    y: prúd
+    krivky:
+      - meno: Prúd kremíkovou diódou
+        body:
+          - - 0.0
+            - 6.0
+          - - 25.0
+            - 6.0
+          - - 45.0
+            - 7.0
+          - - 55.0
+            - 10.0
+          - - 62.0
+            - 22.0
+          - - 67.0
+            - 45.0
+          - - 71.0
+            - 90.0
+    znacky:
+      - x: 45.0
+        y: 7.0
+        text: do prahového napätia skoro nič netečie
+      - x: 62.0
+        y: 22.0
+        text: nad 0,6 – 0,7 V prúd prudko rastie
+    hlas: Keď N a P spojím, vznikne dióda. / Do prahového napätia cez ňu skoro nič netečie. / Nad ním prúd prudko rastie. Pri kremíku je to okolo nula celá sedem voltu.
+  - typ: tok
+    nadpis: Zo striedavého jednosmerné
+    bod: 'Zdroj: transformátor, usmerňovač, kondenzátor, stabilizátor'
+    kroky:
+      - Transformátor | zníži napätie
+      - Usmerňovač | Graetzov mostík, štyri diódy
+      - Kondenzátor | vyhladí zvlnenie
+      - Stabilizátor | drží stále napätie
+    hlas: Takto funguje sieťový zdroj. / Transformátor zníži napätie. / Usmerňovač zo štyroch diód otočí záporné polvlny. / Kondenzátor vyhladí zvlnenie. / A stabilizátor udrží stále napätie.
+  - typ: pojmy
+    nadpis: Tyristor, triak, tranzistor
+    bod: Tyristor a triak spínajú, tranzistor aj zosilňuje
+    polozky:
+      - Tyristor | otvorí ho impulz na hradle, zavrie sa až pri poklese prúdu
+      - Triak | to isté, ale v oboch smeroch, pre striedavý prúd
+      - Bipolárny tranzistor | malý prúd bázy riadi veľký prúd kolektora
+      - MOSFET | kanál riadi napätie na hradle
+    hlas: Ďalšie súčiastky prúd spínajú. / Tyristor otvorí impulz a zavrie sa, až keď prúd klesne. / Triak robí to isté v oboch smeroch. / Bipolárny tranzistor riadi veľký prúd malým prúdom bázy. / A MOSFET sa riadi napätím na hradle.
+otazka: Aké zvlnenie má jednocestný a aké mostíkový usmerňovač pri sieti 50 Hz?
+odpoved: Jednocestný 50 Hz, lebo prepustí iba jednu polvlnu. Mostíkový 100 Hz, lebo využije obe.
+hlasy:
+  otazka: Aké zvlnenie má jednocestný a aké mostíkový usmerňovač pri sieti päťdesiat hertzov?
+  odpoved: Jednocestný päťdesiat hertzov, lebo prepustí iba jednu polvlnu. Mostíkový sto hertzov, lebo využije obe.

@@ -1,0 +1,67 @@
+uvod: Prečo Math.Sqrt zavoláš bez objektu, ale objekt.meranie() nie?
+sceny:
+  - typ: kod
+    nadpis: Funkcia s parametrami
+    bod: 'Funkcia: návratový typ, názov, parametre, return'
+    kod: |
+      static int Sucet(int a, int b)
+      {
+        return a + b;
+      }
+
+      int x = Sucet(2, 3);
+    vysvetli:
+      - 1 | typ výsledku, názov a parametre
+      - 3 | return odovzdá výsledok volajúcemu
+      - 6 | 2 a 3 sú argumenty
+    hlas: Funkcia má hlavičku a telo. / V hlavičke je typ výsledku, názov a parametre. / Return výsledok vráti. / Pri volaní dosadím argumenty, tu dva a tri.
+  - typ: porovnaj
+    nadpis: Ako sa odovzdá parameter
+    bod: Hodnotou ide kópia, cez ref a out originál
+    stlpce:
+      - Čo metóda dostane
+      - Zmení sa originál
+    riadky:
+      - Hodnotou | kópiu | nie
+      - ref | premennú volajúceho | áno
+      - out | miesto na ďalší výsledok | áno
+    hlas: Záleží aj na tom, ako parameter odovzdám. / Hodnotou dostane metóda iba kópiu, originál sa nezmení. / Cez ref pracuje priamo s mojou premennou. / A cez out vráti ďalší výsledok.
+  - typ: kod
+    nadpis: Preťažovanie
+    bod: 'Preťaženie: rovnaký názov, iné parametre'
+    kod: |
+      int Sucet(int a, int b)
+      double Sucet(double a, double b)
+      int Sucet(int a, int b, int c)
+    vysvetli:
+      - 2 | líši sa typ parametrov
+      - 3 | líši sa ich počet
+      - 1 | samotný návratový typ na rozlíšenie nestačí
+    hlas: Preťaženie znamená jeden názov a viac verzií. / Druhá sa líši typom parametrov. / Tretia ich počtom. / Iba iný návratový typ by nestačil.
+  - typ: porovnaj
+    nadpis: Statická a inštančná metóda
+    bod: Statická patrí triede, inštančná objektu
+    stlpce:
+      - Statická
+      - Inštančná
+    riadky:
+      - Patrí | triede | konkrétnemu objektu
+      - Volanie | Math.Sqrt(9) | objekt.meranie()
+      - this | nemá | má
+      - Údaje | jedna spoločná kópia | každý objekt vlastné
+    hlas: Metóda môže patriť triede alebo objektu. / Statická patrí triede. / Preto ju volám cez názov triedy, napríklad Math Sqrt. / Nemá referenciu this. / A jej údaje sú spoločné, kým každý objekt má vlastné.
+  - typ: tok
+    nadpis: Ako OSPF nájde cestu
+    bod: 'OSPF: link-state, Dijkstra, cost, area 0'
+    kroky:
+      - Susedia | routery sa spoznajú
+      - Stav liniek | vymenia si ho medzi sebou
+      - Databáza topológie | celá mapa oblasti
+      - Dijkstra | spočíta cesty
+      - Najnižší cost | cesta ide do smerovacej tabuľky
+    hlas: Zo sietí sem patrí OSPF. Routery najprv spoznajú susedov. / Vymenia si stav svojich liniek. / Každý si z toho poskladá mapu oblasti. / Dijkstrov algoritmus v nej spočíta cesty. / A tá s najnižšou cenou ide do smerovacej tabuľky.
+otazka: Aký je rozdiel medzi parametrom a argumentom?
+odpoved: Parameter je premenná v hlavičke metódy, napríklad int a. Argument je konkrétna hodnota pri volaní, napríklad 2.
+hlasy:
+  uvod: Prečo odmocninu zavoláš bez objektu, ale meranie nie?
+  odpoved: Parameter je premenná v hlavičke metódy. Argument je konkrétna hodnota pri volaní, napríklad dva.

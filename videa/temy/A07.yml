@@ -1,0 +1,55 @@
+nazov: Health Care
+uvod: You wake up hot, weak and aching. Is it a cold or the flu?
+sceny:
+  - typ: porovnaj
+    nadpis: A cold or the flu
+    bod: Flu means fever and aching
+    stlpce:
+      - A cold
+      - The flu
+    riadky:
+      - Temperature | normal or slightly up | high
+      - Body | sore throat, runny nose | everything aches
+      - What to do | tea and rest | see a doctor, stay in bed
+    hlas: It is probably the flu. / With a cold your temperature is almost normal, with the flu it is high. / A cold gives you a sore throat and a runny nose, the flu makes your whole body ache. / For a cold, tea and rest are enough. With the flu, see a doctor.
+  - typ: tok
+    nadpis: At the doctor's
+    bod: Appointment, symptoms, examination, prescription, chemist's
+    kroky:
+      - Appointment | bring your insurance card
+      - Symptoms | I have a sore throat.
+      - Examination | throat, breathing, blood pressure
+      - Prescription | the doctor prescribes medicine
+      - Chemist's | collect the medicine
+    hlas: A visit has five steps. Make an appointment and bring your insurance card. / Describe your symptoms. / The doctor examines you. / Then he or she prescribes some medicine. / And you collect it at the chemist's.
+  - typ: strom
+    nadpis: Groups of illnesses
+    bod: Common, civilisation, serious, contagious
+    koren: Illnesses
+    vetvy:
+      - Common | cold; flu; tonsillitis
+      - Civilisation | allergy; diabetes; high blood pressure
+      - Serious | cancer; heart attack; stroke
+      - Contagious | measles; chicken pox
+    hlas: Sort illnesses into groups. / Common ones, such as a cold. / Civilisation diseases, such as allergies and diabetes. / Serious ones, such as cancer or a heart attack. / And contagious ones, such as measles.
+  - typ: pojmy
+    nadpis: Doctors
+    bod: GP, paediatrician, surgeon, dentist
+    polozky:
+      - general practitioner, GP | všeobecný lekár
+      - paediatrician | detský lekár
+      - surgeon | chirurg
+      - dermatologist | kožný lekár
+      - dentist | zubár
+    hlas: Who helps you? A general practitioner, or GP. / Children see a paediatrician. / A surgeon operates. / A dermatologist treats your skin. / And a dentist looks after your teeth.
+  - typ: pojmy
+    nadpis: Stay healthy
+    bod: Food, exercise, sleep, no stress
+    polozky:
+      - Food | regular and fresh
+      - Exercise | every day a little
+      - Sleep | enough of it
+      - Stress | find time to relax
+    hlas: Prevention is better than treatment. Eat fresh food. / Move every day. / Get enough sleep. / And find time to relax.
+otazka: What causes civilisation diseases?
+odpoved: Stress, too little sleep and exercise, unhealthy food, smoking and a polluted environment.

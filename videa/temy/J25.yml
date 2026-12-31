@@ -1,0 +1,55 @@
+uvod: „Idem domov.“ Kde je podmet?
+sceny:
+  - typ: strom
+    nadpis: Šesť vetných členov
+    bod: 'Hlavné: podmet, prísudok. Ostatné rozvíjajú'
+    koren: Vetné členy
+    vetvy:
+      - Hlavné | podmet; prísudok
+      - Rozvíjacie | predmet; prívlastok; príslovkové určenie; doplnok
+    hlas: Podmet je nevyjadrený, prezradí ho koncovka, idem ja. / Podmet a prísudok sú hlavné vetné členy. / Predmet, prívlastok, príslovkové určenie a doplnok ich rozvíjajú.
+  - typ: veta
+    nadpis: Rozbor vety
+    bod: Pýtaj sa vždy od nadradeného slova
+    slova:
+      - Starý | prívlastok
+      - pastier | podmet
+      - hnal | prísudok
+      - ovce | predmet
+      - pomaly | príslovkové určenie spôsobu
+      - na pasienok. | príslovkové určenie miesta
+    hlas: Aký pastier? Starý, je to prívlastok. / Kto hnal? Pastier, podmet. / Čo robil? Hnal, prísudok. / Koho, čo hnal? Ovce, predmet. / Ako? Pomaly. / Kam? Na pasienok, obe sú príslovkové určenia.
+  - typ: porovnaj
+    nadpis: Prísudok
+    bod: Jednoduchý, zložený, slovesno-menný
+    stlpce:
+      - Z čoho je
+      - Príklad
+    riadky:
+      - Jednoduchý | jedno sloveso | Chlapec beží.
+      - Zložený | chcieť, začať + neurčitok | Chlapec chce bežať.
+      - Slovesno-menný | byť, stať sa + meno | Chlapec je šikovný.
+    hlas: Prísudok má tri podoby. / Jednoduchý je jedno sloveso. / Zložený pridá k neurčitku sloveso chcieť, môcť či začať. / Slovesno-menný spojí sloveso byť s menom.
+  - typ: porovnaj
+    nadpis: Prívlastok
+    bod: Zhodný sa zhoduje v páde, nezhodný nie
+    stlpce:
+      - Zhodný
+      - Nezhodný
+    riadky:
+      - Zhoda | pád, číslo, rod | nemá ju
+      - Príklad | pekný dom | dom otca
+      - Zmením pád | pekného domu | domu otca
+    hlas: Pri prívlastku sleduj zhodu. / Zhodný sa prispôsobí v páde, čísle a rode. / Pekný dom je zhodný, dom otca nezhodný. / Skús zmeniť pád, slovo otca ostane rovnaké.
+  - typ: pojmy
+    nadpis: Čo je doplnok
+    bod: Rozvíja dva členy naraz
+    polozky:
+      - Dieťa bežalo bosé. | bosé je dieťa počas behu
+      - Rozvíja prísudok | ako bežalo?
+      - Rozvíja podmet | aké bolo?
+    hlas: Najťažší je doplnok. Dieťa bežalo bosé. / Slovo bosé rozvíja sloveso, ako bežalo. / A zároveň podmet, aké bolo dieťa.
+otazka: Aký je vzťah medzi podmetom a prísudkom?
+odpoved: Prisudzovací. Tvoria vetný základ a prísudok sa s podmetom zhoduje v osobe a čísle, v minulom čase aj v rode.
+hlasy:
+  uvod: Idem domov. Kde je podmet?

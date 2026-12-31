@@ -1,0 +1,45 @@
+uvod: Firma troch spolužiakov skrachuje s dlhom. Prídu o vlastné autá?
+sceny:
+  - typ: pojmy
+    nadpis: Základné znaky
+    bod: 'S. r. o.: 1 – 50 spoločníkov, imanie od 5 000 €'
+    polozky:
+      - Spoločníci | jeden až päťdesiat
+      - Základné imanie | aspoň 5 000 €
+      - Vklad spoločníka | aspoň 750 €
+      - Splatenie vkladu | najneskôr do piatich rokov
+      - Vznik | zápisom do obchodného registra
+    hlas: Eseročku môže založiť jeden človek, najviac ich je päťdesiat. / Základné imanie je aspoň päťtisíc eur. / Každý vloží najmenej sedemstopäťdesiat. / Splatiť to musí do piatich rokov. / A firma vznikne zápisom do registra.
+  - typ: strom
+    nadpis: Orgány
+    bod: Valné zhromaždenie, konateľ, dozorná rada
+    koren: s. r. o.
+    vetvy:
+      - Valné zhromaždenie | najvyšší orgán; tvoria ho spoločníci
+      - Konateľ | štatutárny orgán; koná navonok
+      - Dozorná rada | kontroluje; ak je zriadená
+    hlas: Firma má tri orgány. / Najvyššie je valné zhromaždenie, tvoria ho spoločníci. / Navonok koná konateľ. / A ak je zriadená dozorná rada, kontroluje ho.
+  - typ: vypocet
+    nadpis: Kto ručí a koľko dostane
+    bod: Podiel na zisku ide podľa splatených vkladov
+    riadky:
+      - Vklady | 2 000 + 1 500 + 1 500 = 5 000 €
+      - 'Podiel spoločníka A | 2 000 : 5 000 = 40 %'
+      - Zisk na rozdelenie | 10 000 €
+      - Spoločník A dostane | 4 000 €
+      - Ručí, ak splatil 1 000 € | do výšky zvyšných 1 000 €
+    hlas: Traja spoločníci vložili spolu päťtisíc. / Prvý má štyridsaťpercentný podiel. / Zisk je desaťtisíc. / Dostane teda štyritisíc. / A ak zo svojho vkladu splatil iba polovicu, ručí za druhú tisícku.
+  - typ: porovnaj
+    nadpis: Výhody a nevýhody
+    bod: Malé ručenie, ale viac administratívy
+    stlpce:
+      - Výhody
+      - Nevýhody
+    riadky:
+      - Peniaze | ručenie iba do nesplateného vkladu | treba základné imanie
+      - Založenie | stačí jedna osoba | drahšie a dlhšie než živnosť
+      - Prevádzka | dôveryhodnosť v banke | podvojné účtovníctvo
+      - Kapitál | nižšie imanie než a. s. | nemôže vydať akcie
+    hlas: Nič nie je zadarmo. / Riziko je malé, ale treba základné imanie. / Stačí jeden zakladateľ, no založenie je drahšie ako pri živnosti. / Banka firme viac verí, ale musí viesť podvojné účtovníctvo. / A akcie vydať nemôže.
+otazka: Ako ručí spoločnosť a ako spoločník?
+odpoved: Spoločnosť celým svojím majetkom. Spoločník iba do výšky nesplateného vkladu zapísaného v obchodnom registri, o osobný majetok teda nepríde.

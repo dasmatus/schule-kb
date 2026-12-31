@@ -1,0 +1,61 @@
+nazov: Romantický hrdina
+uvod: Kráľ zbojníkov zomiera na šibenici. Prečo si naňho ľudia spievajú piesne?
+sceny:
+  - typ: porovnaj
+    nadpis: Typy romantických hrdinov
+    bod: Byronský, kolektívny, zbojník, vyobcovaný, harmonický
+    stlpce:
+      - Kto to je
+      - Aký je
+    riadky:
+      - Byronský | Childe Harold | osamelý, sklamaný
+      - Kolektívny | bojovníci z Mor ho! | konajú za národ
+      - Zbojník | Jánošík | mimo zákona, za ľud
+      - Vyobcovaný | divný Janko | nikto ho nechápe
+      - Harmonický | hrdina Maríny | spojí lásku s národom
+    hlas: Romantizmus má viac typov hrdinov. / Byronský je osamelý a sklamaný. / Kolektívny koná za celý národ. / Zbojník porušuje zákon v mene spravodlivosti. / Vyobcovaného spoločnosť nechápe. / A harmonický dokáže spojiť osobnú lásku s láskou k národu.
+  - typ: porovnaj
+    nadpis: Svetový a slovenský hrdina
+    bod: Svetový bojuje za seba, slovenský za iných
+    stlpce:
+      - Svetový
+      - Slovenský
+    riadky:
+      - Bojuje za | seba | národ, ľud
+      - Konflikt | vnútorný, osobný | spoločenský
+      - Vzťah k ľuďom | uteká od nich | patrí k nim
+    hlas: Rozdiel si zapamätaj takto. / Svetový hrdina bojuje za seba, slovenský za iných. / Jeden má konflikt sám v sebe, druhý s mocou. / Prvý od ľudí uteká, druhý k nim patrí.
+  - typ: porovnaj
+    nadpis: 'Smrť Jánošíkova: dve roviny'
+    bod: Skutočná poprava a rozprávková svadba
+    stlpce:
+      - Skutočná
+      - Rozprávková
+    riadky:
+      - Čo sa deje | zajatie a poprava | svadba s vílami
+      - Hrdina | zbojník | symbol slobody
+      - Koniec | smrť | nesmrteľnosť
+    hlas: Botto spojil dve roviny. / V skutočnej Jánošíka chytia a popravia, v rozprávkovej má svadbu s kráľovnou víl. / V prvej je zbojníkom, v druhej symbolom. / Telo zomrie, no myšlienka slobody žije ďalej. Preto tie piesne.
+  - typ: porovnaj
+    nadpis: Griňov a Švabrin
+    bod: Hrdina cti proti zradcovi
+    stlpce:
+      - Griňov
+      - Švabrin
+    riadky:
+      - Prísaha | dodrží ju | poruší ju
+      - Láska | chráni Mášu | vydiera ju
+      - Typ | hrdina cti | zradca
+    hlas: Puškin ukázal hrdinu cti cez protiklad. / Griňov prísahu dodrží, Švabrin prejde k vzbúrencom. / Griňov Mášu chráni, Švabrin ju núti k sobášu. / Jeden je hrdina cti, druhý zradca.
+  - typ: pojmy
+    nadpis: Literárna teória
+    bod: Postava, typ, konflikt, apoteóza
+    polozky:
+      - Literárna postava | hlavná, vedľajšia, kladná, záporná
+      - Literárny typ | zastupuje celú skupinu ľudí
+      - Harmonický koniec | Marína
+      - Neharmonický koniec | Mor ho!, Jánošík
+      - Apoteóza | oslava hrdinu po smrti
+    hlas: Postavu môžeš určiť ako hlavnú či vedľajšiu, kladnú či zápornú. / Literárny typ zastupuje celú skupinu ľudí. / Konflikt sa môže skončiť harmonicky, ako v Maríne. / Alebo tragicky, ako v Mor ho. / A apoteóza je oslava hrdinu po smrti.
+otazka: Čo je byronský hrdina?
+odpoved: Výnimočný, osamelý jedinec v rozpore so spoločnosťou. Je sklamaný, hrdý a vzdoruje, no pokoj nenájde.

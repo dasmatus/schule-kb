@@ -1,0 +1,53 @@
+nazov: Ekonomické otázky a typy ekonomík
+uvod: V jednej krajine je v obchode desať druhov topánok, v inej jeden a chýba tvoje číslo. Kto o tom rozhodol?
+sceny:
+  - typ: tok
+    nadpis: Prečo sa vôbec rozhodovať
+    bod: Potreby sú neobmedzené, zdroje vzácne
+    kroky:
+      - Potreby | takmer neobmedzené
+      - Zdroje | pôda, práca, kapitál, je ich málo
+      - Voľba | čo, ako, pre koho
+    hlas: Ľudia chcú stále viac. / Pôdy, práce a kapitálu je však málo. / Každá spoločnosť si preto musí vybrať, čo, ako a pre koho vyrobí.
+  - typ: porovnaj
+    nadpis: Tri otázky v trhovej ekonomike
+    bod: Čo dopyt, ako konkurencia, pre koho ceny a príjmy
+    stlpce:
+      - Znenie
+      - Kto rozhodne
+    riadky:
+      - Čo | aké výrobky a koľko | dopyt spotrebiteľov
+      - Ako | akou technológiou | konkurencia výrobcov
+      - Pre koho | kto výrobok dostane | ceny a príjmy
+    hlas: V trhovej ekonomike rozhoduje trh. / Čo sa vyrobí, určí dopyt. / Ako, to rozhodne konkurencia, uspeje lacnejší a lepší. / Pre koho, to závisí od cien a príjmov ľudí.
+  - typ: porovnaj
+    nadpis: Štyri typy ekonomík
+    bod: Tradičná, príkazová, trhová, zmiešaná
+    stlpce:
+      - Kto rozhoduje
+      - Vlastníctvo
+    riadky:
+      - Tradičná | zvyky a tradície | kmeňové
+      - Príkazová | štátny plán | štátne
+      - Trhová | ponuka a dopyt | súkromné
+      - Zmiešaná | trh a zásahy štátu | najmä súkromné
+    hlas: Ekonomiky sú štyri. / V tradičnej rozhodujú zvyky predkov. / V príkazovej štátny plán a štát vlastní výrobu. / V čistej trhovej iba ponuka a dopyt. / V zmiešanej trh, ale štát doň zasahuje.
+  - typ: pojmy
+    nadpis: Prečo príkazová zlyháva
+    bod: Plán nevie, čo ľudia chcú
+    polozky:
+      - Chýba tovar | po ktorom je dopyt
+      - Hromadí sa iný | ktorý nikto nechce
+      - Zdroje | využívajú sa neefektívne
+    hlas: Plán nedokáže uhádnuť, čo ľudia potrebujú. / Niektorý tovar preto chýba a iný sa hromadí. / Zdroje sa míňajú neefektívne.
+  - typ: pojmy
+    nadpis: Zmiešaná ekonomika na Slovensku
+    bod: Základ je trh, štát určuje pravidlá
+    polozky:
+      - Pravidlá podnikania | zákony
+      - Ochrana | spotrebitelia a zamestnanci
+      - Konkurencia | dohľad nad monopolmi
+      - Dôsledky trhu | nezamestnanosť, životné prostredie
+    hlas: Slovensko má zmiešanú ekonomiku. Štát určuje pravidlá podnikania. / Chráni spotrebiteľov a zamestnancov. / Dohliada na konkurenciu. / A rieši dôsledky trhu, napríklad nezamestnanosť.
+otazka: Čo sú náklady obetovanej príležitosti?
+odpoved: Hodnota najlepšej možnosti, ktorej sa vzdám. Keď si vyberiem brigádu namiesto učenia, obetujem čas na prípravu.

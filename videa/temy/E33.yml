@@ -1,0 +1,59 @@
+nazov: Finančný trh a jeho segmenty
+uvod: Máš voľných tisíc eur a firma ich potrebuje. Ako sa k sebe dostanete?
+sceny:
+  - typ: vztahy
+    nadpis: Priamo, alebo cez banku
+    bod: 'Priame: cenné papiere. Nepriame: cez sprostredkovateľa'
+    uzly:
+      - Investor | má prebytok
+      - Sprostredkovateľ | banka, poisťovňa
+      - Firma | má nedostatok
+    hrany:
+      - Investor > Firma | cenné papiere
+      - Investor > Sprostredkovateľ | vklad
+      - Sprostredkovateľ > Firma | úver
+    hlas: Ty máš prebytok, firma nedostatok a medzi vami môže stáť banka. / Priamo si kúpiš cenné papiere firmy. / Alebo peniaze vložíš do banky. / A tá ich firme požičia.
+  - typ: pojmy
+    nadpis: Štyri funkcie
+    bod: Akumulačná, alokačná, prerozdeľovacia, selektívna
+    polozky:
+      - Akumulačná | zhromaždí voľné peniaze
+      - Alokačná | umiestni ich, kde sa zhodnotia
+      - Prerozdeľovacia | mení vlastníkov
+      - Selektívna | podporí životaschopných
+    hlas: Trh má štyri funkcie. Zhromaždí voľné peniaze. / Umiestni ich tam, kde sa najviac zhodnotia. / Umožní zmenu vlastníka cenných papierov. / A podporí firmy, ktoré majú budúcnosť.
+  - typ: porovnaj
+    nadpis: Päť segmentov
+    bod: Peňažný, kapitálový, poistný, devízový, drahé kovy
+    stlpce:
+      - S čím sa obchoduje
+      - Cena
+    riadky:
+      - Peňažný | peniaze do 1 roka | úrok
+      - Kapitálový | akcie, dlhopisy | kurz
+      - Poistný | poistná ochrana | poistné
+      - Devízový | cudzie meny | devízový kurz
+      - Drahé kovy | zlato, striebro | cena kovu
+    hlas: Segmentov je päť. / Na peňažnom sa požičiava do jedného roka a cenou je úrok. / Na kapitálovom sú akcie a dlhopisy, cenou je kurz. / Na poistnom platíš poistné. / Na devízovom sa vymieňajú meny. / A posledný je trh drahých kovov.
+  - typ: porovnaj
+    nadpis: Akcia a dlhopis
+    bod: Akcia je podiel, dlhopis je pôžička
+    stlpce:
+      - Akcia
+      - Dlhopis
+    riadky:
+      - Som | spoluvlastník | veriteľ
+      - Dostanem | podiel na zisku | úrok a istinu
+      - Istota | výnos nie je istý | výnos je dohodnutý
+    hlas: Na skúške rozlíš akciu a dlhopis. / S akciou som spoluvlastník, s dlhopisom veriteľ. / Akcia prináša podiel na zisku, dlhopis úrok a vrátenie peňazí. / Pri akcii výnos istý nie je, pri dlhopise je vopred dohodnutý.
+  - typ: vypocet
+    nadpis: Úver na peňažnom trhu
+    bod: Úrok = istina · sadzba · čas v rokoch
+    riadky:
+      - Úver | 10 000 € na 3 mesiace
+      - 'Čas v rokoch | 3 : 12 = 0,25'
+      - Úrok pri 6 % | 10 000 · 0,06 · 0,25 = 150 €
+      - Firma vráti | 10 150 €
+    hlas: Firma si požičia desaťtisíc eur na tri mesiace. / To je štvrtina roka. / Pri šiestich percentách ročne je úrok stopäťdesiat eur. / Vráti teda desaťtisícstopäťdesiat.
+otazka: Aký je rozdiel medzi primárnym a sekundárnym trhom?
+odpoved: Na primárnom sa predávajú nové cenné papiere a peniaze získa emitent. Na sekundárnom ich medzi sebou predávajú investori.

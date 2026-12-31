@@ -1,0 +1,57 @@
+nazov: Literárna moderna
+uvod: Noc a samota. Prečo si básnik dá také slová do názvu prvej knihy?
+sceny:
+  - typ: porovnaj
+    nadpis: Tri smery moderny
+    bod: Symbolizmus, impresionizmus, dekadencia
+    stlpce:
+      - Čo hľadá
+      - Ako
+    riadky:
+      - Symbolizmus | skrytý význam | obraz s viacerými významami
+      - Impresionizmus | prchavý dojem | farby, nálada, okamih
+      - Dekadencia | krásu v úpadku | nuda, smrť, zakázané
+    hlas: Moderna sa odvracia od spoločnosti k vnútru človeka. / Symbolizmus význam skrýva do obrazu. / Impresionizmus zachytáva dojem. / A dekadencia hľadá krásu v úpadku a škaredosti.
+  - typ: porovnaj
+    nadpis: Baudelaire a Krasko
+    bod: Kvety zla 1857, Nox et solitudo 1909
+    stlpce:
+      - Baudelaire
+      - Krasko
+    riadky:
+      - Krajina | Francúzsko | Slovensko
+      - Zbierka | Kvety zla, 1857 | Nox et solitudo, 1909
+      - Hlavný pocit | spleen, znudenosť | samota, sklamanie
+    hlas: Dve mená potrebuješ. / Baudelaire vo Francúzsku, Krasko u nás, o polstoročie neskôr. / Baudelaire vydal Kvety zla, Krasko Nox et solitudo. / Baudelairov spleen je životná nuda, Krasko píše o samote.
+  - typ: pojmy
+    nadpis: 'Rozbor: Nox et solitudo'
+    bod: Noc a samota, neistota človeka
+    polozky:
+      - Názov | noc a samota
+      - Druh | lyrika, básnická zbierka
+      - Témy | sklamaná láska, pochybnosti
+      - Prostriedky | symbol, hudobnosť, náznak
+      - Myšlienka | človek stráca isté opory
+    hlas: Názov znamená noc a samota. / Je to lyrická zbierka. / Hovorí o sklamanej láske a pochybnostiach. / Nič nepovie priamo, všetko iba naznačí. / Človek na začiatku dvadsiateho storočia stráca vieru aj istoty.
+  - typ: strom
+    nadpis: Ako čítať symbol
+    bod: Symbol má viac významov naraz
+    koren: Noc
+    vetvy:
+      - Doslovne | tma; čas dňa
+      - Symbolicky | neistota; samota; strach
+    hlas: Skús si symbol na slove noc. / Doslova je to tma. / V básni však znamená neistotu, samotu aj strach, a to všetko naraz.
+  - typ: pojmy
+    nadpis: Literárna teória
+    bod: Symbol, eufónia, voľný verš, spleen
+    polozky:
+      - Symbol | obraz s viacerými významami
+      - Metafora | jeden prenesený význam
+      - Eufónia | ľubozvučnosť
+      - Voľný verš | bez pravidelného rytmu a rýmu
+      - Spleen | životná nuda a prázdnota
+    hlas: Symbol má viac významov. / Metafora iba jeden prenesený. / Eufónia je ľubozvučnosť. / Voľný verš nemá pravidelný rytmus ani rým. / A spleen je pocit nudy a prázdna.
+otazka: Ako sa volá druhá Kraskova zbierka a čo prináša nové?
+odpoved: Verše z roku 1912. Popri osobnej lyrike obsahuje aj sociálne a národné básne, napríklad Otcova roľa a Baníci.
+hlasy:
+  odpoved: Verše z roku dvanásť. Popri osobnej lyrike obsahuje aj sociálne a národné básne, napríklad Otcova roľa a Baníci.

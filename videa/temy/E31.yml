@@ -1,0 +1,52 @@
+nazov: Kalkulácia dátovej dvojzásuvky
+uvod: Zásuvka na stenu stojí pár eur. Prečo ti ju namontujú takmer za šesťdesiat?
+sceny:
+  - typ: vypocet
+    nadpis: Materiál
+    bod: Materiál spolu 20 €
+    riadky:
+      - 2 moduly RJ45 Cat6 | 2 · 3,50 = 7,00 €
+      - Rámček | 4,20 €
+      - Krabica pod omietku | 1,80 €
+      - 10 m kábla | 10 · 0,35 = 3,50 €
+      - Kryt a drobný materiál | 2,50 + 1,00 = 3,50 €
+      - Spolu | 20,00 €
+    hlas: Najprv materiál, ceny sú modelové. Dva moduly stoja sedem eur. / Rámček vyše štyroch. / Krabica takmer dve. / Desať metrov kábla tri a pol. / Kryt s drobným materiálom tiež tri a pol. / Spolu dvadsať eur.
+  - typ: tok
+    nadpis: Čo robí montér hodinu
+    bod: Krabica, kábel, moduly, kryt, meranie
+    kroky:
+      - Krabica | vŕtanie a osadenie
+      - Kábel | dva ťahy k rozvádzaču
+      - Moduly | zapojenie podľa T568B
+      - Kryt | rámček a kryt
+      - Meranie | tester
+    hlas: Montér pracuje asi hodinu. Osadí krabicu. / Natiahne káble k rozvádzaču. / Zapojí moduly. / Nasadí rámček a kryt. / A zásuvku premeria testerom.
+  - typ: vypocet
+    nadpis: Od materiálu k nákladom
+    bod: Vlastné náklady 42 €
+    riadky:
+      - Mzda za hodinu | 15,00 €
+      - Priame náklady | 20 + 15 = 35,00 €
+      - Réžia 20 % | 35 · 0,20 = 7,00 €
+      - Vlastné náklady | 35 + 7 = 42,00 €
+    hlas: Hodina práce stojí pätnásť eur. / S materiálom je to tridsaťpäť. / Dopravu a náradie pokryje réžia, dvadsať percent, sedem eur. / Vlastné náklady sú štyridsaťdva eur.
+  - typ: vypocet
+    nadpis: Konečná cena
+    bod: Náklady + zisk 15 % + DPH 23 %
+    riadky:
+      - Zisk 15 % | 42 · 0,15 = 6,30 €
+      - Cena bez DPH | 42 + 6,30 = 48,30 €
+      - Cena s DPH | 48,30 · 1,23 = 59,41 €
+    hlas: Firma pridá zisk pätnásť percent, vyše šiestich eur. / Bez dane je to štyridsaťosem eur a tridsať centov. / A s DPH zákazník zaplatí päťdesiatdeväť eur a štyridsaťjeden centov.
+  - typ: pojmy
+    nadpis: Ktorá metóda sa hodí
+    bod: Prirážková, konkurencia iba na kontrolu
+    polozky:
+      - Prirážková | áno, náklady presne poznám
+      - Analytická | nie, nie je to sériová výroba
+      - Podľa dopytu | pri väčšej zákazke
+      - Podľa konkurencie | kontrola výslednej ceny
+    hlas: Použil som prirážkovú metódu, lebo náklady presne poznám. / Analytická s nulovým bodom sa na jednu zákazku nehodí. / Podľa dopytu upravím cenu pri desiatkach zásuviek. / A s konkurenciou výsledok porovnám.
+otazka: Aký je rozdiel medzi priamymi nákladmi a réžiou?
+odpoved: Priame viem priradiť k zásuvke, teda materiál a mzdu montéra. Réžia je spoločná pre všetky zákazky, napríklad auto a náradie.

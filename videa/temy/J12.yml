@@ -1,0 +1,58 @@
+uvod: Napíšeš „jasné“ a druhý sa urazí. Kde sa správa pokazila?
+sceny:
+  - typ: tok
+    nadpis: Komunikačný reťazec
+    bod: Odosielateľ, kód, kanál, príjemca, spätná väzba
+    kroky:
+      - Odosielateľ | vytvorí správu
+      - Kód | jazyk
+      - Kanál | reč, text, obraz
+      - Príjemca | správu dekóduje
+      - Spätná väzba | zareaguje
+    hlas: Správa prejde celým reťazcom. Odosielateľ ju vytvorí. / Zakóduje ju do jazyka. / Pošle kanálom, napríklad cez chat. / Príjemca ju dekóduje. / A spätná väzba ukáže, či rozumel.
+  - typ: pojmy
+    nadpis: Kde to viazne
+    bod: Šum, iný kontext, chýbajúci tón
+    polozky:
+      - Šum | hluk, preklep, slabý signál
+      - Kontext | každý vie niečo iné
+      - Kanál | v texte nepočuť tón
+    hlas: Šum je všetko, čo správu ruší. / Problémom býva iný kontext. / A v textovej správe chýba tón hlasu. Preto slovo jasné môže znieť urazene.
+  - typ: pojmy
+    nadpis: Šesť funkcií jazyka
+    bod: Expresívna, apelová, poznávacia, kontaktová, metajazyková, poetická
+    polozky:
+      - Expresívna | „Au!“
+      - Apelová | „Obleč si bundu.“
+      - Poznávacia | „Vlak ide o tretej.“
+      - Kontaktová | „Haló, si tam?“
+      - Metajazyková | „Čo znamená to slovo?“
+      - Poetická | rým, slovná hračka
+    hlas: Jazyk má šesť funkcií. Expresívna vyjadrí cit. / Apelová vyzýva. / Poznávacia informuje. / Kontaktová nadviaže spojenie. / Metajazyková hovorí o jazyku samom. / A poetická si všíma podobu správy.
+  - typ: strom
+    nadpis: Neverbálna komunikácia
+    bod: Kinezika, proxemika, haptika, paralingvistika, vizika
+    koren: Bez slov
+    vetvy:
+      - Kinezika | gestá; mimika
+      - Proxemika | vzdialenosť
+      - Haptika | dotyk
+      - Paralingvistika | tón; tempo
+      - Vizika | očný kontakt
+    hlas: Veľa povieme aj bez slov. / Kinezika sú gestá a mimika. / Proxemika je vzdialenosť. / Haptika dotyk. / Paralingvistika tón a tempo. / A vizika očný kontakt.
+  - typ: porovnaj
+    nadpis: Ako komunikáciu delíme
+    bod: Podľa kódu, formy, smeru, oficiálnosti
+    stlpce:
+      - Na jednej strane
+      - Na druhej
+    riadky:
+      - Kód | verbálna | neverbálna
+      - Forma | hovorená | písaná
+      - Smer | dialóg | monológ
+      - Oficiálnosť | formálna | neformálna
+    hlas: Komunikáciu delíme podľa viacerých hľadísk. / Podľa kódu na verbálnu a neverbálnu. / Podľa formy na hovorenú a písanú. / Podľa smeru na dialóg a monológ. / A podľa oficiálnosti na formálnu a neformálnu.
+otazka: Čo je masová komunikácia?
+odpoved: Jeden odosielateľ oslovuje veľké množstvo príjemcov, napríklad televízia alebo noviny. Spätná väzba je slabá alebo oneskorená.
+hlasy:
+  uvod: Napíšeš jasné a druhý sa urazí. Kde sa správa pokazila?

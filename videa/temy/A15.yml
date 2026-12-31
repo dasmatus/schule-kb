@@ -1,0 +1,54 @@
+nazov: People and Society
+uvod: Is it illegal to talk with your mouth full? No. So why does nobody like it?
+sceny:
+  - typ: porovnaj
+    nadpis: Ethics and etiquette
+    bod: Ethics is right or wrong, etiquette is polite or rude
+    stlpce:
+      - Ethics
+      - Etiquette
+    riadky:
+      - Question | Is it right? | Is it polite?
+      - Example | do not steal | say thank you
+      - If you break it | you hurt somebody | you look rude
+    hlas: Because of etiquette. / Ethics asks whether something is right, etiquette whether it is polite. / Not stealing is ethics, saying thank you is etiquette. / If you break the first, you hurt somebody. If you break the second, you look rude.
+  - typ: strom
+    nadpis: Kinds of etiquette
+    bod: Conversation, dining, dress, business
+    koren: Etiquette
+    vetvy:
+      - Conversation | listen; don't interrupt
+      - Dining | be on time; bring a gift
+      - Dress | formal; casual
+      - Business | shake hands; be punctual
+    hlas: Rules depend on the situation. / In a conversation, listen and do not interrupt. / At dinner, arrive on time and bring a small gift. / Follow the dress code. / And in business, shake hands and be punctual.
+  - typ: pojmy
+    nadpis: Polite phrases
+    bod: apologise, thank, offer help
+    polozky:
+      - I'm sorry I'm late. | ospravedlnenie
+      - Thank you for inviting me. | poďakovanie
+      - Can I give you a hand? | ponuka pomoci
+      - Excuse me, may I ask...? | zdvorilá otázka
+    hlas: Use polite phrases. I am sorry I am late. / Thank you for inviting me. / Can I give you a hand? / Excuse me, may I ask you something?
+  - typ: pojmy
+    nadpis: Why manners disappear
+    bod: Family, media, carelessness
+    polozky:
+      - Family | parents don't set an example
+      - Media | rudeness looks normal
+      - Carelessness | nobody seems to mind
+      - Remedy | practise what you preach
+    hlas: Many people say manners are being lost. Children copy their parents. / The media show rudeness as normal. / And people simply do not care. / The remedy is an old saying, practise what you preach.
+  - typ: pojmy
+    nadpis: People in need
+    bod: Homeless, elderly, refugees, disabled
+    polozky:
+      - the homeless | shelters
+      - the elderly | old people's homes
+      - orphans | children's homes
+      - refugees | asylum, language help
+      - charities | collect money and clothes
+    hlas: A good society looks after the weak. The homeless need shelters. / The elderly may live in old people's homes. / Orphans need a new home. / Refugees need asylum. / And charities collect money and clothes for them.
+otazka: Why does every society need rules?
+odpoved: So that people can live together peacefully, feel safe and know what is acceptable.

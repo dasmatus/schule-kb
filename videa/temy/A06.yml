@@ -1,0 +1,57 @@
+nazov: Shopping and Services
+uvod: Your new headphones break after a week. What single piece of paper can save you?
+sceny:
+  - typ: porovnaj
+    nadpis: Small shop or supermarket
+    bod: Personal contact against wide choice
+    stlpce:
+      - Small shop
+      - Supermarket
+    riadky:
+      - Goods | one kind, fresh | everything
+      - Price | higher | lower
+      - Service | personal | self-service
+      - Extra | expert advice | free parking
+    hlas: Compare two kinds of shops. / A small shop, like a baker's, sells one kind of goods. / A supermarket is usually cheaper. / In a small shop the assistant knows your name. / A supermarket gives you free parking and everything under one roof.
+  - typ: pojmy
+    nadpis: Shops with an apostrophe
+    bod: baker's, butcher's, greengrocer's, chemist's
+    polozky:
+      - the baker's | pekáreň
+      - the butcher's | mäsiarstvo
+      - the greengrocer's | ovocie a zelenina
+      - the chemist's | drogéria, lekáreň
+      - the stationer's | papiernictvo
+    hlas: Small shops have special names. Bread is from the baker's. / Meat from the butcher's. / Fruit and vegetables from the greengrocer's. / Shampoo from the chemist's. / And pens from the stationer's.
+  - typ: porovnaj
+    nadpis: Buying online
+    bod: Fast and cheap, but you can't try it on
+    stlpce:
+      - Advantages
+      - Disadvantages
+    riadky:
+      - Time | any time of day | you wait for delivery
+      - Goods | huge choice | you can't try them on
+      - Money | easy to compare prices | easy to spend too much
+    hlas: Then online shopping. / You can shop at midnight, but you wait for delivery. / The choice is huge, but you cannot try anything on. / You can compare prices, but it is easy to spend too much.
+  - typ: tok
+    nadpis: How to complain
+    bod: Receipt, shop, problem, solution
+    kroky:
+      - Keep the receipt | proof you bought it
+      - Go back | within the warranty period
+      - Explain | what is faulty
+      - Get | a repair, an exchange or a refund
+    hlas: So, the headphones. Always keep the receipt. / Go back within the warranty period. / Explain what is faulty. / And ask for a repair, an exchange or a refund.
+  - typ: pojmy
+    nadpis: Money words
+    bod: in cash, by card, in instalments, on sale
+    polozky:
+      - in cash | v hotovosti
+      - by card | kartou
+      - in instalments | na splátky
+      - on sale | v zľave
+      - it costs a fortune | stojí majetok
+    hlas: Watch the prepositions. You pay in cash. / But by card. / Or in instalments. / Something is on sale. / And if it is too expensive, say, it costs a fortune.
+otazka: Name some services people use.
+odpoved: Banks, insurance companies, travel agencies, hairdresser's, dry-cleaner's and repair shops.

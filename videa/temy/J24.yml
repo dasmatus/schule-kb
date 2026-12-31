@@ -1,0 +1,55 @@
+uvod: List papiera, list stromu, list od babky. Jedno slovo, alebo tri?
+sceny:
+  - typ: porovnaj
+    nadpis: Tri vzťahy medzi slovami
+    bod: Synonymá, homonymá, antonymá
+    stlpce:
+      - Forma
+      - Význam
+    riadky:
+      - Synonymá | rôzna | podobný
+      - Homonymá | rovnaká | nesúvisiaci
+      - Antonymá | rôzna | opačný
+    hlas: V škole hovoríme, že sú to tri slová, homonymá. / Synonymá majú rôznu formu a podobný význam. / Homonymá rovnakú formu a nesúvisiaci význam. / A antonymá význam opačný.
+  - typ: tok
+    nadpis: Homonymum, alebo jedno slovo?
+    bod: 'Vysvetlím súvislosť: viacvýznamové. Nie: homonymá'
+    kroky:
+      - Rovnaká forma | hlava, list, kosa
+      - Hľadám súvislosť | podobá sa, súvisí?
+      - Áno | viacvýznamové slovo, hlava klinca
+      - Nie | homonymá, kosa v tráve a pri mori
+    hlas: Ako ich rozlíšiš? Máš dve rovnaké formy. / Hľadaj súvislosť medzi významami. / Ak existuje, je to jedno viacvýznamové slovo. / Ak nie, sú to homonymá, napríklad kosa na trávu a piesočná kosa.
+  - typ: strom
+    nadpis: Synonymá
+    bod: Úplné sú zriedkavé, čiastočné sa líšia odtienkom
+    koren: Synonymá
+    vetvy:
+      - Úplné | jazykoveda, lingvistika
+      - Iný odtienok | ísť, kráčať, vliecť sa
+      - Iný štýl | tvár, ksicht
+    hlas: Synonymá nie sú vždy zameniteľné. / Úplné sú zriedkavé, napríklad jazykoveda a lingvistika. / Iné sa líšia odtienkom, vliecť sa je pomalšie. / Alebo štýlom, ksicht do referátu nepatrí.
+  - typ: porovnaj
+    nadpis: Antonymá
+    bod: Kontrárne, kontradiktórne, konverzné
+    stlpce:
+      - Príklad
+      - Znak
+    riadky:
+      - Kontrárne | veľký a malý | medzi nimi je stredný
+      - Kontradiktórne | živý a mŕtvy | stred neexistuje
+      - Konverzné | kúpiť a predať | jeden dej z dvoch strán
+    hlas: Antonymá majú tri druhy. / Kontrárne majú medzistupeň. / Kontradiktórne sa vylučujú, stred neexistuje. / Konverzné opisujú jeden dej z dvoch strán.
+  - typ: pojmy
+    nadpis: Slová podľa štýlu
+    bod: Neutrálne, knižné, hovorové, odborné, básnické, slangové
+    polozky:
+      - Neutrálne | dom, voda, ísť
+      - Knižné | vskutku
+      - Hovorové | fotka
+      - Odborné | morféma, tranzistor
+      - Básnické | belasý
+      - Slangové | profák
+    hlas: Slová patria aj do štýlových vrstiev. Neutrálne použiješ všade. / Knižné v písanom prejave. / Hovorové v rozhovore. / Odborné v náučnom texte. / Básnické v poézii. / A slangové v partii.
+otazka: Čo sú homofóny a homografy?
+odpoved: Homofóny znejú rovnako, ale píšu sa inak, napríklad vír a výr. Homografy sa píšu rovnako, no inak sa vyslovujú.

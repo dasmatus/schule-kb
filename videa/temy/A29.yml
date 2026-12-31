@@ -1,0 +1,57 @@
+nazov: Australia and New Zealand
+uvod: Christmas lunch on the beach, in the summer heat. Which country are you in?
+sceny:
+  - typ: porovnaj
+    nadpis: Two countries
+    bod: Canberra and Wellington, not Sydney and Auckland
+    stlpce:
+      - Australia
+      - New Zealand
+    riadky:
+      - Capital | Canberra | Wellington
+      - Largest city | Sydney | Auckland
+      - People | about 27 million | about 5 million
+      - Land | one continent | two main islands
+    hlas: It could be both, because in the southern hemisphere the seasons are reversed. / The capital of Australia is Canberra, the capital of New Zealand is Wellington. / Sydney and Auckland are bigger. / Australia has about twenty-seven million people, New Zealand about five. / One is a whole continent, the other has two main islands.
+  - typ: pojmy
+    nadpis: Australian landscape
+    bod: Outback, Uluru, Great Barrier Reef
+    polozky:
+      - the Outback | hot, dry, almost empty
+      - Uluru | red rock, sacred place
+      - Great Barrier Reef | largest coral reef
+      - the coast | most people live here
+    hlas: Most of Australia is dry and almost empty, that is the Outback. / In its centre stands Uluru, a red rock sacred to Aboriginal people. / Along the coast lies the Great Barrier Reef, damaged by warmer seas. / And most people live on the coast.
+  - typ: strom
+    nadpis: Strange animals
+    bod: Marsupials, platypus, emu, kiwi
+    koren: Wildlife
+    vetvy:
+      - Marsupials | kangaroo; koala; wombat
+      - Platypus | lays eggs; a mammal
+      - Emu | large bird; can't fly
+      - Kiwi | New Zealand bird
+    hlas: The animals are unique, because Australia was isolated for millions of years. / Marsupials, such as kangaroos and koalas, carry their babies in a pouch. / The platypus is a mammal, yet it lays eggs. / The emu is a bird that cannot fly. / Neither can the kiwi, the symbol of New Zealand.
+  - typ: porovnaj
+    nadpis: First inhabitants
+    bod: Aboriginal Australians and Māori
+    stlpce:
+      - Aboriginal Australians
+      - Māori
+    riadky:
+      - Where | Australia | New Zealand
+      - Since | tens of thousands of years | centuries before Europeans
+      - Known for | boomerang, didgeridoo | the haka dance
+    hlas: Both countries had people long before the Europeans. / Aboriginal Australians and the Maori of New Zealand. / The first have lived there for tens of thousands of years, the second came by canoe much later. / You know the boomerang and the didgeridoo, and also the haka, which rugby players dance before a match.
+  - typ: pojmy
+    nadpis: What to see
+    bod: Opera House, Harbour Bridge, fjords, geysers
+    polozky:
+      - Sydney Opera House | a roof like sails
+      - Harbour Bridge | you can climb it
+      - Southern Alps | Mount Cook, glaciers
+      - Milford Sound | a famous fjord
+      - The Lord of the Rings | filmed in New Zealand
+    hlas: Two stops in Sydney. The Opera House with a roof like sails. / And the Harbour Bridge. / In New Zealand see the Southern Alps. / The fjord called Milford Sound. / And the landscape from The Lord of the Rings.
+otazka: Why is Canberra the capital, and not Sydney?
+odpoved: Sydney and Melbourne could not agree, so a new city was built as a compromise.
