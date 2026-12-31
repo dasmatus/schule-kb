@@ -13,7 +13,7 @@ sceny:
     vysvetli:
       - 1 | typ výsledku, názov a parametre
       - 3 | return odovzdá výsledok volajúcemu
-      - 5 | 2 a 3 sú argumenty
+      - 6 | 2 a 3 sú argumenty
     hlas: Funkcia má hlavičku a telo. / V hlavičke je typ výsledku, názov a parametre. / Return výsledok vráti. / Pri volaní dosadím argumenty, tu dva a tri.
   - typ: porovnaj
     nadpis: Ako sa odovzdá parameter

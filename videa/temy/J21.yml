@@ -1,0 +1,59 @@
+uvod: „Hodil flintu do žita.“ Nemal flintu ani žito. Čo sa stalo?
+sceny:
+  - typ: pojmy
+    nadpis: Znaky frazeologizmu
+    bod: Ustálený, hotový, obrazný, celistvý
+    polozky:
+      - Ustálenosť | slová nemôžem vymeniť
+      - Reprodukovateľnosť | beriem ho z pamäti hotový
+      - Obraznosť | prenesený význam
+      - Celistvosť | význam nie je súčet slov
+    hlas: Vzdal sa. Je to frazeologizmus. Jeho slová nemôžeš vymeniť. / Netvoríš ho, vyberieš ho z pamäti hotový. / Má prenesený význam. / A ten sa nedá zložiť z významu jednotlivých slov.
+  - typ: porovnaj
+    nadpis: Miera zrastenosti
+    bod: Zrasty, celky, spojenia
+    stlpce:
+      - Vidno obraz
+      - Príklad
+    riadky:
+      - Zrasty | nie | natiahnuť korčule
+      - Celky | čiastočne | hodiť flintu do žita
+      - Spojenia | jedno slovo je doslovné | mať strach
+    hlas: Podľa zrastenosti ich delíme na tri typy. / Pri zrastoch pôvodný obraz už nevidno. / Pri celkoch sa ešte dá uhádnuť. / Pri spojeniach si jedno slovo drží vlastný význam.
+  - typ: porovnaj
+    nadpis: Vetné frazeologizmy
+    bod: Príslovie poúča, porekadlo konštatuje, pranostika je o počasí
+    stlpce:
+      - Znak
+      - Príklad
+    riadky:
+      - Príslovie | poučenie | Kto druhému jamu kope, sám do nej spadne.
+      - Porekadlo | bez poučenia | Padla kosa na kameň.
+      - Pranostika | počasie | Medardova kvapka 40 dní kvapká.
+      - Okrídlený výrok | známy citát | Kocky sú hodené.
+    hlas: Niektoré majú podobu vety. / Príslovie poúča. / Porekadlo iba konštatuje. / Pranostika hovorí o počasí. / A okrídlený výrok je známy citát, tento sa pripisuje Caesarovi.
+  - typ: porovnaj
+    nadpis: Ktorý slovník otvoriť
+    bod: Výkladový, synonymický, etymologický, pravopisný
+    stlpce:
+      - Otázka
+      - Slovník
+    riadky:
+      - Význam | Čo znamená? | výkladový
+      - Synonymá | Čím ho nahradím? | synonymický
+      - Pôvod | Odkiaľ je? | etymologický
+      - Pravopis | Ako sa píše? | pravopisný
+      - Ustálené spojenie | Čo je flinta do žita? | frazeologický
+    hlas: Slovníky zostavuje lexikografia. / Význam hľadám vo výkladovom. / Náhradu v synonymickom. / Pôvod v etymologickom. / Zápis v pravopisnom. / A ustálené spojenie vo frazeologickom.
+  - typ: os
+    nadpis: Slovenské výkladové slovníky
+    bod: Šesťzväzkový, krátky, súčasný
+    body:
+      - 1959 – 1968 | Slovník slovenského jazyka, 6 zväzkov
+      - 1987 | Krátky slovník slovenského jazyka
+      - od 2006 | Slovník súčasného slovenského jazyka
+    hlas: Zapamätaj si tri výkladové slovníky. Šesťzväzkový Slovník slovenského jazyka z rokov päťdesiatdeväť až šesťdesiatosem. / Krátky slovník z roku osemdesiatsedem. / A Slovník súčasného slovenského jazyka, ktorý vychádza od roku dvetisícšesť.
+otazka: Aký je rozdiel medzi príslovím a porekadlom?
+odpoved: Príslovie obsahuje mravné poučenie. Porekadlo iba obrazne konštatuje skutočnosť a nič neradí.
+hlasy:
+  uvod: Hodil flintu do žita. Nemal flintu ani žito. Čo sa stalo?

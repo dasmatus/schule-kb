@@ -1,0 +1,60 @@
+uvod: „Prší.“ Jedno slovo a bodka. Je to veta?
+sceny:
+  - typ: strom
+    nadpis: Tri pohľady na vetu
+    bod: Podľa zloženia, členitosti, obsahu
+    koren: Veta
+    vetvy:
+      - Zloženie | jednoduchá; súvetie
+      - Členitosť | dvojčlenná; jednočlenná
+      - Obsah | oznamovacia; opytovacia; rozkazovacia; želacia; zvolacia
+    hlas: Áno, je. Vety delíme z troch hľadísk. / Podľa zloženia na jednoduché a súvetia. / Podľa členitosti na dvojčlenné a jednočlenné. / A podľa obsahu na päť druhov.
+  - typ: porovnaj
+    nadpis: Podľa členitosti
+    bod: Jednočlenná nemá podmet, ani ho nedoplním
+    stlpce:
+      - Príklad
+      - Znak
+    riadky:
+      - Dvojčlenná | Píšu test. | podmet doplním, oni
+      - Jednočlenná slovesná | Prší. | podmet nedoplním
+      - Jednočlenná menná | Krásna noc. | nemá sloveso
+      - Vetný ekvivalent | Áno. Ahoj! | nemá vetný základ
+    hlas: Rozhoduje, či viem doplniť podmet. / Píšu test je dvojčlenná, doplním oni. / Pri vete prší podmet nedoplním, je jednočlenná. / Krásna noc nemá ani sloveso. / Áno a ahoj sú iba vetné ekvivalenty.
+  - typ: porovnaj
+    nadpis: Súvetia
+    bod: 'Priraďovacie: rovnocenné. Podraďovacie: hlavná a vedľajšia'
+    stlpce:
+      - Vzťah viet
+      - Príklad
+    riadky:
+      - Priraďovacie | rovnocenné | Vietor stíchol a mesiac vyšiel.
+      - Podraďovacie | hlavná a vedľajšia | Videl som, že prší.
+      - Zložené | tri a viac viet | Keď sa zotmelo, išli domov, lebo sa báli.
+    hlas: Súvetie má aspoň dve vety. / V priraďovacom sú rovnocenné. / V podraďovacom je hlavná a vedľajšia. / Zložené má tri a viac viet.
+  - typ: pojmy
+    nadpis: Priraďovacie pomery
+    bod: Zlučovací, stupňovací, odporovací, vylučovací, príčinný, dôsledkový
+    polozky:
+      - Zlučovací | a, i, aj
+      - Stupňovací | ba aj, dokonca
+      - Odporovací | ale, no
+      - Vylučovací | alebo, buď – alebo
+      - Príčinný | lebo, veď
+      - Dôsledkový | preto, teda
+    hlas: Pomer spoznáš podľa spojky. A je zlučovací. / Dokonca stupňovací. / Ale odporovací. / Alebo vylučovací. / Lebo príčinný. / Preto dôsledkový.
+  - typ: porovnaj
+    nadpis: Podľa obsahu
+    bod: Oznam, otázka, rozkaz, želanie, zvolanie
+    stlpce:
+      - Zámer
+      - Príklad
+    riadky:
+      - Oznamovacia | oznámim | Zajtra bude pekne.
+      - Opytovacia | pýtam sa | Príde zajtra?
+      - Rozkazovacia | žiadam | Zavri okno!
+      - Želacia | želám si | Kiež by bolo leto!
+      - Zvolacia | vyjadrím cit | Aká krása!
+    hlas: Podľa zámeru je päť druhov. / Oznamovacia oznámi. / Opytovacia sa pýta. / Rozkazovacia žiada. / Želacia vyjadrí želanie. / Zvolacia silný cit.
+otazka: Aké vedľajšie vety poznáš?
+odpoved: 'Pomenúvajú sa podľa vetného člena, ktorý nahrádzajú: podmetová, prísudková, predmetová, prívlastková, doplnková a príslovkové.'

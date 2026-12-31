@@ -1,0 +1,55 @@
+uvod: Prečo učebnica nikdy nenapíše „myslím si, že voda vrie pri sto stupňoch“?
+sceny:
+  - typ: pojmy
+    nadpis: Hlavné znaky
+    bod: Objektívny, presný, odborný, neosobný, logický
+    polozky:
+      - Objektívnosť | fakty, nie názor
+      - Presnosť | jeden význam
+      - Terminológia | fonéma, algoritmus
+      - Neosobnosť | skúma sa, uvádzame
+      - Logickosť | príčina a dôsledok
+    hlas: Náučný štýl podáva poznatky. Autor potláča svoj názor. / Každé slovo má jeden význam. / Používa odborné termíny. / Vyjadruje sa neosobne, napríklad skúma sa. / A text má logickú stavbu.
+  - typ: veta
+    nadpis: Rozbor vety
+    bod: Podmienka a dôsledok, neosobné „sa“
+    slova:
+      - Ak čas online | podmienka
+      - presiahne tri hodiny denne, | presný údaj
+      - zvyšuje sa riziko | neosobný tvar
+      - porúch spánku. | odborné pomenovanie
+    hlas: Spojka ak zavádza podmienku. / Tri hodiny sú presný, overiteľný údaj. / Zvyšuje sa je neosobný tvar. / A poruchy spánku sú odborné pomenovanie bez citu.
+  - typ: porovnaj
+    nadpis: Tri podštýly
+    bod: Vedecký, populárno-náučný, učebný
+    stlpce:
+      - Pre koho
+      - Príklad
+    riadky:
+      - Vedecký | odborníci | štúdia, dizertácia
+      - Populárno-náučný | verejnosť | článok v časopise
+      - Učebný | žiaci | učebnica, skriptá
+    hlas: Podľa adresáta poznáme tri podštýly. / Vedecký je pre odborníkov, napríklad štúdia. / Populárno-náučný pre verejnosť, má menej termínov. / A učebný pre žiakov, teda učebnica.
+  - typ: porovnaj
+    nadpis: Dedukcia a indukcia
+    bod: Dedukcia od všeobecného, indukcia od jednotlivého
+    stlpce:
+      - Dedukcia
+      - Indukcia
+    riadky:
+      - Začína | všeobecným pravidlom | jednotlivými prípadmi
+      - Končí | konkrétnym prípadom | všeobecným záverom
+    hlas: Autor môže postupovať dvoma smermi. / Dedukcia začne pravidlom, indukcia konkrétnymi prípadmi. / Dedukcia príde ku konkrétnemu prípadu, indukcia k všeobecnému záveru.
+  - typ: pojmy
+    nadpis: Nezabudni na stavbu textu
+    bod: Aj členenie, tabuľky a citácie sú znak štýlu
+    polozky:
+      - Členenie | kapitoly, nadpisy, číslovanie
+      - Obrázky | tabuľky, grafy, vzorce
+      - Zdroje | citácie, bibliografia
+      - Konektory | preto, teda, avšak
+    hlas: Žiaci často spomenú iba termíny. Znakom je aj členenie na kapitoly. / Tabuľky a grafy. / Citácie a zoznam zdrojov. / A spájacie výrazy ako preto, teda či avšak.
+otazka: Čím sa líši náučný štýl od výkladového postupu?
+odpoved: Náučný štýl je funkčný štýl, výklad je iba jeden zo slohových postupov. V náučnom štýle sa uplatňuje najčastejšie.
+hlasy:
+  uvod: Prečo učebnica nikdy nenapíše, myslím si, že voda vrie pri sto stupňoch?

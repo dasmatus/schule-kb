@@ -1,0 +1,55 @@
+nazov: Staroveká literatúra
+uvod: Kráľ zakáže pochovať tvojho brata. Poslúchneš zákon, alebo svedomie?
+sceny:
+  - typ: strom
+    nadpis: Odkiaľ pochádza
+    bod: Orientálna, grécka, rímska
+    koren: Starovek
+    vetvy:
+      - Orient | Gilgameš; Starý zákon
+      - Grécko | Homér; Sapfó; Ezop; Sofokles
+      - Rím | Vergílius; Horácius; Ovídius
+    hlas: Túto otázku rieši Antigona. Staroveká literatúra má tri zdroje. / Z orientu pochádza Epos o Gilgamešovi a Starý zákon. / Z Grécka Homér, Sapfó, Ezop a Sofokles. / Z Ríma Vergílius, Horácius a Ovídius.
+  - typ: pojmy
+    nadpis: Hlavné znaky
+    bod: Mýty, osud, verš, hrdina
+    polozky:
+      - Mýty | bohovia konajú s ľuďmi
+      - Osud | silnejší než človek aj boh
+      - Verš | ľahšie sa pamätá
+      - Hrdina | česť a sláva
+    hlas: Bohovia zasahujú do života ľudí. / Osud je silnejší než všetci. / Diela sú vo veršoch, lebo sa šírili ústne. / A hrdina bojuje o česť a slávu.
+  - typ: vztahy
+    nadpis: 'Antigona: kto proti komu'
+    bod: Svedomie proti zákonu štátu
+    uzly:
+      - Kreón | kráľ, zákon štátu
+      - Antigona | svedomie
+      - Polyneikes | mŕtvy brat
+      - Haimon | Kreónov syn
+    hrany:
+      - Antigona > Polyneikes | pochová ho
+      - Kreón > Antigona | odsúdi ju
+      - Haimon > Antigona | snúbenec
+    hlas: V Sofoklovej Antigone stoja proti sebe dve pravdy. / Antigona pochová brata Polyneika. / Kreón ju za to odsúdi na smrť. / A jeho vlastný syn Haimon je jej snúbenec.
+  - typ: dej
+    nadpis: Dej Antigony
+    bod: Zákaz, pohreb, trest, výstraha, tri smrti
+    body:
+      - Zákaz | Kreón zakáže pohreb
+      - Čin | Antigona brata pochová
+      - Trest | zaživa zamurovaná
+      - Obrat | Teiresias varuje kráľa
+      - Katastrofa | zomrú aj Haimon a Eurydika
+    hlas: Kreón zakáže pohreb zradcu. / Antigona ho napriek tomu pochová. / Kráľ ju dá zaživa zamurovať. / Veštec Teiresias ho varuje, no Kreón ustúpi neskoro. / Zomrie Antigona, Haimon aj kráľovná.
+  - typ: pojmy
+    nadpis: Pojmy k tragédii
+    bod: Hybris, katarzia, chór, tri jednoty
+    polozky:
+      - Hybris | pýcha, ktorá vedie k vine
+      - Katarzia | očistenie strachom a súcitom
+      - Chór | komentuje dej
+      - Tri jednoty | miesto, čas, dej
+    hlas: Na skúške použi pojmy. Hybris je pýcha, tá zničí Kreóna. / Katarzia je očistenie diváka. / Chór komentuje dej. / A tri jednoty sú miesto, čas a dej.
+otazka: Čo je hexameter?
+odpoved: Časomerný verš so šiestimi stopami, väčšinou daktylskými. Stojí na striedaní dlhých a krátkych slabík, píše ním Homér.

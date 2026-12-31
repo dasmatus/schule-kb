@@ -1,0 +1,57 @@
+uvod: Päť slovných druhov mení tvar podľa vety. Vieš ich vymenovať skôr, než dohovorím?
+sceny:
+  - typ: strom
+    nadpis: Čo je ohybné
+    bod: Skloňujem mená, časujem slovesá
+    koren: Ohybné
+    vetvy:
+      - Skloňovanie | podstatné mená; prídavné mená; zámená; číslovky
+      - Časovanie | slovesá
+    hlas: Ohybných slovných druhov je päť. / Skloňujú sa podstatné mená, prídavné mená, zámená a číslovky. / Časujú sa iba slovesá.
+  - typ: veta
+    nadpis: Rozbor vety
+    bod: Pri každom slove urč druh aj kategórie
+    slova:
+      - Naša | zámeno, privlastňovacie
+      - najstaršia | prídavné meno, 3. stupeň
+      - sestra | podstatné meno, vzor žena
+      - kúpila | sloveso, minulý čas
+      - tri | základná číslovka
+      - knihy. | podstatné meno, akuzatív
+    hlas: Precvičme si to. Naša je privlastňovacie zámeno. / Najstaršia je prídavné meno v treťom stupni. / Sestra podstatné meno podľa vzoru žena. / Kúpila je sloveso v minulom čase. / Tri je základná číslovka. / A knihy sú v akuzatíve.
+  - typ: porovnaj
+    nadpis: Prídavné mená
+    bod: Akostné, vzťahové, privlastňovacie
+    stlpce:
+      - Príklad
+      - Stupňuje sa
+    riadky:
+      - Akostné | pekný | áno
+      - Vzťahové | drevený | nie
+      - Privlastňovacie | otcov, matkin | nie
+    hlas: Prídavné mená majú tri druhy. / Akostné vyjadrujú vlastnosť a stupňujú sa. / Vzťahové hovoria o vzťahu, drevenejší nepovieš. / Privlastňovacie odpovedajú na otázku čí.
+  - typ: pojmy
+    nadpis: Kategórie slovies
+    bod: Osoba, číslo, čas, spôsob, rod, vid
+    polozky:
+      - Osoba a číslo | píšem, píšeme
+      - Čas | písal, píše, bude písať
+      - Spôsob | píše, písal by, píš!
+      - Rod | píše list, list je písaný
+      - Vid | písať, napísať
+    hlas: Pri slovese určujem osobu a číslo. / Čas. / Spôsob, teda oznamovací, podmieňovací alebo rozkazovací. / Slovesný rod činný alebo trpný. / A vid, písať je nedokonavé, napísať dokonavé.
+  - typ: porovnaj
+    nadpis: Druhy čísloviek
+    bod: Základné, radové, násobné, skupinové, druhové
+    stlpce:
+      - Otázka
+      - Príklad
+    riadky:
+      - Základné | koľko? | päť
+      - Radové | koľký? | piaty
+      - Násobné | koľkokrát? | päťkrát
+      - Skupinové | koľkoro? | pätoro
+      - Druhové | koľkoraký? | päťoraký
+    hlas: Číslovky rozlíšiš otázkou. / Koľko je základná. / Koľký radová. / Koľkokrát násobná. / Koľkoro skupinová. / A koľkoraký druhová.
+otazka: Aký je rozdiel medzi skloňovaním a časovaním?
+odpoved: Skloňovanie mení pád, číslo a rod pri menách. Časovanie mení osobu, číslo, čas a spôsob pri slovesách.

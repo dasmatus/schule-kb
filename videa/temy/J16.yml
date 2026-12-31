@@ -1,0 +1,54 @@
+uvod: Prečo povieš „jedny dvere“, a nie „jeden dvere“?
+sceny:
+  - typ: pojmy
+    nadpis: Osobitné skupiny
+    bod: Pomnožné, hromadné, látkové
+    polozky:
+      - 'Pomnožné | iba množné číslo: dvere, nožnice'
+      - 'Hromadné | iba jednotné: lístie, kamenie'
+      - 'Látkové | nedajú sa počítať: múka, voda'
+    hlas: Dvere sú pomnožné, majú iba množné číslo. / Hromadné sú naopak iba v jednotnom, lístie je veľa listov. / A látkové sa nedajú rátať na kusy, napríklad múka.
+  - typ: strom
+    nadpis: Ako ich delíme
+    bod: Všeobecné a vlastné, konkrétne a abstraktné
+    koren: Podstatné mená
+    vetvy:
+      - Všeobecné | mesto; rieka
+      - Vlastné | Bratislava; Dunaj
+      - Konkrétne | stôl; mačka
+      - Abstraktné | láska; ticho
+    hlas: Podstatné mená delíme podľa významu. / Všeobecné pomenujú hociktorý predmet svojho druhu. / Vlastné jeden konkrétny, preto majú veľké písmeno. / Konkrétne vnímam zmyslami. / Abstraktné nie, napríklad láska.
+  - typ: porovnaj
+    nadpis: Vzory
+    bod: Vzor určím podľa rodu a zakončenia
+    stlpce:
+      - Vzory
+      - Napríklad
+    riadky:
+      - Mužský životný | chlap, hrdina | brat, turista
+      - Mužský neživotný | dub, stroj | obchod, kľúč
+      - Ženský | žena, ulica, dlaň, kosť, gazdiná | kniha, pieseň
+      - Stredný | mesto, srdce, vysvedčenie, dievča | okno, námestie
+    hlas: Vzor vyberiem podľa rodu a zakončenia. / Mužský životný má chlapa a hrdinu. / Neživotný dub a stroj. / Ženský ženu, ulicu, dlaň, kosť a gazdinú. / Stredný mesto, srdce, vysvedčenie a dievča.
+  - typ: tok
+    nadpis: Postup pri určovaní
+    bod: Základný tvar, rod, pád, vzor
+    kroky:
+      - Základný tvar | kyticu, kytica
+      - Rod | tá kytica, ženský
+      - Pád | koho, čo kúpil? akuzatív
+      - Vzor | kytice ako ulice, ulica
+    hlas: Skúsme slovo kyticu. Základný tvar je kytica. / Tá kytica, teda ženský rod. / Koho, čo kúpil, je to akuzatív. / Kytice ako ulice, vzor je ulica.
+  - typ: pojmy
+    nadpis: Čo robí vo vete
+    bod: Najčastejšie podmet a predmet
+    polozky:
+      - Podmet | Chlapec kúpil kyticu.
+      - Predmet | Chlapec kúpil kyticu komu? Sestre.
+      - Prívlastok | kytica kvetov
+      - Príslovkové určenie | na námestí
+    hlas: Podstatné meno býva podmetom, chlapec. / Predmetom, sestre. / Prívlastkom, kytica kvetov. / Aj príslovkovým určením, na námestí.
+otazka: Ako určíš gramatické kategórie podstatného mena?
+odpoved: Určím rod, číslo a pád. K nim pridám vzor, ktorý nájdem podľa zakončenia v základnom tvare a v genitíve.
+hlasy:
+  uvod: Prečo povieš jedny dvere, a nie jeden dvere?

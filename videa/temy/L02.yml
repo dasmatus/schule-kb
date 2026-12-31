@@ -1,0 +1,54 @@
+nazov: Stredoveká literatúra
+uvod: Načo sú nám knihy v jazyku, ktorému nerozumieme? Tak sa pýtali už v deviatom storočí.
+sceny:
+  - typ: os
+    nadpis: Veľká Morava
+    bod: 863 príchod, 885 smrť Metoda a vyhnanie žiakov
+    body:
+      - 863 | prichádzajú Konštantín a Metod
+      - hlaholika | prvé slovanské písmo
+      - Proglas | obrana vlastného jazyka
+      - 885 | smrť Metoda, jeho žiaci musia odísť
+    hlas: V roku osemstošesťdesiattri prišli Konštantín a Metod. / Priniesli hlaholiku, prvé slovanské písmo. / Vznikol Proglas, báseň o práve na vlastný jazyk. / Po Metodovej smrti jeho žiaci odišli a tradícia pokračovala v Bulharsku.
+  - typ: pojmy
+    nadpis: Hlavné znaky
+    bod: Teocentrizmus, anonymita, poučenie, latinčina
+    polozky:
+      - Teocentrizmus | v strede je Boh
+      - Anonymita | autor sa nepodpíše
+      - Didaktickosť | dielo má poučiť
+      - Alegória | hovorí v obrazoch
+      - Latinčina | jazyk cirkvi a vzdelancov
+    hlas: V stredoveku stojí v strede Boh. / Autor ostáva neznámy. / Dielo má poučiť. / Hovorí v obrazoch, alegóriách. / A jazykom vzdelancov je latinčina.
+  - typ: strom
+    nadpis: Žánre
+    bod: Cirkevné a rytierske
+    koren: Stredovek
+    vetvy:
+      - Cirkevné | legenda; kázeň; duchovná pieseň
+      - Svetské | rytiersky epos; dvorská lyrika
+      - Vecné | kronika
+    hlas: Žánre majú tri skupiny. / Cirkevné, najmä legenda o živote svätca. / Svetské, rytiersky epos, napríklad Pieseň o Rolandovi. / A kronika zaznamenáva udalosti v čase.
+  - typ: pojmy
+    nadpis: 'Rozbor: Proglas'
+    bod: Prvá slovanská báseň, obrana zrozumiteľného jazyka
+    polozky:
+      - Autor | pripisuje sa Konštantínovi
+      - Druh | lyrika, veršovaný predspev k evanjeliu
+      - Téma | právo rozumieť Božiemu slovu
+      - Prostriedky | rečnícke otázky, výzvy
+      - Význam | prvá pôvodná slovanská báseň
+    hlas: Proglas sa pripisuje Konštantínovi. / Je to veršovaný predspev k prekladu evanjelia. / Žiada, aby Slovania počuli Božie slovo v jazyku, ktorému rozumejú. / Pomáha si rečníckymi otázkami. / A pokladá sa za prvú pôvodnú slovanskú báseň.
+  - typ: porovnaj
+    nadpis: Legenda a rytiersky epos
+    bod: Legenda o svätcovi, epos o rytierovi
+    stlpce:
+      - Legenda
+      - Rytiersky epos
+    riadky:
+      - Hrdina | svätec | rytier
+      - Ideál | viera, zázraky | česť, vernosť pánovi
+      - Príklad | Život Konštantína, Život Metoda | Pieseň o Rolandovi
+    hlas: Nepopleť si dva žánre. / Hrdinom legendy je svätec, eposu rytier. / Prvý žije pre vieru, druhý pre česť a svojho pána. / Naše Moravsko-panónske legendy opisujú život Konštantína a Metoda.
+otazka: Čo je teocentrizmus?
+odpoved: Pohľad na svet, v ktorom je stredobodom Boh a viera. V renesancii ho nahradí antropocentrizmus, kde je v strede človek.

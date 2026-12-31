@@ -1,0 +1,53 @@
+uvod: „Slnko sa smialo.“ Slnko sa smiať nevie. Prečo to básnikovi odpustíme?
+sceny:
+  - typ: veta
+    nadpis: Rozbor ukážky
+    bod: Personifikácia, epiteton, metafora
+    slova:
+      - Zlaté slnko | epiteton
+      - sa smialo na lúke | personifikácia
+      - a vietor si pohrával | personifikácia
+      - s vlasmi trávy. | metafora
+    hlas: Zlaté slnko obsahuje básnický prívlastok, epiteton. / Slnko sa smeje, to je personifikácia. / Aj vietor koná ako človek. / A vlasy trávy sú metafora, steblá sa podobajú na vlasy.
+  - typ: pojmy
+    nadpis: Hlavné znaky
+    bod: Estetický, obrazný, individuálny, s licenciou
+    polozky:
+      - Estetická funkcia | pôsobí na city
+      - Obraznosť | slovo má viac významov
+      - Individuálnosť | každý autor píše po svojom
+      - Básnická licencia | zámerne poruší normu
+      - Celá slovná zásoba | aj nárečie, slang, archaizmy
+    hlas: Hlavnou funkciou je pôsobiť na city a predstavivosť. / Slová tu majú viac významov. / Každý autor má vlastný štýl. / Básnická licencia mu dovolí porušiť normu. / A použiť môže celú slovnú zásobu, aj nespisovnú.
+  - typ: porovnaj
+    nadpis: Tróp a figúra
+    bod: Tróp mení význam, figúra usporiadanie
+    stlpce:
+      - Tróp
+      - Figúra
+    riadky:
+      - Čo robí | prenáša význam | mení poradie, opakuje
+      - Príklady | metafora, metonymia | anafora, epifora, gradácia
+      - Ukážka | vlasy trávy | zdravím vás, hory
+    hlas: Rozlišuj trópy a figúry. / Tróp prenáša význam, figúra mení usporiadanie alebo opakuje. / Tróp je metafora a metonymia, figúra anafora či gradácia. / Figúrou je aj oslovenie neživej veci, apostrofa.
+  - typ: strom
+    nadpis: Kde ho nájdeš
+    bod: Lyrika, epika, dráma
+    koren: Umelecký štýl
+    vetvy:
+      - Lyrika | óda; elégia; sonet
+      - Epika | novela; román; bájka
+      - Dráma | tragédia; komédia; činohra
+    hlas: Uplatňuje sa v troch literárnych druhoch. / V lyrike, napríklad v óde či sonete. / V epike, teda v novele alebo románe. / A v dráme, v tragédii aj komédii.
+  - typ: pojmy
+    nadpis: Na čo si dať pozor
+    bod: Trópy dokladaj slovom z textu
+    polozky:
+      - Dôkaz | tróp nielen pomenuj, ale ukáž
+      - Iné štýly v diele | dialóg môže byť hovorový, je to zámer
+      - Štýl nie je literatúra | štýl je jazyk, literatúra umenie
+    hlas: Na skúške trópy nielen vymenuj, ale ukáž ich v texte. / Ak postava hovorí slangom, nie je to chyba, ale zámer. / A nezamieňaj štýl, čo je jazyková kategória, s literatúrou.
+otazka: Čo je básnická licencia?
+odpoved: Právo autora zámerne porušiť jazykovú normu, napríklad pravopis alebo slovosled, aby dosiahol umelecký účinok.
+hlasy:
+  uvod: Slnko sa smialo. Slnko sa smiať nevie. Prečo to básnikovi odpustíme?

@@ -1,0 +1,51 @@
+uvod: Kamarátovi napíšeš „fakt?“, riaditeľovi nie. Kde je hranica?
+sceny:
+  - typ: veta
+    nadpis: Rozbor bežnej vety
+    bod: Znaky vždy dolož slovom z ukážky
+    slova:
+      - No | výplň, kontakt
+      - vieš čo, | oslovenie poslucháča
+      - ja som si to nevšimol, | jednoduchá veta
+      - fakt. | hovorové slovo
+    pod: „Bež radšej ty, ja mám ešte kopu roboty.“
+    hlas: Takto hovoríme doma. Slovko no iba vypĺňa miesto. / Vieš čo, tým si držím poslucháča. / Veta je krátka a jednoduchá. / Fakt je hovorové slovo namiesto naozaj. / A kopa roboty je citovo zafarbené pomenovanie.
+  - typ: pojmy
+    nadpis: Hlavné znaky
+    bod: Neoficiálny, spontánny, situačný, expresívny
+    polozky:
+      - Neoficiálnosť | rodina, priatelia
+      - Spontánnosť | nepripravujem si ho
+      - Situačnosť | pomáhajú gestá a miesto
+      - Dialóg | striedame sa v rozhovore
+      - Expresívnosť | zdrobneniny, frazeologizmy
+    hlas: Hovorový štýl je neoficiálny. / Vzniká bez prípravy. / Viaže sa na situáciu, časť významu nesie gesto alebo tón. / Má podobu rozhovoru. / A je plný citu, zdrobnenín a frazeologizmov.
+  - typ: strom
+    nadpis: Útvary
+    bod: 'Hovorené: rozhovor, telefonát. Písané: SMS, list'
+    koren: Hovorový štýl
+    vetvy:
+      - Hovorená podoba | rozhovor; telefonát; anekdota
+      - Písaná podoba | SMS a chat; súkromný list; blahoželanie
+    hlas: Útvary delíme podľa podoby. / Hovorené sú hlavné, napríklad rozhovor alebo telefonát. / Písané sú druhotné, napríklad správa v chate či súkromný list.
+  - typ: pojmy
+    nadpis: Tri funkcie
+    bod: Komunikačná, kontaktová, expresívna
+    polozky:
+      - Komunikačná | dohodneme sa
+      - Kontaktová | udržíme vzťah
+      - Expresívna | ukážem, čo cítim
+    hlas: Štýl plní tri funkcie. Dorozumieme sa. / Udržiavame kontakt. / A vyjadríme pocit alebo postoj.
+  - typ: porovnaj
+    nadpis: Čo nie je hovorový štýl
+    bod: Hovorené neznamená automaticky hovorové
+    stlpce:
+      - Je to
+      - Prečo
+    riadky:
+      - Prednáška | náučný štýl | hovorená, ale odborná
+      - Správy v rádiu | publicistický štýl | hovorené, ale pripravené
+      - Slang a nárečie | nespisovné | na hranici, treba s mierou
+    hlas: Častá chyba je myslieť si, že všetko hovorené je hovorové. / Prednáška patrí do náučného štýlu. / Správy v rádiu do publicistického. / Slang a nárečie sú nespisovné, hovorový štýl ich znesie iba v malej miere.
+otazka: Je hovorový štýl nespisovný?
+odpoved: Nie. Patrí medzi štýly spisovného jazyka, iba v obmedzenej miere pripúšťa slang a iné nespisovné prvky.

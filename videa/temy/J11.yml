@@ -1,0 +1,53 @@
+uvod: Personalistka má na tvoj životopis pár sekúnd. Čo má vidieť prvé?
+sceny:
+  - typ: vrstvy
+    nadpis: Štruktúrovaný životopis
+    bod: Osobné údaje, prax, vzdelanie, zručnosti
+    vrstvy:
+      - Osobné údaje | meno, kontakt
+      - Prax | najnovšia hore
+      - Vzdelanie | najnovšie hore
+      - Zručnosti a jazyky | konkrétne, s úrovňou
+    hlas: Štruktúrovaný životopis má rubriky. Hore je meno a kontakt. / Potom prax, najnovšia ako prvá. / Vzdelanie, tiež od najnovšieho. / A zručnosti a jazyky s úrovňou.
+  - typ: pojmy
+    nadpis: Znaky
+    bod: Vecný, prehľadný, úplný, chronologický
+    polozky:
+      - Vecnosť | overiteľné údaje
+      - Heslovitosť | rubriky, nie súvetia
+      - Chronologickosť | pri CV odzadu
+      - Neutrálnosť | bez citových slov
+    hlas: Uvádza iba overiteľné údaje. / Je heslovitý. / Ide podľa času, moderné CV od najnovšieho. / A nehodnotí.
+  - typ: porovnaj
+    nadpis: Štruktúrovaný a voľný
+    bod: CV je heslovité, voľný je súvislý text
+    stlpce:
+      - Štruktúrovaný
+      - Voľný
+    riadky:
+      - Forma | rubriky | súvislý text
+      - Poradie | od najnovšieho | od narodenia
+      - Postup | informačný | aj rozprávací
+      - Ukážka | 2022 – 2026 SPŠE | Narodil som sa v Nitre…
+    hlas: Voľný životopis vyzerá inak. / Nemá rubriky, je to súvislý text. / Začína narodením. / Používa aj rozprávací postup. / Porovnaj heslo s rokmi štúdia a vetu narodil som sa v Nitre.
+  - typ: strom
+    nadpis: Životopis v troch štýloch
+    bod: Administratívny, umelecký, publicistický
+    koren: Životopis
+    vetvy:
+      - Administratívny | CV; Europass
+      - Umelecký | autobiografia; memoáre; denník
+      - Publicistický | medailón; nekrológ
+    hlas: Životopis patrí do troch štýlov. / Úradné CV do administratívneho. / Autobiografia, memoáre a denník do umeleckého. / Medailón a nekrológ do publicistického.
+  - typ: porovnaj
+    nadpis: Medailón a nekrológ
+    bod: Medailón pri jubileu, nekrológ po úmrtí
+    stlpce:
+      - Medailón
+      - Nekrológ
+    riadky:
+      - Kedy | jubileum, ocenenie | úmrtie
+      - Obsah | fakty a hodnotenie | život a prínos zosnulého
+    hlas: Tieto dva si nepopleť. / Medailón predstaví osobnosť pri jubileu alebo ocenení, nekrológ oznámi úmrtie. / Oba spájajú fakty zo života s hodnotením.
+otazka: Čím sa líši autobiografia od CV?
+odpoved: Autobiografia je umelecká a subjektívna, autor v nej rozpráva a hodnotí. CV je vecný, heslovitý dokument bez hodnotenia.

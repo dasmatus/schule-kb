@@ -1,0 +1,54 @@
+uvod: „Páčil sa ti film?“ stúpa. „Kto ho režíroval?“ klesá. Obe sú otázky. Ako to?
+sceny:
+  - typ: porovnaj
+    nadpis: Melódia vety
+    bod: Klesavá, stúpavá, polokadencia
+    stlpce:
+      - Melódia
+      - Prečo
+    riadky:
+      - Film sa mi páčil. | klesavá | oznam
+      - Páčil sa ti film? | stúpavá | odpoveď áno, nie
+      - Kto ho režíroval? | klesavá | otázku ukáže „kto“
+      - Pôjdem, | nekončiaca | ešte pokračujem
+    hlas: Melódia ukazuje typ vety. / Oznamovacia klesá. / Zisťovacia otázka stúpa, čaká áno alebo nie. / Doplňovacia klesá, lebo otázku prezradí slovo kto. / A pred čiarkou melódia naznačí, že veta pokračuje.
+  - typ: strom
+    nadpis: Tri modulácie reči
+    bod: Časová, silová, tónová
+    koren: Prozódia
+    vetvy:
+      - Časová | kvantita; tempo; rytmus; pauza
+      - Silová | prízvuk; dôraz; sila hlasu
+      - Tónová | melódia; register
+    hlas: Prozodické vlastnosti majú tri skupiny. / Časová je dĺžka, tempo, rytmus a pauza. / Silová je prízvuk, dôraz a sila hlasu. / Tónová je melódia a výška hlasu.
+  - typ: porovnaj
+    nadpis: Prízvuk a dôraz
+    bod: Prízvuk na prvej slabike, dôraz podľa zámeru
+    stlpce:
+      - Slovný prízvuk
+      - Dôraz
+    riadky:
+      - Patrí | slabike | slovu vo vete
+      - Miesto | vždy prvá slabika | podľa hovoriaceho
+      - Mení význam | nie | áno
+    hlas: Prízvuk a dôraz sa často zamieňajú. / Prízvuk patrí slabike, dôraz slovu. / Prízvuk je v slovenčine vždy na prvej slabike, dôraz si zvolím. / Prízvuk význam nezmení, dôraz áno.
+  - typ: veta
+    nadpis: Posuň dôraz, zmeníš zmysel
+    bod: Dôraz na inom slove, iná správa
+    slova:
+      - JA | ja, nikto iný
+      - som to | to, nič iné
+      - UROBIL. | bežný dôraz, na konci
+    hlas: Skús to na vete ja som to urobil. Dôraz na ja znamená, že nikto iný. / Dôraz na to, že nič iné. / A v pokojnej reči býva dôraz na konci.
+  - typ: pojmy
+    nadpis: Tri druhy prestávok
+    bod: Fyziologická, významová, defektná
+    polozky:
+      - Fyziologická | nadýchnem sa
+      - Významová | oddelí myšlienku, vytvorí napätie
+      - Defektná | rozbije vetu, je to chyba
+    hlas: Prestávky sú tri. Fyziologická, keď sa nadýchnem. / Významová oddelí myšlienku alebo vytvorí napätie. / A defektná je chyba, lebo rozbije vetu.
+otazka: Čo je emfáza?
+odpoved: Citový, príznakový dôraz. Vo vypätej situácii môže byť na ktoromkoľvek slove vety, nielen na konci.
+hlasy:
+  uvod: Páčil sa ti film? Tu hlas stúpa. Kto ho režíroval? Tu klesá. Obe sú otázky. Ako to?

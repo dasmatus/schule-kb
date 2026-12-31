@@ -1,0 +1,56 @@
+uvod: 'Téma: sociálne siete. Jeden žiak uvádza výskumy, druhý hovorí o sebe. Kto píše čo?'
+sceny:
+  - typ: porovnaj
+    nadpis: Základný rozdiel
+    bod: Výklad vysvetľuje, úvaha hodnotí
+    stlpce:
+      - Výklad
+      - Úvaha
+    riadky:
+      - Cieľ | objasniť jav | vyjadriť názor
+      - Autor | objektívny | subjektívny
+      - Osoba | my, neosobne | ja
+      - Slová | odborné | citovo zafarbené
+      - Vety | oznamovacie súvetia | aj otázky a zvolania
+    hlas: Prvý píše výklad, druhý úvahu. / Výklad objasňuje, úvaha vyjadruje názor. / Prvý je objektívny, druhá subjektívna. / Vo výklade píšem my, v úvahe ja. / Výklad používa odborné slová, úvaha citové. / A v úvahe nájdeš aj otázky a zvolania.
+  - typ: veta
+    nadpis: Veta z výkladu
+    bod: Údaj, neosobnosť, príčina
+    slova:
+      - Podľa výskumu | zdroj
+      - sa pri dlhom používaní | neosobný tvar
+      - skracuje spánok, | jav
+      - pretože svetlo tlmí melatonín. | príčina
+    hlas: Veta z výkladu odkazuje na zdroj. / Je neosobná. / Pomenuje jav. / A hneď uvedie príčinu.
+  - typ: veta
+    nadpis: Veta z úvahy
+    bod: Otázka, ja, obraz
+    slova:
+      - Kedy som naposledy | ja
+      - zaspal bez mobilu? | rečnícka otázka
+      - Svieti mi do očí | vlastná skúsenosť
+      - ako malý semafor. | prirovnanie
+    hlas: Veta z úvahy hovorí v prvej osobe. / Kladie rečnícku otázku. / Vychádza zo skúsenosti. / A používa prirovnanie.
+  - typ: pojmy
+    nadpis: Čím argumentujem v úvahe
+    bod: Skúsenosť, odborník, porovnanie, hodnota
+    polozky:
+      - Vlastná skúsenosť | nesmie sa zmeniť na rozprávanie
+      - Názor odborníka | citát
+      - Porovnanie | včera a dnes, u nás a inde
+      - Štatistika | konkrétny údaj
+      - Hodnota | právo, morálka
+    hlas: Úvaha potrebuje argumenty. Vlastnú skúsenosť, no nesmie sa zmeniť na rozprávanie. / Citát odborníka. / Porovnanie, napríklad včera a dnes. / Konkrétny údaj. / Alebo všeobecne uznávanú hodnotu.
+  - typ: porovnaj
+    nadpis: Kompozícia
+    bod: Výklad má pevnú stavbu, úvaha úvahový oblúk
+    stlpce:
+      - Výklad
+      - Úvaha
+    riadky:
+      - Stavba | úvod, jadro, záver | voľnejšia, originálna
+      - Jadro | príčina, potom dôsledok | myšlienky podľa autora
+      - Záver | zhrnie | vráti sa k úvodu
+    hlas: Líšia sa aj stavbou. / Výklad má pevnú, úvaha voľnejšiu. / V jadre výkladu ide príčina pred dôsledkom, v úvahe rozhoduje autor. / Výklad na konci zhrnie, úvaha sa vráti k myšlienke z úvodu.
+otazka: Čo je úvahový oblúk?
+odpoved: Prepojenie záveru s myšlienkou z úvodu. Autor sa na konci vráti k prvej otázke alebo obrazu a odpovie naň.

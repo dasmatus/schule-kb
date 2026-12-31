@@ -1,0 +1,55 @@
+uvod: Vypil pohár. Celý pohár, aj so sklom?
+sceny:
+  - typ: veta
+    nadpis: Dva významy v jednom slove
+    bod: Koreň nesie vec, koncovka gramatiku
+    slova:
+      - dom | lexikálny význam, stavba
+      - ami | gramatický, inštrumentál množného čísla
+    pod: 'dom, domu, domom, domami: stále to isté slovo'
+    hlas: Každé slovo má dva významy. Koreň dom hovorí, o akú vec ide. / Koncovka ami prezradí pád a číslo. / Tvarov je veľa, no význam slova ostáva rovnaký.
+  - typ: porovnaj
+    nadpis: Metafora a metonymia
+    bod: 'Metafora: podobá sa. Metonymia: súvisí'
+    stlpce:
+      - Metafora
+      - Metonymia
+    riadky:
+      - Prenos | podľa podobnosti | podľa súvislosti
+      - Príklad | hlava klinca | vypil pohár
+      - Prečo | tvar ako hlava | pohár namiesto obsahu
+    hlas: Slovo môže význam preniesť. / Metafora ho prenáša podľa podobnosti, metonymia podľa súvislosti. / Hlava klinca pripomína hlavu. / Pohár som nevypil, vypil som jeho obsah.
+  - typ: pojmy
+    nadpis: Typy metonymie
+    bod: Obsah, dielo, ľudia, výrobok, celok
+    polozky:
+      - Nádoba za obsah | vypil pohár
+      - Autor za dielo | čítam Kukučína
+      - Miesto za ľudí | celá dedina plakala
+      - Materiál za výrobok | kúpil striebro
+      - Časť za celok | strecha nad hlavou
+    hlas: Metonymia má viac typov. Nádoba zastúpi obsah. / Autor dielo. / Miesto ľudí. / Materiál výrobok. / A časť celok, to sa volá synekdocha.
+  - typ: strom
+    nadpis: Jedno slovo, viac významov
+    bod: Koreň stromu, slova, zla, rovnice
+    koren: koreň
+    vetvy:
+      - V prírode | koreň stromu
+      - V jazyku | koreň slova
+      - V matematike | koreň rovnice
+      - Obrazne | koreň zla
+    hlas: Slovo koreň je viacvýznamové. / Základný význam je koreň stromu. / Podľa neho vznikol koreň slova. / Koreň rovnice. / Aj koreň zla, čiže jeho príčina.
+  - typ: porovnaj
+    nadpis: Ako slová triedime
+    bod: Podľa počtu významov a podľa normy
+    stlpce:
+      - Prvá skupina
+      - Druhá skupina
+    riadky:
+      - 'Počet významov | jednovýznamové: podmet | viacvýznamové: hlava'
+      - 'Vzťah k norme | spisovné: chlapec | nespisovné: slang, nárečie'
+    hlas: 'Slová triedime dvoma spôsobmi. / Podľa počtu významov: podmet má jeden, hlava viac. / A podľa normy na spisovné a nespisovné.'
+otazka: Prečo je „celá trieda súhlasila“ metonymia?
+odpoved: Slovo trieda tu neoznačuje miestnosť, ale žiakov v nej. Miesto zastupuje ľudí a medzi nimi je skutočná súvislosť, nie podobnosť.
+hlasy:
+  otazka: Prečo je spojenie celá trieda súhlasila metonymia?

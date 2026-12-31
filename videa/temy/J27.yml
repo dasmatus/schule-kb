@@ -1,0 +1,55 @@
+uvod: Zamiešaš vety z dvoch článkov. Každá je správna, no text to nie je. Čo chýba?
+sceny:
+  - typ: porovnaj
+    nadpis: Koherencia a kohézia
+    bod: Koherencia je obsah, kohézia jazyk
+    stlpce:
+      - Koherencia
+      - Kohézia
+    riadky:
+      - Čo to je | významová súvislosť | jazykové prepojenie
+      - Otázka | Dáva to zmysel? | Čím sú vety spojené?
+      - Prostriedky | jedna téma | zámená, spojky, synonymá
+    hlas: Chýba súvislosť. / Koherencia je súvislosť vo význame, kohézia v jazyku. / Pri prvej sa pýtam, či to dáva zmysel, pri druhej, čím sú vety spojené. / Zabezpečí to jedna téma a slová, ktoré vety spájajú.
+  - typ: veta
+    nadpis: Ako text drží spolu
+    bod: Zámeno, náhrada, spojka
+    slova:
+      - Slovenčina je slovanská. | téma
+      - Tento jazyk | ukazovacie zámeno
+      - súvisel s češtinou. | nová informácia
+      - Obe reči | lexikálna náhrada
+      - majú spoločné slová. | nová informácia
+    hlas: Pozri na tri vety. Prvá uvedie tému. / Tento jazyk odkáže na slovenčinu. / A pridá novinku. / Obe reči zhrnú slovenčinu aj češtinu. / A opäť pribudne niečo nové.
+  - typ: porovnaj
+    nadpis: Téma a réma
+    bod: Téma je známa, réma nová
+    stlpce:
+      - Téma
+      - Réma
+    riadky:
+      - Čo to je | o čom hovorím | čo o tom hovorím
+      - Informácia | známa | nová
+      - Miesto vo vete | skôr na začiatku | skôr na konci
+    hlas: Každá výpoveď má dve časti. / Téma je to, o čom hovorím, réma to, čo o tom hovorím. / Téma je známa, réma nová. / Preto téma býva na začiatku a réma na konci.
+  - typ: strom
+    nadpis: Čím vety spájam
+    bod: Gramaticky, slovami, kompozíciou
+    koren: Nadväznosť
+    vetvy:
+      - Gramaticky | zámená; spojky; slovosled; elipsa
+      - Slovami | opakovanie; synonymá; nadradené slovo
+      - Kompozíciou | odseky; medzititulky
+    hlas: Vety spájam troma spôsobmi. / Gramaticky, napríklad zámenom alebo spojkou. / Slovami, teda synonymom či nadradeným pojmom, psa nahradím slovom zviera. / A kompozíciou, odsekmi a medzititulkami.
+  - typ: porovnaj
+    nadpis: Kompozícia
+    bod: 'Vnútorná: myšlienky. Vonkajšia: vzhľad textu'
+    stlpce:
+      - Vnútorná
+      - Vonkajšia
+    riadky:
+      - Čo usporiada | myšlienky | vzhľad textu
+      - Príklad | úvod, jadro, záver | kapitoly, odseky, nadpisy
+    hlas: Kompozícia je dvojaká. / Vnútorná usporiada myšlienky, vonkajšia vzhľad. / K vnútornej patrí úvod, jadro a záver, k vonkajšej kapitoly, odseky a nadpisy.
+otazka: Čo je tematická postupnosť?
+odpoved: Spôsob, akým na seba nadväzujú témy viet. Buď sa jedna téma opakuje, alebo sa réma prvej vety stane témou ďalšej.

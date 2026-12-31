@@ -1,0 +1,54 @@
+uvod: Hovorí tvoja babka „furt“? Je to zlá slovenčina?
+sceny:
+  - typ: porovnaj
+    nadpis: Štyri formy národného jazyka
+    bod: Spisovná, štandardná, subštandardná, nárečia
+    stlpce:
+      - Kodifikovaná
+      - Kde
+    riadky:
+      - Spisovná | áno | úrad, škola, veda
+      - Štandardná | nie celkom | kultivovaný rozhovor
+      - Subštandardná | nie | partia, ulica
+      - Nárečia | nie | región
+    hlas: Nie je. Národný jazyk má viac foriem. / Spisovná je kodifikovaná a platí v škole a na úrade. / Štandardnou bežne hovoria vzdelaní ľudia. / Subštandardná je slang a mestská reč. / A nárečie patrí regiónu.
+  - typ: porovnaj
+    nadpis: Tá istá veta štyrikrát
+    bod: Význam rovnaký, forma podľa situácie
+    stlpce:
+      - Veta
+      - Kde
+    riadky:
+      - Spisovne | Nemám na to teraz čas. | škola
+      - Štandardne | Teraz na to fakt nemám čas. | kolegovia
+      - Slang | Na to teraz nemám drajv. | partia
+      - Nárečie | Šak furt na to ňemam čas. | východ
+    hlas: Porovnaj jednu vetu. / Spisovne nemám na to teraz čas. / Štandardne pridám fakt. / V slangu nemám drajv. / A na východe šak furt na to ňemam čas.
+  - typ: strom
+    nadpis: Tri skupiny nárečí
+    bod: Západoslovenské, stredoslovenské, východoslovenské
+    koren: Nárečia
+    vetvy:
+      - Západné | záhorské; trnavské; nitrianske; trenčianske
+      - Stredné | oravské; liptovské; turčianske; gemerské
+      - Východné | spišské; šarišské; zemplínske; abovské
+    hlas: Nárečia delíme do troch skupín. / Medzi západné patrí záhorské alebo trnavské. / Medzi stredné oravské, liptovské či gemerské. / Medzi východné spišské, šarišské a zemplínske.
+  - typ: pojmy
+    nadpis: Kde je norma zapísaná
+    bod: Pravidlá pravopisu a výslovnosti, slovník, morfológia
+    polozky:
+      - Pravidlá slovenského pravopisu | ako písať
+      - Pravidlá slovenskej výslovnosti | ako vyslovovať
+      - Krátky slovník slovenského jazyka | čo slovo znamená
+      - Morfológia slovenského jazyka | aké má tvary
+    hlas: Spisovnú formu určujú kodifikačné príručky. Pravidlá pravopisu. / Pravidlá výslovnosti. / Krátky slovník. / A Morfológia.
+  - typ: pojmy
+    nadpis: Čo je v subštandarde
+    bod: Slang, argot, mestská reč
+    polozky:
+      - Slang | študentský, počítačový
+      - Argot | uzavreté skupiny
+      - Mestská reč | napríklad bratislavská
+    hlas: Subštandard má tri časti. Slang spája skupinu, napríklad študentov. / Argot je reč uzavretých skupín. / A mestská reč sa používa napríklad v Bratislave.
+otazka: Sú nárečia nesprávna slovenčina?
+odpoved: Nie. Majú vlastný ustálený systém hlások, tvarov a slov a sú plnohodnotnou súčasťou národného jazyka.

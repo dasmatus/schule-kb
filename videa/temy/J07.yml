@@ -1,0 +1,57 @@
+uvod: Opíš svoju izbu tak, aby ju niekto nakreslil. Kde začneš?
+sceny:
+  - typ: tok
+    nadpis: Zvolím si smer
+    bod: Od celku k detailu, v jednom smere
+    kroky:
+      - Celok | stará izba
+      - Hore | nízky, začadený strop
+      - V rohu | drevený stôl
+      - Na stole | džbán a chlieb
+      - Na stene | vyblednutý obraz
+    hlas: Zvolím si smer a držím sa ho. Najprv celok, stará izba. / Potom strop, nízky a začadený. / V rohu stôl. / Na ňom džbán a chlieb. / A na stene vyblednutý obraz.
+  - typ: pojmy
+    nadpis: Hlavné znaky
+    bod: Statický, usporiadaný, plný prídavných mien
+    polozky:
+      - Statickosť | stav, nie dej
+      - Usporiadanie | jeden smer
+      - Výber | iba typické znaky
+      - Prídavné mená | starý, drevený, hlinený
+      - Slovesá stavu | mať, stáť, visieť
+    hlas: Opis je statický, nič sa nedeje. / Má usporiadanie v priestore. / Vyberá iba typické znaky. / Stojí na prídavných menách. / A na slovesách stavu, ako mať, stáť či visieť.
+  - typ: porovnaj
+    nadpis: Druhy opisu
+    bod: Vecný, umelecký, odborný, návod
+    stlpce:
+      - Aký je
+      - Príklad
+    riadky:
+      - Vecný | objektívny, neutrálny | opis batohu
+      - Umelecký | subjektívny, obrazný | jesenný les
+      - Odborný | presné termíny | opis tlačiarne
+      - Návod | kroky v poradí | recept
+    hlas: Opis má viac druhov. / Vecný je objektívny. / Umelecký vyjadruje dojem a používa obrazy. / Odborný potrebuje presné termíny. / A návod opisuje postup krok za krokom.
+  - typ: porovnaj
+    nadpis: Priama a nepriama charakteristika
+    bod: Priama vlastnosť povie, nepriama ju ukáže
+    stlpce:
+      - Priama
+      - Nepriama
+    riadky:
+      - Ako | autor vlastnosť pomenuje | vyplynie z konania
+      - Príklad | Bol štedrý. | Rozdal celú výplatu.
+    hlas: Osobitným druhom je charakteristika osoby. / Priama vlastnosť pomenuje, nepriama ju ukáže konaním. / Namiesto slova štedrý napíšem, že človek rozdal celú výplatu.
+  - typ: porovnaj
+    nadpis: Opis a rozprávanie
+    bod: Opis zachytí stav, rozprávanie dej
+    stlpce:
+      - Opis
+      - Rozprávanie
+    riadky:
+      - Otázka | Aký je? | Čo sa stalo?
+      - Čas | stojí | plynie
+      - Slovesá | stavové | dejové
+    hlas: Opakom opisu je rozprávanie. / Opis sa pýta aký je, rozprávanie čo sa stalo. / V opise čas stojí, v rozprávaní plynie. / A líšia sa aj slovesami.
+otazka: Čím sa líši odborný a umelecký opis?
+odpoved: Odborný je objektívny a presný, používa termíny. Umelecký je subjektívny, vyberá pôsobivé detaily a používa metafory a prirovnania.

@@ -27,6 +27,15 @@ export function poznamky(): Map<string, { predmet: Predmet; nazov: string; cesta
   return m;
 }
 
+/** Číslo sa nesmie odtrhnúť od jednotky ani tisíce od stoviek. Komentár a kód ostávajú bez zmeny. */
+function pevneMedzery<T>(x: T, kluc = ''): T {
+  if (['hlas', 'hlasy', 'kod', 'nahravky', 'poznamka'].includes(kluc)) return x;
+  if (typeof x === 'string') return x.replace(/(\d) (?=\d{3}(?!\d)|[%€])/g, '$1\u00a0') as T;
+  if (Array.isArray(x)) return x.map((v) => pevneMedzery(v)) as T;
+  if (x && typeof x === 'object') return Object.fromEntries(Object.entries(x).map(([k, v]) => [k, pevneMedzery(v, k)])) as T;
+  return x;
+}
+
 export function nacitajTemy(): Tema[] {
   const p = poznamky();
   return readdirSync(join(VIDEA, 'temy')).filter((s) => s.endsWith('.yml')).sort().map((s) => {
@@ -38,7 +47,7 @@ export function nacitajTemy(): Tema[] {
     catch (e) { throw new Error(`${s}: ${(e as Error).message}`); }
     const t: Tema = { ...d, kod, predmet: n.predmet, nazov: d.nazov ?? n.nazov, poznamka: n.cesta };
     if (t.sceny && t.uvod && t.otazka && t.odpoved) t.nahravky = nahravky(t);
-    return t;
+    return pevneMedzery(t);
   });
 }
 

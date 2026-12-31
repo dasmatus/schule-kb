@@ -1,0 +1,55 @@
+nazov: Baroková literatúra
+uvod: Bača učí valachov o živote a smrti. Prečo si básnik vybral práve jeho?
+sceny:
+  - typ: pojmy
+    nadpis: Hlavné znaky
+    bod: Kontrast, márnosť, cit, zdobnosť
+    polozky:
+      - Kontrast | telo a duša, život a smrť
+      - Márnosť | vanitas, memento mori
+      - Náboženský cit | vášeň namiesto rozumu
+      - Zdobnosť | metafory, hyperboly, antitézy
+    hlas: Barok miluje protiklady, telo a dušu, život a smrť. / Pripomína, že svet je márny. / Dôležitý je silný náboženský cit. / A jazyk je zdobný, plný metafor a zveličení.
+  - typ: porovnaj
+    nadpis: Dva prúdy na Slovensku
+    bod: Gavlovič katolícky, Tranovský evanjelický
+    stlpce:
+      - Katolícky
+      - Evanjelický
+    riadky:
+      - Autor | Hugolín Gavlovič | Juraj Tranovský
+      - Dielo | Valaská škola mravúv stodola | Cithara sanctorum
+      - Čo to je | mravoučná skladba | zbierka duchovných piesní
+    hlas: Slovenský barok má dva prúdy. / Katolícky zastupuje Hugolín Gavlovič, evanjelický Juraj Tranovský. / Gavlovič napísal Valaskú školu, Tranovský kancionál Cithara sanctorum. / Prvé je mravoučná skladba, druhé duchovné piesne.
+  - typ: pojmy
+    nadpis: 'Rozbor: Valaská škola'
+    bod: Kresťanská mravouka v obrazoch zo salaša
+    polozky:
+      - Žáner | rozsiahla mravoučná skladba
+      - Rozprávač | bača ako učiteľ
+      - Poslucháči | valasi ako žiaci
+      - Téma | práca, spravodlivosť, smrť
+      - Jazyk | slovakizovaná čeština s prvkami nárečia
+    hlas: Dielo je dlhá veršovaná skladba s poučením. / Rozprávačom je bača v úlohe učiteľa. / Valasi sú jeho žiaci. / Hovorí im o práci, spravodlivosti aj smrti. / Obrazy zo salaša pozná každý, preto básnika pochopia aj jednoduchí ľudia.
+  - typ: porovnaj
+    nadpis: Renesancia a barok
+    bod: Harmónia proti nepokoju
+    stlpce:
+      - Renesancia
+      - Barok
+    riadky:
+      - Človek | sebavedomý | malý pred Bohom
+      - Umenie | vyvážené | dynamické, prekvapivé
+      - Svet | miesto radosti | miesto skúšky
+    hlas: Porovnaj si barok s renesanciou. / Renesančný človek je sebavedomý, barokový malý pred Bohom. / Vyváženosť vystrieda pohyb a prekvapenie. / A svet už nie je radosť, ale skúška.
+  - typ: pojmy
+    nadpis: Literárna teória
+    bod: Alegória, antitéza, hyperbola, sylabický verš
+    polozky:
+      - Alegória | príbeh s druhým významom
+      - Antitéza | protiklad
+      - Hyperbola | zveličenie
+      - Sylabický verš | rovnaký počet slabík
+    hlas: Pojmy k baroku sú štyri. Alegória je príbeh s druhým významom. / Antitéza protiklad. / Hyperbola zveličenie. / A sylabický verš má v každom riadku rovnaký počet slabík.
+otazka: Čo znamená memento mori?
+odpoved: Pamätaj na smrť. Barokový motív pripomína, že pozemský život je krátky a márny, dôležitá je večnosť.
