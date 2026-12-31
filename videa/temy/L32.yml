@@ -1,0 +1,60 @@
+nazov: Motív ako stavebný prvok diela
+uvod: Láska, rodina, zločin. Ktorý z nich drží pohromade tvoje maturitné dielo?
+sceny:
+  - typ: porovnaj
+    nadpis: Motív a téma
+    bod: Motív je časť, téma celok
+    stlpce:
+      - Motív
+      - Téma
+    riadky:
+      - Čo to je | najmenší opakujúci sa prvok | súhrn motívov
+      - Otázka | Čo sa opakuje? | O čom to celé je?
+      - Príklad | návrat, zrada | láska proti predsudkom
+    hlas: Najprv rozlíš dva pojmy. / Motív je najmenší prvok, téma je ich súhrn. / Pri motíve sa pýtaj, čo sa opakuje, pri téme, o čom celé dielo je. / Motívom je návrat, témou láska proti predsudkom.
+  - typ: porovnaj
+    nadpis: Tri motívy, tri diela
+    bod: Drak, Dva bratia, Zločin a trest
+    stlpce:
+      - Dielo
+      - O čo ide
+    riadky:
+      - Láska mladých | Drak sa vracia | trojuholník Eva, Drak, Šimon
+      - Rodina | Dva bratia | spor o statok
+      - Zločin | Zločin a trest | vražda a svedomie
+    hlas: Ku každému motívu ti stačí jedno dielo. / K láske Drak sa vracia. / K rodine Dva bratia, kde sa bratia sporia o statok. / A k zločinu Zločin a trest, kde Raskoľnikova trápi svedomie.
+  - typ: vztahy
+    nadpis: Milostný trojuholník
+    bod: Eva medzi dvoma mužmi
+    uzly:
+      - Eva | váha medzi nimi
+      - Drak | vášeň, tajomno
+      - Šimon | istota, trpezlivosť
+    hrany:
+      - Eva > Drak | prvá láska
+      - Eva > Šimon | sobáš z rozumu
+      - Drak > Šimon | spoločná skúška
+    hlas: Trojuholník vytvorí napätie. / Drak je Evina prvá láska. / Šimona si vezme z rozumu. / Obaja muži však musia spolu zachrániť stádo a táto skúška rozhodne.
+  - typ: porovnaj
+    nadpis: Aký konflikt motív prináša
+    bod: S ľuďmi, so spoločnosťou, so sebou
+    stlpce:
+      - Drak sa vracia
+      - Iné dielo
+    riadky:
+      - S človekom | Šimon a Drak | bratia o majetok
+      - So spoločnosťou | Drak a dedina | Raskoľnikov a zákon
+      - So sebou | Eva váha | Raskoľnikov a svedomie
+    hlas: Každý motív vyvolá konflikt. / Medzi ľuďmi, ako Šimon a Drak či dvaja bratia. / So spoločnosťou, keď dedina neprijme Draka. / A vnútorný, keď váha Eva alebo keď Raskoľnikova dobieha svedomie.
+  - typ: tok
+    nadpis: Ako odpovedať na skúške
+    bod: Motív, dielo, dej, konflikt, myšlienka
+    kroky:
+      - Motív | pomenuj ho
+      - Dielo | autor, žáner, obdobie
+      - Dej | kde sa motív objaví
+      - Konflikt | čo spôsobí
+      - Myšlienka | čo tým autor hovorí
+    hlas: Odpoveď si postav takto. Pomenuj motív. / Povedz autora, žáner a obdobie. / Ukáž, kde sa v deji objaví. / Aký konflikt spôsobí. / A čo tým autor hovorí.
+otazka: Prečo je Zločin a trest psychologický román?
+odpoved: Dôležitá nie je vražda, ale to, čo sa po nej deje v Raskoľnikovovi. Skutočným trestom je jeho svedomie.

@@ -1,0 +1,56 @@
+nazov: Komédia a veselohra
+uvod: Na začiatku svadba, na konci prázdny dom. Môže sa taká hra volať veselohra?
+sceny:
+  - typ: porovnaj
+    nadpis: Tragédia, komédia, veselohra
+    bod: Veselohra je miernejšia komédia
+    stlpce:
+      - Koniec
+      - Cieľ
+    riadky:
+      - Tragédia | smrť hrdinu | otriasť
+      - Komédia | šťastný | rozosmiať a kritizovať
+      - Veselohra | zmierlivý | pobaviť, poučiť
+    hlas: Začni rozdielom. / Tragédia končí smrťou a otrasie nami. / Komédia končí dobre, no vie byť ostrá. / Veselohra je jej miernejšia podoba, typická pre naše divadlo devätnásteho storočia.
+  - typ: porovnaj
+    nadpis: Autori a hry
+    bod: Molière, Chalupka, Palárik, Tajovský
+    stlpce:
+      - Hra
+      - Čo vysmieva
+    riadky:
+      - Molière | Lakomec | lakomstvo
+      - Ján Chalupka | Kocúrkovo | malomestskosť
+      - Ján Palárik | Dobrodružstvo pri obžinkoch | predsudky medzi vrstvami
+      - J. G. Tajovský | Statky-zmätky | honbu za majetkom
+    hlas: Štyri hry. / Molièrov Lakomec vysmieva lakomstvo. / Chalupkovo Kocúrkovo malomestskú obmedzenosť. / Palárikovo Dobrodružstvo pri obžinkoch stojí na zámene osôb a volá po zmierení. / A Tajovský kritizuje honbu za majetkom.
+  - typ: pojmy
+    nadpis: Zdroje smiechu
+    bod: Situácia, charakter, jazyk
+    polozky:
+      - Situačná komika | omyl, zámena, náhoda
+      - Charakterová komika | lakomstvo, pýcha, hlúposť
+      - Jazyková komika | slovná hračka, preháňanie
+    hlas: Smiech má tri zdroje. Situácia, napríklad zámena osôb. / Charakter, teda prehnaná vlastnosť. / A jazyk, slovné hračky a preháňanie.
+  - typ: dej
+    nadpis: Statky-zmätky
+    bod: Sľub, svadba, rozpad, vyhnanie, nezmierenie
+    body:
+      - Sľub | statok, ak sa zoberú
+      - Svadba | pre majetok
+      - Rozpad | Ďuro sa vráti k Bete
+      - Vyhnanie | Palčík ho vyženie
+      - Koniec | Zuzka sa už nevráti
+    hlas: Palčíkovci sľúbia mladým statok, ak sa zoberú. / Ďuro a Zuzka sa vezmú pre majetok. / Ďuro sa vráti k Bete. / Palčík ho vyženie. / Zuzka mu odpustí, no späť sa nevráti.
+  - typ: porovnaj
+    nadpis: Veselohra, alebo dráma?
+    bod: Prostredie veselohry, koniec drámy
+    stlpce:
+      - Ako veselohra
+      - Ako dráma
+    riadky:
+      - Znak | figúrky, zvyky, spevy | rozpad manželstva
+      - Koniec | mal by byť zmierlivý | zmierenie sa nekoná
+    hlas: Preto sa o hre vedú spory. / Dedinské figúrky, zvyky a spevy má z veselohry, rozpad manželstva z drámy. / Zmierlivý koniec chýba, preto ju často voláme sociálna dráma.
+otazka: Ako sa líši irónia od satiry?
+odpoved: Irónia hovorí opak toho, čo si myslí. Satira útočne vysmieva chyby spoločnosti a iróniu pritom môže použiť.

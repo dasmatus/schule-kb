@@ -1,0 +1,60 @@
+nazov: Vývin románu
+uvod: Najobľúbenejší žáner sveta sa začal príbehom malého podvodníka. Ktorým?
+sceny:
+  - typ: os
+    nadpis: Cesta románu
+    bod: Šibal, rytier, história, spoločnosť, experiment
+    body:
+      - Renesancia | Lazarillo, Don Quijote
+      - Osvietenstvo | výchovný, filozofický
+      - Romantizmus | Kapitánova dcéra
+      - Realizmus | Balzac, Tolstoj, Dostojevskij
+      - 20. storočie | Hronský, nový román
+    hlas: V renesancii vzniká román o šibalovi, Život Lazarilla z Tormesu, a Don Quijote. / V osvietenstve výchovný a filozofický. / V romantizme historický. / V realizme dosiahne žáner vrchol. / A v dvadsiatom storočí autori skúšajú nové formy.
+  - typ: pojmy
+    nadpis: Znaky románu
+    bod: Rozsah, línie, postavy, čas
+    polozky:
+      - Rozsah | najväčší epický žáner, kapitoly
+      - Dejové línie | hlavná a vedľajšie
+      - Postavy | veľa, menia sa
+      - Čas | dlhé obdobie
+      - Rozprávač | v tretej alebo prvej osobe
+    hlas: Román je najrozsiahlejší epický žáner. / Má viac dejových línií. / Veľa postáv, ktoré sa vyvíjajú. / Dej trvá dlho. / A rozprávač hovorí v tretej alebo prvej osobe.
+  - typ: porovnaj
+    nadpis: Typy románu
+    bod: Historický, sociálny, psychologický, pikareskný, nový
+    stlpce:
+      - O čom
+      - Príklad
+    riadky:
+      - Historický | minulosť | Kapitánova dcéra
+      - Sociálny | život vrstvy | Otec Goriot
+      - Psychologický | vnútro človeka | Zločin a trest
+      - Pikareskný | cesty šibala | Život Lazarilla z Tormesu
+      - Nový román | bez deja | Žiarlivosť
+    hlas: Typy si pamätaj s príkladom. / Historický, Kapitánova dcéra. / Sociálny, Otec Goriot. / Psychologický, Zločin a trest. / Pikareskný, Život Lazarilla z Tormesu. / A nový román, ktorý odmieta dej, Žiarlivosť.
+  - typ: porovnaj
+    nadpis: Kompozícia
+    bod: Chronologická, retrospektívna, rámcová, paralelná
+    stlpce:
+      - Ako ide čas
+      - Príklad
+    riadky:
+      - Chronologická | od začiatku po koniec | Živý bič
+      - Retrospektívna | návrat do minulosti | Kapitánova dcéra
+      - Rámcová | príbeh v príbehu | Drak sa vracia
+      - Paralelná | viac línií naraz | Vojna a mier
+    hlas: Kompozícia hovorí, ako ide čas. / Chronologická od začiatku po koniec. / Retrospektívna sa vracia. / Rámcová je príbeh v príbehu, ako v novele Drak sa vracia. / A paralelná vedie viac línií, ako Vojna a mier.
+  - typ: pojmy
+    nadpis: 'Rozbor: Jozef Mak'
+    bod: Sociálno-psychologický román, fatalizmus
+    polozky:
+      - Autor | Jozef Cíger Hronský
+      - Typ | sociálno-psychologický
+      - Stavba | 75 krátkych kapitol
+      - Tempo | retardácia, spomalený dej
+      - Myšlienka | osudu neujde, no vydrží
+    hlas: Na ukážku Jozef Mak. / Napísal ho Hronský. / Spája sociálnu tému s vnútrom postavy. / Má sedemdesiatpäť krátkych kapitol. / Dej sa zámerne spomaľuje. / Jozef osudu neujde, ale vydrží.
+otazka: Čím sa román líši od novely?
+odpoved: Novela má jeden konflikt a výrazný zvrat. Román má viac dejových línií, viac postáv a dlhší čas.

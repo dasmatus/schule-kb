@@ -1,0 +1,59 @@
+nazov: Román vo svetovom realizme
+uvod: Študent zabije a nikto ho nepodozrieva. Prečo sa napokon prizná sám?
+sceny:
+  - typ: pojmy
+    nadpis: Znaky realizmu
+    bod: Objektivita, typ, prostredie, kritika, psychológia
+    polozky:
+      - Objektivita | bez prikrášlenia
+      - Typizácia | typický hrdina, typické okolnosti
+      - Determinizmus | človeka formuje prostredie
+      - Kritika | peniaze, pokrytectvo
+      - Rozprávač | vševediaci
+    hlas: Realizmus zobrazuje svet bez prikrášlenia. / Hrdina zastupuje svoju vrstvu. / Človeka formuje prostredie a výchova. / Autori kritizujú túžbu po peniazoch a pokrytectvo. / A rozprávač vie všetko.
+  - typ: porovnaj
+    nadpis: Štyri romány
+    bod: Goriot, Zločin a trest, Anna Kareninová, Vojna a mier
+    stlpce:
+      - Autor
+      - Typ
+    riadky:
+      - Otec Goriot | Balzac | sociálny
+      - Zločin a trest | Dostojevskij | psychologický
+      - Anna Kareninová | Tolstoj | spoločensko-psychologický
+      - Vojna a mier | Tolstoj | románová epopeja
+    hlas: Štyri romány. / Balzacov Otec Goriot, otec dá všetko dcéram a tie ho opustia. / Dostojevského Zločin a trest. / Tolstého Anna Kareninová, žena proti konvencii. / A Vojna a mier, osudy rodín v čase Napoleona.
+  - typ: vztahy
+    nadpis: 'Zločin a trest: postavy'
+    bod: Raskoľnikov medzi Porfirijom a Soňou
+    uzly:
+      - Raskoľnikov | chudobný študent
+      - Úžerníčka | obeť
+      - Soňa | súcit a pokora
+      - Porfirij | vyšetrovateľ
+    hrany:
+      - Raskoľnikov > Úžerníčka | zavraždí ju
+      - Soňa > Raskoľnikov | vedie ho k pokániu
+      - Porfirij > Raskoľnikov | tuší pravdu
+    hlas: Rodion Raskoľnikov je chudobný študent. / Zavraždí úžerníčku. / Soňa Marmeladovová ho vedie k pokániu. / A vyšetrovateľ Porfirij Petrovič tuší pravdu.
+  - typ: dej
+    nadpis: Dej
+    bod: Teória, vražda, muky, priznanie, Sibír
+    body:
+      - Teória | výnimoční smú viac
+      - Vražda | zabije úžerníčku
+      - Muky | horúčka, strach, vina
+      - Priznanie | presvedčí ho Soňa
+      - Sibír | trest a nový začiatok
+    hlas: Raskoľnikov verí, že výnimočný človek smie prekročiť zákon. / Zabije úžerníčku. / Potom ho mučí svedomie. / Soňa ho presvedčí, aby sa priznal. / A na Sibíri sa začne jeho premena.
+  - typ: pojmy
+    nadpis: Rozbor
+    bod: Trestom je svedomie, nie väzenie
+    polozky:
+      - Žáner | psychologicko-filozofický román
+      - Otázka | nie kto, ale prečo a čo potom
+      - Trest | muky svedomia
+      - Myšlienka | teória nedáva právo zabíjať
+    hlas: Je to psychologicko-filozofický román. / Vraha poznáme od začiatku, sledujeme, čo sa deje v ňom. / Najťažším trestom je svedomie. / A žiadna teória nedáva človeku právo zabíjať.
+otazka: Čo je typizácia?
+odpoved: Postava zastupuje celú skupinu ľudí v podobnej situácii. Rastignac z Otca Goriota je typ ctižiadostivého mladíka.
