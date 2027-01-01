@@ -3,6 +3,7 @@
 Na vstupe má JSON {model, nastavenia, dir, useky: [{kod, sha, jazyk, hlas, casti}]}. Každú časť
 nahrá zvlášť, takže je presne známe, kedy zaznie. Uloží <sha>.flac a <sha>.json {kod, casy, dlzka}.
 """
+import fcntl
 import json
 import os
 import re
@@ -15,7 +16,10 @@ from supertonic import TTS
 d = json.load(sys.stdin)
 n = d["nastavenia"]
 NAJVIAC = 21  # znakov za sekundu
-tts = TTS(model=d["model"], intra_op_num_threads=1, inter_op_num_threads=1)
+# Model sa pri prvom spustení sťahuje. Súbežné procesy by si rozbili spoločný dočasný priečinok, preto naň čakajú v rade.
+with open(os.path.join(d["dir"], ".model.zamok"), "w") as zamok:
+    fcntl.flock(zamok, fcntl.LOCK_EX)
+    tts = TTS(model=d["model"], intra_op_num_threads=1, inter_op_num_threads=1)
 sr = tts.sample_rate
 hlasy = {h: tts.get_voice_style(h) for h in {u["hlas"] for u in d["useky"]}}
 

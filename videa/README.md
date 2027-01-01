@@ -56,6 +56,22 @@ Kód Supertonicu je pod MIT, model pod [OpenRAIL-M](https://huggingface.co/Super
 
 `hlas/`, `out/`, `.venv/` a `src/temy.gen.json` git ignoruje.
 
+## Stavanie na GitHube
+
+Workflow [Build videos](../.github/workflows/videa.yml) stavia videá aj s komentárom a uloží každé ako artefakt `<KÓD>.mp4`. Nájdeš ich na karte Actions dole pod behom. Stiahnuť ich môže každý, kto je prihlásený na GitHube. Do gitu MP4 nepatria.
+
+Čo sa má postaviť, určí `scripts/plan.ts`. Po zmene v `temy/` na vetve `main` a dvakrát denne postaví videá, ktoré:
+
+- ešte nemajú artefakt,
+- majú odvtedy zmenený `.yml`,
+- sú v 89. deň platnosti. GitHub drží artefakt najviac 90 dní, takto sa obnoví skôr, než zmizne.
+
+Jeden beh postaví najviac 250 videí, zvyšok si vezme ďalší.
+
+Zmena spoločného kódu (`src/`, `scripts/`, `hlas.json`) hotové videá neprestavia. V pull requeste sa iba overí na ukážke `F01`. Keď ich má dostať každé video, spusti workflow ručne a do poľa `kody` napíš písmená predmetov, napríklad `L J E T A`, a v druhom behu ostatné. Pole berie aj jednotlivé kódy.
+
+GitHub vypne plánované behy vo verejnom repozitári, v ktorom sa 60 dní nič nedialo. Potom ich treba na karte Actions znova zapnúť.
+
 ## Súbor témy
 
 ```yaml

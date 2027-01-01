@@ -1,0 +1,130 @@
+name: Build videos
+
+# Postaví vysvetľujúce videá (videa/README.md) a uloží ich ako artefakty, jedno video = jeden artefakt.
+# Čo treba postaviť, určí videa/scripts/plan.ts: chýbajúce, zmenené a tie, ktorým končí 90-dňová platnosť.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'videa/temy/**'
+      - '.github/workflows/videa.yml'
+  # Zmena spoločného kódu videá neprestavia, v PR sa iba overí na jednej ukážke.
+  pull_request:
+    paths:
+      - 'videa/**'
+      - '!videa/temy/**'
+      - '!videa/README.md'
+      - '.github/workflows/videa.yml'
+  # Dvakrát denne, aby sa obnova stihla na dva behy: jeden postaví najviac 250 videí. Čas je v UTC.
+  schedule:
+    - cron: '23 1,13 * * *'
+  workflow_dispatch:
+    inputs:
+      kody:
+        description: 'Kódy alebo písmená predmetov, napríklad „T16 E J“. Prázdne = iba čo treba.'
+        default: ''
+
+permissions:
+  contents: read
+
+# Ďalší beh počká, aby to isté video nestavali dva naraz. Plán sa počíta až po spustení.
+concurrency:
+  group: videa-${{ github.event.pull_request.number || 'main' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    container: ghcr.io/losos-project/common:latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      kody: ${{ steps.plan.outputs.kody }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # porovnáva sa s commitom, z ktorého je posledné video
+
+      - name: Install Bun
+        run: nix profile add nixpkgs#bun
+
+      - name: Test the planner
+        working-directory: videa
+        run: bun test scripts/plan.test.ts
+
+      - id: plan
+        name: Choose videos to build
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          KODY: ${{ github.event_name == 'pull_request' && 'F01' || inputs.kody }}
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          read -ra kody <<< "$KODY"
+          plan=$(bun videa/scripts/plan.ts "${kody[@]}")
+          echo "kody=$plan" >> "$GITHUB_OUTPUT"
+
+  video:
+    name: ${{ matrix.kod }}
+    needs: plan
+    if: needs.plan.outputs.kody != '[]'
+    runs-on: ubuntu-latest
+    container: ghcr.io/losos-project/common:latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 12 # účet má 20 súbežných úloh, ostatné workflowy nemajú čakať
+      matrix:
+        kod: ${{ fromJSON(needs.plan.outputs.kody) }}
+    defaults:
+      run:
+        shell: bash
+        working-directory: videa
+    env:
+      KOD: ${{ matrix.kod }}
+      SUPERTONIC_CACHE_DIR: /root/.cache/supertonic3
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install Bun, ffmpeg, Python and Chromium
+        run: |
+          nix profile add nixpkgs#bun nixpkgs#ffmpeg-headless nixpkgs#python312
+          prehliadace=$(nix build --impure --no-link --print-out-paths --expr 'with import /etc/nix/nixpkgs {};
+            playwright-driver.selectBrowsers { withChromium = false; withChromiumHeadlessShell = true; withFirefox = false; withWebkit = false; withFfmpeg = false; }')
+          chromium=$(find -L "$prehliadace" -type f \( -name headless_shell -o -name chrome-headless-shell \) | head -n 1)
+          test -x "$chromium"
+          echo "CHROMIUM_PATH=$chromium" >> "$GITHUB_ENV"
+
+      - name: Install dependencies
+        run: |
+          bun install --frozen-lockfile
+          python3 -m venv .venv
+          .venv/bin/pip install --quiet -r scripts/hlas.txt
+
+      - name: Cache the voice model
+        uses: actions/cache@v5
+        with:
+          path: ${{ env.SUPERTONIC_CACHE_DIR }}
+          key: hlas-${{ hashFiles('videa/hlas.json', 'videa/scripts/hlas.txt') }}
+
+      - name: Record narration
+        run: bun run hlas "$KOD"
+
+      - name: Render
+        run: bun run render "$KOD"
+
+      # render.ts bez nahrávok nakreslí video iba s hudbou. Také sa nesmie vydávať za hotové.
+      - name: Check that the video has narration
+        run: |
+          bun -e 'const t = (await Bun.file("src/temy.gen.json").json()).find((t) => t.kod === process.env.KOD);
+            if (!t?.nahravky?.length) { console.error(`${process.env.KOD} nemá komentár`); process.exit(1); }
+            console.log(`${t.nahravky.length} úsekov komentára`);'
+
+      - uses: actions/upload-artifact@v7
+        with:
+          path: videa/out/${{ matrix.kod }}.mp4
+          archive: false # stiahne sa priamo .mp4, artefakt sa volá ako súbor
+          retention-days: 90
+          if-no-files-found: error
