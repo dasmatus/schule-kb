@@ -20,7 +20,7 @@ tags:
 
 ## 1. Osnova témy
 
-- General information — size, population, the origin of the name „Canada", the currency, the two official languages, the ten provinces and two territories.
+- General information — size, population, the origin of the name „Canada", the currency, the two official languages, the ten provinces and three territories.
 - Location and geography — the oceans and the neighbouring country, the Cordillera and the Rocky Mountains, Mount Logan, the prairies, the main rivers and lakes, the Niagara Falls.
 - Climate — continental in the inhabited south, arctic in the north.
 - Industry and agriculture — raw materials and mining, forests and the wood industry, wheat and maple syrup.
@@ -59,7 +59,7 @@ tags:
 
 ## 4. Modelová odpoveď
 
-Canada is the second largest country in the world after Russia, with an area of almost ten million square kilometres. In spite of its size, it is far less crowded than the USA, because most people live in a fairly narrow belt along the southern border. Interestingly, the name „Canada" comes from an Indian word *kanata*, which means village or settlement. The currency is the Canadian dollar, divided into a hundred cents, and there are two official languages, English and French. Canada is an independent federation within the Commonwealth and it is divided into ten provinces and two territories.
+Canada is the second largest country in the world after Russia, with an area of almost ten million square kilometres. In spite of its size, it is far less crowded than the USA, because most people live in a fairly narrow belt along the southern border. Interestingly, the name „Canada" comes from an Indian word *kanata*, which means village or settlement. The currency is the Canadian dollar, divided into a hundred cents, and there are two official languages, English and French. Canada is an independent federation within the Commonwealth and it is divided into ten provinces and three territories.
 
 As for its location, Canada borders on the Arctic Ocean in the north, on the USA in the south, on the Atlantic Ocean in the east and on the Pacific Ocean and Alaska in the west. The western part, called the Cordillera, is very mountainous and rocky — you can find the Rocky Mountains and the Coast Mountains there, and the highest peak, Mount Logan, which is in Yukon. In the east there are the Appalachians and a lot of lowlands, and in the middle there are huge prairies suitable for agriculture. The longest river is the Mackenzie, and Canada shares the Great Lakes with the USA. The most famous natural sight is definitely the Niagara Falls, which lie on the Niagara River between Lake Erie and Lake Ontario.
 
@@ -82,7 +82,7 @@ Politically, Canada is a constitutional monarchy and a parliamentary democracy. 
 
 ## 6. Zhrnutie na ústnu odpoveď
 
-- **Základné údaje:** second largest country, about ten million km², two official languages, the Canadian dollar, ten provinces and two territories.
+- **Základné údaje:** second largest country, about ten million km², two official languages, the Canadian dollar, ten provinces and three territories.
 - **Poloha a povrch:** the Arctic, Atlantic and Pacific Oceans, the USA in the south; the Cordillera and Mount Logan, the prairies, the Mackenzie, the Great Lakes and the Niagara Falls.
 - **Podnebie a hospodárstvo:** continental in the south, arctic in the north; mining, the wood industry, wheat and maple syrup.
 - **Politika a školstvo:** constitutional monarchy within the Commonwealth, Prime Minister, free public education, paid post-secondary tuition.

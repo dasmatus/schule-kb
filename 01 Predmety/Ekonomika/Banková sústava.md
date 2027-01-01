@@ -23,7 +23,7 @@ tags:
 
 Do 1. januára 2009 sme na Slovensku mali dvojstupňovú bankovú sústavu, kde I. stupeň tvorila Národná banka Slovenska a II. stupeň tvorili tzv. obchodné (komerčné) banky – napr. VÚB, Tatrabanka, OTP banka atď.
 
-Dňa 1. januára 2009 sa Slovenská republika stala členom eurozóny.**Eurozónu**tvorí 19 členských štátov Európskej únie, ktoré od roku 1999 zaviedli euro. Eurozóna vznikla v januári 1999, keď Európska centrálna banka prebrala zodpovednosť za menovú politiku od národných centrálnych bánk jedenástich členských štátov EÚ. V roku 2001 vstúpilo do eurozóny Grécko, v roku 2007 Slovinsko, v roku 2008 Cyprus a Malta a v roku 2009 Slovensko a v roku 2015 Litva, Lotyšsko a Estónsko.
+Dňa 1. januára 2009 sa Slovenská republika stala členom eurozóny. Od 1. januára 2026 **eurozónu** tvorí 21 členských štátov Európskej únie, ktoré zaviedli euro. Eurozóna vznikla v januári 1999, keď Európska centrálna banka prebrala zodpovednosť za menovú politiku od národných centrálnych bánk jedenástich členských štátov EÚ. V roku 2001 vstúpilo do eurozóny Grécko, v roku 2007 Slovinsko, v roku 2008 Cyprus a Malta a v roku 2009 Slovensko, v roku 2011 Estónsko, v roku 2014 Lotyšsko, v roku 2015 Litva, v roku 2023 Chorvátsko a v roku 2026 Bulharsko.
 
 Právnym základom jednotnej menovej politiky je Zmluva o založení Európskeho spoločenstva a Štatút Európskeho systému centrálnych bánk a Európskej centrálnej banky. Na základe tohto štatútu bola k 1. júnu 1998 založená Európska centrálna banka a Európsky systém centrálnych bánk (ESCB). Európska centrálna banka je jadrom Eurosystému a ESCB.
 

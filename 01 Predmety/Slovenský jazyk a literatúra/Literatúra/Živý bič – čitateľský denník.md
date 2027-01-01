@@ -21,6 +21,9 @@ tags:
 > Správne je **Eva Hlavajová**, manželka Adama Hlavaja — *Ilčík* je priezvisko
 > inej postavy (Štefan Ilčík, zastrelený vojak, syn Ilčíčky). Opravené, aby
 > poznámka nešla proti [[L31 – Literárne diela s výraznými ženskými postavami]].
+> Dej, postavy a kompozícia sú prepísané podľa [[L18 – Slovenská medzivojnová próza]]: román má dve časti,
+> Ondrej Koreň je zmrzačený vojak (nie starý roľník), Eva sa utopí a Adam vedie vzburu.
+> Vypadla postava Jána Zápotočného a výrok pripísaný Koreňovi, v iných poznámkach pre ne nie je opora.
 
 **ČITATEĽSKÝ DENNÍK**
 
@@ -69,38 +72,33 @@ Román [[Živý bič]] (1927) je jeho najvýznamnejším a umelecky najzrelším
 
 Román Živý bič zachytáva tragický osud malej oravskej dediny Ráztoky a jej obyvateľov počas 1. svetovej vojny. Dej sa odohráva v rokoch 1914 až 1918 a sleduje, ako vojna postupne ničí pokojný dedinský život, rodiny, vzťahy a hodnoty.
 
-### I. časť – Odchod mužov
+### I. časť – Stratené ruky
 
-Román sa začína mobilizáciou, keď rakúsko-uhorská armáda povolá mužov zo Ráztokov na front. Dedina sa otrasie v základoch – ženy ostávajú samy s deťmi, starci a mrzáci sú príliš slabí na ťažkú roľnícku prácu. Hlavný hrdina Adam Hlavaj sa lúči so svojou manželkou Evou Ilčíkovou. Ich rozlúčka je plná bolesti a strachu z budúcnosti.
+Rakúsko-uhorská armáda povolá mužov z Ráztok na front. Dedina tak príde o pracovné ruky a všetku drinu preberú ženy, starci a deti. Adam Hlavaj sa lúči so svojou manželkou Evou. Úrady vydávajú stále tvrdšie nariadenia a rekvirujú majetok.
 
-S odchodom mužov nastáva pre dedinu existenčná kríza. Polia ostávajú neobrábané, [[Krátkodobý majetok|zásoby]] sa míňajú a úrady vydávajú stále tvrdšie nariadenia. Ženy sú prinútené pracovať ako muži, no ani to nestačí. Atmosféra v dedine je hustá od strachu, neistoty a ticha.
+Z frontu sa vracia Ondrej Koreň – nemý, bez pravej ruky a so znetvorenou tvárou. Je prvým viditeľným dôkazom toho, čo vojna robí s ľuďmi. Štefan Ilčík, syn Ilčíčky, na vojne neznesie šikanovanie, zabije veliteľa a zastrelia ho.
 
-### II. časť – Utrpenie dediny
+Evu, ktorá zostala sama, zneužije notár Okolický. Keď čaká dieťa, dedina odsúdi ju, nie jeho. Zastane sa jej iba Koreň a privolí byť dieťaťu krstným otcom, kaplán Létay však krst nemanželského dieťaťa odmietne. Eva sa napokon utopí v rieke.
 
-Ťažiskom [[román|románu]] je zobrazenie každodenného utrpenia obyvateľov Ráztokov. Eva Hlavajová, mladá žena ponechaná osudu, bojuje o prežitie seba a detí. Z frontu prichádzajú správy o padlých, ranených a nezvestných. Každý deň prináša novú bolesť.
+### II. časť – Adam Hlavaj
 
-Objavuje sa postava Ondreja Koreňa – starého, múdreho roľníka, ktorý sa stáva akýmsi svedomím dediny. Komentuje dianie s trpkou múdrosťou a resignáciou. Práve cez jeho pohľad autor vyjadruje absurdnosť vojny – prečo majú obyčajní ľudia trpieť za záujmy mocipánov?
+Adam sa dozvie o osude svojej ženy, z frontu zbehne a vráti sa domov. Ako zbeh sa stáva symbolom vzbury proti vojne a moci.
 
-Zároveň sa rozvíja línia zrady a kolaborácie. Niektorí dedináci využívajú situáciu pre vlastný prospech, udávajú susedov, profitujú z biedy ostatných. Vojna odhaľuje najhoršie, ale aj najlepšie stránky ľudskej povahy.
-
-### III. časť – Návrat a skaza
-
-Z frontu sa začínajú vracať muži – ale nie tí, čo odišli. Vracajú sa trosky ľudí, zlomení fyzicky i psychicky. Ján Zápotočný sa vracia s ťažkými ranami na duši a tele. Adam Hlavaj sa vracia zmenený, odcudzený, neschopný vrátiť sa do starého života. Vojna z nich spravila iných ľudí.
-
-Záver [[román|románu]] je poznačený [[tragédia|tragédiou]]. Dedina Ráztoky je symbolicky zničená – nielen materiálne, ale predovšetkým duchovne a ľudsky. „Živý bič“ vojny zasiahol každého, nezanechal nikoho nedotknutého. Román nekončí nádejou ani vykúpením – iba tichým konštatovaním ľudského utrpenia a absurdity vojny.
+Napätie v dedine narastie a Ráztoky sa pod Adamovým vedením vzbúria. Dedina, ktorá dlho iba trpela, v závere koná spoločne ako jedna duša (unanimizmus).
 
 ## 4. Literárne postavy
 
-| **Eva Hlavajová**<br>*Hlavná hrdinka* | Mladá dedinská žena, manželka Adama Hlavaja. Predstavuje typ silnej, obetavej ženskej postavy, ktorá znáša bremeno vojny doma. Jej vnútorný svet je plný lásky, strachu, bolesti a odvahy. Je ústredným symbolom trpiaceho slovenského vidieka – tichá, ale nezlomená. |
+| **Eva Hlavajová**<br>*Hlavná hrdinka* | Mladá dedinská žena, manželka Adama Hlavaja, ktorá znáša bremeno vojny doma. Počas Adamovej neprítomnosti ju zneužije notár Okolický. Dedina ju za nechcené dieťa odsúdi a ona sa utopí. Je obeťou a symbolom trpiaceho slovenského vidieka. |
 | --- | --- |
 
-| **Adam Hlavaj**<br>*Manžel Evy* | Odchádza na front ako zdravý, silný muž. Vojna ho psychicky i fyzicky devastuje. Po návrate je odcudzený, neschopný vrátiť sa do predvojnového života. Jeho osud symbolizuje generáciu mužov zničených vojnou – telo sa vrátilo, ale duch ostál na fronte. |
+| **Adam Hlavaj**<br>*Manžel Evy, zbeh* | Odchádza na front, no keď sa dozvie o osude svojej ženy, zbehne a vráti sa domov. Od trpenia prejde k činu a vedie vzburu dediny. Je symbolom vzbury voči vojne. |
 | --- | --- |
 
-| **Ondrej Koreň**<br>*Starý roľník – svedomie dediny* | Múdry starec, ktorý zostáva v dedine počas vojny. Svojimi komentármi a pozorovaním tvorí morálny kompas príbehu. Autor cez neho vyjadruje kritiku vojny a ľudskej hlúposti. Je symbolom ľudovej múdrosti a dôstojnosti, ktorú vojna nedokáže zabiť. |
+| **Ondrej Koreň**<br>*Zmrzačený vojak – svedomie dediny* | Z frontu sa vráti nemý, bez pravej ruky a so znetvorenou tvárou. Je obrazom vojnového utrpenia. Napriek zmrzačeniu zostáva morálne pevný a jediný sa zastane Evy. |
 | --- | --- |
 
-| **Ján Zápotočný**<br>*Navrátilec z frontu* | Jeden z mužov, ktorí sa vrátili zo vojny úplne zmenení. Jeho postava dokumentuje psychickú traumatizáciu vojnových veteránov – dnešná PTSD. Neschopnosť komunikovať, výbuchy hnevu, odcudzenie od rodiny a spoločnosti. |
+| **Štefan Ilčík**<br>*Šikanovaný vojak* | Syn Ilčíčky. Na vojne ho šikanujú, až sa vzbúri a zabije veliteľa. Zastrelia ho. Predstavuje vzburu jednotlivca. |
+| **Notár Okolický**<br>*Záporná postava* | Predstaviteľ moci v dedine. Zneužije Evu, kým je jej muž na fronte. |
 | --- | --- |
 
 | **Vedľajšie postavy**<br>*Kolektívny hrdina – dedina* | Ráztoky nie sú len miestom deja – sú kolektívnym hrdinom románu. Obyvatelia dediny ako celok reprezentujú slovenský ľud a jeho utrpenie. Urban zaznamenáva hlasy mnohých – matiek, detí, starcov, kolaborantov i hrdinov. |
@@ -148,13 +146,12 @@ Román je písaný v tretej osobe z pohľadu vševediaceho [[rozprávač|rozprá
 
 ### Kompozícia
 
-Román má lineárnu [[kompozícia|kompozíciu]] s chronologickým sledovaním deja. Delí sa na dve základné časti, ktoré zodpovedajú dvom fázam vojny: odchod a čakanie; návrat a skaza. Toto členenie zdôrazňuje nezvratnosť zmien, ktoré vojna priniesla.
+Román má lineárnu [[kompozícia|kompozíciu]] s chronologickým sledovaním deja. Delí sa na dve časti: *Stratené ruky* (odchod mužov, práca a utrpenie žien) a *Adam Hlavaj* (návrat zbeha a vzbura dediny). Toto členenie zdôrazňuje nezvratnosť zmien, ktoré vojna priniesla.
 
 ## 7. Kľúčové citáty
 
 - *„Lebo živý bič šľahá krutejšie než mŕtvy. Mŕtvy bič nezabolí, živý však... živý bič je najhoršie, čo môže človeka stretnúť.“*<br>**— Živý bič – ústredná [[metafora]] diela**
 - *„Odišli muži. Zostali ženy, deti a ticho. Také ticho, aké príde až po pohrebe, keď sa ľudia rozídu a dom ostane prázdny so svojím zármutkom.“*<br>**— O odchode mužov na front**
-- *„Vojna? Čo je vojna? Je to vec mocipánov. My sme len tie polia, po ktorých sa ona prechádza a dupcuje, čo nájde.“*<br>**— Ondrej Koreň – svedomie dediny**
 - *„Vrátil sa. Ale čo sa vrátilo, to nebol Adam. To bol cudzinec v Adamovom tele, s Adamovými očami, v ktorých nebolo nič zo starého Adama.“*<br>**— O návrate Adama z frontu**
 
 ## 8. Historický a literárny kontext

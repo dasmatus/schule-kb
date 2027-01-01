@@ -17,6 +17,9 @@ tags:
 > [!info] Zdrojový dokument
 > `Protokol_Cievka_Obsahuje_LaTeX.docx` — [[Protokol_Cievka_Obsahuje_LaTeX.docx|otvoriť originál]]
 
+> [!warning] Opravené oproti originálu
+> Záver originálu tvrdil, že vypočítaná indukčnosť je blízko 33 mH. Z tabuľky a zo vzťahu L = √(Z² − R²)/(2πf) však vychádza 74 až 198 mH. Namerané hodnoty ostali bez zmeny.
+
 # Protokol o meraní: Vlastnosti cievky v obvode striedavého prúdu
 
 ## 1. Úloha
@@ -116,7 +119,7 @@ Pre výpočet sme použili odpor R určený z merania pri nízkej frekvencii (pr
 
 ## 9. Záver
 
-Z merania vyplynulo, že impedancia cievky rastie s frekvenciou, čo je v súlade s teóriou (X\_L = ωL). Pri nízkych frekvenciách sa cievka správa prevažne ako rezistor (φ ≈ 0°). S rastúcou frekvenciou sa fázový posun blíži k 90° a impedancia rastie. Vypočítaná indukčnosť sa pohybuje v blízkosti nominálnej hodnoty 33 mH.
+Z merania vyplynulo, že impedancia cievky rastie s frekvenciou, čo je v súlade s teóriou (X\_L = ωL). Pri nízkych frekvenciách sa cievka správa prevažne ako rezistor (φ ≈ 0°). S rastúcou frekvenciou sa fázový posun blíži k 90° a impedancia rastie. Vypočítaná indukčnosť vyšla približne 74 až 198 mH podľa frekvencie, teda dvojnásobok až šesťnásobok nominálnej hodnoty 33 mH. Meranie nominálnu hodnotu nepotvrdilo a tolerancia súčiastky taký rozdiel nevysvetľuje. Treba overiť, či sa merala správna cievka a či je správne odčítaný prúd.
 
 ## 10. Grafy
 
