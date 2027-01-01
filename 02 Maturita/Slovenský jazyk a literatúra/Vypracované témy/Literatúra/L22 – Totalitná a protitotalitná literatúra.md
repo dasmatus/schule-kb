@@ -13,6 +13,8 @@ tags:
 
 # L22 – Totalitná a protitotalitná literatúra
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L22)
+
 > [!abstract] Zadanie
 > Slovenská totalitná a protitotalitná literatúra – R. Jašík, L. Mňačko – Ako chutí moc, A. Bednár – Kolíska, L+S - Soirée
 

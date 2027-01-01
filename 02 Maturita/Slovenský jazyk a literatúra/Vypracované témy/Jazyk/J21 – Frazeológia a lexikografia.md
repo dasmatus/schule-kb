@@ -13,6 +13,8 @@ tags:
 
 # J21 – Frazeológia a lexikografia
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J21)
+
 > [!abstract] Zadanie
 > Frazeológia (frazeologizmus – druhy, funkcie) a lexikografia (slovníky)
 

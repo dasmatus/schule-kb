@@ -13,6 +13,8 @@ tags:
 
 # J16 – Podstatné mená
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J16)
+
 > [!abstract] Zadanie
 > Podstatné mená – funkcia v reči a druhy, kategórie (najmä gramatické)
 

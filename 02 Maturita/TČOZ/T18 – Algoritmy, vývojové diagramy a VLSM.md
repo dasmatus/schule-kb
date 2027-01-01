@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T18 – Algoritmy, vývojové diagramy a VLSM
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T18)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > ALGORITMY A ICH VLASTNOSTI, VÝVOJOVÉ DIAGRAMY - značky vývojového diagramu, redundancia na L2, EtherChannel, subneting VLSM
 

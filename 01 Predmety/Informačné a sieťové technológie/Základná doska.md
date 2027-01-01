@@ -15,6 +15,8 @@ tags:
 
 # Základná doska
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=H13)
+
 > [!info] Zdrojový dokument
 > `Doska.docx` — [[Doska.docx|otvoriť originál]]
 

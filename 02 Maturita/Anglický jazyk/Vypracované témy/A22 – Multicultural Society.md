@@ -13,6 +13,8 @@ tags:
 
 # A22 – Multicultural Society
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A22)
+
 > [!abstract] Zadanie
 > Talk about what a multicultural society is, immigration and cultural
 > adaptation, its advantages and disadvantages, and tolerance towards other

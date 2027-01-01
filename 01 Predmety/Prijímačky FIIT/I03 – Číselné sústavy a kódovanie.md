@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # I03 – Číselné sústavy a kódovanie
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=I03)
+
 > [!info] Okruh FIIT
 > Základné pojmy konštrukcie počítača: prevody, bitové operácie, rozsahy. Prevod je takmer v každom teste a sú to rýchle body.
 

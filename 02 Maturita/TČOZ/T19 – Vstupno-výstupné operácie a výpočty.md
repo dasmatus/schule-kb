@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T19 – Vstupno-výstupné operácie a výpočty
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T19)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > ZÁKLADNÉ VSTUPNO-VÝSTUPNÉ OPERÁCIE A VÝPOČTY - objekty a metódy pri konzolovom vstupe, vstupy a výstupy v grafických rozhraniach, konverzie medzi reťazcami a číslami, operátory, matematické funkcie, zálohovanie dát, DHCPv6
 

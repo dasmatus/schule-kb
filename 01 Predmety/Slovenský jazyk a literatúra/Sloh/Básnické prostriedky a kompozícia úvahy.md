@@ -14,6 +14,8 @@ tags:
 
 # Básnické prostriedky a kompozícia úvahy
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=S06)
+
 > [!info] Zdrojový dokument
 > `3.3. 26SJL III.IST.docx` — [[3.3. 26SJL III.IST.docx|otvoriť originál]]
 

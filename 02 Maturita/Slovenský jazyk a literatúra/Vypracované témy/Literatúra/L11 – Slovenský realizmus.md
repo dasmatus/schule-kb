@@ -13,6 +13,8 @@ tags:
 
 # L11 – Slovenský realizmus
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L11)
+
 > [!abstract] Zadanie
 > Slovenský realizmus - znaky, predstavitelia, diela (Hviezdoslav, M. Kukučín – Keď báčik z Chochoľova umrie, B. S. Timravy - Ťapákovci a J. G. Tajovský – Maco Mlieč,...)
 

@@ -14,6 +14,8 @@ tags:
 ---
 # Biznis medzi krajinami
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K15)
+
 > [!info] Aplikovaná ekonomika · kap. 15
 > [[Aplikovaná ekonomika]] → Medzinárodné ekonomické vzťahy
 

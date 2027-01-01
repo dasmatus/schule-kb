@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # M10 – Kombinatorika a faktoriál
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=M10)
+
 > [!info] Okruh FIIT
 > Kombinácie, variácie, permutácie s opakovaním a bez opakovania, faktoriál a kombinačné čísla. V rokoch 2023 – 2025 jedna úloha za 4 až 5 bodov, v januári 2026 žiadna.
 

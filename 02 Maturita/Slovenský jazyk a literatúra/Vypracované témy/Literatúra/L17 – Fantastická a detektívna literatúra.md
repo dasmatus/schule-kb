@@ -13,6 +13,8 @@ tags:
 
 # L17 – Fantastická a detektívna literatúra
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L17)
+
 > [!abstract] Zadanie
 > Fantastická a detektívna literatúra - znaky, žánre, predstavitelia (Kafka, Tolkien, Poe, Christie...)
 

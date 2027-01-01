@@ -13,6 +13,8 @@ tags:
 
 # J07 – Opisný slohový postup
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J07)
+
 > [!abstract] Zadanie
 > Opisný slohový postup znaky, útvary.
 

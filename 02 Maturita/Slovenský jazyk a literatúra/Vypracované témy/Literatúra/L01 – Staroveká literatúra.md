@@ -13,6 +13,8 @@ tags:
 
 # L01 – Staroveká literatúra
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L01)
+
 > [!abstract] Zadanie
 > Staroveká literatúra - znaky, literárne druhy a žánre (epos, báj, bájka, komédia, tragédia...), autori a ich diela. Antigona, Iliada, Odysea
 

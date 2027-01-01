@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, bezpečnosť, poznámky]
 
 # M10 – LAN Security Concepts
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C10)
+
 > [!info] Súvisí s maturitou
 > [[T07 – Kybernetická bezpečnosť]] (hrozby, AAA, typy útokov) · späť na [[CCNA2 – SRWE]]
 

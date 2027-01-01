@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, fhrp, poznámky]
 
 # M09 – FHRP Concepts
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C09)
+
 > [!info] Súvisí s maturitou
 > [[T11 – Smerovanie a smerovacie protokoly]] · späť na [[CCNA2 – SRWE]]
 

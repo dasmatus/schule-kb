@@ -13,6 +13,8 @@ tags:
 
 # A14 – Learning Languages
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A14)
+
 > [!abstract] Zadanie
 > Talk about why people learn foreign languages, how languages are taught and
 > learned, the world languages, and your own experience with English.

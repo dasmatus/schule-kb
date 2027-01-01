@@ -15,6 +15,8 @@ aktualizované: 2026-11-26
 
 # Towns and Places – úlohy 1, 2, 7 a 8
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=G03)
+
 > [!info] Zdrojový dokument
 > `22 Towns and Places_k.pdf` — unit 22 zo zbierky *Angličtina – maturita*
 > (sken, 10 strán). Zadanie z EduPage je *tasks 1, 2, 7, 8* (21. 9. 2026).

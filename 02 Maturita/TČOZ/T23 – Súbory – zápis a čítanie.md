@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T23 – Súbory – zápis a čítanie
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T23)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > SÚBORY - ZÁPIS A ČÍTANIE - typy súborov, serializácia a deserializácia objektov
 

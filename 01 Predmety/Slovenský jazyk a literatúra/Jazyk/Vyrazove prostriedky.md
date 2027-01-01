@@ -11,6 +11,8 @@ tags:
 
 # Výrazové prostriedky
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=S04)
+
 **Výrazové prostriedky** sú jazykové prostriedky, ktorými autor ozvláštňuje text, vyjadruje emócie alebo zdôrazňuje určitú myšlienku.
 
 Najčastejšie patria medzi ne:

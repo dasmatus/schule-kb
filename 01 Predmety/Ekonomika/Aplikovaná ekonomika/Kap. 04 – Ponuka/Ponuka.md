@@ -14,6 +14,8 @@ tags:
 ---
 # Ponuka
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K04)
+
 > [!info] Aplikovaná ekonomika · kap. 4
 > [[Aplikovaná ekonomika]] → Ponuka
 

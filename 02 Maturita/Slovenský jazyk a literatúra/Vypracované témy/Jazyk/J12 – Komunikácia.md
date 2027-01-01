@@ -13,6 +13,8 @@ tags:
 
 # J12 – Komunikácia
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J12)
+
 > [!abstract] Zadanie
 > Komunikácia – pojmy, princípy, druhy
 

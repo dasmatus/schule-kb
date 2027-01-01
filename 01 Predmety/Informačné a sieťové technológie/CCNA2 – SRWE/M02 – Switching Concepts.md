@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, poznámky]
 
 # M02 – Switching Concepts
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C02)
+
 > [!info] Súvisí s maturitou
 > [[T13 – Komunikácia na vrstve L2]] (spôsoby preposielania framov) · späť na [[CCNA2 – SRWE]]
 

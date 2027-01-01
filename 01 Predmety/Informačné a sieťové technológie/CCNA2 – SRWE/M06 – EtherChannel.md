@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, etherchannel, poznámky]
 
 # M06 – EtherChannel
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C06)
+
 > [!info] Súvisí s maturitou
 > [[T18 – Algoritmy, vývojové diagramy a VLSM]] (EtherChannel) · späť na [[CCNA2 – SRWE]]
 

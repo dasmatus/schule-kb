@@ -13,6 +13,8 @@ tags:
 
 # L03 – Svetový humanizmus a renesancia
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L03)
+
 > [!abstract] Zadanie
 > Svetový humanizmus a renesancia - znaky, autori a ich tvorba - Shakespeare (Hamlet), Cervantes, Boccaccio, Dante...
 

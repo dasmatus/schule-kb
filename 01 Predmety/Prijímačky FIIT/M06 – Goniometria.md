@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # M06 – Goniometria
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=M06)
+
 > [!info] Okruh FIIT
 > Goniometrické funkcie, rovnice a nerovnice. V rokoch 2023 – 2025 jedna úloha za 5 až 6 bodov, v januári 2026 žiadna. V okruhoch však ostáva.
 

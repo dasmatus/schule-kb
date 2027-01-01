@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T03 – CAD systémy v praxi a 3D tlač
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T03)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > CAD SYSTÉMY V PRAXI A 3D TLAČ – nastavenie 3D tlače, 3D tlačiareň ako stroj, proces tlače, softvér pre 3D tlač, prvky R, L, C v jednosmernom a striedavom obvode
 

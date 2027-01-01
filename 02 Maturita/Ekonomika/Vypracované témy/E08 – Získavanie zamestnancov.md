@@ -13,6 +13,8 @@ tags:
 
 # E08 – Získavanie zamestnancov
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E08)
+
 > [!abstract] Zadanie
 > dokáže uviesť výhody a nevýhody jednotlivých zdrojov a metód, ktoré organizácia využíva na získavanie nových zamestnancov
 

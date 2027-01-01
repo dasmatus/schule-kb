@@ -14,6 +14,8 @@ tags:
 ---
 # Typy ekonomík
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K02)
+
 > [!info] Aplikovaná ekonomika · kap. 2
 > [[Aplikovaná ekonomika]] → Ekonomické systémy
 

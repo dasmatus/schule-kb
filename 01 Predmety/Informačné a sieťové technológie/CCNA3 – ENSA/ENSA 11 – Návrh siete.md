@@ -16,6 +16,8 @@ tags:
 
 # ENSA 11 – Návrh siete (Network Design)
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=N11)
+
 > [!abstract] Ciele modulu
 > Hierarchické siete · škálovateľné siete · hardvér switchov · hardvér routerov.
 > Súvisí s [[T09 – Siete LAN, WAN, VLAN]], [[T10 – Hardvér počítačových sietí]] a [[T18 – Algoritmy, vývojové diagramy a VLSM]] (redundancia na L2, EtherChannel).

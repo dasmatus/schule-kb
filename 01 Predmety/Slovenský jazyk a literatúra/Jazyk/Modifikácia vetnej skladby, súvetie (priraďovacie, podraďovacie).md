@@ -12,6 +12,8 @@ tags:
 
 # Modifikácia vetnej skladby, súvetie
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=S02)
+
 **Modifikácia vetnej stavby** znamená zmenu usporiadania alebo rozšírenie vety tak, aby vyjadrovala určitý významový vzťah.
 
 **Súvetie** je spojenie dvoch alebo viacerých viet do jedného celku. Jednotlivé vety sa nazývajú **vety v súvetí**.

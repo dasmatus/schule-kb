@@ -15,6 +15,8 @@ tags:
 
 # Pamäte
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=H08)
+
 > [!info] Zdrojový dokument
 > `Pamäte.docx` — [[Pamäte.docx|otvoriť originál]]
 

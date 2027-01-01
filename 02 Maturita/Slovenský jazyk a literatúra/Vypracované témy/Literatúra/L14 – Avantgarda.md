@@ -13,6 +13,8 @@ tags:
 
 # L14 – Avantgarda
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L14)
+
 > [!abstract] Zadanie
 > Avantgarda – smery a ich znaky a predstavitelia kubizmus, futurizmus, expresionizmus, dadaizmus, surrealizmus; Apollinaire, Breton
 

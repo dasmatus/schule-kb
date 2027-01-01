@@ -13,6 +13,8 @@ tags:
 
 # J22 – Charakteristika a opis
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J22)
+
 > [!abstract] Zadanie
 > Charakteristika – opis
 

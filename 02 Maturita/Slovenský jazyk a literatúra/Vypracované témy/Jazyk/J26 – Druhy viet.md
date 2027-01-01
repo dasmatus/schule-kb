@@ -13,6 +13,8 @@ tags:
 
 # J26 – Druhy viet
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J26)
+
 > [!abstract] Zadanie
 > Vety podľa zloženia, členitosti a obsahu/modálnosti.
 

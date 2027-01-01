@@ -13,6 +13,8 @@ tags:
 
 # A24 – Books and Reading
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A24)
+
 > [!abstract] Zadanie
 > Talk about reading and its importance, the kinds of books and literary
 > genres, your favourite book and author, and libraries and e-books.

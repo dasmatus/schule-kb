@@ -13,6 +13,8 @@ tags:
 
 # J13 – Ortografia
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J13)
+
 > [!abstract] Zadanie
 > Ortografia – princípy, najčastejšie chyby.
 

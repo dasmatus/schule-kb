@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T04 – Internet vecí
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T04)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > INTERNET VECÍ – architektúra, hardvér, komponenty, programátorské rozhranie, softvér IoT, Ohmov zákon, Kirchhofove zákony
 

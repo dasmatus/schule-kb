@@ -13,6 +13,8 @@ tags:
 
 # E16 – Formy platobného styku
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E16)
+
 > [!abstract] Zadanie
 > dokáže popísať jednotlivé formy platobného styku (elektronické bankovníctvo)
 

@@ -13,6 +13,8 @@ aktualizované: 2026-12-10
 ---
 # J06 – Rečnícky jazykový štýl
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J06)
+
 > [!abstract] Zadanie
 > Rečnícky jazykový štýl – znaky, útvary.
 

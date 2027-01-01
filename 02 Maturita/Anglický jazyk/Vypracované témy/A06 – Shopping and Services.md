@@ -13,6 +13,8 @@ tags:
 
 # A06 – Shopping and Services
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A06)
+
 > [!abstract] Zadanie
 > Talk about the types of shops and the way people shop, the services people
 > use, paying and complaining, advertising, and your own shopping habits.

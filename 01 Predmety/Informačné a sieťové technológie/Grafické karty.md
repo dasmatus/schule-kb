@@ -15,6 +15,8 @@ tags:
 
 # Grafické karty
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=H03)
+
 > [!info] Zdrojový dokument
 > `GPU.docx` — [[GPU.docx|otvoriť originál]]
 

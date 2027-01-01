@@ -13,6 +13,8 @@ tags:
 
 # A10 – Human Relationships
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A10)
+
 > [!abstract] Zadanie
 > Talk about relationships between people, friendship and love, relationships
 > in the family and at school, and conflicts and the ways of solving them.

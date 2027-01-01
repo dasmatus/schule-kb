@@ -13,6 +13,8 @@ tags:
 
 # E13 – Cenová politika podniku
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E13)
+
 > [!abstract] Zadanie
 > dokáže vysvetliť cenovú politiku v podniku a politiku ďalších obchodných podmienok
 

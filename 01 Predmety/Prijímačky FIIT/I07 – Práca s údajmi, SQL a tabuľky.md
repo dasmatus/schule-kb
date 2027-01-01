@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # I07 – Práca s údajmi, SQL a tabuľky
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=I07)
+
 > [!info] Okruh FIIT
 > Práca s údajmi: vyhľadávanie, usporadúvanie, filtrovanie a transformácie. SQL sa boduje 8 až 12 bodmi, vzorce v tabuľke 4 až 7.
 

@@ -3,7 +3,7 @@ import { type Artefakt, naPostavenie, vyber } from './plan';
 
 const DEN = 24 * 3600e3, TERAZ = Date.parse('2027-04-01T12:00:00Z');
 const art = (kod: string, vek: number, run: object = {}, a: object = {}): Artefakt => ({
-  name: `${kod}.mp4`, expired: vek > 90,
+  name: kod, expired: vek > 90,
   created_at: new Date(TERAZ - vek * DEN).toISOString(), expires_at: new Date(TERAZ + (90 - vek) * DEN).toISOString(),
   workflow_run: { repository_id: 1, head_repository_id: 1, head_branch: 'main', head_sha: 'x', ...run }, ...a,
 });

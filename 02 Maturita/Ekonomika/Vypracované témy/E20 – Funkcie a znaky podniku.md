@@ -13,6 +13,8 @@ tags:
 
 # E20 – Funkcie a znaky podniku
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E20)
+
 > [!abstract] Zadanie
 > dokáže popísať funkcie podniku a základné znaky podniku
 

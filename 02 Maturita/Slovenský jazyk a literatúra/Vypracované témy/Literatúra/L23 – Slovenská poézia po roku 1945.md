@@ -13,6 +13,8 @@ tags:
 
 # L23 – Slovenská poézia po roku 1945
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L23)
+
 > [!abstract] Zadanie
 > Slovenská poézia po r. 1945 – J. Kostra, M. Rúfus, M. Válek, J. Urban, D. Hevier, Feldek....
 

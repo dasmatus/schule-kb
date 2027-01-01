@@ -13,6 +13,8 @@ tags:
 
 # L26 – Epika ako literárny druh
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L26)
+
 > [!abstract] Zadanie
 > Epika ako literárny druh, žánrové formy veršovanej a neveršovanej epiky, ich charakteristika.
 

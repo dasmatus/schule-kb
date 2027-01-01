@@ -13,6 +13,8 @@ tags:
 
 # E25 – Základné ekonomické otázky a typy ekonomík
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E25)
+
 > [!abstract] Zadanie
 > dokáže vysvetliť riešenie základných ekonomických otázok v jednotlivých typoch ekonomík
 

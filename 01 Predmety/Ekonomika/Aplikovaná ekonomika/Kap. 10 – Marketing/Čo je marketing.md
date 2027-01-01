@@ -14,6 +14,8 @@ tags:
 ---
 # Čo je marketing
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K10)
+
 > [!info] Aplikovaná ekonomika · kap. 10
 > [[Aplikovaná ekonomika]] → Marketing
 

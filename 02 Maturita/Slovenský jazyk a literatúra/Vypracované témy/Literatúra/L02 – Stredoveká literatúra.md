@@ -13,6 +13,8 @@ tags:
 
 # L02 – Stredoveká literatúra
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L02)
+
 > [!abstract] Zadanie
 > Stredoveká literatúra – znaky, žánre (legenda, rytiersky epos...); Staroslovienska literatúra; Moravsko-panónske legendy, Proglas. Cyrilo-metodská tradícia
 

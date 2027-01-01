@@ -13,6 +13,8 @@ tags:
 
 # L19 – Próza naturizmu
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L19)
+
 > [!abstract] Zadanie
 > Próza naturizmu, znaky, predstavitelia a charakteristika diel Figuli, Chrobák – Drak sa vracia, Švantner.
 

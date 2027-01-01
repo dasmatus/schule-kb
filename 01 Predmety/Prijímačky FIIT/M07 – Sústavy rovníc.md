@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # M07 – Sústavy rovníc
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=M07)
+
 > [!info] Okruh FIIT
 > Sústavy lineárnych a kvadratických rovníc, najviac tri rovnice. V každom teste 5 až 8 bodov.
 

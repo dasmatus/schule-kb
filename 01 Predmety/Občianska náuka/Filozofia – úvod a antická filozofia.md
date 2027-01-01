@@ -12,6 +12,8 @@ tags:
 
 # Filozofia – úvod a antická filozofia
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=O01)
+
 > [!info] Zdrojový dokument
 > `Filozofia - úvod + antická filozofia, materiál pre študentov.docx` — [[Filozofia - úvod + antická filozofia, materiál pre študentov.docx|otvoriť originál]]
 

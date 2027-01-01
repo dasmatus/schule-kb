@@ -15,6 +15,8 @@ aktualizované: 2026-11-26
 
 # Definičný obor a inverzná funkcia – DÚ
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=P07)
+
 > [!info] Zdroj
 > Tabuľa z 7. 9. 2026, zložka *Povinna Du s vasim podpisom*. Na tabuli
 > je len zadanie, nie riešenie. Súvisí s existujúcimi listami

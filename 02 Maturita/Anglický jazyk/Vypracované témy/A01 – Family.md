@@ -13,6 +13,8 @@ tags:
 
 # A01 – Family
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A01)
+
 > [!abstract] Zadanie
 > Talk about your family and its members, their appearance and character,
 > household duties, the leisure time you spend together, and the relationship

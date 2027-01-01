@@ -16,6 +16,8 @@ tags:
 
 # ENSA 01 – Koncepty OSPFv2 (Single-Area OSPFv2 Concepts)
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=N01)
+
 > [!abstract] Cieľ modulu
 > Vysvetliť, ako funguje single-area OSPF v point-to-point aj broadcast multiaccess sieťach.
 > Súvisí s maturitnými témami [[T11 – Smerovanie a smerovacie protokoly]] a [[T22 – Funkcie a metódy]] (časť OSPF).

@@ -13,6 +13,8 @@ tags:
 
 # E30 – Kalkulácia – počítačová zostava
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E30)
+
 > [!abstract] Zadanie
 > dokáže vypočítať pre navrhnutú počítačovú zostavu náklady na dodávku hardvérového zariadenia potrebného pre aplikácie, ktoré umožňujú: prehrávať multimediálny obsah pamäťových médií, upravovať fotografie a video, hranie nenáročných počítačových hier
 

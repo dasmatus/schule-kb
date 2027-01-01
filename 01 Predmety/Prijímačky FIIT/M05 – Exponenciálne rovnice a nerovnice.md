@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # M05 – Exponenciálne rovnice a nerovnice
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=M05)
+
 > [!info] Okruh FIIT
 > Exponenciálne funkcie, rovnice a nerovnice. Dve krátke úlohy v každom teste od roku 2024, spolu 5 až 6 bodov.
 

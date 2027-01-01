@@ -13,6 +13,8 @@ tags:
 
 # L06 – Slovenský klasicizmus
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L06)
+
 > [!abstract] Zadanie
 > Slovenský klasicizmus - znaky, predstavitelia, lit. diela – J. Hollý, J. Kollár – Slávy dcera
 

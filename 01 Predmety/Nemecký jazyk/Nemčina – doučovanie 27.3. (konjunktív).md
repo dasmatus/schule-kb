@@ -15,6 +15,8 @@ tags:
 
 # Nemčina – doučovanie 27.3. (konjunktív)
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=D02)
+
 > [!info] Zdrojový dokument
 > `UTF-8''27-3 -N. konj..docx` — [[UTF-8''27-3 -N. konj..docx|otvoriť originál]]
 

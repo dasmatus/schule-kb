@@ -13,6 +13,8 @@ tags:
 
 # L13 – Literárna moderna
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L13)
+
 > [!abstract] Zadanie
 > Literárna moderna – smery, autori a ich diela. Baudelaire, Krasko
 

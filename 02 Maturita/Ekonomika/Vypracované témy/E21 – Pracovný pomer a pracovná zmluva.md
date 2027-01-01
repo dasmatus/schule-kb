@@ -13,6 +13,8 @@ tags:
 
 # E21 – Pracovný pomer a pracovná zmluva
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E21)
+
 > [!abstract] Zadanie
 > dokáže vysvetliť formy vzniku pracovného pomeru a dokáže popísať základné náležitosti pracovnej zmluvy
 

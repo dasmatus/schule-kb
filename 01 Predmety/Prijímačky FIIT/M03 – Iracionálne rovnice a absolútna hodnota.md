@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # M03 – Iracionálne rovnice a absolútna hodnota
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=M03)
+
 > [!info] Okruh FIIT
 > Iracionálne rovnice a rovnice s absolútnou hodnotou. Iracionálne rovnice školské osnovy nespomínajú, treba sa ich doučiť.
 

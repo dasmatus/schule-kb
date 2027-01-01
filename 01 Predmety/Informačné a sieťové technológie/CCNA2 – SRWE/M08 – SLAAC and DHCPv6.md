@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, ipv6, dhcp, poznámky]
 
 # M08 – SLAAC and DHCPv6
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C08)
+
 > [!info] Súvisí s maturitou
 > [[T19 – Vstupno-výstupné operácie a výpočty]] (DHCPv6) · [[T08 – IP protokoly]] · [[T14 – Architektúra počítača a operačné systémy]] (druhy adries IPv6) · späť na [[CCNA2 – SRWE]]
 

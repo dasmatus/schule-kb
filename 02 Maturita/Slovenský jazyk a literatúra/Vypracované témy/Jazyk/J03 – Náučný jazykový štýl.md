@@ -13,6 +13,8 @@ tags:
 
 # J03 – Náučný jazykový štýl
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J03)
+
 > [!abstract] Zadanie
 > Náučný jazykový štýl – znaky, útvary.
 

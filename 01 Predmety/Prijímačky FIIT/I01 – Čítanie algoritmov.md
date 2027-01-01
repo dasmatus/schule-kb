@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # I01 – Čítanie algoritmov
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=I01)
+
 > [!info] Okruh FIIT
 > Tvorba a porozumenie algoritmov, riadiace konštrukcie. Úloha na cykly je v každom teste okrem apríla 2025, spravidla za 8 až 14 bodov.
 

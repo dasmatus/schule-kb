@@ -13,6 +13,8 @@ tags:
 
 # L08 – Romantická literatúra
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L08)
+
 > [!abstract] Zadanie
 > Romantická literatúra - znaky, predstavitelia, lit. diela, A. S. Puškin – Kapitánova dcéra, V. Hugo, lord Byron, E.A. Poe
 

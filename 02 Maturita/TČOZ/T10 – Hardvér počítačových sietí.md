@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T10 – Hardvér počítačových sietí
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T10)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > HARDVÉR POČÍTAČOVÝCH SIETÍ – typy sieťových adaptérov, MAC adresa, protokol ARP, spôsoby zapojenia RJ45, relačné a logické operátory
 

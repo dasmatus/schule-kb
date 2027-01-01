@@ -13,6 +13,8 @@ tags:
 
 # E27 – Trhový mechanizmus
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E27)
+
 > [!abstract] Zadanie
 > dokáže vysvetliť podstatu trhového mechanizmu v trhovej ekonomike
 

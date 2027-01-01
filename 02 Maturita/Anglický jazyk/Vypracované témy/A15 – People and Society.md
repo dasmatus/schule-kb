@@ -13,6 +13,8 @@ tags:
 
 # A15 – People and Society
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A15)
+
 > [!abstract] Zadanie
 > Talk about the position of the individual in society, social groups and
 > social problems, tolerance and prejudice, and the role of the state and of

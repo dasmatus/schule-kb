@@ -13,6 +13,8 @@ tags:
 
 # L15 – Slovenská medzivojnová poézia
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L15)
+
 > [!abstract] Zadanie
 > Slovenská medzivojnová poézia – smery a ich znaky a predstavitelia: vitalizmus – Smrek, neosymbolizmus - Lukáč, katolícka moderna – Dilong, nadrealizmus - Fábry, angažovaná poézia – Novomeský
 

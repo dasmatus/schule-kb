@@ -13,6 +13,8 @@ tags:
 
 # E04 – Dlhodobý a krátkodobý majetok
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E04)
+
 > [!abstract] Zadanie
 > dokáže charakterizovať základné rozdiely medzi dlhodobým a krátkodobým majetkom v podniku
 

@@ -13,6 +13,8 @@ tags:
 
 # L32 – Motív lásky, rodiny a zločinu
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L32)
+
 > [!abstract] Zadanie
 > Literárne diela, ktorých hlavným motívom je napr. láska mladých ľudí alebo rodinné vzťahy alebo zločin
 

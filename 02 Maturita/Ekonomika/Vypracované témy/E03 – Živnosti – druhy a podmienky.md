@@ -13,6 +13,8 @@ tags:
 
 # E03 – Živnosti – druhy a podmienky
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E03)
+
 > [!abstract] Zadanie
 > dokáže popísať druhy živností a dokáže uviesť podmienky nevyhnutné pre ich prevádzkovanie
 

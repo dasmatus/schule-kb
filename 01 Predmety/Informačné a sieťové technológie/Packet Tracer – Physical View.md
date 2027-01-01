@@ -15,6 +15,8 @@ tags:
 
 # Packet Tracer – Physical View
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=H07)
+
 > [!info] Zdrojový dokument
 > `PT_Physical_View_UCITEL (5)1 (1).pptx` — [[PT_Physical_View_UCITEL (5)1 (1).pptx|otvoriť originál]]
 

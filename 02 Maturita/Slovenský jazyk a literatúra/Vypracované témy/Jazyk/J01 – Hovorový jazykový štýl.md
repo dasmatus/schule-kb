@@ -13,6 +13,8 @@ tags:
 
 # J01 – Hovorový jazykový štýl
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J01)
+
 > [!abstract] Zadanie
 > Hovorový jazykový štýl – znaky, útvary.
 

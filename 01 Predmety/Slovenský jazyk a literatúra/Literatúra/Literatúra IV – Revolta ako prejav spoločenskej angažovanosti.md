@@ -13,6 +13,8 @@ tags:
 ---
 # Revolta ako prejav spoločenskej angažovanosti
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=B10)
+
 > [!info] Zdrojový dokument
 > *Literatúra IV pre stredné školy* (A. Polakovičová, M. Calitková, Ľ. Starková, A. Mezeiová, Orbis Pictus Istropolitana), str. 98–125. [[943377563-Literatu-ra-4.pdf|otvoriť originál]]
 

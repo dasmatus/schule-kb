@@ -14,6 +14,8 @@ tags:
 
 # Elektrická bezpečnosť a hardvér PC
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=H02)
+
 > [!info] Zdrojový dokument
 > `Elektrická bezpečnosť.pdf` — výňatok z PC Essentials, kap. 1
 > *Úvod do hardvéru osobných počítačov*. Plné znenie kapitoly je v

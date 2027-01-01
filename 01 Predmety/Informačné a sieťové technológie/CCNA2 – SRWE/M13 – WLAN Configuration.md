@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, wlan, poznámky]
 
 # M13 – WLAN Configuration
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C13)
+
 > [!info] Súvisí s maturitou
 > [[T12 – Diagnostika sietí]] (postup pri riešení problémov) · späť na [[CCNA2 – SRWE]]
 

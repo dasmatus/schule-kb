@@ -12,6 +12,8 @@ tags:
   - slovenská-literatúra
 ---
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=B13)
+
 > [!info] Zdrojový dokument
 > *Literatúra IV pre stredné školy* (A. Polakovičová, M. Calitková, Ľ. Starková, A. Mezeiová, Orbis Pictus Istropolitana), str. 172–197. [[943377563-Literatu-ra-4.pdf|otvoriť originál]]
 

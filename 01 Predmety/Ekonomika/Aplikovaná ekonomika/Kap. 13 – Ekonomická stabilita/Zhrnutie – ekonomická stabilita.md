@@ -14,6 +14,8 @@ tags:
 ---
 # Zhrnutie – ekonomická stabilita
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K13)
+
 > [!info] Aplikovaná ekonomika · kap. 13
 > [[Aplikovaná ekonomika]] → Ekonomická stabilita
 

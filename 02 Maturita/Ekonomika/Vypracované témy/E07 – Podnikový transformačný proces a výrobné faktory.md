@@ -13,6 +13,8 @@ tags:
 
 # E07 – Podnikový transformačný proces a výrobné faktory
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E07)
+
 > [!abstract] Zadanie
 > dokáže charakterizovať podnikový transformačný proces a podnikové výrobné faktory
 

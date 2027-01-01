@@ -13,6 +13,8 @@ tags:
 
 # Zostavenie PC
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=H12)
+
 > [!info] Zdrojový dokument
 > `2 Zostavenie PC.pdf` — PC Essentials, kap. 2 *Zostavenie počítača*
 > (výňatok 2.1.2.3 – 2.2.1). Nadväzuje na

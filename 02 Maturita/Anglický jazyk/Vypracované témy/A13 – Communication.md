@@ -13,6 +13,8 @@ tags:
 
 # A13 – Communication
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A13)
+
 > [!abstract] Zadanie
 > Talk about the forms of communication, verbal and non-verbal communication,
 > the modern means of communication, and their advantages and disadvantages.

@@ -14,6 +14,8 @@ tags:
 
 # Drak sa vracia – rozbor diela
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=B02)
+
 > [!info] Zdrojový dokument
 > `17.4.26III.IST.docx` — [[17.4.26III.IST.docx|otvoriť originál]]
 

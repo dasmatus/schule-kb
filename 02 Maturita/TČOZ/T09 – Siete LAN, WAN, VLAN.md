@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T09 – Siete LAN, WAN, VLAN
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T09)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > SIETE LAN, WAN, VLAN – topológie, intranet, extranet, základné charakteristiky siete, tradičné a konvergované siete, aritmetické operátory
 

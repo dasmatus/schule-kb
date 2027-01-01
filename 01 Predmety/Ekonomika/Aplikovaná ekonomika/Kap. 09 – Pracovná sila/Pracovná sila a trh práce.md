@@ -14,6 +14,8 @@ tags:
 ---
 # Pracovná sila a trh práce
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K09)
+
 > [!info] Aplikovaná ekonomika · kap. 9
 > [[Aplikovaná ekonomika]] → Pracovná sila
 

@@ -13,6 +13,8 @@ tags:
 
 # E22 – Mzda a výpočet čistej mzdy
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E22)
+
 > [!abstract] Zadanie
 > dokáže charakterizovať mzdu ako cenu práce na trhu a na konkrétnom príklade uviesť výpočet čistej mzdy zamestnanca podniku
 

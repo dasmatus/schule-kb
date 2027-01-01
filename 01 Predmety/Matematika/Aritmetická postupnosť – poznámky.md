@@ -16,6 +16,8 @@ aktualizované: 2026-11-26
 
 # Aritmetická postupnosť – poznámky
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=P03)
+
 > [!info] Zdroj
 > Tabuľa z hodín 28. 9., 29. 9., 30. 9. a 5. 10. 2026 (Katarína Bašková). Pojem: [[Aritmetická postupnosť]].
 

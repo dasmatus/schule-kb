@@ -13,6 +13,8 @@ tags:
 
 # Nemčina – doučovanie 29.4.
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=D03)
+
 > [!info] Zdrojový dokument
 > `UTF-8''29-4. -N..docx` — [[UTF-8''29-4. -N..docx|otvoriť originál]]
 

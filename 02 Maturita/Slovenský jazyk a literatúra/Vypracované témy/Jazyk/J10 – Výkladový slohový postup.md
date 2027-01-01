@@ -13,6 +13,8 @@ tags:
 
 # J10 – Výkladový slohový postup
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J10)
+
 > [!abstract] Zadanie
 > Výkladový slohový postup - znaky, útvary
 

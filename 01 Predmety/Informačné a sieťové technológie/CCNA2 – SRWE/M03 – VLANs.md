@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, vlan, poznámky]
 
 # M03 – VLANs
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C03)
+
 > [!info] Súvisí s maturitou
 > [[T09 – Siete LAN, WAN, VLAN]] · [[T13 – Komunikácia na vrstve L2]] · [[T15 – Virtuálne siete VLAN]] · späť na [[CCNA2 – SRWE]]
 

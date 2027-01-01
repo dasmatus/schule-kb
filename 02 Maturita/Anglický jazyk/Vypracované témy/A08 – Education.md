@@ -13,6 +13,8 @@ tags:
 
 # A08 – Education
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A08)
+
 > [!abstract] Zadanie
 > Talk about the school system in Slovakia, your school and your subjects,
 > a typical school day, exams, and your plans for further study.

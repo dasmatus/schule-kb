@@ -13,6 +13,8 @@ tags:
 
 # J29 – Jazyk a reč – vývin, jazykové rodiny
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J29)
+
 > [!abstract] Zadanie
 > Jazyk a reč – vývin; jazykové rodiny
 >

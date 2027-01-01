@@ -13,6 +13,8 @@ tags:
 
 # J04 – Administratívny jazykový štýl
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J04)
+
 > [!abstract] Zadanie
 > Administratívny jazykový štýl – znaky, útvary.
 

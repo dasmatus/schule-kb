@@ -13,6 +13,8 @@ tags:
 
 # L30 – Typy literárnych postáv
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L30)
+
 > [!abstract] Zadanie
 > Typy literárnych postáv – obdobia a diela.
 

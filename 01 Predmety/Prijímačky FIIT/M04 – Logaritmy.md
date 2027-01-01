@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # M04 – Logaritmy
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=M04)
+
 > [!info] Okruh FIIT
 > Logaritmické funkcie, rovnice a nerovnice. V testoch od apríla 2023 do januára 2026 7 až 14 bodov, od roku 2024 aj porovnávanie logaritmov hneď v úlohe 1.
 

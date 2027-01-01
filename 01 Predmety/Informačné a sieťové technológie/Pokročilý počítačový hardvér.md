@@ -13,6 +13,8 @@ tags:
 
 # Pokročilý počítačový hardvér
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=H11)
+
 > [!info] Zdrojový dokument
 > `3 Pokročilý počítačový hardvér.pdf` — PC Essentials, kap. 3
 > *Pokročilý počítačový hardvér*. Nadväzuje na

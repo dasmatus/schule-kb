@@ -16,6 +16,8 @@ aktualizované: 2026-12-03
 
 # Frankenstein – Chapter V
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=G02)
+
 > [!info] Zdrojové dokumenty
 > `Frankenstein - Chapter V..docx` (text 5. kapitoly románu Mary
 > Shelleyovej) a `Comprehension Questions.docx` (šesť otázok na

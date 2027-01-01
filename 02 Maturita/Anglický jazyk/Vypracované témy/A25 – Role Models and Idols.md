@@ -13,6 +13,8 @@ tags:
 
 # A25 – Role Models and Idols
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A25)
+
 > [!abstract] Zadanie
 > Talk about examples and ideals, who young people admire and why, the
 > difference between an idol and a role model, and your own example.

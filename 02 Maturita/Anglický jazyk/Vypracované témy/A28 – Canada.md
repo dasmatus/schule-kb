@@ -13,6 +13,8 @@ tags:
 
 # A28 – Canada
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A28)
+
 > [!abstract] Zadanie
 > Talk about the general information on Canada, its location, geography,
 > climate, industry and political system, the places of interest, Ottawa as

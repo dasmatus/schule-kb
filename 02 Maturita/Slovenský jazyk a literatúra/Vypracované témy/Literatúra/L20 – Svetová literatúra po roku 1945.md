@@ -14,6 +14,8 @@ aktualizované: 2026-11-28
 
 # L20 – Svetová literatúra po roku 1945
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L20)
+
 > [!abstract] Zadanie
 > Literárne smery vo svetovej literatúre po r. 1945. (Salinger – Kto chytá v žite a ...)
 

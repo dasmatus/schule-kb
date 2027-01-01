@@ -13,6 +13,8 @@ tags:
 
 # E14 – Trh, trhové subjekty a konkurencia
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E14)
+
 > [!abstract] Zadanie
 > dokáže charakterizovať trh, trhové subjekty a konkurenciu, ktorá vzniká na trhu
 

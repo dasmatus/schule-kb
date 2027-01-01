@@ -16,6 +16,8 @@ aktualizované: 2026-11-26
 
 # Geometrická postupnosť – poznámky
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=P04)
+
 > [!info] Zdroj
 > Tabuľa z hodín 12. 10. – 20. 10. 2026 a pracovné listy z 14. 10. 2026.
 > Pojem: [[Geometrická postupnosť]]. Desať vyriešených úloh je v

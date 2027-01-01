@@ -14,6 +14,8 @@ aktualizované: 2026-11-26
 
 # A21 – Towns and Places
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A21)
+
 > [!abstract] Zadanie
 > Talk about different places and the people who live there, your favourite
 > place, places to spend a holiday, and towns and places in Slovakia.

@@ -13,6 +13,8 @@ tags:
 
 # A23 – Public Holidays
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A23)
+
 > [!abstract] Zadanie
 > Talk about the holidays and celebrations in Slovakia, the holidays in
 > English-speaking countries, and family celebrations.

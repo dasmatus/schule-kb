@@ -15,6 +15,8 @@ aktualizované: 2026-12-03
 
 # Nebezpečenstvo v kybernetickom priestore
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=H06)
+
 > [!info] Zdrojový dokument
 > `1 Nebezpečenstvo.pdf` — modul 1 kurzu CyberOps Associate v1.0
 > (11 strán, zadanie 9. 11. 2026, 1 KB). Originál v trezore nie

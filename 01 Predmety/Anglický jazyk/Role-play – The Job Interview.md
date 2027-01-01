@@ -13,6 +13,8 @@ tags:
 
 # Role-play – The Job Interview
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=G01)
+
 > [!info] Zdrojový dokument
 > `role play - the job interview.docx` — zadanie dvojice na ústnu
 > skúšku. Súvisí s témami [[A09 – Jobs and Employment]] a

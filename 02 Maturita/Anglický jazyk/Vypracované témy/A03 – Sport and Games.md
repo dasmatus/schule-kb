@@ -13,6 +13,8 @@ tags:
 
 # A03 – Sport and Games
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A03)
+
 > [!abstract] Zadanie
 > Talk about sports and games, summer and winter sports, sport at school,
 > professional and amateur sport, and your own relationship to sport.

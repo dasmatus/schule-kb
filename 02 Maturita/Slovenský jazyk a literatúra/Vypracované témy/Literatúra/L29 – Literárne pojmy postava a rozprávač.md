@@ -13,6 +13,8 @@ tags:
 
 # L29 – Literárne pojmy postava a rozprávač
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L29)
+
 > [!abstract] Zadanie
 > Literárne pojmy postava a rozprávač – typy.
 

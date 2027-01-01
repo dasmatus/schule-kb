@@ -20,8 +20,8 @@ export function naPostavenie(temy: string[], artefakty: Artefakt[], teraz: numbe
   for (const a of artefakty) {
     const r = a.workflow_run;
     // Ukážky z pull requestov a forkov sa nerátajú.
-    if (a.expired || !a.name.endsWith('.mp4') || r?.head_branch !== 'main' || r.head_repository_id !== r.repository_id) continue;
-    const kod = a.name.slice(0, -4), p = posledny.get(kod);
+    if (a.expired || !/^[A-Z]\d\d$/.test(a.name) || r?.head_branch !== 'main' || r.head_repository_id !== r.repository_id) continue;
+    const kod = a.name, p = posledny.get(kod);
     if (!p || a.created_at > p.created_at) posledny.set(kod, a);
   }
   const vyprsi = (k: string) => (posledny.has(k) ? Date.parse(posledny.get(k)!.expires_at) : 0);

@@ -13,6 +13,8 @@ tags:
 
 # E18 – Bankový dohľad nad finančným trhom
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E18)
+
 > [!abstract] Zadanie
 > dokáže vysvetliť, ako štát realizuje bankový dohľad nad finančným trhom
 

@@ -13,6 +13,8 @@ tags:
 
 # J11 – Životopis ako slohový útvar
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J11)
+
 > [!abstract] Zadanie
 > Životopis ako slohový útvar, jeho druhy
 

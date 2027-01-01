@@ -15,6 +15,8 @@ tags:
 
 # ENSA 09 – Koncepty QoS (Quality of Service)
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=N09)
+
 > [!abstract] Ciele modulu
 > Kvalita prenosu · požiadavky hlasu, videa a dát · algoritmy front (queuing) · QoS modely · techniky implementácie QoS.
 

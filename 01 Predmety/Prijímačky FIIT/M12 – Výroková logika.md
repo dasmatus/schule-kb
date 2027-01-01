@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # M12 – Výroková logika
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=M12)
+
 > [!info] Okruh FIIT
 > Pravdivostné hodnoty zložených výrokových foriem a ich negácie. V každom teste 6 až 14 bodov. V školských osnovách matematiky logika nie je, nauč sa ju samostatne.
 

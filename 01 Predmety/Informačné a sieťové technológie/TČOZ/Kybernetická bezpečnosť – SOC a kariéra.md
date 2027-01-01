@@ -15,6 +15,8 @@ aktualizované: 2026-11-26
 
 # Kybernetická bezpečnosť – SOC a kariéra
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=H14)
+
 > [!info] Zdrojový dokument
 > `2 Bojovníci vo vojne proti počítačovej kriminalite.pdf` — NetAcad,
 > modul *Bojovníci vo vojne proti počítačovej kriminalite* (CyberOps).

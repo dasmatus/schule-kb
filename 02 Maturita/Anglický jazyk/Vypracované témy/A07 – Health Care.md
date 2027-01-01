@@ -13,6 +13,8 @@ tags:
 
 # A07 – Health Care
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A07)
+
 > [!abstract] Zadanie
 > Talk about the human body and common illnesses, a visit to the doctor,
 > health care in Slovakia, and prevention and a healthy lifestyle.

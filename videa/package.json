@@ -6,7 +6,8 @@
     "studio": "remotion studio src/index.ts",
     "skontroluj": "tsc --noEmit && bun scripts/skontroluj.ts",
     "hlas": "bun scripts/hlas.ts",
-    "render": "bun scripts/render.ts"
+    "render": "bun scripts/render.ts",
+    "odkazy": "bun scripts/odkazy.ts"
   },
   "dependencies": {
     "@fontsource-variable/atkinson-hyperlegible-mono": "^5.2.5",

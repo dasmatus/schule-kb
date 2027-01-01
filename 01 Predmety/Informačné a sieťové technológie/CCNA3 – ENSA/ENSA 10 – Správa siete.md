@@ -17,6 +17,8 @@ tags:
 
 # ENSA 10 – Správa siete (Network Management)
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=N10)
+
 > [!abstract] Ciele modulu
 > CDP a LLDP na mapovanie topológie · NTP · SNMP · Syslog · záloha a obnova konfigurácie · správa IOS image.
 > Súvisí s [[T12 – Diagnostika sietí]], [[T17 – Robotika a softvérové aplikácie]] (sieťová dokumentácia) a [[T19 – Vstupno-výstupné operácie a výpočty]] (zálohovanie dát).

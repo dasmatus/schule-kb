@@ -13,6 +13,8 @@ tags:
 
 # L28 – Konflikt a spôsoby jeho riešenia
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L28)
+
 > [!abstract] Zadanie
 > Konflikt – harmonický a neharmonický spôsoby riešenia konfliktov v konkrétnych literárnych dielach.
 

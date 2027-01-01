@@ -13,6 +13,8 @@ tags:
 
 # L34 – Komédia a veselohra
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L34)
+
 > [!abstract] Zadanie
 > Komédia / veselohra – charakteristika, diela
 

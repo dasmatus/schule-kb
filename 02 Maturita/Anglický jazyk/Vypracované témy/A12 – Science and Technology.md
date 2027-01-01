@@ -13,6 +13,8 @@ tags:
 
 # A12 – Science and Technology
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A12)
+
 > [!abstract] Zadanie
 > Talk about the inventions of the past and of today, the technology we use
 > every day, famous inventors and scientists, and the advantages and

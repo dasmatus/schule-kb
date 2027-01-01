@@ -13,6 +13,8 @@ tags:
 
 # A29 – Australia and New Zealand
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A29)
+
 > [!abstract] Zadanie
 > Talk about the general information on Australia and New Zealand, and the
 > places of interest in both countries.

@@ -13,6 +13,8 @@ tags:
 
 # L27 – Humor, satira, irónia a paródia
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L27)
+
 > [!abstract] Zadanie
 > Podstata humoru/komiky, satiry, irónie, paródie, čierneho humoru. Literárne diela, v ktorých sa uplatňuje humor.
 

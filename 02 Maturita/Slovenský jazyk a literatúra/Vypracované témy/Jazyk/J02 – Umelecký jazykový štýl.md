@@ -13,6 +13,8 @@ tags:
 
 # J02 – Umelecký jazykový štýl
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J02)
+
 > [!abstract] Zadanie
 > Umelecký jazykový štýl – znaky, útvary.
 

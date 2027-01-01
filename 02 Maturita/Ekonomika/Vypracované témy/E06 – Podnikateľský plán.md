@@ -13,6 +13,8 @@ tags:
 
 # E06 – Podnikateľský plán
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E06)
+
 > [!abstract] Zadanie
 > dokáže popísať štruktúru podnikateľského plánu a postup pri jeho vypracovaní
 

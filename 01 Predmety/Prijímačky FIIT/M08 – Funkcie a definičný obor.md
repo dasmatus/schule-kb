@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # M08 – Funkcie a definičný obor
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=M08)
+
 > [!info] Okruh FIIT
 > Definičný obor, vlastnosti, priebeh a graf lineárnej, kvadratickej, mocninovej a racionálnej lomenej funkcie. V každom teste 10 až 15 bodov.
 

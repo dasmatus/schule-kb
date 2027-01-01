@@ -13,6 +13,8 @@ tags:
 
 # A27 – The USA
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A27)
+
 > [!abstract] Zadanie
 > Talk about the general information on the USA, its geography, climate,
 > industry and political system, the history of the country, the places of

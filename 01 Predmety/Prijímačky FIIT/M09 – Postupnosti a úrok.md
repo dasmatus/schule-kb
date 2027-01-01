@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # M09 – Postupnosti a úrok
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=M09)
+
 > [!info] Okruh FIIT
 > Aritmetická a geometrická postupnosť a nekonečný geometrický rad. V rokoch 2023 – 2025 vždy sústava pre aritmetickú postupnosť, v januári 2026 zložené úrokovanie.
 

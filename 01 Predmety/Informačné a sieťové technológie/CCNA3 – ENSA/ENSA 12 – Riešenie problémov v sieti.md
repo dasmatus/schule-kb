@@ -17,6 +17,8 @@ tags:
 
 # ENSA 12 – Riešenie problémov v sieti (Network Troubleshooting)
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=N12)
+
 > [!abstract] Ciele modulu
 > Sieťová dokumentácia a baseline · proces riešenia problémov · nástroje · symptómy a príčiny podľa vrstiev OSI · postup pri IP konektivite.
 > Hlavný podklad k maturitnej téme [[T12 – Diagnostika sietí]], dokumentácia aj k [[T17 – Robotika a softvérové aplikácie]].

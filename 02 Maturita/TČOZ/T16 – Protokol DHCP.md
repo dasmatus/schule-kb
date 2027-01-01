@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T16 – Protokol DHCP
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T16)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > PROTOKOL DHCP – postup pri DHCP, konfigurácia, DNS, modifikátory prístupu v OOP
 

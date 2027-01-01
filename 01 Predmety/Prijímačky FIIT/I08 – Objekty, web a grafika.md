@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # I08 – Objekty, web a grafika
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=I08)
+
 > [!info] Okruh FIIT
 > Otázky mimo zverejnených okruhov, ktoré sa v testoch objavujú za 3 až 6 bodov.
 

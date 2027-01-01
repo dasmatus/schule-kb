@@ -17,6 +17,8 @@ tags:
 
 # ENSA 08 – VPN a IPsec
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=N08)
+
 > [!abstract] Ciele modulu
 > Výhody VPN · typy VPN · rámec IPsec.
 > Nadväzuje na kryptografiu z [[ENSA 03 – Koncepty sieťovej bezpečnosti]]; k maturite [[T07 – Kybernetická bezpečnosť]] a [[T09 – Siete LAN, WAN, VLAN]].

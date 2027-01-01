@@ -13,6 +13,8 @@ tags:
 
 # A04 – Housing and Home
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A04)
+
 > [!abstract] Zadanie
 > Talk about where you live, describe your house or flat and your room,
 > compare housing in towns and in the countryside, and describe your ideal

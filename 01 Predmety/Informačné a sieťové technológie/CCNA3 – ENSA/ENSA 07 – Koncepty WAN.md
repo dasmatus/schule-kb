@@ -15,6 +15,8 @@ tags:
 
 # ENSA 07 – Koncepty WAN
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=N07)
+
 > [!abstract] Ciele modulu
 > Účel WAN · fungovanie WAN (štandardy, zariadenia, terminológia) · tradičné, moderné a internetové WAN pripojenia.
 > Priamo k maturitnej téme [[T09 – Siete LAN, WAN, VLAN]].

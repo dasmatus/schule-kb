@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T11 – Smerovanie a smerovacie protokoly
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T11)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > SMEROVANIE A SMEROVACIE PROTOKOLY – router, smerovacie protokoly, routing, routovacia tabuľka, riadiace príkazy programovacieho jazyka
 

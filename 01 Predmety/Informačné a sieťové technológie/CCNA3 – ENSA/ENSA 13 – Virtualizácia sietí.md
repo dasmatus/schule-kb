@@ -17,6 +17,8 @@ tags:
 
 # ENSA 13 – Virtualizácia sietí (Network Virtualization)
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=N13)
+
 > [!abstract] Ciele modulu
 > Cloud computing · virtualizácia · virtuálna sieťová infraštruktúra · SDN · kontroléry.
 > Súvisí s [[T14 – Architektúra počítača a operačné systémy]] (OS, hardvér) a [[T04 – Internet vecí]].

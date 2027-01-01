@@ -13,6 +13,8 @@ tags:
 
 # L09 – Slovenský romantizmus
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L09)
+
 > [!abstract] Zadanie
 > Slovenský romantizmus – znaky, témy, žánre, riešenia konfliktu a postoj k spoločnosti a národu. Štúr, J. Matúška, Chalupka – Mor ho!, Botto – Smrť Jánošíkova, Kráľ – Zakliata panna vo Váhu a divný Janko, Sládkovič – Marína ...
 

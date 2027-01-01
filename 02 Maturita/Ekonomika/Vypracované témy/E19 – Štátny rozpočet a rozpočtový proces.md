@@ -13,6 +13,8 @@ tags:
 
 # E19 – Štátny rozpočet a rozpočtový proces
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E19)
+
 > [!abstract] Zadanie
 > dokáže vysvetliť rozpočtový proces, faktory, ktoré ovplyvňujú štátny rozpočet a vzťah medzi štátnym rozpočtom a daňami
 

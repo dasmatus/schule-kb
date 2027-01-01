@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # M13 – Slovné úlohy
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=M13)
+
 > [!info] Okruh FIIT
 > V okruhoch FIIT nie sú, ale v januári 2026 priniesli 18 bodov: deliteľnosť, množiny, pohyb a zlomky.
 

@@ -13,6 +13,8 @@ tags:
 
 # L18 – Slovenská medzivojnová próza
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L18)
+
 > [!abstract] Zadanie
 > Slovenská medzivojnová próza - znaky, predstavitelia, diela (Milo Urban – Živý bič, J. C. Hronský – Jozef Mak)
 

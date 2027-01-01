@@ -16,6 +16,8 @@ tags:
 
 # ENSA 03 – Koncepty sieťovej bezpečnosti
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=N03)
+
 > [!abstract] Ciele modulu
 > Stav kybernetickej bezpečnosti · útočníci a ich nástroje · malware · typy útokov · zraniteľnosti IP, TCP, UDP a IP služieb · best practices · kryptografia.
 > Priamo pokrýva maturitnú tému [[T07 – Kybernetická bezpečnosť]].

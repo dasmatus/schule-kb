@@ -17,6 +17,8 @@ tags:
 
 # Dva bratia – rozbor diela
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=B03)
+
 > [!info] Zdrojový dokument
 > `27.4-6 SJL III.IST.docx` — [[27.4-6 SJL III.IST.docx|otvoriť originál]]
 

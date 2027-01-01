@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, routing, poznámky]
 
 # M14 – Routing Concepts
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C14)
+
 > [!info] Súvisí s maturitou
 > [[T11 – Smerovanie a smerovacie protokoly]] (router, smerovacie protokoly, smerovacia tabuľka) · [[T22 – Funkcie a metódy]] (OSPF) · späť na [[CCNA2 – SRWE]]
 
