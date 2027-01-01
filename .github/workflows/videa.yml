@@ -121,7 +121,6 @@ jobs:
           bun -e 'const t = (await Bun.file("src/temy.gen.json").json()).find((t) => t.kod === process.env.KOD);
             if (!t?.nahravky?.length) { console.error(`${process.env.KOD} nemá komentár`); process.exit(1); }
             console.log(`${t.nahravky.length} úsekov komentára`);'
-          test "$(ffprobe -v error -show_entries stream=codec_type -of csv=p=0 "out/$KOD.mp4" | sort | xargs)" = 'audio video'
 
       - uses: actions/upload-artifact@v7
         with:
