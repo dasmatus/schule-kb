@@ -20,7 +20,7 @@ sceny:
     riadky:
       - Čo robí | zbiera a triedi údaje | aj automaticky reaguje
       - Podľa čoho | pravidlá a denníky | playbook
-    hlas: V centre bežia dva druhy systémov. / SIEM zbiera denníky a hľadá v nich hrozby. SOAR ide ďalej a reaguje sám. / Postup má napísaný v príručke, v playbooku.
+    hlas: V centre bežia dva druhy systémov. / Síem zbiera denníky a hľadá v nich hrozby. SOAR ide ďalej a reaguje sám. / Postup má napísaný v príručke, v playbooku.
   - typ: pojmy
     nadpis: Ako sa meria SOC
     bod: Zotrvanie, MTTD, MTTR, MTTC
