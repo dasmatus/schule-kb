@@ -9,7 +9,7 @@ sceny:
       - Slicer | nareže model na vrstvy
       - G-code | príkazy pre pohyb a teplotu
       - Tlač | vrstva na vrstvu
-    hlas: Cesta sa začína v programe CAD, kde nakreslím model. / Exportujem ho do formátu STL alebo 3MF. / Slicer ho rozreže na tenké vrstvy. / Vznikne G-code, príkazy pre pohyb a teplotu. / A tlačiareň ukladá vrstvu na vrstvu.
+    hlas: Cesta sa začína v programe CAD, kde nakreslím model. / Exportujem ho do formátu STL alebo 3MF. / Slicer ho rozreže na tenké vrstvy. / Vzniknú príkazy pre pohyb a teplotu, takzvaný G-code. / A tlačiareň ukladá vrstvu na vrstvu.
   - typ: pojmy
     nadpis: 3D tlačiareň ako stroj
     bod: 'Tlačiareň: rám, motory, extrudér, dýza, podložka, doska'

@@ -31,7 +31,7 @@ export function poznamky(): Map<string, { predmet: Predmet; nazov: string; cesta
 function pevneMedzery<T>(x: T, kluc = ''): T {
   if (['hlas', 'hlasy', 'kod', 'nahravky', 'poznamka'].includes(kluc)) return x;
   if (typeof x === 'string') return x.replace(/(\d) (?=\d{3}(?!\d)|[%€])/g, '$1\u00a0')
-    .replace(/(?<![\p{L}\d])([vszkouaiVSZKOUAI]) (?=\S)/gu, '$1\u00a0') as T;
+    .replace(/(?<![\p{L}\d'’])([vszkouaiVSZKOUAI]) (?=[\p{L}\d„])/gu, '$1\u00a0') as T;
   if (Array.isArray(x)) return x.map((v) => pevneMedzery(v)) as T;
   if (x && typeof x === 'object') return Object.fromEntries(Object.entries(x).map(([k, v]) => [k, pevneMedzery(v, k)])) as T;
   return x;

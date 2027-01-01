@@ -1,6 +1,6 @@
 # Videá k maturitným témam
 
-Krátke vysvetľujúce video ku každej zo 153 tém v `02 Maturita`. Video je kód: obsah jednej témy je jeden súbor `temy/<KÓD>.yml`, obraz z neho kreslí [Remotion](https://www.remotion.dev) a komentár číta ElevenLabs.
+Krátke vysvetľujúce video ku každej zo 153 tém v `02 Maturita`. Video je kód: obsah jednej témy je jeden súbor `temy/<KÓD>.yml`, obraz z neho kreslí [Remotion](https://www.remotion.dev) a komentár číta Supertonic 3 na tvojom počítači.
 
 Fakty pochádzajú z poznámky danej témy. Keď sa zmení poznámka, treba upraviť aj jej `.yml`. Videá k angličtine sú po anglicky, rovnako ako poznámky.
 
@@ -22,21 +22,26 @@ Vykreslenie jednej témy trvá na štyroch jadrách asi minútu. Cieľový prie�
 
 ## Komentár
 
+Číta ho otvorený model [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) priamo na tvojom počítači. Netreba kľúč ani grafickú kartu. Model má asi 400 MB a stiahne sa pri prvom spustení.
+
 ```bash
-bun run hlas --odhad        # koľko znakov ešte treba nahrať, nič neposiela
+python3 -m venv .venv && .venv/bin/pip install -r scripts/hlas.txt
 bun run hlas T16            # nahrá komentár jednej témy
+bun run hlas                # všetky témy, hotové úseky preskočí
+bun run hlas --odhad        # iba spočíta, čo treba nahrať
 bun run render T16          # vykreslí video s komentárom
 ```
 
-Kľúč patrí do premennej `ELEVENLABS_API_KEY`, nikdy nie do repozitára. V `hlas.json` je model, nastavenia a ID slovenského a anglického hlasu. Oba hlasy treba vyplniť pred prvým nahrávaním.
+- Hlas, rýchlosť a pauzy sú v `hlas.json`. Na výber sú mužské hlasy `M1` až `M5` a ženské `F1` až `F5`.
+- Každá časť komentára sa nahráva zvlášť, preto sa prvok na obrazovke objaví presne vtedy, keď o ňom hlas začne hovoriť.
+- Nahrávky sú v `hlas/` pod odtlačkom textu, hlasu a nastavení. Po zmene jednej scény sa nahrá iba tá scéna.
+- Bez nahrávok sa video vykreslí tiež, len s hudbou a s časom na čítanie.
+- `HLAS=skusobny bun run render T16` iba napodobní dĺžku komentára.
+- Iný Python určí premenná `PYTHON`, počet súbežných procesov `PROCESY`.
 
-- Jedna téma má približne 1 300 znakov.
-- Skript pred každou témou zistí zostatok na účte a zastaví sa skôr, než by ho prekročil. Platené prečerpanie povolí až prepínač `--aj-platene`.
-- Nahrávky sú v `hlas/` pod odtlačkom textu, hlasu a nastavení. Nezmenený text sa druhýkrát neplatí.
-- Bez nahrávok sa video vykreslí tiež, len s hudbou a s časom na čítanie. S nahrávkami sa dĺžka scén riadi hlasom.
-- `HLAS=skusobny bun run render T16` napodobní dĺžku komentára bez volania služby.
+Kód Supertonicu je pod MIT, model pod [OpenRAIL-M](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE). Licencia zakazuje niektoré použitia a žiada priznať, že hlas vytvoril počítač. Preto má záver každého videa s komentárom riadok, ktorý to hovorí.
 
-`hlas/`, `out/` a `src/temy.gen.json` git ignoruje.
+`hlas/`, `out/`, `.venv/` a `src/temy.gen.json` git ignoruje.
 
 ## Súbor témy
 
