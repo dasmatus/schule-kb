@@ -7,7 +7,7 @@ import type { Predmet } from '../src/znacka';
 const SR = 48000;
 const hz = (m: number) => 440 * 2 ** ((m - 69) / 12);
 // tónina podľa predmetu, postup akordov podľa čísla témy
-const TONINA: Record<Predmet, number> = { L: 57, J: 60, E: 55, T: 62, A: 58 };
+const TONINA: Record<Predmet, number> = { L: 57, J: 60, E: 55, T: 62, A: 58, I: 61, M: 56, C: 62, N: 57, H: 60, R: 55, K: 55, P: 59, D: 58, O: 57, F: 60, B: 57, S: 60, G: 58 };
 const POSTUPY = [[0, 9, 5, 7], [0, 7, 9, 5], [0, 5, 9, 7], [9, 5, 0, 7]];
 const DUR = [0, 4, 7, 11, 14], MOL = [0, 3, 7, 10, 14];
 const PENTA = [0, 2, 4, 7, 9];

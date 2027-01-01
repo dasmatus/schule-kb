@@ -1,0 +1,55 @@
+nazov: Úloha vlády
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 14 – Úloha vlády/Zhrnutie – úloha vlády.md
+uvod: Pouličná lampa svieti aj tomu, kto na ňu nedal ani cent. Kto ju teda zaplatí?
+sceny:
+  - typ: strom
+    nadpis: Tri funkcie štátu
+    bod: Alokácia, redistribúcia, stabilizácia
+    koren: Štát v ekonomike
+    vetvy:
+      - Alokačná | dodá, čo trh nevyrobí
+      - Redistribučná | dane a dávky
+      - Stabilizačná | tlmí krízy
+    hlas: Štát trh nenahrádza, iba opravuje. / Zaplatí to, čo by trh nevyrobil. / Časť príjmov presunie od jedných k druhým. / A tlmí výkyvy.
+  - typ: porovnaj
+    nadpis: Druhy statkov
+    bod: 'Verejný: nikoho nevylúčiš a neubudne'
+    stlpce:
+      - Ubudne použitím
+      - Neubudne
+    riadky:
+      - Dá sa vylúčiť | súkromný, jedlo | klubový, Netflix
+      - Nedá sa vylúčiť | spoločný, ryby v mori | verejný, osvetlenie
+    hlas: Statky delíme podľa dvoch otázok. Ubudne ho, keď ho použijem, a dá sa niekto vylúčiť? / Jedlo áno, áno. Netflix neubúda, no bez platby ťa nepustí. / Ryby v mori ubúdajú a ťažko niekomu zakážeš loviť. Lampa neubúda a svieti všetkým, preto ju platí štát.
+  - typ: porovnaj
+    nadpis: Externality
+    bod: Vplyv na iných, ktorý nie je v cene
+    stlpce:
+      - Príklad
+      - Čo štát robí
+    riadky:
+      - Negatívna | dym z továrne | dane, povolenky, limity
+      - Pozitívna | očkovanie, vzdelanie | dotácie
+    hlas: Externalita je dopad na niekoho, kto sa obchodu nezúčastnil. / Dym škodí ľuďom v okolí, preto štát znečistenie zdaní alebo obmedzí. / Očkovanie pomáha aj ostatným, a tak ho podporí.
+  - typ: stlpce
+    nadpis: Štátny rozpočet 2026
+    bod: Výdavky sú vyššie, vzniká deficit
+    jednotka: mld. €
+    hodnoty:
+      - Príjmy | 27.8
+      - Výdavky | 33.5
+    hlas: Štátny rozpočet na rok dvetisícdvadsaťšesť ráta s príjmami takmer dvadsaťosem miliárd. / Výdavky majú byť tridsaťtri a pol. Rozdiel je schodok a zvyšuje dlh.
+  - typ: porovnaj
+    nadpis: Fiškálna a menová politika
+    bod: Fiškálnu robí vláda, menovú ECB
+    stlpce:
+      - Fiškálna
+      - Menová
+    riadky:
+      - Kto | vláda a parlament | centrálna banka
+      - Nástroj | dane a výdavky | úrokové sadzby
+      - V recesii | viac míňať, nižšie dane | znížiť sadzby
+      - Pri inflácii | šetriť, vyššie dane | zvýšiť sadzby
+    hlas: Štát má dva spôsoby, ako ekonomiku ovplyvniť. / Fiškálnu politiku robí vláda, menovú u nás Európska centrálna banka. / Jedna má dane a výdavky, druhá úroky. / V recesii obe pridávajú. / Pri vysokej inflácii obe brzdia.
+otazka: Môže zlyhať aj štát?
+odpoved: Áno. Nemá všetky informácie, pred voľbami rád míňa a pôsobí naň lobing aj korupcia.

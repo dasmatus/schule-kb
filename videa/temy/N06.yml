@@ -1,0 +1,59 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA3 – ENSA/ENSA 06 – NAT pre IPv4.md
+uvod: Desať zariadení doma, jedna verejná adresa. Ako router vie, komu patrí odpoveď?
+sceny:
+  - typ: porovnaj
+    nadpis: Tri druhy NAT
+    bod: PAT rozlišuje spojenia podľa portu
+    stlpce:
+      - Pomer
+      - Na čo
+    riadky:
+      - 'Statický | 1 : 1 natrvalo | server dostupný zvonka'
+      - 'Dynamický | 1 : 1 z poolu | kto prv príde'
+      - 'PAT | veľa : 1 | domácnosti aj firmy'
+    hlas: NAT prekladá súkromné adresy na verejné. / Statický má pevnú dvojicu, hodí sa pre server. / Dynamický berie adresy zo zásoby a keď sa minú, ďalší má smolu. / PAT zvládne veľa zariadení s jednou adresou.
+  - typ: tok
+    nadpis: Cesta cez PAT
+    bod: Inside local sa zmení na inside global
+    kroky:
+      - Počítač | 192.168.10.10 a jeho port
+      - Router | zapíše si dvojicu do tabuľky
+      - Internet | vidí 209.165.200.226
+      - Odpoveď | podľa portu ide späť počítaču
+    hlas: Takto to funguje doma. Počítač pošle paket zo súkromnej adresy a portu. / Router si dvojicu zapíše a adresu vymení. / Server vidí iba verejnú adresu. / A podľa čísla portu router vie, komu odpoveď patrí.
+  - typ: porovnaj
+    nadpis: Štyri mená adries
+    bod: Inside = moje zariadenie, global = vonku
+    stlpce:
+      - Vnútri siete (local)
+      - Vonku (global)
+    riadky:
+      - Inside, moje PC | 192.168.10.10 | 209.165.200.226
+      - Outside, server | zvyčajne rovnaká | 209.165.201.10
+    hlas: Názvy sú najčastejšia otázka. / Inside je moje zariadenie, vnútri má súkromnú adresu a vonku verejnú. / Outside je cieľ. Jeho adresa je zvyčajne v oboch stĺpcoch rovnaká.
+  - typ: kod
+    nadpis: Konfigurácia PAT
+    bod: Kľúčové slovo je overload
+    kod: |
+      access-list 1 permit 192.168.0.0 0.0.255.255
+      ip nat inside source list 1 interface s0/1/1 overload
+      interface s0/1/0
+       ip nat inside
+      interface s0/1/1
+       ip nat outside
+    vysvetli:
+      - 1 | koho prekladať
+      - 2 | na ktorú adresu, viacerých naraz
+      - 3-6 | ktoré rozhranie je vnútri a ktoré vonku
+    hlas: Konfigurácia má tri časti. / Zoznam povie, ktoré adresy prekladať. / Slovo overload dovolí deliť sa o jednu adresu. / A označím vnútorné a vonkajšie rozhranie.
+  - typ: pojmy
+    nadpis: Za a proti
+    bod: Šetrí adresy, kazí priame spojenie
+    polozky:
+      - Šetrí adresy | verejných IPv4 je málo
+      - Skrýva vnútro | bezpečnosť to však nenahradí
+      - Kazí tunely | IPsec kontroluje hlavičku
+      - NAT64 | prekladá medzi IPv6 a IPv4
+    hlas: Čo NAT prináša? Šetrí verejné adresy. / Skryje vnútornú sieť, ale firewall nenahradí. / Kazí tunely, lebo mení hlavičky. / A pri prechode na IPv6 pomáha preklad NAT šesťdesiatštyri.
+otazka: Ktorý NAT použiješ pre webový server vo firme?
+odpoved: Statický. Server potrebuje stálu verejnú adresu, aby bol zvonka vždy dostupný.

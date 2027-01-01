@@ -1,0 +1,47 @@
+poznamka: 01 Predmety/Prijímačky FIIT/M13 – Slovné úlohy.md
+uvod: Menej ako 80 detí, trojice aj sedmice vychádzajú, po štvoriciach ostanú tri. Koľko ich je?
+sceny:
+  - typ: vypocet
+    nadpis: Deliteľnosť
+    bod: 'Vychádzajú trojice aj sedmice: násobok 21'
+    riadky:
+      - Trojice aj sedmice | násobok 21
+      - Menej ako 80 | 21, 42, 63
+      - Zvyšok po delení 4 | 1, 2, 3
+      - Detí je | 63
+    hlas: Keď vychádzajú trojice aj sedmice, počet je násobok dvadsiatich jeden. / Pod osemdesiatkou sú tri také čísla. / Ich zvyšky po delení štyrmi sú jeden, dva a tri. / Tri má len šesťdesiattri.
+  - typ: vypocet
+    nadpis: 'Množiny: rožky a chlieb'
+    bod: '|A ∪ B| = |A| + |B| − |A ∩ B|'
+    riadky:
+      - Rožky | 27 ľudí
+      - Chlieb | 34 ľudí
+      - Rožky alebo chlieb | 47 ľudí
+      - Rožky aj chlieb | 27 + 34 − 47 = 14
+    hlas: Z päťdesiatich štyroch ľudí kúpilo rožky dvadsaťsedem. / Chlieb tridsaťštyri. / Aspoň jedno z toho štyridsaťsedem. / Oboje teda kúpilo štrnásť. Vo Vennovom diagrame vypĺňaj čísla vždy od stredu.
+  - typ: porovnaj
+    nadpis: Cesta tam a späť
+    bod: Kopec sa cestou späť otočí
+    stlpce:
+      - Tam
+      - Späť
+    riadky:
+      - Rovina, 4,8 km/h | 10 min | 10 min
+      - 450 m, 1,5 a 6 km/h | 18 min hore | 4,5 min dolu
+      - 1 200 m, 6 a 1,5 km/h | 12 min dolu | 48 min hore
+    hlas: Pri pohybe počítaj úseky zvlášť. / Rovina trvá tam aj späť rovnako. / Čo bolo hore, je späť dolu a ide to rýchlejšie. / A dlhý zbeh sa zmení na dlhé stúpanie, štyridsaťosem minút. Spolu stodva a pol minúty.
+  - typ: vypocet
+    nadpis: Zlomok s neznámou
+    bod: Čitateľ n, menovateľ 2n + 1
+    riadky:
+      - Pôvodný zlomok | q = n/(2n + 1)
+      - Obe o 5 viac | (n + 5)/(2n + 6)
+      - Krát q | sa rovná 7/25
+      - Výsledok | q = 2/5 alebo q = 7/15
+    hlas: Menovateľ je o jednu väčší ako dvojnásobok čitateľa. / Čitateľ aj menovateľ zväčším o päť. / Vynásobím pôvodným zlomkom a položím rovné siedmim dvadsaťpätinám. / Vyjdú dva možné zlomky, dve pätiny a sedem pätnástin.
+otazka: Z 54 ľudí kúpilo rožky 27, chlieb 34, rožky alebo chlieb 47. Koľkí kúpili oboje?
+odpoved: 14, lebo 27 + 34 − 47 = 14.
+hlasy:
+  uvod: Menej ako osemdesiat detí, trojice aj sedmice vychádzajú, po štvoriciach ostanú tri. Koľko ich je?
+  otazka: Rožky kúpilo dvadsaťsedem ľudí, chlieb tridsaťštyri, aspoň jedno štyridsaťsedem. Koľkí kúpili oboje?
+  odpoved: Štrnásť. Dvadsaťsedem plus tridsaťštyri mínus štyridsaťsedem je štrnásť.

@@ -1,0 +1,42 @@
+poznamka: 01 Predmety/Prijímačky FIIT/M05 – Exponenciálne rovnice a nerovnice.md
+uvod: Dve tretiny na mínus druhú. Je to viac, alebo menej ako jedna?
+sceny:
+  - typ: porovnaj
+    nadpis: Je mocnina väčšia ako 1?
+    bod: Rovnaká strana = viac ako 1
+    stlpce:
+      - Exponent > 0
+      - Exponent < 0
+    riadky:
+      - Základ > 1 | viac ako 1 | menej ako 1
+      - Základ medzi 0 a 1 | menej ako 1 | viac ako 1
+    hlas: Toto je prvá krátka úloha skoro každého testu. / Veľký základ a kladný exponent dajú viac ako jedna, záporný exponent menej. / Pri základe medzi nulou a jednotkou je to naopak.
+  - typ: vypocet
+    nadpis: Prečo záporný exponent otáča
+    bod: Záporný exponent prevráti zlomok
+    riadky:
+      - (2/3)^(−2) | prevrátim zlomok
+      - (3/2)² | 9/4
+      - 9/4 | viac ako 1
+    hlas: Záporný exponent prevráti zlomok. / Z dvoch tretín sú tri polovice na druhú, to je deväť štvrtín. / A to je viac ako jedna.
+  - typ: pojmy
+    nadpis: Hľadáš exponent alebo základ
+    bod: Rôzny základ vydeľ, rôzny exponent porovnaj
+    polozky:
+      - '(3/2)^k > (7/2)^k | vydelím: (3/7)^k > 1, teda k < 0'
+      - 'a^(4/6) < a^(4/8) | väčší exponent, menšie číslo: 0 < a < 1'
+    hlas: Dva časté typy. Keď je exponent rovnaký, vydeľ pravou stranou. Tri sedminy na k je viac ako jedna, len ak je k záporné. / Keď je rovnaký základ, porovnaj exponenty. Väčší exponent dal menšie číslo, funkcia teda klesá a základ je medzi nulou a jednotkou.
+  - typ: vypocet
+    nadpis: Rovnica so substitúciou
+    bod: t = 2^x, záporné t zahoď
+    riadky:
+      - Zadanie | 2^(2x+1) − 12 · 2^(x−1) + 4 = 0
+      - t = 2^x | 2t² − 6t + 4 = 0
+      - Korene | t = 1 alebo t = 2
+      - Späť na x | x = 0 alebo x = 1
+    hlas: Dlhšie rovnice rieš substitúciou. / Za dva na iks dosadím té a ostane kvadratická rovnica. / Jej korene sú jeden a dva. / Iks je teda nula alebo jedna.
+otazka: 'Rieš: 3^(2x−1) + 3 · 3^x − 12 = 0'
+odpoved: x = 1. Pre t = 3^x je t² + 9t − 36 = 0 a vyhovuje len t = 3, lebo mocnina nie je nikdy záporná.
+hlasy:
+  otazka: Vyrieš túto exponenciálnu rovnicu.
+  odpoved: Iks je jedna. Po substitúcii vyjde té tri alebo mínus dvanásť. Mocnina nie je nikdy záporná, vyhovuje teda len tri.

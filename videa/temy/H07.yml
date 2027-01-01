@@ -1,0 +1,69 @@
+nazov: 'Packet Tracer: Physical View'
+poznamka: 01 Predmety/Informačné a sieťové technológie/Packet Tracer – Physical View.md
+uvod: V Logical View sieť funguje. Kde však ten switch v skutočnosti stojí?
+sceny:
+  - typ: porovnaj
+    nadpis: Dva pohľady
+    bod: Logical zapojenie, Physical miesto
+    stlpce:
+      - Logical View
+      - Physical View
+    riadky:
+      - Ukazuje | ikony na ploche | budovy, miestnosti, racky
+      - Použitie | IP a protokoly | ako to vyzerá naozaj
+    hlas: Packet Tracer má dva pohľady. / Logický ukazuje ikony na prázdnej ploche, fyzický budovy a racky. / V prvom nastavuješ adresy, v druhom vidíš skutočné rozmiestnenie.
+  - typ: tok
+    nadpis: Kam sa preklikať
+    bod: Home City, budova, miestnosť, rack
+    kroky:
+      - Home City | záložka Physical
+      - Corporate Office | dvojklik na budovu
+      - Main Wiring Closet | dvojklik na serverovňu
+      - Rack | pridáš cez New Rack
+    hlas: Prepni na záložku Physical, uvidíš mesto s jednou budovou. / Dvojklikom vojdi dnu. / Ďalším dvojklikom do serverovne. / A tam pridaj rack, bez neho zariadenia nemáš kam dať.
+  - typ: pojmy
+    nadpis: Čo kam patrí
+    bod: Switch a router do racku, PC na poschodie
+    polozky:
+      - Switch 2960 | do racku, hore
+      - PDU | do racku, napája ostatné
+      - Router 2911 | do racku, dole
+      - Počítače | First Floor, pri stoloch
+    hlas: Switch patrí do racku, navrch. / Pod ním je PDU, napájacia lišta. Bez zapojenia do nej zariadenie nefunguje. / Dole je router. / Počítače patria na poschodie, nie do racku.
+  - typ: porovnaj
+    nadpis: Ktorý kábel
+    bod: Rôzne zariadenia priamy, rovnaké krížený
+    stlpce:
+      - Spája
+      - Čiara
+    riadky:
+      - Straight-Through | PC a switch, switch a router | plná čierna
+      - Crossover | switch a switch, PC a PC | prerušovaná čierna
+      - Serial | router a router | červená
+      - Console | nastavenie cez COM | svetlomodrá
+    hlas: Kábel vyberáš podľa zariadení. / Rôzne zariadenia spojí priamy. / Rovnaké spojí krížený. / Dva routery sériový. / A konzolový slúži na nastavenie bez siete.
+  - typ: kod
+    nadpis: Router
+    bod: Bez no shutdown rozhranie nefunguje
+    kod: |
+      enable
+      configure terminal
+      interface GigabitEthernet0/0
+       ip address 192.168.1.1 255.255.255.0
+       no shutdown
+    vysvetli:
+      - 1-3 | vojdi do nastavenia portu
+      - 4 | brána pre všetky počítače
+      - 5 | zapni port
+    hlas: Teraz router. / Prejdi do konfigurácie rozhrania. / Daj mu adresu, tá bude bránou pre počítače. / A zapni ho príkazom no shutdown, inak ping neprejde.
+  - typ: tok
+    nadpis: Ping nejde?
+    bod: Napájanie, kábel, adresa, no shutdown
+    kroky:
+      - PDU | svietia LED nazeleno?
+      - Kábel | oranžová čaká, červená je chyba
+      - IP a maska | na oboch počítačoch
+      - Router | no shutdown
+    hlas: Keď ping neprejde, skontroluj to v tomto poradí. Napájanie z lišty. / Farbu spojenia. Pri oranžovej počkaj tridsať sekúnd. / Adresy a masky. / A nakoniec, či je zapnutý port na routeri.
+otazka: Prečo prvý ping niekedy zlyhá a druhý už ide?
+odpoved: Pri prvom sa ešte len zisťuje MAC adresa cez ARP. Pri druhom ju už počítač pozná.

@@ -1,0 +1,47 @@
+nazov: Dva bratia – rozbor diela
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Literatúra/Dva bratia – rozbor diela.md
+uvod: Lekár stojí peniaze. Koľko má podľa Vendela cenu život vlastného dieťaťa?
+sceny:
+  - typ: pojmy
+    nadpis: Základ
+    bod: Sociálna novela, Peter Jilemnický
+    polozky:
+      - Autor | Peter Jilemnický
+      - Žáner | sociálna novela
+      - Miesto | dedina na Kysuciach
+      - Téma | boj o statok
+    hlas: Dielo napísal Peter Jilemnický. / Je to novela so sociálnou témou. / Odohráva sa na Kysuciach, v rodine Haviarovcov. / A všetko sa točí okolo statku.
+  - typ: porovnaj
+    nadpis: Bratia a ich ženy
+    bod: Majetok proti ľudskosti
+    stlpce:
+      - Aký je
+    riadky:
+      - Vendel | chamtivý, pije, chce statok
+      - Tereza | podporuje Vendela
+      - Jozef | pracovitý, solidárny
+      - Hanna | citlivá, na dedine sa trápi
+    hlas: Postavy sú rozdelené na dve strany. / Vendel je chamtivý a pije. / Jeho žena Tereza ho podporuje. / Jozef je opak, pracovitý a solidárny. / Jeho žena Hanna je citlivá a na dedinu si nevie zvyknúť.
+  - typ: dej
+    nadpis: Dej
+    bod: Návrat, spor, smrť, oheň, odchod
+    body:
+      - Návrat | Jozef stratí prácu
+      - Spor | Vendel sa bojí o dedičstvo
+      - Smrť | dieťa bez lekára
+      - Oheň | statok za poistku
+      - Odchod | bez zmierenia
+    hlas: Jozef stratí prácu v meste a s rodinou sa vráti. / Vendel v ňom vidí konkurenciu a bojí sa o dedičstvo. / Keď mu ochorie dcérka, lekára odmietne a ide za zelinárom. Dieťa zomrie. / Potom chce statok podpáliť kvôli poistke a Jozef ho odhalí. / Nakoniec Jozef odíde za prácou. Nezmieria sa.
+  - typ: porovnaj
+    nadpis: Dedina a mesto
+    bod: Znaky socialistickej literatúry
+    stlpce:
+      - Dedina
+      - Mesto
+    riadky:
+      - Čo znamená | majetok | práca
+      - Kto | gazda Vendel | robotník Jozef
+      - Hodnoty | sebectvo | súdržnosť
+    hlas: V diele sú znaky socialistickej literatúry. / Dedina tu znamená majetok, mesto prácu. / Gazda je záporný, robotník kladný. / Na jednej strane stojí sebectvo, na druhej súdržnosť a viera v lepšiu budúcnosť.
+otazka: Čím sa konflikt líši od drámy Matka?
+odpoved: V Matke sa rodina zmieri cez tragédiu. V Dvoch bratoch zmierenie nepríde ani po smrti dieťaťa, Jozef jednoducho odíde.

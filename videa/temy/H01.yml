@@ -1,0 +1,66 @@
+nazov: Cacheovanie a monitoring databázy
+poznamka: 01 Predmety/Informačné a sieťové technológie/Cacheovanie a monitoring databázy.md
+uvod: Ten istý dotaz tisíckrát za minútu. Musí ho databáza zakaždým počítať?
+sceny:
+  - typ: stlpce
+    nadpis: Prečo cache
+    bod: Z cache je odpoveď pod 1 ms
+    jednotka: ms
+    hodnoty:
+      - Databáza, pomalší dotaz | 200
+      - Databáza, rýchly dotaz | 50
+      - Cache | 1
+    hlas: Dotaz do databázy môže trvať dvesto milisekúnd. / Ten rýchly päťdesiat. / Z cache príde odpoveď do jednej milisekundy, lebo výsledok je už v pamäti.
+  - typ: tok
+    nadpis: Hit a miss
+    bod: Hit = je v cache, miss = treba ísť do databázy
+    kroky:
+      - Dotaz | príde požiadavka
+      - Cache | je tam výsledok?
+      - Databáza | iba pri miss
+      - Uloženie | nabudúce bude hit
+    hlas: Príde požiadavka. / Najprv sa pozrieme do cache. Ak tam výsledok je, hovoríme hit. / Ak nie, je to miss a ideme do databázy. / Výsledok si uložíme na ďalší raz.
+  - typ: pojmy
+    nadpis: Čo vyhodiť z plnej cache
+    bod: LRU, LFU, FIFO, TTL
+    polozky:
+      - LRU | najdlhšie nepoužité
+      - LFU | najmenej krát použité
+      - FIFO | najstaršie
+      - TTL | vyprší po čase
+    hlas: Cache je malá, takže niečo musí von. Stratégia LRU vyhodí to, čo sa najdlhšie nepoužilo. / LFU to, čo sa použilo najmenej krát. / FIFO jednoducho najstarší záznam. / A pri TTL má každý záznam čas platnosti.
+  - typ: porovnaj
+    nadpis: Kde môže cache byť
+    bod: Redis v RAM, Buffer Pool v databáze
+    stlpce:
+      - Kde
+      - Na čo
+    riadky:
+      - Redis | RAM servera | kľúč a hodnota
+      - Buffer Pool | priamo v MySQL | často čítané dáta
+      - CDN | servery po svete | obrázky a videá
+    hlas: Cache môže byť na viacerých miestach. / Redis drží dvojice kľúč a hodnota v pamäti servera. / Buffer Pool má priamo databáza MySQL. / A sieť CDN má kópie obrázkov a videí po celom svete.
+  - typ: kod
+    nadpis: Prečo je dotaz pomalý
+    bod: EXPLAIN ukáže, či sa použil index
+    kod: |
+      SET GLOBAL slow_query_log = 1;
+      SET GLOBAL long_query_time = 1;
+      EXPLAIN SELECT * FROM users
+      WHERE email = 'user@example.com';
+    vysvetli:
+      - 1-2 | zapíš dotazy dlhšie ako 1 s
+      - 3-4 | ukáž plán, ALL = celá tabuľka
+    hlas: Keď je databáza pomalá, treba nájsť vinníka. / Denník pomalých dotazov zapíše všetko nad nastavený limit. / A príkaz EXPLAIN ukáže plán. Typ ALL znamená, že sa číta celá tabuľka a chýba index.
+  - typ: pojmy
+    nadpis: Čo sledovať
+    bod: Prometheus zbiera, Grafana kreslí
+    polozky:
+      - Dotazy | trvanie a počet za sekundu
+      - Server | CPU, RAM, disk, pripojenia
+      - Prometheus | zbiera metriky
+      - Grafana | kreslí grafy
+      - Alert | upozorní pri prekročení prahu
+    hlas: Sledujeme, ako dlho dotazy trvajú a koľko ich je. / Potom vyťaženie servera. / Prometheus tieto čísla zbiera. / Grafana z nich kreslí grafy. / A keď hodnota prekročí prah, príde upozornenie.
+otazka: Čo je invalidácia cache?
+odpoved: Zmazanie záznamu, ktorý už neplatí. Buď vyprší cez TTL, alebo ho aplikácia zmaže hneď pri zmene dát.

@@ -1,0 +1,47 @@
+nazov: Literatúra postmoderny
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Literatúra/Literatúra IV – Literatúra postmoderny.md
+uvod: Autor okopíruje cudzí štýl, vymyslí si vlastné meno a ešte sa tomu smeje. Podvod, alebo umenie?
+sceny:
+  - typ: pojmy
+    nadpis: Čo je postmoderna
+    bod: Hra s textom, štýlmi a realitou
+    polozky:
+      - Mieša | fantáziu a skutočnosť
+      - Minulosť | s ironickým nadhľadom
+      - Viac čítaní | detektívka aj filozofia
+      - Príbuzné umenie | pop-art, happening
+    hlas: Postmoderna sa s literatúrou hrá. Mieša vymyslené so skutočným. / Do minulosti sa vracia s iróniou. / To isté dielo môžeš čítať na viacerých úrovniach. / Podobne sa v umení hrá pop art Andyho Warhola.
+  - typ: porovnaj
+    nadpis: Ako sa pracuje s cudzím textom
+    bod: Pastiš, persifláž, palimpsest
+    stlpce:
+      - Čo robí
+    riadky:
+      - Pastiš | napodobní štýl
+      - Persifláž | napodobní a zosmiešni
+      - Palimpsest | starý text presvitá cez nový
+      - Intertextualita | odkazy medzi textami
+    hlas: Autori používajú cudzie texty vedome. / Pastiš napodobní štýl známeho autora. / Persifláž ho zosmiešni. / Palimpsest je nový text, cez ktorý presvitá starý. / A intertextualita je všeobecný názov pre takéto odkazy.
+  - typ: pojmy
+    nadpis: Meno ruže
+    bod: Detektívka z kláštora a oveľa viac
+    polozky:
+      - Autor | Umberto Eco, 1980
+      - Wilhelm a Adso | pátrajú v opátstve
+      - Detektívka | záhadné úmrtia
+      - Viac úrovní | dejiny, filozofia, psychológia
+    hlas: Najznámejší postmoderný román je Meno ruže od Umberta Eca. / Wilhelm a jeho žiak Adso prídu do talianskeho opátstva. / Záhadne tam umierajú mnísi. / Kto chce, číta detektívku. Kto chce viac, nájde stredovek, filozofiu aj psychológiu.
+  - typ: porovnaj
+    nadpis: Slovenskí autori
+    bod: Vilikovský, Balla, Habaj, Macsovszky
+    stlpce:
+      - Dielo
+      - Hra
+    riadky:
+      - P. Vilikovský | Večne je zelený… | paródia dejín
+      - Balla | Premena | Kafka v domácnosti
+      - M. Habaj | Pas de deux | ženské meno autora
+      - P. Macsovszky | Strach z utópie | báseň o básni
+    hlas: Aj slovenskí autori sa hrajú. / Pavel Vilikovský v novele Večne je zelený paroduje národné dejiny. / Balla prepísal Kafkovu Premenu do obyčajnej rodiny. / Michal Habaj vydal knihu pod ženským menom. / A Peter Macsovszky píše básne o tom, čo je báseň.
+otazka: Prečo je Ballova Premena palimpsest?
+odpoved: Je to nový text, cez ktorý vidno pôvodnú Kafkovu poviedku. Čitateľ ju musí poznať, aby hru pochopil.

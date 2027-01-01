@@ -1,0 +1,55 @@
+nazov: Pamäte ROM a RAM
+poznamka: 01 Predmety/Informačné a sieťové technológie/Pamäte.md
+uvod: Vypneš počítač a neuložená práca je preč. Prečo sa nestratí aj BIOS?
+sceny:
+  - typ: porovnaj
+    nadpis: ROM a RAM
+    bod: RAM sa vypnutím vymaže, ROM nie
+    stlpce:
+      - ROM
+      - RAM
+    riadky:
+      - Po vypnutí | obsah ostane | obsah zmizne
+      - Na čo | firmvér | bežiace programy
+    hlas: V počítači sú dva druhy pamäte. / ROM si obsah nechá aj bez prúdu, RAM oň príde. / Preto je v ROM firmvér a v RAM to, s čím práve pracuješ.
+  - typ: tok
+    nadpis: Vývoj ROM
+    bod: Maska, PROM, EPROM, EEPROM, flash
+    kroky:
+      - Mask ROM | zapísaná pri výrobe
+      - PROM | raz, prepálením
+      - EPROM | maže UV svetlo
+      - EEPROM | maže sa elektricky
+      - Flash | maže sa po blokoch
+    hlas: Prvé pamäte ROM dostali obsah už pri výrobe. / Do PROM si ho zapísal sám, no iba raz. / EPROM sa dala vymazať ultrafialovým svetlom. / EEPROM už elektricky, takže firmvér aktualizuješ priamo v zariadení. / Flash maže po blokoch a je v kľúčoch aj v diskoch SSD.
+  - typ: porovnaj
+    nadpis: SRAM a DRAM
+    bod: SRAM do cache, DRAM ako hlavná pamäť
+    stlpce:
+      - SRAM
+      - DRAM
+    riadky:
+      - Bit drží | tranzistory | kondenzátor
+      - Obnovovanie | netreba | pravidelne
+      - Rýchlosť | vyššia | nižšia
+      - Cena | vysoká | nízka
+    hlas: RAM je statická a dynamická. / Statická drží bit v tranzistoroch, dynamická v kondenzátore. / Kondenzátor sa vybíja, preto ho treba stále obnovovať. / Statická je teda rýchlejšia. / Lenže drahá, a tak slúži iba ako cache.
+  - typ: vrstvy
+    nadpis: Generácie DDR
+    bod: Každá rýchlejšia a úspornejšia
+    vrstvy:
+      - DDR | dva prenosy za takt
+      - DDR2 | vyššia frekvencia, menej energie
+      - DDR3 | lepšie časovanie
+      - DDR4 | vyššia hustota modulov
+      - DDR5 | najnovšia, vyššia kapacita
+    hlas: Dnešná pamäť DDR prenáša dáta dvakrát za jeden takt. / Druhá generácia zvýšila frekvenciu. / Tretia zlepšila časovanie. / Štvrtá dala na modul viac pamäte. / A piata pridala rýchlosť aj kapacitu.
+  - typ: pojmy
+    nadpis: Čo ti dá viac RAM
+    bod: Kapacita = viac úloh, rýchlosť = plynulosť
+    polozky:
+      - Rýchlosť | CPU rýchlejšie číta a píše
+      - Kapacita | viac programov naraz
+    hlas: Rýchlejšia pamäť znamená, že procesor menej čaká. / A väčšia kapacita dovolí mať otvorených viac programov naraz.
+otazka: Prečo sa DRAM musí obnovovať?
+odpoved: Bit je uložený ako náboj v kondenzátore. Ten sa postupne vybíja, a bez obnovenia by sa údaj stratil.

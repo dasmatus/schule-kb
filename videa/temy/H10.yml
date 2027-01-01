@@ -1,0 +1,55 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/Pevné disky.md
+uvod: Prvý pevný disk vážil vyše tony a mal 3,75 MB. Čo z neho ostalo dodnes?
+sceny:
+  - typ: pojmy
+    nadpis: IBM 305 RAMAC, 1956
+    bod: Náhodný prístup namiesto pásky
+    polozky:
+      - Veľkosť | 50 diskov, priemer 24 palcov
+      - Kapacita | 3,75 MB
+      - Novinka | náhodný prístup k dátam
+      - Dovtedy | štítky a pásky, sekvenčne
+    hlas: Firma IBM ho postavila v roku tisícdeväťsto päťdesiatšesť z päťdesiatich diskov. / Zmestili sa naň necelé štyri megabajty. / Novinkou bolo, že hlava skočí priamo na dáta. / Páska sa dovtedy musela pretočiť od začiatku.
+  - typ: pojmy
+    nadpis: Vnútri disku
+    bod: Platne, vreteno, hlavy, aktuátor
+    polozky:
+      - Platne | magnetická vrstva s dátami
+      - Vreteno | točí platne
+      - Hlavy | čítajú a píšu tesne nad platňou
+      - Aktuátor | presúva rameno s hlavami
+      - Radič | riadi prenos dát
+    hlas: Dáta ležia na magnetických platniach. / Vreteno nimi otáča. / Tesne nad povrchom sa vznášajú hlavy. / Aktuátor ich posúva na správne miesto. / A celé to riadi elektronika.
+  - typ: stlpce
+    nadpis: Ako dlho čakáš na dáta
+    bod: Vyššie otáčky, menšia latencia
+    jednotka: ms
+    hodnoty:
+      - 5400 ot./min | 5.56
+      - 7200 ot./min | 4.17
+      - 10 000 ot./min | 3
+      - 15 000 ot./min | 2
+    hlas: Hlava čaká, kým sa správne miesto dotočí. Pri bežných pomalých otáčkach to trvá v priemere päť a pol milisekundy. / Pri sedemtisícdvesto asi štyri. / Pri desaťtisíc tri. / A pri pätnásťtisíc dve.
+  - typ: porovnaj
+    nadpis: HDD, SSD, SSHD
+    bod: SSD flash, HDD platne, SSHD oboje
+    stlpce:
+      - Ako ukladá
+      - Silná stránka
+    riadky:
+      - HDD | magneticky na platne | veľa miesta
+      - SSD | náboj vo flash | rýchly a tichý
+      - SSHD | platne a flash cache | kompromis v cene
+    hlas: Dnes sú tri možnosti. / Klasický disk má platne. / SSD ukladá náboj do pamäte flash, nemá pohyblivé časti, a preto je rýchly. / A hybridný disk má platne aj malú flash pre často používané dáta.
+  - typ: pojmy
+    nadpis: Pripojenie a formát
+    bod: SATA káblom, M.2 na dosku, NVMe cez PCIe
+    polozky:
+      - SATA | kábel, 3,5" alebo 2,5"
+      - M.2 | modul priamo na doske
+      - NVMe | SSD cez zbernicu PCIe
+    hlas: Disk pripojíš káblom SATA. / Alebo ako modul M dva priamo na dosku. / A norma NVMe určuje, ako SSD hovorí cez rýchlu zbernicu PCI Express.
+otazka: Čo sa stane pri formátovaní?
+odpoved: Disk sa rozdelí na sektory a vznikne tabuľka, podľa ktorej systém vie, ktoré sú voľné a kde je ktorý súbor.
+hlasy:
+  uvod: Prvý pevný disk vážil vyše tony a mal necelé štyri megabajty. Čo z neho ostalo dodnes?

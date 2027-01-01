@@ -1,0 +1,40 @@
+poznamka: 01 Predmety/Prijímačky FIIT/I05 – Počítač a operačný systém.md
+uvod: Procesor má osem jadier, ale bežia stovky programov. Ako je to možné?
+sceny:
+  - typ: vrstvy
+    nadpis: Pamäte podľa rýchlosti
+    bod: Registre, cache, RAM, disk
+    vrstvy:
+      - Registre | najrýchlejšie a najmenšie
+      - Cache | malá, s často používanými dátami
+      - RAM | z nej procesor vykonáva program
+      - Disk | najpomalší, ale najväčší
+    hlas: Hore sú registre, najrýchlejšie a najmenšie. / Pod nimi cache. / Potom operačná pamäť RAM. Procesor vykonáva program z nej, nie priamo z disku. / Dole je disk.
+  - typ: pojmy
+    nadpis: Vnútri procesora
+    bod: PC ukazuje na nasledujúcu inštrukciu
+    polozky:
+      - Programový čítač | register s adresou nasledujúcej inštrukcie
+      - 'Inštrukčná sada | čomu procesor rozumie: x86, ARM, RISC-V'
+      - 'Zbernica | prenáša dáta: PCIe, USB, SATA'
+    hlas: Tri pojmy, ktoré sa pýtajú. Programový čítač drží adresu nasledujúcej inštrukcie. / Inštrukčná sada hovorí, ktorým inštrukciám procesor rozumie. / Zbernica prenáša dáta medzi časťami počítača.
+  - typ: pojmy
+    nadpis: Pamäť a disky
+    bod: Lokálne premenné idú na zásobník
+    polozky:
+      - Zásobník | sem sa typicky ukladajú lokálne premenné
+      - RAID 1 | zrkadlenie, rovnaké dáta na dvoch diskoch
+      - Proces | bežiaci program s vlastnou pamäťou a časom
+    hlas: Zásobník je oblasť pamäte pre lokálne premenné funkcií. / RAID jedna zrkadlí dáta na dva disky, takže jeden sa môže pokaziť. / Proces je bežiaci program, ktorý má pridelenú pamäť a čas procesora.
+  - typ: strom
+    nadpis: Čo robí operačný systém
+    bod: Spravuje procesy, pamäť, súbory a zariadenia
+    koren: Operačný systém
+    vetvy:
+      - Procesy | komu dá procesor; na ako dlho
+      - Pamäť | koľko dostane program
+      - Súbory | kde sú na disku
+      - Zariadenia | klávesnica; tlačiareň
+    hlas: Operačný systém spravuje štyri veci. / Procesy, teda kto a ako dlho dostane procesor. / Pamäť. / Súbory. / A vstupné a výstupné zariadenia.
+otazka: Môže bežať viac procesov, než má procesor jadier?
+odpoved: Áno, aj tisíce. Operačný systém im striedavo prideľuje čas procesora.

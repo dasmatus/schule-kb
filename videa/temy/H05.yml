@@ -1,0 +1,58 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/História počítačov.md
+uvod: Prvý počítač vážil 30 ton. Čo sa muselo zmeniť, aby sa zmestil do tašky?
+sceny:
+  - typ: os
+    nadpis: Pred počítačom
+    bod: Abakus, Pascal, Babbage
+    body:
+      - 3000 pred n. l. | abakus
+      - 1642 | Pascal, sčítací stroj
+      - 1835 | Babbage, analytický stroj
+      - 1890 | dierne štítky pri sčítaní ľudu
+    hlas: Najstaršie počítadlo je abakus, má asi päťtisíc rokov. / Blaise Pascal zostrojil stroj s ozubenými kolesami, ktorý sčítal a odčítal. / Charles Babbage navrhol analytický stroj s pamäťou, no nedokončil ho. / A v roku tisícosemsto deväťdesiat spracovali dierne štítky sčítanie ľudu v Spojených štátoch.
+  - typ: porovnaj
+    nadpis: Generácie
+    bod: Relé, elektrónka, tranzistor, obvod, mikroprocesor
+    stlpce:
+      - Prvok
+      - Príklad
+    riadky:
+      - 0. | relé | MARK 1, SAPO
+      - 1. | elektrónka | ENIAC
+      - 2. | tranzistor | IBM 1401
+      - 3. | integrovaný obvod | IBM 360
+      - 4. | mikroprocesor | IBM PC
+    hlas: Generácie sa delia podľa súčiastky. / Nultá mala relé. U nás to bol počítač SAPO. / Prvá elektrónky, napríklad ENIAC. / Druhá tranzistory. / Tretia integrované obvody. / A štvrtá mikroprocesor, vďaka ktorému vzniklo IBM PC.
+  - typ: stlpce
+    nadpis: Operácie za sekundu
+    bod: Každý nový prvok zrýchlil počítač mnohonásobne
+    hodnoty:
+      - Elektrónky | 1700
+      - Tranzistory | 250000
+      - Integrované obvody | 2500000
+    hlas: Rozdiel vidno na rýchlosti. Elektrónky zvládli asi tisícsedemsto operácií za sekundu. / Tranzistory štvrť milióna. / A integrované obvody vyše dva a pol milióna.
+  - typ: tok
+    nadpis: Čo pribudlo v programoch
+    bod: Od žiadneho systému po Windows
+    kroky:
+      - 1. | bez systému a jazykov
+      - 2. | dávky, FORTRAN, COBOL
+      - 3. | multitasking, BASIC
+      - 4. | databázy, virtuálna pamäť
+      - 5. | internet, Windows
+    hlas: S hardvérom sa menil aj softvér. Prvá generácia nemala ani operačný systém. / Druhá priniesla dávkové spracovanie a prvé jazyky. / Tretia viac úloh a používateľov naraz. / Štvrtá databázy a virtuálnu pamäť. / A piata grafické systémy a internet.
+  - typ: pojmy
+    nadpis: Súčiastky
+    bod: Relé spína cievkou, tranzistor polovodičom
+    polozky:
+      - Relé | spínač ovládaný cievkou
+      - Elektrónka | vákuum, prúd z katódy na anódu
+      - Tranzistor | tri vrstvy polovodiča
+      - Mikročip | aj miliardy tranzistorov
+    hlas: Zopakujme si súčiastky. Relé je spínač, ktorý ovláda cievka. / V elektrónke letia elektróny vákuom. / Tranzistor zosilňuje a spína v polovodiči. / A mikročip ich môže mať miliardy.
+otazka: Čo bol SAPO?
+odpoved: Československý reléový počítač z roku 1957. Mal 7000 relé a 400 elektrónok a v roku 1960 zhorel.
+hlasy:
+  uvod: Prvý počítač vážil tridsať ton. Čo sa muselo zmeniť, aby sa zmestil do tašky?
+  otazka: Čo bol Sapo?
+  odpoved: Československý reléový počítač z roku tisícdeväťsto päťdesiatsedem. Mal sedemtisíc relé a štyristo elektrónok a v roku tisícdeväťsto šesťdesiat zhorel.

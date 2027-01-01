@@ -1,0 +1,57 @@
+nazov: Ekonomické systémy
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 02 – Ekonomické systémy/Typy ekonomík.md
+uvod: Kto rozhodne, či sa zajtra upečie viac rožkov? Úrad, zvyk alebo ty?
+sceny:
+  - typ: pojmy
+    nadpis: Tri otázky
+    bod: Čo, ako, pre koho
+    polozky:
+      - Čo? | a v akom množstve
+      - Ako? | akou technológiou
+      - Pre koho? | kto výrobok dostane
+    hlas: Každá spoločnosť odpovedá na tri otázky. Čo vyrábať a koľko? / Ako to vyrobiť? / A pre koho to bude?
+  - typ: porovnaj
+    nadpis: Štyri ekonomiky
+    bod: Tradícia, štát, trh, zmiešaná
+    stlpce:
+      - Kto rozhoduje
+      - Príklad
+    riadky:
+      - Tradičná | zvyky predkov | stredovek
+      - Príkazová | štátny plán | Kuba, Severná Kórea
+      - Trhová | ponuka a dopyt | 19. storočie
+      - Zmiešaná | trh a štát | väčšina krajín dnes
+    hlas: Podľa odpovede poznáme štyri typy. / V tradičnej sa robí to, čo robili predkovia. / V príkazovej rozhoduje plán štátu. / V trhovej kupujúci a predávajúci. / A dnes je takmer všade zmiešaná, teda trh, do ktorého zasahuje štát.
+  - typ: strom
+    nadpis: Slobodné podnikanie
+    bod: Vlastníctvo, ceny, konkurencia, podnikateľstvo
+    koren: Štyri piliere
+    vetvy:
+      - Súkromné vlastníctvo | chráni ho ústava
+      - Cenový systém | ceny sú signály
+      - Konkurencia | nižšie ceny
+      - Podnikateľstvo | hľadá príležitosti
+    hlas: Trhová ekonomika stojí na štyroch pilieroch. / Ľudia môžu vlastniť majetok a rozhodovať o ňom. / Ceny im dávajú signály. / Firmy medzi sebou súperia. / A podnikatelia hľadajú nové príležitosti.
+  - typ: porovnaj
+    nadpis: Druhy konkurencie
+    bod: Čím menej firiem, tým väčšia moc nad cenou
+    stlpce:
+      - Predávajúci
+      - Produkt
+    riadky:
+      - Dokonalá | veľa | rovnaký
+      - Monopolistická | veľa | odlíšený
+      - Oligopol | niekoľko | podobný aj odlišný
+      - Monopol | jeden | bez náhrady
+    hlas: Konkurencia nie je všade rovnaká. / Pri dokonalej je veľa firiem s rovnakým tovarom. / Pri monopolistickej sa výrobky líšia. / Oligopol tvorí niekoľko veľkých. / A monopol je jediný predajca. Nie vždy je zlý, chráni aj patent.
+  - typ: pojmy
+    nadpis: Ciele ekonomiky
+    bod: Práca, rast, stabilné ceny, istota
+    polozky:
+      - Zamestnanosť | prácu má, kto ju chce
+      - Rast | vyrába sa viac
+      - Stabilita cien | ceny nelietajú
+      - Spravodlivosť | a ekonomická istota
+    hlas: A čo od ekonomiky chceme? Aby mali ľudia prácu. / Aby rástla. / Aby sa ceny prudko nemenili. / A aby v nej bola istota a spravodlivosť.
+otazka: Prečo príkazová ekonomika zlyhávala?
+odpoved: Plánovači nevedeli, čo milióny ľudí chcú, a podniky nemali dôvod šetriť ani vymýšľať nové veci.

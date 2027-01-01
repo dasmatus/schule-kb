@@ -1,0 +1,54 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA3 – ENSA/ENSA 13 – Virtualizácia sietí.md
+uvod: Desať serverov v jednej krabici a sieť, ktorú riadi program. Čo ostalo zo starých switchov?
+sceny:
+  - typ: porovnaj
+    nadpis: Modely cloudu
+    bod: SaaS aplikácia, PaaS nástroje, IaaS infraštruktúra
+    stlpce:
+      - Dostaneš
+      - Príklad
+    riadky:
+      - SaaS | hotovú aplikáciu | e-mail, Office 365
+      - PaaS | nástroje na vývoj | tvorba webu
+      - IaaS | servery a sieť | firma bez vlastných serverov
+    hlas: Cloud sa predáva v troch modeloch. / SaaS je hotová aplikácia. / PaaS prostredie na jej vývoj. / I á á es, servery a sieť na prenájom.
+  - typ: porovnaj
+    nadpis: Hypervízor
+    bod: Typ 1 na hardvéri, typ 2 v operačnom systéme
+    stlpce:
+      - Typ 1
+      - Typ 2
+    riadky:
+      - Kde beží | priamo na hardvéri | nad operačným systémom
+      - Výkon | lepší | nižší
+      - Použitie | dátové centrum | doma a na testy
+    hlas: Základom cloudu je virtualizácia. / Hypervízor typu jeden beží priamo na hardvéri, typ dva v systéme. / Prvý je výkonnejší. / Druhý poznáš z VirtualBoxu.
+  - typ: vrstvy
+    nadpis: Tri roviny zariadenia
+    bod: Control rozhoduje, data preposiela
+    vrstvy:
+      - Management plane | prihlásenie správcu, SSH, SNMP
+      - Control plane | smerovacie protokoly, STP, ARP
+      - Data plane | samotné preposielanie, ASIC
+    hlas: Každé sieťové zariadenie má tri roviny. Cez prvú ho spravuješ. / Riadiaca rovina rozhoduje, kadiaľ. / A dátová iba rýchlo posiela.
+  - typ: vztahy
+    nadpis: SDN
+    bod: SDN oddelí control plane od data plane
+    uzly:
+      - Aplikácie | čo chceme
+      - SDN kontrolér | rozhoduje
+      - Switche | preposielajú
+    hrany:
+      - Aplikácie > SDN kontrolér | northbound API
+      - SDN kontrolér > Switche | southbound API, OpenFlow
+    hlas: Softvérovo definovaná sieť presunie rozhodovanie na jedno miesto. / Aplikácie povedia kontroléru cez severné rozhranie, čo potrebujú. / Kontrolér cez južné rozhranie nastaví switche, napríklad protokolom OpenFlow.
+  - typ: pojmy
+    nadpis: Kam tečú dáta
+    bod: East-West vnútri, North-South von
+    polozky:
+      - East-West | medzi servermi v dátovom centre
+      - North-South | von do internetu
+      - Flow table | hovorí switchu, čo s tokom urobiť
+    hlas: V dátovom centre tečie najviac dát medzi servermi, to je smer východ západ. / Von ide smer sever juh. / A switch sa riadi tabuľkou tokov, ktorú mu dal kontrolér.
+otazka: Aký je rozdiel medzi virtualizáciou a cloudom?
+odpoved: Virtualizácia oddelí operačný systém od hardvéru. Cloud na nej stojí a ponúka zdroje ako službu cez sieť.

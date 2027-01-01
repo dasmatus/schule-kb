@@ -1,0 +1,65 @@
+nazov: 'Nemčina: konjunktív'
+poznamka: 01 Predmety/Nemecký jazyk/Nemčina – doučovanie 27.3. (konjunktív).md
+uvod: Chcel by som, mal by som, bol by som. Ako sa v nemčine povie to malé by?
+sceny:
+  - typ: porovnaj
+    nadpis: Tri cesty k slovíčku by
+    bod: Würde, hätte, wäre
+    stlpce:
+      - Nemecky
+      - Príklad
+    riadky:
+      - bežné sloveso | würde + neurčitok | ich würde bleiben
+      - mať | hätte | ich hätte Zeit
+      - byť | wäre | ich wäre zu Hause
+    hlas: Podmieňovací spôsob má v nemčine tri podoby. / Pri bežnom slovese daj vürde a neurčitok. / Mal by som je ich hete. / A bol by som je ich vére.
+  - typ: veta
+    nadpis: Poradie vo vete
+    bod: Würde na druhom mieste, sloveso na konci
+    slova:
+      - Ich | podmet
+      - würde | by som
+      - das Auto | predmet
+      - verkaufen. | neurčitok na konci
+    pod: Predal by som auto.
+    hlas: Predal by som auto. Na začiatku je podmet. / Na druhom mieste vürde. / Potom predmet. / A neurčitok úplne na konci. / Rovnako zložíš každú takúto vetu.
+  - typ: porovnaj
+    nadpis: Würde podľa osôb
+    bod: Ja a on majú rovnaký tvar
+    stlpce:
+      - Tvar
+    riadky:
+      - ich | würde
+      - du | würdest
+      - er, sie, es | würde
+      - wir, sie, Sie | würden
+      - ihr | würdet
+    hlas: Koncovky sú jednoduché. / Ja vürde. / Ty vürdest. / On, ona aj ono majú rovnaký tvar ako ja. / My, oni aj vykanie vürden. / A vy vürdet.
+  - typ: porovnaj
+    nadpis: Modálne slovesá
+    bod: Müssen, dürfen a wissen s prehláskou
+    stlpce:
+      - ja
+      - ty
+    riadky:
+      - müssen | müsste | müsstest
+      - dürfen | dürfte | dürftest
+      - wissen | wüsste | wüsstest
+      - wollen | wollte | wolltest
+      - sollen | sollte | solltest
+    hlas: Modálne slovesá vürde nepotrebujú, majú vlastný tvar. / Musieť má prehlásku. / Smieť tiež. / Aj vedieť sa správa rovnako. / Chcieť prehlásku nemá. / Ani mať povinnosť, teda solen.
+  - typ: porovnaj
+    nadpis: Preložené vety
+    bod: Mal by = hätte, bol by = wäre
+    stlpce:
+      - Nemecky
+    riadky:
+      - On by bol doma. | Er wäre zu Hause.
+      - Mal by som viac času. | Ich hätte mehr Zeit.
+      - Zostali by sme tu. | Wir würden hier bleiben.
+    hlas: Vyskúšaj si to na troch vetách. / On by bol doma, teda sloveso byť, čiže vére. / Mal by som viac času, teda hete. / Zostali by sme tu je bežné sloveso, preto vürden a neurčitok na konci.
+otazka: Ich wollte. Je to chcel som, alebo chcel by som?
+odpoved: Môže to byť oboje. Pri wollen a sollen má minulý čas a konjunktív rovnaký tvar, rozhodne význam vety.
+hlasy:
+  otazka: Ich volte. Je to chcel som, alebo chcel by som?
+  odpoved: Môže to byť oboje. Pri slovesách volen a solen má minulý čas a konjunktív rovnaký tvar, rozhodne význam vety.

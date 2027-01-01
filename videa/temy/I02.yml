@@ -1,0 +1,58 @@
+poznamka: 01 Predmety/Prijímačky FIIT/I02 – Podmienky a logické výrazy.md
+uvod: Kedy je rok priestupný? Ako to povieš počítaču jedným riadkom?
+sceny:
+  - typ: tok
+    nadpis: Ako zapísať podmienku
+    bod: Čiastkové podmienky, spojky, hranica, zátvorky
+    kroky:
+      - Vypíš časti | čo všetko musí platiť
+      - Zvoľ spojku | a zároveň = AND, alebo = OR
+      - Skontroluj hranicu | viac ako 50 je > 50, vrátane je >=
+      - Daj zátvorky | AND má prednosť pred OR
+    hlas: Podmienku skladaj po krokoch. Najprv vypíš, čo všetko musí platiť. / Potom rozhodni, či medzi časťami je a zároveň, alebo alebo. / Skontroluj hranicu. Viac ako päťdesiat je niečo iné ako päťdesiat vrátane. / A nakoniec daj zátvorky, lebo AND má prednosť.
+  - typ: kod
+    nadpis: Priestupný rok
+    bod: Deliteľný 4 a nie 100, alebo deliteľný 400
+    kod: |
+      (R mod 4 == 0 AND R mod 100 != 0)
+      OR
+      (R mod 400 == 0)
+    vysvetli:
+      - 1 | delí sa štyrmi, ale nie stovkou
+      - 2 | stačí jedna z možností
+      - 3 | delí sa štyrmi stovkami
+    hlas: Takto vyzerá hotová podmienka. / Rok sa delí štyrmi, ale nedelí sa stovkou. / Alebo. / Sa delí štyrmi stovkami.
+  - typ: porovnaj
+    nadpis: Štvorciferné číslo s ciframi T, S, D, J
+    bod: Podmienky na cifry, nie na celé číslo
+    stlpce:
+      - Čo chceme
+      - Podmienka
+    riadky:
+      - Párne | J mod 2 == 0
+      - Aspoň 7000 | T >= 7
+      - Palindróm | (T == J) AND (S == D)
+    hlas: Častá úloha dá cifry štvorciferného čísla zvlášť. / Párnosť zistíš z poslednej cifry. / Aspoň sedemtisíc znamená, že prvá cifra je aspoň sedem. / A palindróm má rovnakú prvú a poslednú cifru a rovnaké dve v strede.
+  - typ: vypocet
+    nadpis: Koľko riešení má výraz
+    bod: Implikácia je 0, len keď vľavo je 1 a vpravo 0
+    riadky:
+      - Výraz | (K ∨ L) ⇒ (L ∧ M ∧ N) = 0
+      - Vľavo 1 | 12 zo 16 kombinácií
+      - Z nich vpravo 1 | 2 kombinácie
+      - Výsledok | 12 − 2 = 10
+    hlas: Koľko kombinácií dá tomuto výrazu hodnotu nula? / Ľavá strana je pravdivá v dvanástich zo šestnástich kombinácií. / V dvoch z nich je pravdivá aj pravá strana, tie nechceme. / Ostáva desať.
+  - typ: pojmy
+    nadpis: Pozor pri čítaní kódu
+    bod: Skrátené vyhodnocovanie a poradie prírastku
+    polozky:
+      - '&& | keď je prvá časť false, druhá sa nevyhodnotí'
+      - '|| | keď je prvá časť true, druhá sa nevyhodnotí'
+      - ++x | najprv zvýši, potom vráti
+      - x++ | najprv vráti, potom zvýši
+    hlas: Ešte štyri drobnosti. Pri spojke a zároveň sa po prvej nepravde ďalej nečíta. / Pri spojke alebo sa nečíta po prvej pravde. / Plus plus pred premennou najprv zvýši hodnotu. / Plus plus za premennou ju najprv vráti a zvýši až potom.
+otazka: 'Platí x = 5, y = 10. Čo urobí z = x > y ? ++x : y++ ?'
+odpoved: x = 5, y = 11, z = 10. Podmienka neplatí, takže sa vykoná len y++, a to najprv vráti 10.
+hlasy:
+  otazka: Iks je päť, ypsilon je desať. Aké budú hodnoty po tomto riadku?
+  odpoved: Iks ostane päť, ypsilon bude jedenásť a zet desať. Podmienka neplatí, vykoná sa len druhá vetva a tá najprv vráti desať.

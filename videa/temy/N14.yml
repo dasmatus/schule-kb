@@ -1,0 +1,62 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA3 – ENSA/ENSA 14 – Automatizácia sietí.md
+uvod: Zmeniť heslo na tristo switchoch. Ručne, alebo jedným súborom?
+sceny:
+  - typ: kod
+    nadpis: Rovnaké dáta v YAML
+    bod: V YAML rozhoduje odsadenie
+    kod: |
+      interface:
+        name: GigabitEthernet1
+        enabled: true
+        ipv4:
+          address: 192.168.1.1
+    vysvetli:
+      - 1 | kľúč, pod ním celý objekt
+      - 2-3 | dvojice kľúč a hodnota
+      - 4-5 | vnorený objekt
+    hlas: Program potrebuje dáta v pevnom formáte. / YAML sa číta najľahšie. / Sú to dvojice, kľúč a hodnota. / Čo je odsadené, patrí dovnútra.
+  - typ: porovnaj
+    nadpis: Tri formáty
+    bod: JSON zátvorky, YAML odsadenie, XML značky
+    stlpce:
+      - Poznáš ho podľa
+      - Medzery
+    riadky:
+      - JSON | { } a úvodzovky | nerozhodujú
+      - YAML | odsadenie a pomlčky | rozhodujú
+      - XML | <značky> | nerozhodujú
+    hlas: Formáty spoznáš na prvý pohľad. / JSON má zložené zátvorky a kľúče v úvodzovkách. / YAML odsadenie. / XML vlastné značky.
+  - typ: porovnaj
+    nadpis: REST a HTTP
+    bod: POST, GET, PUT, DELETE
+    stlpce:
+      - HTTP metóda
+      - Operácia
+    riadky:
+      - Vytvor | POST | create
+      - Čítaj | GET | read
+      - Zmeň | PUT, PATCH | update
+      - Zmaž | DELETE | delete
+    hlas: Programy sa rozprávajú cez rozhranie API, najčastejšie v štýle REST. / Nový záznam vytvorí POST. / Čítanie je GET. / Zmena PUT alebo PATCH. / A mazanie DELETE.
+  - typ: porovnaj
+    nadpis: Nástroje
+    bod: Ansible nepotrebuje agenta a má playbook
+    stlpce:
+      - Nástroj
+      - Súbor
+    riadky:
+      - Ansible | bez agenta | playbook
+      - Chef | s agentom | cookbook
+      - Puppet | agent aj bez | manifest
+      - SaltStack | agent aj bez | pillar
+    hlas: Konfigurácie rozosielajú nástroje. / Ansible nepotrebuje na zariadení nič, stačí mu SSH, a jeho súbor je playbook. / Chef používa agenta a má cookbook. / Puppet má manifest. / SaltStack pillar.
+  - typ: tok
+    nadpis: Sieť podľa zámeru
+    bod: Translation, activation, assurance
+    kroky:
+      - Translation | povieš, čo chceš
+      - Activation | sieť sa nastaví sama
+      - Assurance | stále overuje, či to platí
+    hlas: Najďalej ide sieť podľa zámeru. Správca povie, čo chce dosiahnuť. / Systém to premietne do konfigurácie. / A priebežne overuje, či to stále platí. Cisco to volá DNA Center.
+otazka: Čo znamená, že REST je stateless?
+odpoved: Server si medzi požiadavkami nič nepamätá. Každá požiadavka musí niesť všetko, čo treba, napríklad aj API kľúč.

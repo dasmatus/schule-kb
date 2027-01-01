@@ -1,0 +1,64 @@
+nazov: Siete VLAN
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M03 – VLANs.md
+uvod: Účtovníci a študenti na jednom switchi. Ako zariadiš, aby sa nevideli?
+sceny:
+  - typ: pojmy
+    nadpis: Čo je VLAN
+    bod: 1 VLAN = 1 podsieť = 1 broadcastová doména
+    polozky:
+      - VLAN | logická sieť nezávislá od miesta
+      - Bez VLAN | ARP dostanú všetci
+      - Medzi VLAN | len cez router alebo L3 switch
+    hlas: VLAN rozdelí jeden switch na viac logických sietí. / Bez nej dostane každý broadcast každý počítač. / Z jednej VLAN do druhej sa dá ísť len cez router alebo switch tretej vrstvy.
+  - typ: pojmy
+    nadpis: Typy VLAN
+    bod: Native VLAN nemá byť VLAN 1
+    polozky:
+      - Default | VLAN 1, nedá sa zmazať
+      - Data | prevádzka používateľov
+      - Native | netagované rámce na trunku
+      - Management | správa zariadení
+      - Voice | telefóny, oneskorenie pod 150 ms
+    hlas: Typov je päť. Predvolená je jednotka a nedá sa zmazať. / Dátová patrí používateľom. / Natívna nesie na trunku rámce bez značky. / Manažment VLAN slúži na správu. / A hlasová telefónom, ktoré potrebujú malé oneskorenie.
+  - typ: kod
+    nadpis: Access port a trunk
+    bod: Access nesie jednu dátovú VLAN, trunk viac
+    kod: |
+      vlan 20
+       name student
+      interface fa0/18
+       switchport mode access
+       switchport access vlan 20
+      interface fa0/1
+       switchport mode trunk
+       switchport trunk native vlan 99
+    vysvetli:
+      - 1-2 | vytvorím VLAN a pomenujem ju
+      - 3-5 | port pre počítač
+      - 6-8 | linka medzi switchmi
+    hlas: Konfigurácia má tri časti. / Najprv vytvorím VLAN. / Port pre počítač dám do režimu access a priradím mu ju. / Linku medzi switchmi dám do režimu trunk a zmením natívnu VLAN.
+  - typ: vrstvy
+    nadpis: Značka 802.1Q má 4 bajty
+    bod: 12 bitov VID dá 4096 čísel
+    vrstvy:
+      - Type | 2 bajty, 0x8100
+      - Priority | 3 bity, trieda prevádzky
+      - CFI | 1 bit
+      - VID | 12 bitov, číslo VLAN
+    hlas: Na trunku dostane rámec značku so štyrmi bajtmi. Prvé dva hovoria, že ide o značku. / Tri bity sú priorita. / Jeden bit je dnes historický. / A dvanásť bitov nesie číslo VLAN.
+  - typ: porovnaj
+    nadpis: 'DTP: vznikne trunk?'
+    bod: auto + auto = access
+    stlpce:
+      - Režimy
+      - Výsledok
+    riadky:
+      - auto + auto | access
+      - auto + desirable | trunk
+      - desirable + desirable | trunk
+      - trunk + access | nesprávna kombinácia
+    hlas: Protokol DTP vyjednáva trunk sám. / Dvakrát auto trunk nevytvorí, ani jedna strana nezačne. / Auto a desirable áno. / Dvakrát desirable tiež. / Trunk na jednej strane a access na druhej je chyba. Bezpečnejšie je DTP vypnúť a trunk nastaviť ručne.
+otazka: Čo sa stane s portom, keď zmažeš jeho VLAN?
+odpoved: Port ostane neaktívny. Do VLAN 1 sa sám nepresunie, treba ho preradiť ešte pred zmazaním.
+hlasy:
+  odpoved: Port ostane neaktívny. Do prvej VLAN sa sám nepresunie, treba ho preradiť ešte pred zmazaním.

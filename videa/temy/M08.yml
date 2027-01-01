@@ -1,0 +1,79 @@
+poznamka: 01 Predmety/Prijímačky FIIT/M08 – Funkcie a definičný obor.md
+uvod: Výraz sa skráti a dvojka zmizne. Patrí potom do definičného oboru?
+sceny:
+  - typ: pojmy
+    nadpis: Tri podmienky
+    bod: Menovateľ ≠ 0, pod odmocninou ≥ 0, v logaritme > 0
+    polozky:
+      - Menovateľ | nesmie byť nula
+      - Párna odmocnina | pod ňou nezáporné číslo
+      - Logaritmus | argument musí byť kladný
+    hlas: Definičný obor strážia tri podmienky. Menovateľ nesmie byť nula. / Pod párnou odmocninou nesmie byť záporné číslo. / A argument logaritmu musí byť kladný.
+  - typ: vypocet
+    nadpis: Príklad z rokov 2025 aj 2026
+    bod: Prienik všetkých podmienok
+    riadky:
+      - Zadanie | y = (x − 2) / (√(25 − x²) − 4)
+      - Odmocnina | x ∈ ⟨−5, 5⟩
+      - Menovateľ | 25 − x² ≠ 16, teda x ≠ ±3
+      - D(f) | ⟨−5, 5⟩ \ {−3; 3}
+    hlas: Táto funkcia bola v dvoch ročníkoch. / Odmocnina dovolí čísla od mínus päť po päť. / Menovateľ zakáže tri a mínus tri. / Definičný obor je interval bez týchto dvoch čísel.
+  - typ: graf
+    nadpis: Parabola y = 2x² − 3x − 2
+    bod: Vrchol má x = −b/(2a)
+    x: x
+    y: y
+    krivky:
+      - meno: Parabola
+        body:
+          - - 0.0
+            - 95.0
+          - - 10.0
+            - 62.0
+          - - 20.0
+            - 38.0
+          - - 30.0
+            - 22.0
+          - - 40.0
+            - 14.0
+          - - 50.0
+            - 12.0
+          - - 60.0
+            - 14.0
+          - - 70.0
+            - 22.0
+          - - 80.0
+            - 38.0
+          - - 90.0
+            - 62.0
+          - - 100.0
+            - 95.0
+    znacky:
+      - x: 50.0
+        y: 12.0
+        text: vrchol [3/4; −25/8]
+      - x: 25.0
+        y: 29.0
+        text: '[−1/2; 0]'
+    hlas: Pri parabole hľadaj vrchol. / Jeho iks je mínus b lomeno dva a, tu tri štvrtiny. / Os iks pretína v koreňoch, teda v mínus polovici a v dvojke.
+  - typ: pojmy
+    nadpis: Lineárna lomená funkcia
+    bod: Rastie na každej vetve zvlášť
+    polozky:
+      - y = (ax + b)/(cx + d) | dve vetvy hyperboly
+      - Definičný obor | všetko okrem −d/c
+      - Obor hodnôt | všetko okrem a/c
+    hlas: Lomená funkcia má dve vetvy. / Z definičného oboru vypadne koreň menovateľa. / Z oboru hodnôt podiel a lomeno cé. Rastie alebo klesá na každej vetve zvlášť, nie na celom obore.
+  - typ: vypocet
+    nadpis: 'Pasca: skrátený výraz'
+    bod: Podmienky sú z pôvodného výrazu
+    riadky:
+      - Zadanie | y = (2 − x)/(x² − x − 2)
+      - Po skrátení | y = −1/(x + 1)
+      - D(f) | všetko okrem −1 a 2
+    hlas: Späť k úvodnej otázke. / Výraz sa skráti na mínus jedna lomeno iks plus jedna. / Dvojka je však stále zakázaná, lebo v pôvodnom menovateli dá nulu.
+otazka: Je funkcia y = (2x − 3)/(x + 3) rastúca na celom definičnom obore?
+odpoved: Nie. Rastie na (−∞, −3) a na (−3, ∞), ale nie na ich zjednotení.
+hlasy:
+  otazka: Je táto lineárna lomená funkcia rastúca na celom definičnom obore?
+  odpoved: Nie. Rastie naľavo od mínus troch a napravo od mínus troch, ale nie na oboch intervaloch spolu.

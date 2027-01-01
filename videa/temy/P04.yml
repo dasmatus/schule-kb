@@ -1,0 +1,55 @@
+nazov: Geometrická postupnosť
+poznamka: 01 Predmety/Matematika/Geometrická postupnosť – poznámky.md
+uvod: Auto stráca dvanásť percent ceny ročne. Koľko z neho ostane po deviatich rokoch?
+sceny:
+  - typ: pojmy
+    nadpis: Tri vzorce
+    bod: Stále násobíš číslom q
+    polozky:
+      - Ďalší člen | aₙ₊₁ = aₙ · q
+      - n-tý člen | aₙ = a₁ · qⁿ⁻¹
+      - Súčet | sₙ = a₁ · (qⁿ − 1)/(q − 1)
+    hlas: V geometrickej postupnosti stále násobíš tým istým číslom, kvocientom. / Entý člen je prvý krát kvocient na n mínus jeden. / Súčet má vlastný vzorec a platí, len keď kvocient nie je jeden.
+  - typ: porovnaj
+    nadpis: Čo robí kvocient
+    bod: Záporné q strieda znamienko
+    stlpce:
+      - Členy
+      - Správanie
+    riadky:
+      - a₁ = 2, q = 3 | 2, 6, 18, 54 | rastie
+      - a₁ = 2, q = −3 | 2, −6, 18, −54 | strieda znamienko
+      - a₁ = −2, q = 3 | −2, −6, −18, −54 | klesá
+    hlas: Kvocient určuje celé správanie. / Dva krát tri, krát tri a tak ďalej, postupnosť rastie. / Záporný kvocient znamienko strieda. / A ak je prvý člen záporný, pri tom istom kvociente postupnosť klesá.
+  - typ: vypocet
+    nadpis: Z dvoch členov
+    bod: Párna mocnina má dve riešenia
+    riadky:
+      - Zadanie | a₂ = −1, a₄ = −1/4
+      - 'Dva skoky | q² = a₄ : a₂ = 1/4'
+      - Kvocient | q = 1/2 alebo q = −1/2
+      - Prvý člen | a₁ = −2 alebo a₁ = 2
+    hlas: Poznáš druhý a štvrtý člen. / Sú medzi nimi dva skoky, takže podiel je kvocient na druhú. / Druhá mocnina má dve riešenia, kladné aj záporné. Na to záporné sa často zabúda. / Ku každému patrí iný prvý člen.
+  - typ: vypocet
+    nadpis: Sústava
+    bod: Rovnice vydeľ, nie odčítaj
+    riadky:
+      - Zadanie | a₁ − a₂ + a₃ = 9, a₄ − a₅ + a₆ = 72
+      - Vyňatie | a₁(1 − q + q²) = 9, a₁q³(1 − q + q²) = 72
+      - Podiel | q³ = 8, q = 2
+      - Dosadenie | 3a₁ = 9, a₁ = 3
+    hlas: Pri geometrickej postupnosti rovnice neodčítavaj, ale deľ. / Z oboch vyber prvý člen pred zátvorku. Zátvorky sú rovnaké. / Po vydelení ostane kvocient na tretiu rovná sa osem, teda dva. / Dosadíš a prvý člen sú tri.
+  - typ: vypocet
+    nadpis: Cena auta
+    bod: Pokles o 12 % znamená krát 0,88
+    riadky:
+      - Cena dnes | 25 600 €
+      - Za rok ostane | 100 % − 12 % = 88 %
+      - Po 9 rokoch | 25 600 · 0,88⁹
+      - Výsledok | asi 8 102 €
+    hlas: A teraz to auto. Stálo dvadsaťpäťtisíc šesťsto eur. / Keď stratí dvanásť percent, ostane osemdesiatosem. / Deväť rokov znamená krát nula celá osemdesiatosem na deviatu. / Ostane asi osemtisíc sto eur, teda menej ako tretina.
+otazka: Vložíš peniaze s úrokom 1,8 % ročne. Kedy ich bude dvojnásobok?
+odpoved: Hľadám n, pre ktoré 1,018ⁿ = 2. Cez logaritmus vyjde asi 38,85, teda po 39 rokoch.
+hlasy:
+  otazka: Vložíš peniaze s úrokom jedna celá osem percenta ročne. Kedy ich bude dvojnásobok?
+  odpoved: Hľadám počet rokov, pri ktorom sa jedna celá nula osemnásť umocní na dva. Cez logaritmus vyjde asi tridsaťosem celých osem, teda po tridsiatich deviatich rokoch.

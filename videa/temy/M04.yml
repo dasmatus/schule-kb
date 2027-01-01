@@ -1,0 +1,83 @@
+poznamka: 01 Predmety/Prijímačky FIIT/M04 – Logaritmy.md
+uvod: Ktorý logaritmus je väčší, ak nesmieš použiť kalkulačku?
+sceny:
+  - typ: pojmy
+    nadpis: Čo je logaritmus
+    bod: log_a x = y znamená a^y = x
+    polozky:
+      - log₂ 8 = 3 | lebo 2³ = 8
+      - x > 0 | logaritmuje sa kladné číslo
+      - a > 0, a ≠ 1 | podmienky pre základ
+    hlas: Logaritmus je exponent. Základ dva musím umocniť na tretiu, aby vyšlo osem. / Logaritmovať sa dá iba kladné číslo. / Základ musí byť tiež kladný a nesmie to byť jednotka.
+  - typ: pojmy
+    nadpis: Pravidlá
+    bod: Súčin na súčet, podiel na rozdiel
+    polozky:
+      - log(x · y) | log x + log y
+      - 'log(x : y) | log x − log y'
+      - log(x^r) | r · log x
+      - 'Zmena základu | log_a x = log_b x : log_b a'
+    hlas: Štyri pravidlá. Logaritmus súčinu je súčet logaritmov. / Logaritmus podielu je rozdiel. / Exponent vyjde pred logaritmus. / A základ zmeníš delením dvoch logaritmov.
+  - typ: graf
+    nadpis: Základ rozhoduje
+    bod: Základ nad 1 rastie, medzi 0 a 1 klesá
+    x: x
+    y: logaritmus
+    krivky:
+      - meno: Základ 2
+        body:
+          - - 4.0
+            - 8.0
+          - - 8.0
+            - 28.0
+          - - 15.0
+            - 42.0
+          - - 25.0
+            - 52.0
+          - - 45.0
+            - 64.0
+          - - 70.0
+            - 74.0
+          - - 100.0
+            - 82.0
+      - meno: Základ 0,3
+        body:
+          - - 4.0
+            - 92.0
+          - - 8.0
+            - 72.0
+          - - 15.0
+            - 58.0
+          - - 25.0
+            - 48.0
+          - - 45.0
+            - 36.0
+          - - 70.0
+            - 26.0
+          - - 100.0
+            - 18.0
+        ciarkovane: true
+    hlas: Pri základe väčšom ako jedna funkcia rastie a znak nerovnosti ostáva. / Pri základe medzi nulou a jednotkou klesá a znak sa otáča. Preto je logaritmus piatich pri základe nula celá tri väčší ako logaritmus ôsmich.
+  - typ: vypocet
+    nadpis: Neznáma v základe
+    bod: 'Tri podmienky: základ > 0, základ ≠ 1, argument > 0'
+    riadky:
+      - Zadanie | log₂ₓ(x² − 5x + 6) = 1
+      - Podmienky | 2x > 0, 2x ≠ 1, x² − 5x + 6 > 0
+      - Bez logaritmu | x² − 5x + 6 = 2x
+      - Riešenie | K = {1; 6}
+    hlas: Neznáma môže byť aj v základe. / Podmienky sú vtedy tri. / Logaritmus rovný jednej znamená, že argument sa rovná základu. / Vyjde jedna a šesť, oba korene vyhovujú.
+  - typ: vypocet
+    nadpis: Exponenciálna vnútri
+    bod: Substitúcia t = 3^x
+    riadky:
+      - Zadanie | log₃(4 · 3^x − 1) = 2x + 1
+      - Bez logaritmu | 4 · 3^x − 1 = 3 · 3^(2x)
+      - t = 3^x | 3t² − 4t + 1 = 0
+      - t = 1 alebo 1/3 | x = 0 alebo x = −1
+    hlas: Niekedy je vnútri logaritmu mocnina. / Prepíšem ju bez logaritmu. / Dosadím té za tri na iks a mám kvadratickú rovnicu. / Té je jedna alebo tretina, iks je teda nula alebo mínus jedna.
+otazka: Súčet dvoch čísel je 7, súčet ich dekadických logaritmov je 1. Ktoré sú to čísla?
+odpoved: 2 a 5. Súčet logaritmov 1 znamená, že súčin čísel je 10.
+hlasy:
+  otazka: Súčet dvoch čísel je sedem a súčet ich dekadických logaritmov je jedna. Ktoré sú to čísla?
+  odpoved: Dva a päť. Súčet logaritmov jedna znamená, že súčin čísel je desať.

@@ -1,0 +1,57 @@
+nazov: Medzinárodné ekonomické vzťahy
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 15 – Medzinárodné ekonomické vzťahy/Biznis medzi krajinami.md
+uvod: Jedna krajina vie všetko vyrobiť rýchlejšie. Prečo sa jej aj tak oplatí obchodovať?
+sceny:
+  - typ: porovnaj
+    nadpis: Hodiny na jeden kus
+    bod: Domáca je vo všetkom rýchlejšia
+    stlpce:
+      - Domáca
+      - Zahraničie
+    riadky:
+      - 1 kg kukurice | 10 h | 12 h
+      - 1 bicykel | 5 h | 9 h
+    hlas: Zoberme dve krajiny z učebnice. / Kilogram kukurice trvá doma desať hodín, v zahraničí dvanásť. / Bicykel päť hodín proti deviatim. Domáca krajina má teda absolútnu výhodu v oboch.
+  - typ: vypocet
+    nadpis: Komparatívna výhoda
+    bod: Rozhoduje obetovaná príležitosť
+    riadky:
+      - 'Kukurica doma | 10 : 5 = 2 bicykle'
+      - 'Kukurica v zahraničí | 12 : 9 = 1,33 bicykla'
+      - Kukuricu pestuje | zahraničie
+    hlas: Dôležité je, čoho sa krajina vzdá. Doma stojí kilogram kukurice dva bicykle. / V zahraničí len jeden a tretinu. / Kukuricu má preto pestovať zahraničie a domáca krajina robí bicykle.
+  - typ: porovnaj
+    nadpis: Bariéry obchodu
+    bod: Clo zdražuje, kvóta obmedzuje, embargo zakazuje
+    stlpce:
+      - Čo robí
+    riadky:
+      - Clo | poplatok pri prechode hranicou
+      - Kvóta | najvyššie množstvo dovozu
+      - Embargo | obchodná blokáda krajiny
+    hlas: Obchod však nie je vždy voľný. / Clo dovážaný tovar zdraží. / Kvóta určí, koľko sa smie doviezť. / A embargo obchod s krajinou zastaví.
+  - typ: porovnaj
+    nadpis: Chrániť, či obchodovať?
+    bod: Ochrana pomáha výrobcovi, platí zákazník
+    stlpce:
+      - Argument
+    riadky:
+      - Za ochranu | mladé odvetvia
+      - Za ochranu | obrana krajiny
+      - Za voľný obchod | nižšie ceny
+      - Za voľný obchod | bez odvetných ciel
+    hlas: Obe strany majú argumenty. / Štát chce dať čas mladým odvetviam. / Alebo si udržať výrobu dôležitú pre obranu. / Zákazník však pri voľnom obchode zaplatí menej. / A iné krajiny nezavedú clá na naše výrobky.
+  - typ: tok
+    nadpis: Stupne integrácie
+    bod: Voľný obchod, colná únia, spoločný trh, mena
+    kroky:
+      - Voľný obchod | bez ciel medzi sebou
+      - Colná únia | spoločné clo navonok
+      - Spoločný trh | aj ľudia a kapitál
+      - Hospodárska únia | spoločná politika
+      - Menová únia | spoločná mena
+    hlas: Krajiny sa môžu spájať postupne. Najprv zrušia clá medzi sebou. / Potom majú rovnaké clo voči ostatným. / Na spoločnom trhu sa voľne pohybujú aj ľudia a kapitál. / Hospodárska únia má spoločnú politiku. / A menová spoločnú menu, u nás euro.
+otazka: Čo znamená, že Slovensko má otvorenú ekonomiku?
+odpoved: Vývoz a dovoz tvoria veľkú časť v porovnaní s HDP, podľa učebnice približne 190 percent. Kríza u partnerov sa preto rýchlo prejaví aj u nás.
+hlasy:
+  odpoved: Vývoz a dovoz tvoria veľkú časť v porovnaní s HDP, podľa učebnice približne stodeväťdesiat percent. Kríza u partnerov sa preto rýchlo prejaví aj u nás.

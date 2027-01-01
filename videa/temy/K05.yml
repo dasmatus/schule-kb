@@ -1,0 +1,73 @@
+nazov: Trhová rovnováha a ceny
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 05 – Trhová rovnováha a ceny/Rovnovážna cena.md
+uvod: Nikto cenu neurčil, a predsa sa na nej trh zhodne. Ako?
+sceny:
+  - typ: graf
+    nadpis: Rovnováha
+    bod: Ponúkané množstvo = požadované množstvo
+    x: množstvo
+    y: cena
+    krivky:
+      - meno: Dopyt
+        body:
+          - - 10.0
+            - 90.0
+          - - 50.0
+            - 50.0
+          - - 90.0
+            - 10.0
+      - meno: Ponuka
+        body:
+          - - 10.0
+            - 10.0
+          - - 50.0
+            - 50.0
+          - - 90.0
+            - 90.0
+    znacky:
+      - x: 50.0
+        y: 50.0
+        text: rovnovážna cena
+    hlas: Kupujúci chcú nízku cenu. / Predávajúci vysokú. / Kde sa krivky pretnú, tam sa kúpi presne toľko, koľko sa ponúka.
+  - typ: porovnaj
+    nadpis: Mimo rovnováhy
+    bod: Nedostatok cenu dvíha, prebytok zráža
+    stlpce:
+      - Nedostatok
+      - Prebytok
+    riadky:
+      - Cena je | prinízka | privysoká
+      - Chýba | tovar | kupujúci
+      - Cena potom | rastie | klesá
+    hlas: Pri inej cene vzniká problém, a to buď nedostatok, alebo prebytok. / Keď je cena prinízka, ľudia chcú viac, než je na trhu. Keď je privysoká, tovar ostáva. / V prvom prípade chýba tovar, v druhom kupujúci. / Cena sa preto sama hýbe späť k rovnováhe.
+  - typ: tok
+    nadpis: Ako sa cena vráti
+    bod: Súťaž tlačí cenu k rovnováhe
+    kroky:
+      - Nedostatok | tovaru je málo
+      - Súťaž kupujúcich | ponúknu viac
+      - Vyššia cena | výrobca pridá
+      - Rovnováha | tovaru je akurát
+    hlas: Predstav si nedostatok. / Kupujúci sa predbiehajú, kto dá viac. / Vyššia cena priláka výrobcov. / A trh sa ustáli.
+  - typ: porovnaj
+    nadpis: Precvič si to
+    bod: Najprv zisti, ktorá krivka sa pohla
+    stlpce:
+      - Pohne sa
+      - Cena
+    riadky:
+      - Zdražie koža | ponuka topánok klesne | rastie
+      - Začnú prázdniny | dopyt po plavkách rastie | rastie
+      - Dve nové automobilky | ponuka áut rastie | klesá
+      - Správa, že čokoláda škodí | dopyt klesne | klesá
+    hlas: Skús odhadnúť, čo sa stane s cenou. / Drahšia koža zníži ponuku topánok, cena rastie. / Leto zvýši dopyt po plavkách, cena tiež rastie. / Nové automobilky zvýšia ponuku, cena klesá. / A zlá správa o čokoláde zníži dopyt aj cenu.
+  - typ: pojmy
+    nadpis: Čo ceny robia
+    bod: Motivujú výrobcov a prideľujú tovar
+    polozky:
+      - Motivácia | vyššia cena láka výrobcov
+      - Prideľovanie | vzácne dostane, kto zaplatí
+      - Centrálne ceny | boli nízke, vznikali rady
+    hlas: Ceny majú dve úlohy. Motivujú výrobcov. / A rozdelia to, čoho je málo. / Keď ich určoval štát, bývali prinízke a ľudia stáli v radoch.
+otazka: Čo sa stane, keď štát určí cenu pod rovnováhou?
+odpoved: Vznikne nedostatok. Ľudia chcú kúpiť viac, než výrobcovia pri takej cene ponúknu.

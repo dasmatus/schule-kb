@@ -1,0 +1,64 @@
+nazov: Ekonomická stabilita
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 13 – Ekonomická stabilita/Zhrnutie – ekonomická stabilita.md
+uvod: HDP stúpol o dvanásť percent a krajina takmer nezbohatla. Kam sa to podelo?
+sceny:
+  - typ: stlpce
+    nadpis: Z čoho je HDP
+    bod: HDP = C + I + G + čistý export
+    jednotka: '%'
+    hodnoty:
+      - Domácnosti, C | 58.7
+      - Štát, G | 21.4
+      - Investície, I | 20.5
+    hlas: Slovenský hrubý domáci produkt v roku dvetisícdvadsaťpäť bol asi stotridsaťsedem miliárd. Najviac tvorí spotreba domácností, takmer šesťdesiat percent. / Štát asi pätinu. / Investície ďalšiu pätinu. Zvyšok je čistý export a zásoby.
+  - typ: vypocet
+    nadpis: Nominálny a reálny
+    bod: Reálny HDP je očistený o infláciu
+    riadky:
+      - Nominálny rast 2023 | 12,3 %
+      - Reálny rast 2023 | 2,1 %
+      - Zvyšok | zdraželi ceny
+    hlas: Tu je odpoveď na otázku z úvodu. V roku dvetisícdvadsaťtri stúpol nominálny HDP o vyše dvanásť percent. / Reálne sa však vyrobilo len o dve percentá viac. / Zvyšok bola inflácia.
+  - typ: tok
+    nadpis: Hospodársky cyklus
+    bod: Expanzia, vrchol, recesia, dno
+    cyklus: true
+    kroky:
+      - Expanzia | výroba aj práca rastú
+      - Vrchol | chýbajú ľudia
+      - Recesia | dva štvrťroky poklesu
+      - Dno | vysoká nezamestnanosť
+    hlas: Ekonomika sa vlní. Najprv rastie. / Na vrchole chýbajú pracovníci a ceny idú hore. / Recesia znamená pokles aspoň dva štvrťroky za sebou. / A od dna sa to začne dvíhať.
+  - typ: stlpce
+    nadpis: Inflácia na Slovensku
+    bod: Cieľ sú 2 %, v roku 2022 bolo 12,1 %
+    jednotka: '%'
+    hodnoty:
+      - 2019 | 2.8
+      - 2022 | 12.1
+      - 2023 | 11
+      - 2024 | 3.2
+      - 2025 | 4.2
+    hlas: Inflácia je rast cien celého košíka. V roku dvetisícdevätnásť bola mierna. / O tri roky dosiahla vyše dvanásť percent pre energie a potraviny. / Nasledujúci rok jedenásť. / Potom klesla na tri. / A v roku dvetisícdvadsaťpäť bola o niečo vyššia.
+  - typ: porovnaj
+    nadpis: Druhy nezamestnanosti
+    bod: Frikčná, štrukturálna, cyklická, sezónna
+    stlpce:
+      - Prečo
+    riadky:
+      - Frikčná | človek práve mení prácu
+      - Štrukturálna | chýba mu kvalifikácia
+      - Cyklická | recesia, firmy prepúšťajú
+      - Sezónna | práca je len časť roka
+    hlas: Nezamestnanosť má štyri druhy. / Frikčná je krátka, človek mení prácu. / Štrukturálna vzniká, keď firmy chcú iné zručnosti. / Cyklická prichádza s recesiou. / A sezónna napríklad v stavebníctve.
+  - typ: tok
+    nadpis: Kríza 2008
+    bod: Hypotéky v USA, banky, celý svet
+    kroky:
+      - Hypotéky | dostal ich aj ten, kto nemal z čoho splácať
+      - Cenné papiere | banky ich predali ďalej
+      - Lehman Brothers | krach 15. 9. 2008
+      - 'Slovensko | HDP 2009: −5,5 %'
+    hlas: Posledná veľká kríza začala v Amerike. Banky dávali hypotéky ľuďom, ktorí ich nemohli splácať. / Zabalili ich do cenných papierov a predali svetu. / V septembri dvetisícosem skrachovala banka Lehman Brothers. / A na Slovensku o rok kleslo HDP o päť a pol percenta, lebo prestali kupovať naše autá.
+otazka: Komu inflácia pomáha?
+odpoved: Dlžníkom, lebo dlh splácajú menej hodnotnými peniazmi. Škodí sporiteľom a ľuďom s pevným príjmom.

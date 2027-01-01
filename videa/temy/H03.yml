@@ -1,0 +1,57 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/Grafické karty.md
+uvod: RTX 4060 alebo RX 7700? Čo ti o karte povie už jej názov?
+sceny:
+  - typ: pojmy
+    nadpis: Čo grafická karta robí
+    bod: GPU mení dáta na obraz
+    polozky:
+      - Úloha | z dát od CPU vykreslí snímky
+      - FPS | snímky za sekundu
+      - Integrovaná | stačí na bežnú prácu
+      - Dedikovaná | hry, 3D, strih videa
+    hlas: Grafická karta mení dáta z procesora na obraz. / Koľko snímok stihne za sekundu, to je FPS. / Na bežnú prácu stačí integrovaná grafika. / Na hry, modelovanie a strih videa treba samostatnú kartu.
+  - typ: pojmy
+    nadpis: Podľa čoho vyberať
+    bod: GPU, VRAM, PCIe, TDP
+    polozky:
+      - GPU | architektúra a frekvencia
+      - VRAM | vlastná pamäť, GDDR alebo HBM
+      - Pripojenie | PCIe, HDMI, DisplayPort
+      - TDP | spotreba, určí zdroj a chladenie
+    hlas: Pri výbere pozeraj na štyri veci. Na samotný čip. / Na veľkosť a typ grafickej pamäte. / Na konektory. / A na spotrebu, lebo tá rozhodne o zdroji a chladení.
+  - typ: stlpce
+    nadpis: Koľko wattov dodá konektor
+    bod: Slot dá 75 W, zvyšok ide káblom
+    jednotka: W
+    hodnoty:
+      - Slot PCIe | 75
+      - 6-pin | 75
+      - 8-pin | 150
+      - 12-pin | 600
+    hlas: Samotný slot dodá sedemdesiatpäť wattov. / Šesťpinový konektor pridá ďalších sedemdesiatpäť. / Osempinový stopäťdesiat. / A nový dvanásťpinový až šesťsto wattov.
+  - typ: porovnaj
+    nadpis: Ako čítať názov
+    bod: Začiatok generácia, koniec trieda
+    stlpce:
+      - Nvidia
+      - AMD
+    riadky:
+      - Príklad | RTX 4070 | RX 7800
+      - Generácia | 40 | 7000
+      - Trieda | 70 | 800
+      - Silnejšia verzia | Ti, SUPER | XT, XTX
+    hlas: Názov sa dá prečítať. / Vezmime kartu od Nvidie a od AMD. / Začiatok čísla hovorí o generácii. / Koniec o výkonnostnej triede, vyššie je viac. / A prípony označujú vylepšené verzie.
+  - typ: pojmy
+    nadpis: Technológie
+    bod: DLSS a FSR pridávajú snímky
+    polozky:
+      - Ray Tracing | svetlo ako v skutočnosti
+      - DLSS, FSR | vyššia snímková frekvencia
+      - G-Sync, FreeSync | synchronizácia s monitorom
+      - DirectX, Vulkan | rozhranie pre hry
+    hlas: Ešte pojmy z krabice. Ray Tracing počíta svetelné efekty. / Technológie DLSS a FSR zvyšujú počet snímok. / G-Sync a FreeSync zladia kartu s monitorom. / A cez DirectX alebo Vulkan hovorí s kartou hra.
+otazka: Prečo má karta vlastný napájací kábel?
+odpoved: Slot na doske dodá najviac 75 W. Výkonné karty potrebujú viac, preto idú ďalšie konektory priamo zo zdroja.
+hlasy:
+  uvod: R T X štyridsať šesťdesiat alebo R X sedemtisíc sedemsto? Čo ti o karte povie už jej názov?
+  odpoved: Slot na doske dodá najviac sedemdesiatpäť wattov. Výkonné karty potrebujú viac, preto idú ďalšie konektory priamo zo zdroja.

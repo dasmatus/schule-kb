@@ -1,13 +1,14 @@
 // Načíta temy/*.yml, priradí poznámky z trezoru a zapíše src/temy.gen.json pre Remotion.
-import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { basename, join } from 'node:path';
 import type { Tema } from '../src/typy';
-import type { Predmet } from '../src/znacka';
+import { PREDMET, type Predmet } from '../src/znacka';
 import { nahravky } from './komentar';
 
 export const VIDEA = join(import.meta.dir, '..');
 export const TREZOR = join(VIDEA, '..');
-const PRIECINKY: Record<Predmet, string> = {
+/** Maturitné témy majú kód v názve poznámky. Ostatné videá majú cestu k poznámke v poli `poznamka`. */
+const PRIECINKY: Partial<Record<Predmet, string>> = {
   L: '02 Maturita/Slovenský jazyk a literatúra/Vypracované témy/Literatúra',
   J: '02 Maturita/Slovenský jazyk a literatúra/Vypracované témy/Jazyk',
   E: '02 Maturita/Ekonomika/Vypracované témy',
@@ -15,7 +16,7 @@ const PRIECINKY: Record<Predmet, string> = {
   A: '02 Maturita/Anglický jazyk/Vypracované témy',
 };
 
-/** Všetky vypracované témy v trezore: kód → cesta k poznámke. */
+/** Všetky vypracované maturitné témy v trezore: kód → cesta k poznámke. */
 export function poznamky(): Map<string, { predmet: Predmet; nazov: string; cesta: string }> {
   const m = new Map();
   for (const [predmet, dir] of Object.entries(PRIECINKY) as [Predmet, string][]) {
@@ -41,11 +42,12 @@ export function nacitajTemy(): Tema[] {
   const p = poznamky();
   return readdirSync(join(VIDEA, 'temy')).filter((s) => s.endsWith('.yml')).sort().map((s) => {
     const kod = basename(s, '.yml');
-    const n = p.get(kod);
-    if (!n) throw new Error(`${s}: v trezore nie je téma ${kod}`);
     let d: any;
     try { d = Bun.YAML.parse(readFileSync(join(VIDEA, 'temy', s), 'utf8')); }
     catch (e) { throw new Error(`${s}: ${(e as Error).message}`); }
+    const n = p.get(kod) ?? (d.poznamka && existsSync(join(TREZOR, d.poznamka)) && kod[0] in PREDMET
+      ? { predmet: kod[0] as Predmet, nazov: basename(d.poznamka, '.md').replace(/^(?:[A-Z]\d\d|ENSA \d\d) – /, ''), cesta: d.poznamka as string } : undefined);
+    if (!n) throw new Error(`${s}: v trezore nie je poznámka k téme ${kod}`);
     const t: Tema = { ...d, kod, predmet: n.predmet, nazov: d.nazov ?? n.nazov, poznamka: n.cesta };
     if (t.sceny && t.uvod && t.otazka && t.odpoved) t.nahravky = nahravky(t);
     return pevneMedzery(t);

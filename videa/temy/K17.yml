@@ -1,0 +1,50 @@
+nazov: Banková sústava
+poznamka: 01 Predmety/Ekonomika/Banková sústava.md
+uvod: Komu požičiava peniaze banka, keď sama nemá?
+sceny:
+  - typ: strom
+    nadpis: Dvojstupňová sústava
+    bod: Hore centrálna banka, dole obchodné
+    koren: Banková sústava
+    vetvy:
+      - 1. stupeň | Národná banka Slovenska
+      - 2. stupeň | obchodné banky
+    hlas: Banková sústava na Slovensku má dva stupne. / Na prvom je Národná banka Slovenska. / Na druhom sú obchodné banky, v ktorých máš účet ty.
+  - typ: vrstvy
+    nadpis: Eurosystém
+    bod: ECB a národné centrálne banky
+    vrstvy:
+      - ECB | Frankfurt, od roku 1998
+      - Národné centrálne banky | u nás NBS
+      - Obchodné banky | klienti
+    hlas: Nad nami je euro. Menovú politiku určuje Európska centrálna banka vo Frankfurte. / Spolu s ňou v Eurosystéme pracujú národné centrálne banky, aj naša NBS. / Pod nimi podnikajú obchodné banky.
+  - typ: pojmy
+    nadpis: Čo robí NBS
+    bod: Emituje, riadi menu, dohliada
+    polozky:
+      - Emisná | vydáva bankovky a mince
+      - Menová | podieľa sa na politike eura
+      - Devízová | spravuje devízové rezervy
+      - Dohľad | kontroluje finančný trh
+    hlas: Národná banka má štyri hlavné funkcie. Vydáva peniaze. / Podieľa sa na spoločnej menovej politike. / Stará sa o devízové rezervy. / A dohliada na banky a ďalšie finančné inštitúcie.
+  - typ: porovnaj
+    nadpis: Obchodná banka
+    bod: Pasívne sú vklady, aktívne úvery
+    stlpce:
+      - Čo banka robí
+      - Kto platí úrok
+    riadky:
+      - Pasívne obchody | prijíma vklady | banka klientovi
+      - Aktívne obchody | poskytuje úvery | klient banke
+    hlas: Obchodná banka žije z rozdielu úrokov. / Pri pasívnych obchodoch prijíma vklady a úrok platí ona. / Pri aktívnych požičiava a úrok platíš ty. Ten býva vyšší.
+  - typ: pojmy
+    nadpis: Poistky proti pádu
+    bod: Povolenie, kapitál, fond ochrany
+    polozky:
+      - Právna forma | akciová spoločnosť s povolením
+      - Základné imanie | najmenej 16,6 mil. €
+      - Nútená správa | zásah NBS pri problémoch
+      - Fond ochrany vkladov | najviac 100 000 € na klienta
+    hlas: Banku si neotvorí hocikto. Musí to byť akciová spoločnosť s povolením. / Základné imanie je najmenej šestnásť celých šesť milióna eur. / Keď má problémy, prevezme ju nútená správa. / A ak padne, fond vráti klientovi najviac stotisíc eur.
+otazka: Čo znamená, že vklad je pre banku pasívny obchod?
+odpoved: Banka ním získava cudzie peniaze, ktoré dlhuje klientovi. Požičiavanie je naopak aktívny obchod.

@@ -1,0 +1,56 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/Základná doska.md
+uvod: Procesor, pamäť, disk ani grafika sa navzájom nepoznajú. Kto ich spája?
+sceny:
+  - typ: strom
+    nadpis: Čo je na doske
+    bod: Pätica, sloty, čipset, konektory, BIOS
+    koren: Základná doska
+    vetvy:
+      - Pätica | procesor
+      - Sloty RAM | pamäť
+      - PCIe | grafika; karty
+      - SATA a M.2 | disky
+      - Čipset | riadi tok dát
+    hlas: Všetko sa pripája na základnú dosku. / Do pätice ide procesor. / Do slotov pamäť. / Grafika a karty do PCI Express. / Disky cez SATA alebo M dva. / A čipset riadi, kadiaľ dáta tečú.
+  - typ: porovnaj
+    nadpis: Veľkosti
+    bod: Mini-ITX malá, ATX bežná, E-ATX veľká
+    stlpce:
+      - Veľkosť
+      - Kam
+    riadky:
+      - Mini-ITX | najmenšia | kompaktné počítače
+      - ATX | bežná | stolné počítače
+      - E-ATX | veľká | výkonné zostavy
+      - AT | najväčšia | už sa nepoužíva
+    hlas: Dosky majú rôzne rozmery. / Najmenšia je Mini ITX. / Bežná je ATX. / Väčšia E ATX je pre výkonné zostavy. / A staré AT dnes už nenájdeš.
+  - typ: pojmy
+    nadpis: Napájanie na doske
+    bod: 24 pinov doska, 8 pinov procesor
+    polozky:
+      - 24-pin ATX | celá doska
+      - 8-pin | procesor
+      - CPU_FAN | ventilátor, 4 piny
+    hlas: Zo zdroja idú do dosky dva káble. Dvadsaťštyripinový napája dosku. / Osempinový procesor. / A na štvorpinový konektor pripojíš ventilátor procesora.
+  - typ: porovnaj
+    nadpis: Disky na doske
+    bod: IDE skončilo, M.2 môže ísť cez PCIe
+    stlpce:
+      - Pripojenie
+      - Rýchlosť
+    riadky:
+      - IDE | široký kábel | už sa nepoužíva
+      - SATA | kábel | pomalšia
+      - M.2 | priamo na doske | cez PCIe najvyššia
+    hlas: Disky mali viac rozhraní. / Staré IDE už nepotkáš. / SATA sa pripája káblom. / A disk M dva sedí na doske, dostáva z nej prúd a cez PCI Express je najrýchlejší.
+  - typ: pojmy
+    nadpis: Firmvér
+    bod: UEFI je novší BIOS
+    polozky:
+      - BIOS | prvý program po zapnutí
+      - UEFI | moderná náhrada, Secure Boot
+    hlas: V čipe na doske je BIOS, spustí sa ako prvý. / Dnes ho nahradilo UEFI, ktoré pozná napríklad Secure Boot.
+otazka: Prečo do každej dosky nedáš každý procesor?
+odpoved: Musí sedieť pätica, napríklad AM5 alebo LGA 1200, a čipset je navrhnutý pre konkrétnu rodinu procesorov.
+hlasy:
+  odpoved: Musí sedieť pätica, napríklad A M päť alebo L G A tisícdvesto, a čipset je navrhnutý pre konkrétnu rodinu procesorov.

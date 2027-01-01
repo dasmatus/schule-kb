@@ -1,0 +1,70 @@
+nazov: Pracovná sila
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 09 – Pracovná sila/Pracovná sila a trh práce.md
+uvod: Kto na trhu práce ponúka a kto dopytuje? Väčšina ľudí to povie naopak.
+sceny:
+  - typ: porovnaj
+    nadpis: Trh práce
+    bod: Prácu ponúkajú ľudia, dopytujú firmy
+    stlpce:
+      - Dopyt po práci
+      - Ponuka práce
+    riadky:
+      - Kto | firmy | ľudia
+      - Od čoho závisí | dopyt po výrobkoch | mzda a ochota pracovať
+    hlas: Na trhu práce sa predáva práca. / Dopytujú ju firmy a ponúkajú ju ľudia. Ponuka práce teda nie sú voľné miesta. / Firma hľadá ľudí podľa toho, koľko predáva, človek sa rozhoduje podľa mzdy.
+  - typ: stlpce
+    nadpis: Nezamestnanosť
+    bod: Z 14 % na 6,1 % za desať rokov
+    jednotka: '%'
+    hodnoty:
+      - 2012 | 14
+      - 2015 | 11.5
+      - 2019 | 5.8
+      - 2022 | 6.1
+    hlas: Nezamestnanosť na Slovensku bola v roku dvetisícdvanásť štrnásť percent. / O tri roky jedenásť a pol. / V roku dvetisícdevätnásť menej ako šesť. / A v roku dvetisícdvadsaťdva približne šesť.
+  - typ: porovnaj
+    nadpis: Formy mzdy
+    bod: Čas, kus, podiel
+    stlpce:
+      - Podľa čoho
+      - Kto
+    riadky:
+      - Časová | odpracovaný čas | úradník
+      - Úkolová | počet kusov | robotník
+      - Podielová | percento z tržby | predajca
+      - Zmluvná | dohoda | manažér
+    hlas: Mzda je cena práce a má viac foriem. / Časová platí za hodiny. / Úkolová za kusy. / Podielová je percento z predaja. / A zmluvnú si dohodne manažér.
+  - typ: tok
+    nadpis: Od hrubej k čistej
+    bod: Hrubá − odvody − daň + bonus = čistá
+    kroky:
+      - Hrubá mzda | suma v zmluve
+      - Odvody | sociálne a zdravotné
+      - Daň z príjmov | zo zvyšku
+      - Daňový bonus | ak máš nárok
+      - Čistá mzda | príde na účet
+    hlas: Hrubá mzda je v zmluve. / Odpočítaš odvody. / Zo zvyšku daň. / Ak máš nárok, pridáš daňový bonus. / A ostane čistá mzda. Zamestnávateľ však zaplatí viac než hrubú, lebo platí aj vlastné odvody.
+  - typ: tok
+    nadpis: Čo robí personalista
+    bod: Analýza, plán, nábor, hodnotenie, rozvoj, odmena
+    kroky:
+      - Analýza | popis miesta
+      - Plán | koľko ľudí
+      - Nábor | a výber
+      - Hodnotenie | výkon
+      - Rozvoj | školenia
+      - Odmena | a motivácia
+    hlas: Vo firme má ľudí na starosti personalista. Opíše pracovné miesto. / Spočíta, koľko ľudí treba. / Nájde ich a vyberie. / Hodnotí ich výkon. / Posiela ich na školenia. / A stará sa o odmeny.
+  - typ: porovnaj
+    nadpis: Mzda a motivácia
+    bod: Reálna mzda = čo si za ňu kúpiš
+    stlpce:
+      - Znamená
+    riadky:
+      - Nominálna | suma v eurách
+      - Reálna | koľko si za ňu kúpiš
+      - Vnútorná motivácia | baví ma to, rastiem
+      - Vonkajšia motivácia | odmena, pochvala, trest
+    hlas: Ešte dve dvojice. / Nominálna mzda je číslo na páske. / Reálna hovorí, koľko si za ňu kúpiš. / Vnútorná motivácia je v tebe. / Vonkajšia prichádza od nadriadeného.
+otazka: Plat ti stúpne o päť percent a ceny o desať. Zarábaš viac?
+odpoved: Nominálne áno, reálne nie. Kúpiš si za výplatu menej než predtým.

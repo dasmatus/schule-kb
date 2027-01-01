@@ -1,0 +1,54 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA3 – ENSA/ENSA 08 – VPN a IPsec.md
+uvod: Pracuješ z kaviarne. Ako sa dostaneš do firemnej siete, aby to nikto nečítal?
+sceny:
+  - typ: porovnaj
+    nadpis: Dva druhy VPN
+    bod: Site-to-site spája siete, remote access ľudí
+    stlpce:
+      - Site-to-site
+      - Remote access
+    riadky:
+      - Koho spája | pobočku a centrálu | jedného používateľa
+      - Kto šifruje | router alebo firewall | klient alebo prehliadač
+      - Vie o tom používateľ? | nie | áno
+    hlas: VPN je súkromné spojenie cez verejnú sieť. / Prvý druh spája celé siete, druhý jedného človeka s firmou. / Medzi sieťami šifruje router, pri jednotlivcovi jeho počítač. / V pobočke o tom ľudia ani nevedia.
+  - typ: pojmy
+    nadpis: Prečo VPN
+    bod: Lacnejšia než prenajatá linka
+    polozky:
+      - Cena | stačí bežný internet
+      - Bezpečnosť | šifrovanie a overenie
+      - Škálovanie | nového používateľa pridáš ľahko
+    hlas: Dôvody sú tri. Stačí bežný internet namiesto prenajatej linky. / Dáta sú šifrované. / A nových používateľov pridáš bez novej infraštruktúry.
+  - typ: strom
+    nadpis: Z čoho sa skladá IPsec
+    bod: Protokol, šifra, integrita, overenie, výmena kľúča
+    koren: IPsec
+    vetvy:
+      - Protokol | AH; ESP
+      - Šifrovanie | AES; 3DES
+      - Integrita | hash SHA
+      - Overenie | PSK; RSA
+      - Kľúč | Diffie-Hellman
+    hlas: IPsec je rámec, do ktorého sa algoritmy dosadzujú. / Protokol AH iba overuje, ESP aj šifruje. / Na dôvernosť sa používa najmä AES. / Zmenu dát odhalí hash. / Druhú stranu overí spoločný kľúč alebo certifikát. / A tajný kľúč sa vymení algoritmom Diffie Hellman.
+  - typ: porovnaj
+    nadpis: IPsec a SSL VPN
+    bod: SSL stačí prehliadač, IPsec zvládne všetko
+    stlpce:
+      - IPsec
+      - SSL (TLS)
+    riadky:
+      - Aplikácie | všetky | webové a súbory
+      - Čo treba | klienta | iba prehliadač
+      - Sila | silnejšie | stredné až silné
+    hlas: Pre jednotlivca sú dve možnosti. / IPsec prenesie všetky aplikácie, SSL iba webové a súbory. / Za to SSL nepotrebuje inštaláciu. / IPsec má silnejšie overenie.
+  - typ: vrstvy
+    nadpis: GRE over IPsec
+    bod: GRE prenesie OSPF, IPsec ho zašifruje
+    vrstvy:
+      - IPsec | šifruje, vonkajší obal
+      - GRE | nosič, zvládne multicast
+      - Pôvodný paket | napríklad správa OSPF
+    hlas: Samotný IPsec má problém s multicastom. Preto je navrchu iba ako ochrana. / Vnútri je tunel GRE, ktorý multicast prenesie, ale sám nešifruje. / A v ňom pôvodný paket, napríklad správa OSPF.
+otazka: Aký je rozdiel medzi AH a ESP?
+odpoved: AH overuje pôvod a integritu, ale nešifruje. ESP k tomu pridá aj šifrovanie, preto sa používa častejšie.

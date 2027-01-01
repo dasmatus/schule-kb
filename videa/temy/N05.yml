@@ -1,0 +1,66 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA3 – ENSA/ENSA 05 – Konfigurácia IPv4 ACL.md
+uvod: Povoliť webové stránky, zakázať všetko ostatné. Stačia dva riadky?
+sceny:
+  - typ: kod
+    nadpis: Štandardná pomenovaná ACL
+    bod: Zoznam treba aj priradiť rozhraniu
+    kod: |
+      ip access-list standard PERMIT-ACCESS
+       permit host 192.168.10.10
+       permit 192.168.20.0 0.0.0.255
+      interface Serial0/1/0
+       ip access-group PERMIT-ACCESS out
+    vysvetli:
+      - 1 | druh a meno zoznamu
+      - 2 | jeden počítač
+      - 3 | celá sieť
+      - 4-5 | priradím rozhraniu a smeru
+    hlas: Začnime štandardným zoznamom. / Dám mu meno. / Povolím jeden počítač. / Povolím celú sieť. / A zoznam priradím rozhraniu. Bez toho nerobí nič.
+  - typ: kod
+    nadpis: Rozšírená ACL
+    bod: Protokol, zdroj, cieľ, port
+    kod: |
+      ip access-list extended SURFING
+       permit tcp 192.168.10.0 0.0.0.255 any eq 80
+       permit tcp 192.168.10.0 0.0.0.255 any eq 443
+      interface g0/0/0
+       ip access-group SURFING in
+    vysvetli:
+      - 1 | rozšírený zoznam
+      - 2 | nešifrovaný web
+      - 3 | šifrovaný web
+      - 4-5 | smer dnu do routera
+    hlas: Na web treba rozšírený zoznam. / V pravidle je protokol, zdroj, cieľ a port. / Port osemdesiat je obyčajný web. / Štyristoštyridsaťtri šifrovaný. / Zoznam dáme na vstup, blízko zdroja.
+  - typ: kod
+    nadpis: Kto sa smie prihlásiť na router
+    bod: Na VTY patrí access-class
+    kod: |
+      ip access-list standard ADMIN-HOST
+       permit 192.168.10.10
+       deny any
+      line vty 0 4
+       access-class ADMIN-HOST in
+    vysvetli:
+      - 1-3 | iba počítač správcu
+      - 4-5 | na linkách je to access-class
+    hlas: Zoznam vie chrániť aj samotný router. / Povolím iba počítač správcu. / Na virtuálnych linkách sa však používa príkaz access class, nie access group.
+  - typ: stlpce
+    nadpis: Porty naspamäť
+    bod: SSH 22, DNS 53, web 80 a 443
+    hodnoty:
+      - FTP | 21
+      - SSH | 22
+      - DNS | 53
+      - HTTP | 80
+      - HTTPS | 443
+    hlas: Porty treba vedieť naspamäť. FTP má dvadsaťjeden, na dáta dvadsať. / SSH dvadsaťdva. / DNS päťdesiattri. / HTTP osemdesiat. / HTTPS štyristoštyridsaťtri.
+  - typ: pojmy
+    nadpis: Ako ju upraviť
+    bod: Čísla pravidiel vidno v show access-lists
+    polozky:
+      - 10, 20, 30 | pravidlá dostanú čísla samy
+      - no 10 | zmaže jedno pravidlo
+      - 15 deny … | vloží pravidlo medzi 10 a 20
+    hlas: Pravidlá majú čísla po desiatich. / Jedno zmažeš podľa čísla. / A nové vložíš na číslo medzi nimi.
+otazka: Čo robí slovo established?
+odpoved: Pustí len návratovú prevádzku TCP, teda segmenty s príznakom ACK alebo RST. Stavový firewall to však nie je.

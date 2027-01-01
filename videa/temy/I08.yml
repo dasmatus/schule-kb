@@ -1,0 +1,50 @@
+poznamka: 01 Predmety/Prijímačky FIIT/I08 – Objekty, web a grafika.md
+uvod: Čo má spoločné trieda, z-index a voxel? Body v teste, hoci v okruhoch nie sú.
+sceny:
+  - typ: pojmy
+    nadpis: Objekty
+    bod: Stav objektu = hodnoty jeho atribútov
+    polozky:
+      - Trieda | typ, šablóna na tvorbu objektov
+      - Objekt | konkrétna inštancia triedy
+      - Stav objektu | hodnoty jeho atribútov
+    hlas: Najprv objektové programovanie. Trieda je šablóna. / Objekt je jej konkrétna inštancia. / Stav objektu určujú hodnoty jeho atribútov.
+  - typ: strom
+    nadpis: Tri princípy OOP
+    bod: Dedenie, polymorfizmus, zapuzdrenie
+    koren: OOP
+    vetvy:
+      - Dedenie | trieda preberá vlastnosti a metódy
+      - Polymorfizmus | správa sa podľa skutočného typu
+      - Zapuzdrenie | vnútro je skryté za metódami
+    hlas: Testy FIIT chcú tri princípy. / Dedenie, keď trieda preberá vlastnosti a metódy inej triedy. / Polymorfizmus, keď sa to isté volanie správa podľa skutočného typu objektu. / A zapuzdrenie, keď je vnútro skryté a pristupuje sa cez metódy.
+  - typ: pojmy
+    nadpis: Web
+    bod: Vyšší z-index je navrchu
+    polozky:
+      - HTML | štruktúra stránky, h1 má byť len jeden
+      - z-index | poradie prekrývania v CSS
+      - SVG | vektorový formát, zvládne aj animácie
+    hlas: Z webu sa pýtajú tri veci. HTML určuje štruktúru a hlavný nadpis má byť len jeden. / Vlastnosť z index určuje, čo prekrýva čo. Vyššia hodnota je navrchu. / SVG je vektorový formát, ktorý vie aj animácie.
+  - typ: porovnaj
+    nadpis: Farby
+    bod: RGB pre obrazovku, CMYK pre tlač
+    stlpce:
+      - RGB
+      - CMYK
+    riadky:
+      - Z čoho je farba | zo svetla | z atramentov
+      - Kde sa používa | obrazovky | tlač
+    hlas: Farebné modely si rozdeľ podľa použitia. / RGB mieša svetlo, CMYK atramenty. / Prvý je pre obrazovky, druhý pre tlač. V testoch sú aj modely HSL, HSV a YUV.
+  - typ: porovnaj
+    nadpis: Ako robot zistí polohu
+    bod: Relatívnej lokalizácii sa chyba sčítava
+    stlpce:
+      - Absolútna
+      - Relatívna
+    riadky:
+      - Ako funguje | senzory voči okoliu | sleduje pohyb od začiatku
+      - Chyba | nesčítava sa | postupne rastie
+    hlas: A ešte robotika. / Absolútna lokalizácia meria polohu voči okoliu. Relatívna sleduje pohyb od známeho začiatku. / Preto sa jej chyba postupne sčítava.
+otazka: 'Ktoré z týchto sú farebné modely: HSL, PCI, YUV, RGB, CRC, UART?'
+odpoved: HSL, YUV a RGB. Ostatné sú zbernica, kontrolný súčet a sériové rozhranie.

@@ -1,0 +1,62 @@
+poznamka: 01 Predmety/Prijímačky FIIT/I01 – Čítanie algoritmov.md
+uvod: Dva cykly v sebe, na konci mínus desať. Musíš krokovať všetkých dvanásť opakovaní?
+sceny:
+  - typ: kod
+    nadpis: Vnorené cykly
+    bod: Vnútorný cyklus sa opakuje s tým istým i
+    kod: |
+      r = 10
+      opakuj pre i = 0; kým i <= 2; i = i + 1:
+          opakuj pre j = 0; kým j <= 3; j = j + 1:
+              r = r + i
+      r = r - 10
+    vysvetli:
+      - 1 | začiatočná hodnota
+      - 2 | i má hodnoty 0, 1, 2
+      - 3-4 | štyrikrát pridá to isté i
+      - 5 | 10 + 4 · (0 + 1 + 2) − 10 = 12
+    hlas: Takáto úloha je skoro v každom teste. / Premenná er začína na desiatke. / Vonkajší cyklus prejde hodnoty nula, jeden a dva. / Vnútorný prebehne štyrikrát a zakaždým pridá to isté i. / Stačí teda štyrikrát tri, plus desať, mínus desať. Výsledok je dvanásť.
+  - typ: vypocet
+    nadpis: 'Opačná úloha: aké má byť B?'
+    bod: Od 0 po B vrátane je B + 1 opakovaní
+    riadky:
+      - i od 0 po 3 | súčet 0 + 1 + 2 + 3 = 6
+      - j od 0 po B | B + 1 opakovaní
+      - Rovnica | 10 + 6(B + 1) − 25 = 15
+      - Výsledok | B = 4
+    hlas: Niekedy poznáš výsledok a hľadáš hranicu cyklu. Súčet všetkých i je šesť. / Cyklus od nuly po B vrátane prebehne B plus jedenkrát. / Zostavím rovnicu, na konci má vyjsť pätnásť. / B je štyri.
+  - typ: porovnaj
+    nadpis: Doplň chýbajúci riadok
+    bod: Hľadaj, čo sa má v cykle zapamätať
+    stlpce:
+      - Čo má funkcia robiť
+      - Chýba
+    riadky:
+      - Súčet prvkov | sucet = sucet + prvok
+      - Kontrola zoradenia | predchodca = prvok
+      - Druhé najväčšie číslo | max2 = max1
+      - Počet párnych | zoznam[i] MOD 2 == 0
+    hlas: Iný typ úlohy ti dá funkciu s dierou. / Pri súčte pridávaš prvok k doterajšiemu súčtu. / Pri kontrole zoradenia si ulož prvok ako predchodcu. / Pri druhom najväčšom najprv odlož staré maximum, až potom ho prepíš. / A párne číslo má po delení dvomi zvyšok nula.
+  - typ: stlpce
+    nadpis: Rekurziu počítaj odspodu
+    bod: f(n) = f(n − 1) + f(n − 2)
+    hodnoty:
+      - f(3) | 2
+      - f(4) | 3
+      - f(5) | 5
+      - f(6) | 8
+      - f(7) | 13
+    hlas: Pri rekurzii najprv nájdi podmienku, ktorá ju ukončí. Prvé dva členy sú jedna, tretí je dva. / Štvrtý je tri. / Piaty päť. / Šiesty osem. / A siedmy trinásť. Každý je súčtom dvoch predošlých.
+  - typ: pojmy
+    nadpis: Časté pasce
+    bod: Pozri na znak < a na to, čo sa pripočítava
+    polozky:
+      - < alebo <= | rozdiel je jedno opakovanie
+      - i alebo j | čo sa naozaj pripočíta
+      - Zložitosť | dva vnorené cykly, n · n = O(n²)
+    hlas: Test skúša pozornosť. Znak menší a menší alebo rovný sa líšia o jedno opakovanie. / Pozri, či sa pripočítava i alebo jé. / A dva vnorené cykly, každý enkrát, majú zložitosť en na druhú.
+otazka: Rekurzia f(n) = f(n − 1) + f(n − 2), f(1) = f(2) = 1. Koľko je f(7)?
+odpoved: 13. Členy odspodu sú 1, 1, 2, 3, 5, 8, 13.
+hlasy:
+  otazka: Každý člen je súčtom dvoch predošlých a prvé dva sú jedna. Koľko je siedmy člen?
+  odpoved: Trinásť. Členy odspodu sú jeden, jeden, dva, tri, päť, osem, trinásť.

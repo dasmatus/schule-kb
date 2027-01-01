@@ -1,0 +1,53 @@
+nazov: Zvuková rovina jazyka
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Jazyk/Zvuková rovina jazyka.md
+uvod: Píšeš mužský a hovoríš mušský. Je to chyba?
+sceny:
+  - typ: porovnaj
+    nadpis: Základné jednotky
+    bod: Hláska sa povie, písmeno napíše
+    stlpce:
+      - Čo to je
+    riadky:
+      - 'Fonéma | rozlišuje význam: lavica, ľavica'
+      - Hláska | konkrétny zvuk v reči
+      - Graféma | písmeno v písme
+      - Slabika | stavia sa na samohláske
+    hlas: Začni pojmami. / Fonéma vie zmeniť význam slova, napríklad lavica a ľavica. / Hláska je to, čo naozaj vyslovíš. / Graféma je písmeno, ktoré ju zaznamená. / A slabika má jadro, väčšinou samohlásku. V slove vlk je ním el.
+  - typ: pojmy
+    nadpis: Spodobovanie
+    bod: Spoluhláska sa prispôsobí susedovi
+    polozky:
+      - prosba | [prozba]
+      - mužský | [mušský]
+      - Prečo | znelosť sa prispôsobí
+    hlas: Spodobovanie znamená, že spoluhláska sa prispôsobí susednej. V slove prosba povieš zet. / V slove mužský povieš eš. / Mení sa znelosť, pravopis ostáva. Takže chyba to nie je, je to správna výslovnosť.
+  - typ: pojmy
+    nadpis: Rytmický zákon
+    bod: Dve dlhé slabiky za sebou nie
+    polozky:
+      - krásny | nie krásný
+      - múdry | prvá slabika je dlhá
+      - Dlhá je aj | dvojhláska ia, ie, iu, ô
+    hlas: V slovenčine nemajú ísť za sebou dve dlhé slabiky. Preto krásny s krátkym ypsilonom. / Rovnako múdry. / Za dlhú sa ráta aj slabika s dvojhláskou. Zopár výnimiek existuje.
+  - typ: porovnaj
+    nadpis: Modulácia hlasu
+    bod: Čas, sila, tón
+    stlpce:
+      - Čo sem patrí
+    riadky:
+      - Časová | dĺžka hlások, tempo, pauza
+      - Silová | prízvuk, dôraz, hlasitosť
+      - Tónová | melódia vety
+    hlas: Hlas meníš tromi spôsobmi. / Časom, teda tempom a prestávkami. / Silou. Prízvuk je v slovenčine na prvej slabike, dôraz na najdôležitejšom slove. / A tónom, čo je melódia vety.
+  - typ: porovnaj
+    nadpis: Melódia vety
+    bod: Zisťovacia otázka stúpa
+    stlpce:
+      - Melódia
+    riadky:
+      - Oznámenie, rozkaz | klesá
+      - Otázka áno alebo nie | stúpa
+      - Prvá veta súvetia | neuzavretá
+    hlas: Melódia povie, či si skončil. / Pri oznámení klesne. / Pri otázke, na ktorú odpovieš áno alebo nie, stúpne. / A v strede súvetia ostane otvorená, lebo ešte niečo príde.
+otazka: Čo je ortoepia?
+odpoved: Náuka o správnej, spisovnej výslovnosti. O pravopise hovorí ortografia.

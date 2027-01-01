@@ -1,0 +1,55 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA3 – ENSA/ENSA 09 – Koncepty QoS.md
+uvod: Niekto sťahuje film a tebe seká hovor. Prečo nestačí rýchlejšia linka?
+sceny:
+  - typ: pojmy
+    nadpis: Štyri veličiny
+    bod: Šírka pásma, latencia, jitter, strata
+    polozky:
+      - Šírka pásma | koľko bitov za sekundu
+      - Latencia | ako dlho ide paket
+      - Jitter | ako sa oneskorenie mení
+      - Strata | koľko paketov nedorazí
+    hlas: Kvalitu prenosu opisujú štyri čísla. Šírka pásma. / Latencia, čas na ceste. / Jitter, kolísanie toho času. / A strata paketov. Keď je fronta plná, nové pakety sa zahodia.
+  - typ: porovnaj
+    nadpis: Čo potrebuje hlas, video a dáta
+    bod: 'Hlas: 150 ms, 30 ms, 1 %'
+    stlpce:
+      - Hlas
+      - Video
+      - Dáta
+    riadky:
+      - Latencia | do 150 ms | do 400 ms | nevadí
+      - Jitter | do 30 ms | do 50 ms | nevadí
+      - Strata | do 1 % | do 1 % | pošlú sa znova
+    hlas: Každá prevádzka chce niečo iné. / Hlas znesie oneskorenie do stopäťdesiat milisekúnd. / Jitter do tridsať. / A stratu do jedného percenta. Dáta sa jednoducho pošlú znova.
+  - typ: tok
+    nadpis: Vývoj front
+    bod: LLQ = triedy a prioritná fronta pre hlas
+    kroky:
+      - FIFO | kto prv príde
+      - WFQ | delí podľa tokov
+      - CBWFQ | triedy s garantovaným pásmom
+      - LLQ | hlas vždy prvý
+    hlas: Algoritmy front sa vyvíjali. Najprv bez priorít, podľa poradia. / Potom spravodlivé delenie podľa tokov. / Potom triedy, ktoré si definuješ sám. / A nakoniec prioritná fronta, v ktorej ide hlas vždy prvý.
+  - typ: porovnaj
+    nadpis: Tri modely
+    bod: DiffServ je zlatá stredná cesta
+    stlpce:
+      - Ako funguje
+      - Slabina
+    riadky:
+      - Best-effort | všetci rovnako | žiadna záruka
+      - IntServ | rezervuje cestu vopred | neškáluje
+      - DiffServ | triedy na každom skoku | bez absolútnej záruky
+    hlas: Modely sú tri. / Best effort nerobí nič. / IntServ si zdroje rezervuje po celej ceste, čo je pre veľké siete priveľa. / DiffServ rozdelí prevádzku do tried a používa sa najčastejšie.
+  - typ: pojmy
+    nadpis: Shaping a policing
+    bod: Shaping počká, policing zahodí
+    polozky:
+      - Značkovanie | čo najbližšie k zdroju
+      - Shaping | nadbytok podrží a pošle neskôr
+      - Policing | nadbytok zahodí
+      - WRED | zahadzuje skôr, než je fronta plná
+    hlas: Posledné pojmy. Prevádzku označ čo najbližšie k zdroju, napríklad už v telefóne. / Shaping nadbytok podrží. / Policing ho zahodí. / A WRED zahadzuje náhodne ešte pred zaplnením, aby TCP spomalilo.
+otazka: Prečo sa stratený hlasový paket neposiela znova?
+odpoved: Prišiel by neskoro. Hovor medzitým pokračuje a starý zvuk už nemá kam zaradiť.

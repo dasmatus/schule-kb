@@ -8,7 +8,7 @@ import { Graf, Stlpce, Vypocet } from './sceny/cisla';
 import { Dej, Os, Spravy, Strom, Tok, Vztahy } from './sceny/schemy';
 import { Citat, Kod, Pojmy, Porovnaj, Veta, Vrstvy } from './sceny/zoznamy';
 import type { Scena, Tema } from './typy';
-import { C, H, PISMO, PLOCHA, PREDMET, W } from './znacka';
+import { C, H, PISMO, PLOCHA, PREDMET, W, poAnglicky } from './znacka';
 
 const scena = (s: Scena): ReactNode => {
   switch (s.typ) {
@@ -139,7 +139,7 @@ export const Obraz = ({ tema, f }: { tema: Tema; f: number }) => {
   const h = (k: number[]) => ({ f, k, farba });
   const { otazka: o } = plan;
   const i = plan.sceny.findIndex((s) => f >= s.od && f < s.do);
-  const en = tema.predmet === 'A';
+  const en = poAnglicky(tema.predmet);
   return (
     <AbsoluteFill style={{ background: C.tabula, fontFamily: PISMO, fontVariantNumeric: 'tabular-nums', overflow: 'hidden' }}>
         <HodinyKontext.Provider value={h([])}>

@@ -1,0 +1,62 @@
+poznamka: 01 Predmety/Prijímačky FIIT/I07 – Práca s údajmi, SQL a tabuľky.md
+uvod: Zadanie hovorí väčšie ako 10 a najviac 32. Kam dáš znak rovná sa?
+sceny:
+  - typ: kod
+    nadpis: SQL dopyt
+    bod: Vyber len stĺpce, ktoré chce zadanie
+    kod: |
+      SELECT meno, priezvisko
+      FROM hraci
+      WHERE cislo_dresu > 10
+        AND cislo_dresu <= 32;
+    vysvetli:
+      - 1 | len žiadané stĺpce
+      - 2 | z ktorej tabuľky
+      - 3 | väčšie ako, bez rovná sa
+      - 4 | najviac znamená <=
+    hlas: Dopyt na hráčov podľa čísla dresu. / Za SELECT napíš iba stĺpce, ktoré zadanie chce. / Za FROM názov tabuľky. / Väčšie ako je bez rovná sa. / Najviac tridsaťdva hranicu zahŕňa, preto menšie alebo rovné.
+  - typ: porovnaj
+    nadpis: Slová a znaky
+    bod: Aspoň a najviac hranicu zahŕňajú
+    stlpce:
+      - V zadaní
+      - V podmienke
+    riadky:
+      - Viac ako 50 | > 50
+      - Aspoň 50 | >= 50
+      - Najviac 70 | <= 70
+      - Menej ako 70 | < 70
+    hlas: Slová zo zadania prekladaj presne. / Viac ako päťdesiat je bez rovná sa. / Aspoň päťdesiat s rovná sa. / Najviac sedemdesiat tiež s rovná sa. / Menej ako sedemdesiat bez neho.
+  - typ: porovnaj
+    nadpis: Vzorce v tabuľke
+    bod: V slovenskej verzii oddeľuje bodkočiarka
+    stlpce:
+      - Anglicky
+      - Slovensky
+    riadky:
+      - Súčet | =SUM(B2:B8) | =SUM(B2:B8)
+      - Priemer | =AVERAGE(B2:B8) | =PRIEMER(B2:B8)
+      - Podmienka | =IF(C2>=50,"áno","nie") | =AK(C2>=50;"áno";"nie")
+    hlas: Vzorce majú anglické a slovenské mená. / Súčet je v oboch SUM. / Priemer je AVERAGE, po slovensky PRIEMER. / Podmienka je IF, po slovensky AK. Slovenská verzia oddeľuje časti bodkočiarkou.
+  - typ: strom
+    nadpis: Lineárne a nelineárne štruktúry
+    bod: Lineárne sú pole, zásobník a fronta
+    koren: Dátové štruktúry
+    vetvy:
+      - Lineárne | pole; zásobník; fronta
+      - Nelineárne | strom; halda; graf; hašovacia tabuľka
+    hlas: Otázka na štruktúry je za ľahké body. / Lineárne sú pole, zásobník a fronta. / Strom, halda, graf a hašovacia tabuľka lineárne nie sú.
+  - typ: porovnaj
+    nadpis: Zásobník a fronta
+    bod: Zásobník LIFO, fronta FIFO
+    stlpce:
+      - Zásobník
+      - Fronta
+    riadky:
+      - Skratka | LIFO | FIFO
+      - Ako prvý vyjde | posledný vložený | prvý vložený
+    hlas: Zásobník a fronta sa líšia poradím. / Jeden je LIFO, druhá FIFO. / Zásobník vydá ako prvý posledný vložený prvok, fronta ten, ktorý prišiel prvý.
+otazka: Čo treba zadať funkcii, ktorá počíta bunky spĺňajúce podmienku?
+odpoved: Rozsah buniek a podmienku.
+hlasy:
+  uvod: Zadanie hovorí väčšie ako desať a najviac tridsaťdva. Kam dáš znak rovná sa?

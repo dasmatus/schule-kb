@@ -1,0 +1,55 @@
+nazov: Ako napísať úvahu
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Sloh/Básnické prostriedky a kompozícia úvahy.md
+uvod: Téma znie Priateľstvo a pred tebou je prázdny papier. Kde začať?
+sceny:
+  - typ: tok
+    nadpis: Začiatok
+    bod: Nadpis, kľúčové slová, asociácie
+    kroky:
+      - Nadpis | zúž tému na dnešok
+      - Kľúčové slová | vypíš ich z nadpisu
+      - Asociácie | čo ti k nim napadne
+      - Skúsenosť | nájdi vlastný príklad
+    hlas: Priateľstvo je priširoké. Zúž ho, napríklad na priateľstvo v dobe sietí. / Z nadpisu si vypíš kľúčové slová. / Ku každému napíš, čo ti napadne. / A nájdi príklad, ktorý si zažil. Máš materiál na celé jadro.
+  - typ: tok
+    nadpis: Kompozícia
+    bod: Záver sa vráti k úvodu
+    kroky:
+      - Úvod | problém a prečo ťa zaujal
+      - Jadro | argumenty a hodnotenie
+      - Záver | odpoveď na úvod
+    hlas: Úvaha má tri časti. V úvode predstavíš problém. / V jadre ho rozoberáš, hodnotíš a hľadáš riešenie. / V závere sa vrátiš k myšlienke z úvodu. Volá sa to úvahový oblúk. Spolu aspoň päť odsekov.
+  - typ: porovnaj
+    nadpis: Argumenty
+    bod: Príklad, porovnanie, príčina, druhý pohľad
+    stlpce:
+      - Ako vyzerá
+    riadky:
+      - Príklad | konkrétny príbeh
+      - Skúsenosť | čo si zažil ty
+      - Porovnanie | včera a dnes
+      - Príčina a následok | prečo sa to deje
+      - Iný pohľad | čo povie druhá strana
+    hlas: Názor bez argumentu nestačí. / Najlepší je konkrétny príklad. / Alebo vlastná skúsenosť. / Môžeš porovnať minulosť s dneškom. / Vysvetliť príčinu a následok. / A ukázať, že poznáš aj opačný názor.
+  - typ: porovnaj
+    nadpis: Výklad a úvaha
+    bod: Výklad vysvetľuje, úvaha hodnotí
+    stlpce:
+      - Výklad
+      - Úvaha
+    riadky:
+      - Postoj | objektívny | subjektívny
+      - Slová | odborné | citové a obrazné
+      - Dôkaz | fakty | príklady a skúsenosti
+    hlas: Úvahu si nepleť s výkladom. / Výklad je objektívny, úvaha subjektívna. / Výklad má odborné slová, úvaha metafory a frazeologizmy. / A kým výklad dokazuje faktami, úvaha najmä príkladmi.
+  - typ: pojmy
+    nadpis: Otázky a vety
+    bod: Otázku polož, len ak na ňu odpovieš
+    polozky:
+      - Úvahová otázka | Čo znamená byť šťastný?
+      - Rozvažovacia otázka | pomoc, alebo hrozba?
+      - Elipsa | Čistota – pol života.
+      - Krátka veta | Ticho.
+    hlas: Štýl oživia otázky. Úvahová nemá jasnú odpoveď. / Rozvažovacia stavia dva protipóly. / Elipsa vynechá časť vety, čistota pol života. / A krátka jednočlenná veta text zastaví. Otázku, ktorú nerozvinieš, radšej vynechaj.
+otazka: Čo je úvahový oblúk?
+odpoved: Záver sa vracia k myšlienke alebo otázke z úvodu. Text tak pôsobí uzavreto a čitateľ dostane odpoveď.

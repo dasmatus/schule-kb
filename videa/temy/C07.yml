@@ -1,0 +1,51 @@
+nazov: Protokol DHCPv4
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M07 – DHCPv4.md
+uvod: Notebook sa pripojí a o sekundu má adresu. Kto mu ju dal, keď server ešte nepoznal?
+sceny:
+  - typ: spravy
+    nadpis: DORA
+    bod: Discover, Offer, Request, Acknowledge
+    ucastnici:
+      - Klient
+      - Server
+    spravy:
+      - Klient > Server | DISCOVER | broadcast, je tu server?
+      - Server > Klient | OFFER | ponúkam túto adresu
+      - Klient > Server | REQUEST | beriem ju, tiež broadcast
+      - Server > Klient | ACK | potvrdzujem prenájom
+    hlas: Adresa príde v štyroch správach. Klient sa broadcastom spýta, či je v sieti server. / Server ponúkne adresu. / Klient o ňu požiada, zase broadcastom, aby to vedeli aj ostatné servery. / A server prenájom potvrdí.
+  - typ: pojmy
+    nadpis: Prenájom
+    bod: Server UDP 67, klient UDP 68
+    polozky:
+      - Lease | adresa je požičaná na čas
+      - Obnova | stačí REQUEST a ACK
+      - Porty | server 67, klient 68
+    hlas: Adresa je len požičaná. / Pred vypršaním si ju klient predĺži dvoma správami. / Server počúva na porte šesťdesiatsedem, klient na šesťdesiatosem.
+  - typ: kod
+    nadpis: Router ako server
+    bod: Najprv vylúč adresy, potom vytvor pool
+    kod: |
+      ip dhcp excluded-address 192.168.10.1 192.168.10.9
+      ip dhcp pool LAN-POOL-1
+       network 192.168.10.0 255.255.255.0
+       default-router 192.168.10.1
+       dns-server 192.168.11.5
+    vysvetli:
+      - 1 | brána a servery
+      - 2-3 | z ktorej siete rozdávam
+      - 4 | predvolená brána
+      - 5 | server DNS
+    hlas: Router vie byť serverom. / Najprv vylúčim adresy, ktoré majú ostať pevné. / Vytvorím pool a určím sieť. / Pridám bránu. / A server DNS.
+  - typ: kod
+    nadpis: Server v inej sieti
+    bod: Broadcast cez router neprejde, pomôže helper
+    kod: |
+      interface g0/0/0
+       ip helper-address 192.168.11.6
+    vysvetli:
+      - 1 | rozhranie smerom ku klientom
+      - 2 | adresa servera DHCP
+    hlas: Router broadcasty neposiela ďalej. / Na rozhranie ku klientom preto dám adresu servera. / Router potom žiadosť pošle priamo jemu.
+otazka: Prečo je DHCPREQUEST broadcast, keď už klient server pozná?
+odpoved: Dozvedia sa to aj ostatné servery, ktoré poslali ponuku. Svoju ponúknutú adresu tak môžu uvoľniť.

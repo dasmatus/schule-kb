@@ -1,0 +1,60 @@
+nazov: Bezdrôtové siete
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M12 – WLAN Concepts.md
+uvod: Prečo sused na kanáli 3 pokazí Wi-Fi tebe na kanáli 1 aj bytu na šestke?
+sceny:
+  - typ: porovnaj
+    nadpis: 2,4 alebo 5 GHz
+    bod: 2,4 má dosah, 5 má rýchlosť a kanály
+    stlpce:
+      - 2,4 GHz
+      - 5 GHz
+    riadky:
+      - Dosah | väčší | menší
+      - Rýchlosť | nižšia | vyššia
+      - Rušenie | veľké | menšie
+      - Voľné kanály | 1, 6, 11 | veľa
+    hlas: Wi-Fi používa hlavne dve pásma. / Nižšie pásmo má väčší dosah. / Vyššie je rýchlejšie. / V nižšom je viac rušenia. / A bez prekrytia sa v ňom zmestia len tri kanály, jeden, šesť a jedenásť. Trojka preto ruší dva z nich.
+  - typ: stlpce
+    nadpis: Ako rástla rýchlosť
+    bod: n priniesol MIMO, ac ide len na 5 GHz
+    jednotka: Mb/s
+    hodnoty:
+      - 802.11b | 11
+      - 802.11g | 54
+      - 802.11n | 600
+      - 802.11ac | 1300
+    hlas: Štandardy sa volajú osemsto dva bodka jedenásť. Verzia b mala jedenásť megabitov. / Verzia g päťdesiatštyri. / Verzia n priniesla viac antén a najviac šesťsto. / Verzia ac ide len na piatich gigahertzoch a dáva až tisíctristo.
+  - typ: tok
+    nadpis: CSMA/CA
+    bod: Wi-Fi kolíziám predchádza, lebo ich nepočuje
+    kroky:
+      - Počúvaj | je kanál voľný?
+      - Obsadený | čakaj náhodný čas
+      - Voľný | pošli rámec
+      - Čakaj na ACK | bez neho pošli znova
+    hlas: Wi-Fi je polovičný duplex, naraz hovorí jeden. Zariadenie najprv počúva. / Keď je obsadené, čaká náhodný čas. / Keď je voľno, pošle rámec. / A čaká na potvrdenie. Ak nepríde, pošle ho znova.
+  - typ: porovnaj
+    nadpis: Autonómne AP a WLC
+    bod: Lightweight AP riadi WLC cez CAPWAP
+    stlpce:
+      - Autonómne
+      - S kontrolérom
+    riadky:
+      - Nastavenie | každé zvlášť | centrálne na WLC
+      - Vhodné pre | domácnosť, malú sieť | firmu, školu
+      - Protokol | žiadny | CAPWAP, UDP 5246 a 5247
+    hlas: Prístupové body sú dvojaké. / Autonómne nastavuješ po jednom, ľahké riadi kontrolér. / Prvé stačia doma, druhé sú pre firmu. / S kontrolérom hovoria protokolom CAPWAP.
+  - typ: porovnaj
+    nadpis: Zabezpečenie
+    bod: WEP a WPA nepoužívať, WPA2 s AES, WPA3 so SAE
+    stlpce:
+      - Šifrovanie
+      - Dnes
+    riadky:
+      - WEP | RC4 | prelomené
+      - WPA | TKIP | slabé
+      - WPA2 | AES | štandard
+      - WPA3 | AES, SAE | najnovšie
+    hlas: Nakoniec heslo. / WEP je prelomené. / WPA je slabé. / WPA dva s AES je bežný štandard. / WPA tri chráni aj pred hádaním hesla mimo siete.
+otazka: Čo je evil twin?
+odpoved: Falošný prístupový bod s rovnakým SSID ako pravý, často so silnejším signálom. Útočník cez neho odpočúva pripojených.

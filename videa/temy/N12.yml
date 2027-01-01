@@ -1,0 +1,55 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA3 – ENSA/ENSA 12 – Riešenie problémov v sieti.md
+uvod: Ping ide, prihlásenie cez Telnet nie. Na ktorej vrstve budeš hľadať?
+sceny:
+  - typ: tok
+    nadpis: Sedem krokov
+    bod: Definuj, zbieraj, analyzuj, vylúč, navrhni, otestuj, vyrieš
+    kroky:
+      - Definuj | čo presne nejde
+      - Zbieraj | príkazy, otázky
+      - Analyzuj | porovnaj s normálom
+      - Vylúč | čo to nie je
+      - Navrhni | hypotézu
+      - Otestuj | s plánom návratu
+      - Vyrieš | a zapíš
+    hlas: Kurz má sedem krokov. Definuj problém. / Zbieraj informácie. / Analyzuj ich. / Vylúč, čo príčinou nie je. / Navrhni hypotézu. / Otestuj ju a maj plán, ako sa vrátiť. / Problém vyrieš a všetko zapíš.
+  - typ: porovnaj
+    nadpis: Odkiaľ začať
+    bod: Kábel zdola, aplikácia zhora
+    stlpce:
+      - Kde začne
+      - Kedy
+    riadky:
+      - Bottom-up | od kábla | fyzická porucha
+      - Top-down | od aplikácie | nejde jeden program
+      - Divide and conquer | pingom v strede | máš skúsenosti
+      - Substitution | výmenou dielu | podozrivý komponent
+    hlas: Postupov je viac. / Zdola začni pri podozrení na kábel. / Zhora, keď nefunguje jedna aplikácia. / Od stredu ide skúsený technik, začne pingom. / A niekedy stačí vymeniť podozrivý diel za dobrý.
+  - typ: vrstvy
+    nadpis: Typické príčiny podľa vrstiev
+    bod: L4 = ACL a NAT
+    vrstvy:
+      - L7 | služba nebeží, zlé DNS
+      - L4 | ACL, NAT
+      - L3 | trasa, susedia OSPF
+      - L2 | slučka, duplex, zapuzdrenie
+      - L1 | kábel, napájanie, rušenie
+    hlas: Každá vrstva má svoje poruchy. Hore nebeží služba alebo nefunguje DNS. / Na štvrtej býva zle nastavený zoznam ACL alebo NAT. / Na tretej chýba trasa. / Na druhej slučka alebo rozdielny duplex. / Dole kábel a napájanie.
+  - typ: pojmy
+    nadpis: Baseline a dokumentácia
+    bod: Bez baseline nevieš, čo je normálne
+    polozky:
+      - Baseline | ako sieť funguje v bežný deň
+      - Fyzická topológia | porty, káble, miestnosti
+      - Logická topológia | IP, VLAN, smerovanie
+    hlas: Pripraviť sa treba vopred. Zmeraj sieť v bežnej prevádzke, aby si vedel, čo je normálne. / Zakresli, čo je kde zapojené. / A zvlášť adresy, VLAN a smerovanie.
+  - typ: pojmy
+    nadpis: Klasické scenáre
+    bod: Lokálne áno, internet nie = brána
+    polozky:
+      - Len lokálna sieť | zlá alebo chýbajúca brána
+      - Ping áno, Telnet nie | ACL alebo aplikácia
+      - Meno nie, IP áno | DNS
+    hlas: Tri situácie sa opakujú. Keď ide len miestna sieť, pozri bránu. / Keď ide ping, ale nie Telnet, tretia vrstva je v poriadku a hľadaj vyššie. / Keď ide adresa a nie meno, pozri DNS.
+otazka: Ktorý nástroj zistí, v akej vzdialenosti je kábel prerušený?
+odpoved: Cable tester. Cable analyzer navyše certifikuje kábel podľa štandardov a Wireshark ukáže obsah paketov.

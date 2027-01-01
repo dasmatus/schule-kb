@@ -1,0 +1,53 @@
+nazov: Faktoriál – úpravy a rovnice
+poznamka: 01 Predmety/Matematika/Faktoriál – úpravy a rovnice.md
+uvod: Kalkulačka sto faktoriál nezvládne. Ty ho vo výraze zrušíš jedným ťahom. Ako?
+sceny:
+  - typ: pojmy
+    nadpis: Čo je faktoriál
+    bod: (n + 1)! = (n + 1) · n!
+    polozky:
+      - 5! | 5 · 4 · 3 · 2 · 1 = 120
+      - 0! | 1
+      - (n + 1)! | (n + 1) · n!
+    hlas: Faktoriál je súčin všetkých čísel od daného po jednotku. Päť faktoriál je stodvadsať. / Nula faktoriál je dohodou jeden. / Najdôležitejšie je, že z väčšieho faktoriálu vieš odtrhnúť prvé číslo.
+  - typ: vypocet
+    nadpis: Krátenie
+    bod: Väčší rozpíš po menší
+    riadky:
+      - Zadanie | (n + 2)!/(n + 1)!
+      - Väčší faktoriál | (n + 2)! = (n + 2) · (n + 1)!
+      - Skrátenie | (n + 2) · (n + 1)!/(n + 1)!
+      - Výsledok | n + 2
+    hlas: Všetko stojí na krátení. V zadaní je podiel dvoch faktoriálov. / Väčší rozpíš, kým v ňom neuvidíš ten menší. / Rovnaké faktoriály sa skrátia. / Ostane n plus dva. Takto zmizne aj sto faktoriál.
+  - typ: vypocet
+    nadpis: Sčítanie zlomkov
+    bod: Spoločný menovateľ je väčší faktoriál
+    riadky:
+      - Zadanie | 5/n! + 1/(n + 1)!
+      - Rozšírenie | 5(n + 1)/(n + 1)! + 1/(n + 1)!
+      - Súčet | (5n + 6)/(n + 1)!
+    hlas: Pri sčítaní hľadaj spoločný menovateľ. / Je to väčší faktoriál, takže prvý zlomok rozšír výrazom n plus jeden. / V čitateli dostaneš päť n plus päť plus jeden, teda päť n plus šesť.
+  - typ: vypocet
+    nadpis: Rovnica
+    bod: Najprv podmienka, potom skúška
+    riadky:
+      - Zadanie | (x − 1)!/(x − 3)! − x!/(x − 1)! = 79
+      - Podmienka | x ≥ 3
+      - Po krátení | (x − 1)(x − 2) − x = 79
+      - Kvadratická | x² − 4x − 77 = 0
+      - Korene | x = 11, x = −7 nevyhovuje
+    hlas: V rovnici ideš rovnako. / Faktoriál má zmysel len pre nezáporné čísla, preto iks musí byť aspoň tri. / Po krátení ostane obyčajný výraz. / Z neho je kvadratická rovnica. / Jeden koreň je jedenásť. Mínus sedem nesplní podmienku.
+  - typ: vypocet
+    nadpis: Aj s logaritmom
+    bod: Rozdiel logaritmov je logaritmus podielu
+    riadky:
+      - Zadanie | log (n + 6)! − log (n + 5)! = 2 log n
+      - Podiel | log (n + 6) = log n²
+      - Bez logaritmu | n² − n − 6 = 0
+      - Korene | n = 3, n = −2 nevyhovuje
+    hlas: Objaví sa aj logaritmus. / Rozdiel logaritmov je logaritmus podielu a faktoriály sa skrátia. / Keď sa rovnajú logaritmy, rovnajú sa aj argumenty. / Vyjdú tri a mínus dva. Záporný koreň zahodíš.
+otazka: Prečo v rovnici s (x − 3)! píšeš podmienku x ≥ 3?
+odpoved: Faktoriál je definovaný len pre nezáporné celé čísla. Výraz x − 3 preto musí byť aspoň nula.
+hlasy:
+  otazka: Prečo v rovnici s faktoriálom čísla iks mínus tri píšeš podmienku, že iks je aspoň tri?
+  odpoved: Faktoriál je definovaný len pre nezáporné celé čísla. Výraz iks mínus tri preto musí byť aspoň nula.

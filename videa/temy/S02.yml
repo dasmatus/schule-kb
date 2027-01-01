@@ -1,0 +1,56 @@
+nazov: 'Súvetie: priraďovacie a podraďovacie'
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Jazyk/Modifikácia vetnej skladby, súvetie (priraďovacie, podraďovacie).md
+uvod: Išli sme na výlet, hoci pršalo. Pršalo, ale išli sme na výlet. Hovorí to isté, tak prečo je to iné súvetie?
+sceny:
+  - typ: porovnaj
+    nadpis: Ako ich rozoznať
+    bod: Skús sa z jednej vety opýtať na druhú
+    stlpce:
+      - Priraďovacie
+      - Podraďovacie
+    riadky:
+      - Vzťah | vety sú rovnocenné | jedna závisí od druhej
+      - Otázka | nedá sa položiť | dá sa položiť
+      - Príklad | Pršalo, ale išli sme. | Išli sme, hoci pršalo.
+    hlas: Rozhodne jeden test. / Ak sú vety rovnocenné, súvetie je priraďovacie. / Ak sa z jednej vieš opýtať na druhú, je podraďovacie. / Napriek čomu sme išli? Hoci pršalo. To je vedľajšia veta.
+  - typ: porovnaj
+    nadpis: Priraďovacie
+    bod: Šesť vzťahov, každý má svoje spojky
+    stlpce:
+      - Spojky
+    riadky:
+      - Zlučovacie | a, i, aj, ani
+      - Stupňovacie | ba, ba aj, dokonca
+      - Odporovacie | ale, no, však, avšak
+      - Vylučovacie | alebo, či, buď – alebo
+      - Dôsledkové | preto, teda, a tak
+      - Príčinné | veď, totiž
+    hlas: Priraďovacích súvetí je šesť. / Zlučovacie pridáva, mama varí a otec upratuje. / Stupňovacie pritvrdí, ba aj pomohol. / Odporovacie má ale. / Vylučovacie dáva na výber. / Dôsledkové povie, čo z toho vyplynulo. / A príčinné prečo, neprišiel, veď bol chorý.
+  - typ: porovnaj
+    nadpis: Vedľajšie vety
+    bod: Pomenuj ich podľa vetného člena
+    stlpce:
+      - Príklad
+    riadky:
+      - Podmetová | Kto sa učí, ten vie.
+      - Prísudková | Bol taký, akého sme ho poznali.
+      - Predmetová | Viem, že máš pravdu.
+      - Prívlastková | Kniha, ktorú čítam, je dobrá.
+      - Príslovková | Keď prídeš, zavolaj mi.
+    hlas: Vedľajšia veta zastupuje vetný člen a podľa neho sa volá. / Kto vie? Kto sa učí. Je podmetová. / Aký bol? Prísudková. / Čo viem? Predmetová. / Aká kniha? Prívlastková. / A kedy mi zavoláš? Príslovková.
+  - typ: porovnaj
+    nadpis: Príslovkové vety
+    bod: Kedy, kde, prečo, načo, ak, hoci
+    stlpce:
+      - Otázka
+      - Spojka
+    riadky:
+      - Časová | kedy? | keď
+      - Miestna | kde? | kde
+      - Príčinná | prečo? | lebo
+      - Účelová | za akým cieľom? | aby
+      - Podmienková | za akej podmienky? | ak
+      - Prípustková | napriek čomu? | hoci
+    hlas: Príslovkové vety majú viac druhov. / Časová odpovedá na kedy. / Miestna na kde. / Príčinná na prečo. / Účelová hovorí, za akým cieľom. / Podmienková má ak. / A prípustková má hoci.
+otazka: Kedy sa pred spojkou a čiarka nepíše?
+odpoved: Keď má zlučovací význam, napríklad Mama varí a otec upratuje. Ak znamená preto alebo ale, čiarka patrí pred ňu.

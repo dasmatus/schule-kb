@@ -1,0 +1,51 @@
+nazov: Slovenská literatúra dnes
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Literatúra/Literatúra IV – Slovenská literatúra dnes.md
+uvod: Cenzúra skončila a písať sa smie o všetkom. O čom teda autori píšu?
+sceny:
+  - typ: porovnaj
+    nadpis: Čo zmenil rok 1989
+    bod: Koniec delenia a cenzúry
+    stlpce:
+      - Predtým
+      - Potom
+    riadky:
+      - Cenzúra | áno, aj vlastná | nie
+      - Literatúra | oficiálna, exilová, tajná | jedna
+      - Próza | schválené témy | poviedky, neskôr romány
+    hlas: Po roku osemdesiatdeväť sa zmenili pravidlá. / Skončila sa cenzúra aj autocenzúra. / Literatúra sa prestala deliť na oficiálnu, exilovú a tajnú. / V deväťdesiatych rokoch prevládali poviedky, neskôr pribudli romány.
+  - typ: porovnaj
+    nadpis: O čom sa píše
+    bod: Minulosť, ženy, fantastika, súkromie
+    stlpce:
+      - Príklad
+    riadky:
+      - Národná minulosť | Milan Ferko
+      - Ženská próza | Jana Juráňová, Jana Bodnárová
+      - Trendy autori | Michal Hvorecký
+      - Fantastika | Juraj Červenák
+      - Mladí a ich svet | Monika Kompaníková
+    hlas: Témy sa otvorili. / Vrátila sa národná minulosť. / Silná je próza o živote žien. / Trendy autori píšu o láske, sexe a závislostiach. / Juraj Červenák píše fantastiku. / A mladší autori sa vracajú do súkromia a k rodine.
+  - typ: pojmy
+    nadpis: Dve prózy
+    bod: Strata domova u Kompaníkovej aj Bodnárovej
+    polozky:
+      - Biele miesta | novela, 2006
+      - Tereza a Dávid | dom už patrí iným
+      - Kufre | videopoviedka, 1999
+      - Dva staré kufre | spomienka na holokaust
+    hlas: Skús si zapamätať dve prózy. Biele miesta napísala Monika Kompaníková. / Súrodenci prídu do svojho domu, kde už býva iná rodina. / Kufre od Jany Bodnárovej sú písané ako scenár. / Dva kufre pripomenú útek a prenasledovanie Židov.
+  - typ: porovnaj
+    nadpis: Divadlo po roku 1989
+    bod: Autorské divadlo mimo veľkých budov
+    stlpce:
+      - Ako je to teraz
+    riadky:
+      - Autor | často aj režíruje a hrá
+      - Miesto | haly, pivnice, stanice
+      - Text | priestor na improvizáciu
+      - Jazyk | slang, nárečie, vulgarizmy
+    hlas: Zmenilo sa aj divadlo. / Jeden človek hru napíše, režíruje a ešte v nej hrá. / Hrá sa v halách, pivniciach alebo na stanici. / Text sa mení pri skúškach. / A postavy hovoria tak, ako ľudia naozaj. Známe sú GUnaGU a Stoka.
+otazka: Čo bola barbarská generácia?
+odpoved: Skupina básnikov z 90. rokov, posledná s vlastným manifestom. Patrili k nej Kamil Zbruž, Ján Litvák a Andrijan Turan.
+hlasy:
+  odpoved: Skupina básnikov z deväťdesiatych rokov, posledná s vlastným manifestom. Patrili k nej Kamil Zbruž, Ján Litvák a Andrijan Turan.

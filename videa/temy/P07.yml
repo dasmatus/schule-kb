@@ -1,0 +1,46 @@
+nazov: Definičný obor a inverzná funkcia
+poznamka: 01 Predmety/Matematika/Definičný obor a inverzná funkcia – DÚ.md
+uvod: Nájdi inverznú funkciu a dostaneš presne tú istú. Chyba, alebo nie?
+sceny:
+  - typ: porovnaj
+    nadpis: Kedy hľadať podmienku
+    bod: Zlomok, odmocnina, logaritmus
+    stlpce:
+      - Podmienka
+    riadky:
+      - Zlomok | menovateľ ≠ 0
+      - Druhá odmocnina | výraz pod ňou ≥ 0
+      - Logaritmus | argument > 0
+    hlas: Definičný obor sú všetky čísla, ktoré smieš dosadiť. Zakazujú ich tri miesta. / Menovateľ nesmie byť nula. / Pod druhou odmocninou nesmie byť záporné číslo. / A argument logaritmu musí byť kladný.
+  - typ: vypocet
+    nadpis: Definičný obor
+    bod: V menovateli nesmie byť nula
+    riadky:
+      - Funkcia | y = (3x + 2)/(x − 3)
+      - Podmienka | x − 3 ≠ 0
+      - D(f) | ℝ \ {3}
+    hlas: Vezmi funkciu z domácej úlohy. V čitateli je tri iks plus dva, v menovateli iks mínus tri. / Menovateľ nesmie byť nula. / Definičný obor sú teda všetky reálne čísla okrem trojky.
+  - typ: vypocet
+    nadpis: Inverzná funkcia
+    bod: Vymeň x a y, potom vyjadri y
+    riadky:
+      - Výmena | x = (3y + 2)/(y − 3)
+      - Roznásobenie | xy − 3x = 3y + 2
+      - y na jednu stranu | xy − 3y = 3x + 2
+      - Vyňatie | y(x − 3) = 3x + 2
+      - Výsledok | y = (3x + 2)/(x − 3)
+    hlas: Pri inverznej funkcii vymeň iks a ypsilon. / Potom vynásob menovateľom. / Všetky členy s ypsilonom daj na jednu stranu. / Ypsilon vyber pred zátvorku. / Vydeľ a máš výsledok. Je to tá istá funkcia a chyba to nie je.
+  - typ: porovnaj
+    nadpis: Obor hodnôt
+    bod: H(f) = D(f⁻¹)
+    stlpce:
+      - Definičný obor
+      - Obor hodnôt
+    riadky:
+      - f | ℝ \ {3} | ℝ \ {3}
+      - f⁻¹ | ℝ \ {3} | ℝ \ {3}
+    hlas: Obor hodnôt funkcie je definičný obor inverznej. Nemusíš ho teda hľadať z grafu. / Pôvodná funkcia nikdy nenadobudne hodnotu tri. / A inverzná tiež, lebo je rovnaká.
+otazka: Ako overíš, že je inverzná funkcia správna?
+odpoved: Dosadím napríklad 4. Funkcia dá 14. Keď do inverznej dosadím 14, musí vyjsť zase 4.
+hlasy:
+  odpoved: Dosadím napríklad štyri. Funkcia dá štrnásť. Keď do inverznej dosadím štrnásť, musia vyjsť zase štyri.

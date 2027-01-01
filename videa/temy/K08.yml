@@ -1,0 +1,70 @@
+nazov: Výroba a produktivita
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 08 – Výroba a produktivita/Zhrnutie – výroba a produktivita.md
+uvod: Koľko tričiek musíš predať, aby si prestal prerábať?
+sceny:
+  - typ: tok
+    nadpis: Čo je výroba
+    bod: Vstupy, premena, výstup
+    kroky:
+      - Vstupy | práca, pôda, kapitál
+      - Premena | vzniká pridaná hodnota
+      - Výstup | výrobok alebo služba
+      - Trh | výrobok sa stáva tovarom
+    hlas: Výroba mení vstupy na niečo užitočné. / Pri tom vzniká pridaná hodnota. / Výsledkom je výrobok alebo služba. / A keď sa predáva, hovoríme mu tovar.
+  - typ: vypocet
+    nadpis: Nulový bod
+    bod: 'Q = fixné náklady : (cena − variabilné)'
+    riadky:
+      - Fixné náklady | 600 €
+      - Cena trička | 20 €
+      - Látka a potlač | 8 €
+      - Z jedného ostane | 20 − 8 = 12 €
+      - 'Nulový bod | 600 : 12 = 50 kusov'
+    hlas: Nájom a stroj stoja šesťsto eur, aj keď nepredáš nič. / Tričko predávaš za dvadsať. / Látka a potlač stoja osem. / Z každého ti teda ostane dvanásť eur. / Šesťsto delené dvanástimi je päťdesiat. Od päťdesiateho prvého trička máš zisk.
+  - typ: graf
+    nadpis: Náklady a tržby
+    bod: Pred priesečníkom strata, za ním zisk
+    x: kusy
+    y: eurá
+    krivky:
+      - meno: Tržby
+        body:
+          - - 0.0
+            - 0.0
+          - - 50.0
+            - 50.0
+          - - 100.0
+            - 100.0
+      - meno: Celkové náklady
+        body:
+          - - 0.0
+            - 30.0
+          - - 50.0
+            - 50.0
+          - - 100.0
+            - 70.0
+    znacky:
+      - x: 50.0
+        y: 50.0
+        text: nulový bod
+    hlas: Na grafe tržby rastú od nuly. / Náklady začínajú už na fixných šesťsto eurách. / Kde sa čiary stretnú, tam je nulový bod.
+  - typ: pojmy
+    nadpis: Čo zvyšuje produktivitu
+    bod: Ľudia, riadenie, stroje, technológie
+    polozky:
+      - Ľudia | vzdelanie a školenia
+      - Riadenie | lepšia organizácia
+      - Stroje | viac kapitálu na pracovníka
+      - Technológie | nové postupy
+    hlas: Produktivita je výstup na jednotku vstupu. Zvýšia ju vzdelaní ľudia. / Dobré riadenie. / Lepšie stroje. / A nové technológie.
+  - typ: porovnaj
+    nadpis: Veľkosť a výnosy
+    bod: Rozsah pomáha, pridávanie jedného vstupu slabne
+    stlpce:
+      - Čo hovorí
+    riadky:
+      - Úspory z rozsahu | veľká firma má nižší náklad na kus
+      - Klesajúce výnosy | ďalší vstup pridá čoraz menej
+    hlas: Dve pravidlá na záver. / Veľká firma nakupuje lacnejšie a má špeciálne stroje, takže jeden kus ju stojí menej. / Ak však pridávaš len jeden vstup, napríklad ľudí na rovnaké pole, každý ďalší prinesie menej.
+otazka: Čo je HDP?
+odpoved: Trhová hodnota všetkých finálnych výrobkov a služieb vyrobených v krajine za určité obdobie.

@@ -1,0 +1,52 @@
+poznamka: 01 Predmety/Prijímačky FIIT/M07 – Sústavy rovníc.md
+uvod: Pol minúty, ktorá zachytí každú chybu v sústave. Čo urobíš na konci?
+sceny:
+  - typ: strom
+    nadpis: Ktorý postup zvoliť
+    bod: Lineárne sčítaj, kvadratickú dosaď
+    koren: Sústava
+    vetvy:
+      - Dve lineárne | odstráň zlomky; sčítacia metóda
+      - Tri lineárne | dvakrát vylúč tú istú neznámu
+      - Kvadratická a lineárna | z lineárnej vyjadri; dosaď
+    hlas: Postup závisí od typu sústavy. / Pri dvoch lineárnych odstráň zlomky a použi sčítaciu metódu. / Pri troch vylúč z dvoch dvojíc tú istú neznámu. / Ak je jedna kvadratická, vyjadri neznámu z lineárnej a dosaď.
+  - typ: vypocet
+    nadpis: Dve lineárne so zlomkami
+    bod: Vynásob celú rovnicu, nie iba zlomok
+    riadky:
+      - Prvá krát 15 | 19x − 21y = 15
+      - Druhá krát 6 | 16x − 21y = 6
+      - Odčítam | 3x = 9
+      - Riešenie | [3; 2]
+    hlas: Sústava z januára dvetisícdvadsaťšesť. Prvú rovnicu vynásobím pätnástimi. / Druhú šiestimi. / Ypsilon majú rovnaké, rovnice stačí odčítať. / Iks je tri, ypsilon dva.
+  - typ: vypocet
+    nadpis: Tri rovnice
+    bod: Hľadaj dve rovnice s rovnakou časťou
+    riadky:
+      - Prvá | 2x − y + z = 7
+      - Druhá | 3x − y + 2z = 10
+      - Tretia | 2x − y = 6
+      - Prvá − tretia | z = 1
+      - Riešenie | [2; −2; 1]
+    hlas: Pri troch rovniciach sa najprv pozeraj. / Druhá nám zatiaľ nepomôže. / Tretia má rovnakú časť ako prvá. / Odčítam ich a hneď mám zet rovná sa jedna. / Zvyšok doriešim dosadením.
+  - typ: vypocet
+    nadpis: Kvadratická s lineárnou
+    bod: Z lineárnej vyjadri y a dosaď
+    riadky:
+      - Sústava | 3x² − 2xy − y² + 9 = 0, 3x + y = 9
+      - Vyjadrím | y = 9 − 3x
+      - Po dosadení | 36x = 72
+      - Riešenie | [2; 3]
+    hlas: Jedna rovnica je kvadratická. / Z druhej vyjadrím ypsilon. / Po dosadení sa kvadratické členy zrušia. / Iks je dva, ypsilon tri.
+  - typ: pojmy
+    nadpis: Čo sústava znamená
+    bod: Jedno riešenie = bod
+    polozky:
+      - Jedno riešenie | bod, priesečník priamok
+      - Žiadne riešenie | ostane 0 = 5, priamky sú rovnobežné
+      - Skúška | dosaď do všetkých rovníc
+    hlas: Test sa pýta aj na geometriu. Jediné riešenie je bod, v ktorom sa priamky pretnú. / Keď ostane nepravdivá rovnosť, priamky sú rovnobežné. / A na konci dosaď výsledok do všetkých rovníc.
+otazka: Ako spoznáš, že sústava dvoch lineárnych rovníc nemá riešenie?
+odpoved: Po vylúčení neznámej ostane nepravdivá rovnosť, napríklad 0 = 5. Priamky sú rovnobežné.
+hlasy:
+  odpoved: Po vylúčení neznámej ostane nepravdivá rovnosť, napríklad nula sa rovná päť. Priamky sú rovnobežné.

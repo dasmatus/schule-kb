@@ -1,0 +1,69 @@
+nazov: Základná konfigurácia zariadení
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M01 – Basic Device Configuration.md
+uvod: Nový switch, prázdna konfigurácia. Ako sa k nemu dostaneš na diaľku a bezpečne?
+sceny:
+  - typ: tok
+    nadpis: Ako switch štartuje
+    bod: POST, boot loader, CPU, flash, IOS
+    kroky:
+      - POST | test CPU a pamäte
+      - Boot loader | načíta sa z ROM
+      - CPU | nízkoúrovňová inicializácia
+      - Flash | pripraví súborový systém
+      - IOS | prevezme riadenie
+    hlas: Switch štartuje v piatich krokoch. Najprv otestuje sám seba. / Potom načíta boot loader z pamäte ROM. / Ten pripraví procesor. / Pripraví flash. / A nakoniec načíta IOS a odovzdá mu riadenie.
+  - typ: kod
+    nadpis: Adresa na správu
+    bod: SVI v inej VLAN ako 1 a predvolená brána
+    kod: |
+      interface vlan 99
+       ip address 172.17.99.11 255.255.255.0
+       no shutdown
+      ip default-gateway 172.17.99.1
+    vysvetli:
+      - 1 | virtuálne rozhranie switchu
+      - 2 | adresa slúži len na správu
+      - 3 | treba aj aktívny port v tejto VLAN
+      - 4 | brána pre správu z iných sietí
+    hlas: Na vzdialenú správu potrebuje switch adresu. / Dáva sa na virtuálne rozhranie, najlepšie mimo prvej VLAN. / Adresa slúži len na správu, switch tým nesmeruje. / Rozhranie ožije, až keď má VLAN aspoň jeden aktívny port. / A kvôli správe z iných sietí nastav aj bránu.
+  - typ: kod
+    nadpis: SSH namiesto Telnetu
+    bod: SSH port 22, šifrované. Telnet port 23, otvorený text
+    kod: |
+      ip domain-name cisco.com
+      crypto key generate rsa
+      username admin secret ccna
+      line vty 0 15
+       transport input ssh
+       login local
+    vysvetli:
+      - 1 | doména, treba aj hostname
+      - 2 | kľúče zapnú SSH
+      - 3 | lokálny používateľ
+      - 4-6 | na linkách povolím len SSH
+    hlas: Telnet posiela heslo otvorene, preto nastav SSH. / Najprv doména a meno zariadenia. / Potom kľúče, tie SSH zapnú. / Lokálny používateľ. / A na virtuálnych linkách povolíš iba SSH s lokálnym prihlásením.
+  - typ: porovnaj
+    nadpis: Čo hovorí show interfaces
+    bod: Prvé slovo je fyzická vrstva, druhé linková
+    stlpce:
+      - Stav
+      - Príčina
+    riadky:
+      - up / up | všetko v poriadku
+      - down / down | nezapojený kábel
+      - up / down | nezhoda enkapsulácie, chyba druhej strany
+      - administratively down | chýba no shutdown
+    hlas: Príkaz show interfaces ukáže dve slová. / Dvakrát up je v poriadku. / Dvakrát down znamená najčastejšie kábel. / Up a down ukazuje na linkovú vrstvu. / A administratívne vypnuté rozhranie treba zapnúť.
+  - typ: pojmy
+    nadpis: Chyby v počítadlách
+    bod: Late collisions = nezhoda duplexu
+    polozky:
+      - Runts | rámec menší ako 64 B
+      - Giants | rámec väčší ako 1518 B
+      - CRC | nesedí kontrolný súčet, kábel alebo rušenie
+      - Late collisions | dlhý kábel alebo nezhoda duplexu
+    hlas: Počítadlá prezradia príčinu. Runts sú príliš malé rámce. / Giants príliš veľké. / CRC znamená poškodené dáta, teda kábel alebo rušenie. / A neskoré kolízie ukazujú najčastejšie na rozdielny duplex.
+otazka: Prečo na správu nepoužiť Telnet?
+odpoved: Posiela heslo aj príkazy v otvorenom texte. SSH na porte 22 celú komunikáciu šifruje.
+hlasy:
+  odpoved: Posiela heslo aj príkazy v otvorenom texte. SSH na porte dvadsaťdva celú komunikáciu šifruje.

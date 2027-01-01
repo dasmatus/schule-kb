@@ -1,0 +1,44 @@
+nazov: Cievka v obvode striedavého prúdu
+poznamka: 01 Predmety/Elektrotechnické merania/Protokol č. 7.md
+uvod: Osciloskop ukáže dve vlny posunuté o kúsok. Čo všetko z toho posunu zistíš?
+sceny:
+  - typ: vypocet
+    nadpis: Z času na stupne
+    bod: 'φ = Δt : T · 360°'
+    riadky:
+      - Frekvencia | 500 Hz
+      - 'Perióda | T = 1 : 500 = 2 ms'
+      - Posun vĺn | Δt ≈ 0,29 ms
+      - 'Fázový posun | 0,29 : 2 · 360° ≈ 52°'
+    hlas: Začni frekvenciou päťsto hertzov. / Jedna vlna trvá dve milisekundy. / Na obrazovke zmeraj, o koľko prúd mešká za napätím. Tu necelé tri desatiny milisekundy. / Vydeľ to periódou, vynásob tristošesťdesiatimi a máš päťdesiatdva stupňov.
+  - typ: vypocet
+    nadpis: Veľkosť impedancie
+    bod: Napätie delené prúdom
+    riadky:
+      - Napätie | 5,57 V
+      - Prúd | 20,51 mA = 0,02051 A
+      - 'Impedancia | 5,57 : 0,02051 ≈ 272 Ω'
+    hlas: Druhý krok je Ohmov zákon. Napätie je päť a pol voltu. / Prúd je dvadsať a pol miliampéra a musíš ho previesť na ampéry. / Impedancia vyjde dvestosedemdesiatdva ohmov. Bez prevodu by si sa pomýlil tisíckrát.
+  - typ: vypocet
+    nadpis: Odpor a reaktancia
+    bod: R = Z · cos φ, X = Z · sin φ
+    riadky:
+      - Činná zložka | 272 · cos 52° ≈ 167 Ω
+      - Reaktancia | 272 · sin 52° ≈ 214 Ω
+      - 'Indukčnosť | 214 : (2π · 500) ≈ 68 mH'
+    hlas: Posun rozdelí impedanciu na dve zložky. Kosínus dá činnú, stošesťdesiatsedem ohmov. / Sínus dá reaktanciu, dvestoštrnásť ohmov. / Z nej vypočítaš indukčnosť. Vyjde šesťdesiatosem milihenry.
+  - typ: porovnaj
+    nadpis: Čo sa mení s frekvenciou
+    bod: Pri nízkej rezistor, pri vysokej cievka
+    stlpce:
+      - Impedancia
+      - Posun
+    riadky:
+      - 11 Hz | 91 Ω | 0°
+      - 500 Hz | 272 Ω | 52°
+      - 1600 Hz | 1200 Ω | 90°
+    hlas: Ten istý postup zopakuj pre ďalšie frekvencie. / Pri jedenástich hertzoch je posun nula a cievka je vlastne len kus drôtu. / Pri päťsto hertzoch už prevláda reaktancia. / Pri tisícšesťsto je posun deväťdesiat stupňov.
+otazka: Čo znamená posun väčší ako 45 stupňov?
+odpoved: Reaktancia je väčšia ako odpor, lebo tangens uhla je ich podiel. Obvod sa správa viac ako cievka než ako rezistor.
+hlasy:
+  otazka: Čo znamená posun väčší ako štyridsaťpäť stupňov?

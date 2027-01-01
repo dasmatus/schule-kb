@@ -1,0 +1,83 @@
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 04 – Ponuka/Ponuka.md
+uvod: Oceľ zdražie a áut je zrazu menej. Prečo ich výrobca nerobí rovnako veľa?
+sceny:
+  - typ: graf
+    nadpis: Zákon ponuky
+    bod: Vyššia cena, viac ponúkaných kusov
+    x: množstvo
+    y: cena
+    krivky:
+      - meno: Ponuka
+        body:
+          - - 10.0
+            - 10.0
+          - - 30.0
+            - 30.0
+          - - 50.0
+            - 50.0
+          - - 70.0
+            - 70.0
+          - - 90.0
+            - 90.0
+    znacky:
+      - x: 30.0
+        y: 30.0
+        text: nízka cena, málo
+      - x: 70.0
+        y: 70.0
+        text: vysoká cena, veľa
+    hlas: Ponuka vyjadruje správanie predávajúcich. / Pri nízkej cene sa im neoplatí vyrábať veľa. / Pri vyššej ponúknu viac, lebo viac zarobia.
+  - typ: porovnaj
+    nadpis: Dopyt a ponuka
+    bod: Kupujúci a predávajúci chcú opak
+    stlpce:
+      - Dopyt
+      - Ponuka
+    riadky:
+      - Kto | kupujúci | predávajúci
+      - Cena rastie | kúpia menej | ponúknu viac
+      - Krivka | klesá | rastie
+    hlas: Porovnajme ju s dopytom. / Dopyt tvoria kupujúci, ponuku predávajúci. / Keď cena rastie, kupujúci ustúpia a predávajúci pridajú. / Preto jedna krivka klesá a druhá rastie.
+  - typ: graf
+    nadpis: Keď ponuka klesne
+    bod: Drahšie vstupy, krivka ide doľava
+    x: množstvo
+    y: cena
+    krivky:
+      - meno: Pôvodná ponuka
+        body:
+          - - 30.0
+            - 10.0
+          - - 50.0
+            - 30.0
+          - - 70.0
+            - 50.0
+          - - 90.0
+            - 70.0
+      - meno: Nižšia ponuka
+        body:
+          - - 10.0
+            - 10.0
+          - - 30.0
+            - 30.0
+          - - 50.0
+            - 50.0
+          - - 70.0
+            - 70.0
+        ciarkovane: true
+    znacky:
+      - x: 50.0
+        y: 50.0
+        text: rovnaká cena, menej kusov
+    hlas: Takto vyzerala ponuka áut predtým. / Keď je nedostatok ocele, celá krivka sa posunie doľava. / Pri rovnakej cene je áut menej.
+  - typ: pojmy
+    nadpis: Čo ponuku mení
+    bod: Vstupy, technológia, počet firiem
+    polozky:
+      - Ceny vstupov | drahá oceľ ponuku zníži
+      - Technológia | lepší stroj ponuku zvýši
+      - Počet firiem | nový výrobca ponuku zvýši
+      - Iný tovar | výroba prejde na výnosnejší
+    hlas: Ponuku posúvajú štyri veci. Ceny surovín. / Lepšia technológia. / Počet výrobcov. / A možnosť vyrábať niečo výnosnejšie, napríklad elektroniku namiesto áut.
+otazka: Zdražie auto a výrobca ich vyrobí viac. Posunula sa krivka ponuky?
+odpoved: Nie. Zmenila sa iba cena, takže sme sa pohli po tej istej krivke. Posunie ju až iný dôvod než cena tovaru.

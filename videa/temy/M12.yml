@@ -1,0 +1,46 @@
+poznamka: 01 Predmety/Prijímačky FIIT/M12 – Výroková logika.md
+uvod: 'Neguj vetu: ak pes veľa behá, potom je hladný a smädný. Nie je pravda, že, sa neuznáva.'
+sceny:
+  - typ: porovnaj
+    nadpis: Implikácia a ekvivalencia
+    bod: Implikácia je 0 len pri 1 ⇒ 0
+    stlpce:
+      - A ∧ B
+      - A ∨ B
+      - A ⇒ B
+      - A ⇔ B
+    riadky:
+      - A = 1, B = 1 | 1 | 1 | 1 | 1
+      - A = 1, B = 0 | 0 | 1 | 0 | 0
+      - A = 0, B = 1 | 0 | 1 | 1 | 0
+      - A = 0, B = 0 | 0 | 0 | 1 | 1
+    hlas: Štyri spojky v jednej tabuľke. / Keď sú oba výroky pravdivé, platia všetky. / Keď je prvý pravdivý a druhý nie, implikácia neplatí. To je jej jediný nepravdivý prípad. / Keď je prvý nepravdivý, implikácia platí. / A dva nepravdivé výroky sú ekvivalentné.
+  - typ: pojmy
+    nadpis: Negácie
+    bod: ¬(A ⇒ B) = A ∧ ¬B
+    polozky:
+      - ¬(A ∧ B) | ¬A ∨ ¬B
+      - ¬(A ∨ B) | ¬A ∧ ¬B
+      - ¬(A ⇒ B) | A ∧ ¬B
+      - ¬(pre každé x) | existuje x, pre ktoré nie
+    hlas: Negácie sa naučíš štyri. A zároveň sa mení na alebo. / Alebo sa mení na a zároveň. / Negácia implikácie už nie je implikácia. Prvé platí a druhé nie. / A každý sa mení na existuje aspoň jeden, ktorý nie.
+  - typ: vypocet
+    nadpis: Pes z januára 2026
+    bod: 'Negácia: predpoklad platí, záver nie'
+    riadky:
+      - Veta | ak A, potom B a C
+      - Zápis | A ⇒ (B ∧ C)
+      - Negácia | A ∧ (¬B ∨ ¬C)
+      - Slovami | veľa behá a nie je hladný alebo nie je smädný
+    hlas: 'Vráťme sa k psovi. Veta má tri výroky. / Zapíšem ju ako implikáciu. / Negácia nechá predpoklad a zneguje záver. / Slovami: pes veľa behá a nie je hladný alebo nie je smädný.'
+  - typ: tok
+    nadpis: Ako si negáciu overiť
+    bod: Výrok a negácia musia vyjsť opačne
+    kroky:
+      - Dosaď hodnoty | do pôvodného výroku
+      - Dosaď tie isté | do svojej negácie
+      - Porovnaj | musia vyjsť opačne
+      - Istota | tabuľka, pri troch výrokoch 8 riadkov
+    hlas: Výsledok si over. Zvoľ hodnoty a dosaď ich do pôvodného výroku. / Potom do svojej negácie. / Musia vyjsť opačne. / Úplnú istotu dá tabuľka, pri troch výrokoch má osem riadkov.
+otazka: 'Neguj: Ak je cesta mokrá, potom pršalo alebo tade šlo polievacie auto.'
+odpoved: Cesta je mokrá a nepršalo a nešlo tade polievacie auto.

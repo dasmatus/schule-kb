@@ -1,0 +1,42 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA3 – ENSA/ENSA 04 – Koncepty ACL.md
+uvod: Napíšeš jediné pravidlo, zakázať jeden počítač, a sieť prestane fungovať celá. Prečo?
+sceny:
+  - typ: tok
+    nadpis: Ako router číta ACL
+    bod: Prvá zhoda rozhodne, na konci je deny any
+    kroky:
+      - Paket | vezmi adresy a porty
+      - Pravidlá zhora | jedno po druhom
+      - Prvá zhoda | permit alebo deny, koniec
+      - Nič nesedí | neviditeľné deny any
+    hlas: Zoznam pravidiel sa číta zhora nadol. Router zoberie údaje z paketu. / Porovná ich s pravidlami postupne. / Pri prvej zhode skončí. / Keď nesedí nič, paket zahodí. Preto zoznam bez jediného povolenia zablokuje všetko.
+  - typ: porovnaj
+    nadpis: Štandardná a rozšírená
+    bod: Štandardná pri cieli, rozšírená pri zdroji
+    stlpce:
+      - Štandardná
+      - Rozšírená
+    riadky:
+      - Filtruje podľa | zdrojovej IP | zdroja, cieľa, portu
+      - Čísla | 1 – 99 | 100 – 199
+      - Kam s ňou | k cieľu | k zdroju
+    hlas: Zoznamy sú dva druhy. / Štandardný pozná len zdrojovú adresu, rozšírený aj cieľ, protokol a port. / Rozoznáš ich podľa čísla. / Štandardný daj k cieľu, inak zakáže priveľa. Rozšírený k zdroju, aby sa paket zahodil čo najskôr.
+  - typ: vypocet
+    nadpis: Wildcard maska
+    bod: 0 = musí sedieť, 1 = ignoruj
+    riadky:
+      - Všetky jednotky | 255.255.255.255
+      - Maska /22 | 255.255.252.0
+      - Wildcard | 0.0.3.255
+      - 192.168.16.0 pokryje | 192.168.16.0 – 192.168.19.255
+    hlas: Wildcard maska je opak masky podsiete. Začni samými dvestopäťdesiatpäťkami. / Odčítaj masku. / Ostane wildcard. / Tá trojka znamená, že zoznam pokryje štyri siete za sebou.
+  - typ: pojmy
+    nadpis: Dve skratky
+    bod: host = 0.0.0.0, any = všetko
+    polozky:
+      - host | presne jedna adresa, 0.0.0.0
+      - any | všetky adresy, 255.255.255.255
+      - Limit | jedna ACL na protokol a smer
+    hlas: Dve masky majú mená. Host je presne jedno zariadenie. / Any sú všetky adresy. / A na jedno rozhranie dáš jeden zoznam pre protokol a smer.
+otazka: Prečo patria konkrétne pravidlá navrch?
+odpoved: Router končí pri prvej zhode. Keby bolo všeobecné pravidlo hore, ku konkrétnemu by sa nikdy nedostal.

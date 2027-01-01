@@ -1,0 +1,50 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA3 – ENSA/ENSA 11 – Návrh siete.md
+uvod: Ako nakresliť sieť, aby jeden pokazený switch nevypol celú školu?
+sceny:
+  - typ: vrstvy
+    nadpis: Trojvrstvový model
+    bod: Core rýchlosť, distribution pravidlá, access ľudia
+    vrstvy:
+      - Core | rýchla chrbtica
+      - Distribution | smerovanie, ACL, QoS
+      - Access | pripája zariadenia, PoE, VLAN
+    hlas: Veľká sieť má tri vrstvy. Navrchu je jadro, ktoré len rýchlo prenáša. / Pod ním distribučná vrstva so smerovaním a pravidlami. / Dole prístupová vrstva, do nej sa pripájajú ľudia. V menšej sieti sa horné dve zlúčia.
+  - typ: pojmy
+    nadpis: Štyri princípy
+    bod: Hierarchia, modularita, odolnosť, flexibilita
+    polozky:
+      - Hierarchia | každá vrstva má úlohu
+      - Modularita | dá sa rozširovať po blokoch
+      - Odolnosť | sieť je dostupná aj pri poruche
+      - Flexibilita | využíva všetky linky
+    hlas: Dobrý návrh stojí na štyroch princípoch. Hierarchia dá každej vrstve úlohu. / Modularita dovolí rásť po blokoch. / Odolnosť udrží sieť pri poruche. / A flexibilita rozdelí záťaž.
+  - typ: tok
+    nadpis: Ako zmenšiť dopad poruchy
+    bod: Doména poruchy má byť čo najmenšia
+    kroky:
+      - Záložné linky | medzi vrstvami
+      - STP | zabráni slučkám
+      - EtherChannel | viac liniek naraz
+      - Bloky budov | porucha ostane v jednej
+    hlas: Porucha nemá zasiahnuť všetkých. Pomôžu záložné linky. / Na druhej vrstve k nim patrí STP. / EtherChannel využije viac liniek naraz. / A keď má každá budova vlastný blok, výpadok v nej ostane.
+  - typ: porovnaj
+    nadpis: Aký switch kúpiť
+    bod: Pevný, modulárny alebo stohovateľný
+    stlpce:
+      - Čo je
+      - Kedy
+    riadky:
+      - Pevný | daný počet portov | malá sieť
+      - Modulárny | šasi s kartami | veľká sieť, ktorá rastie
+      - Stohovateľný | viac kusov ako jeden | chceš rásť postupne
+    hlas: Switche sú trojaké. / Pevný má daný počet portov. / Modulárny má šasi, do ktorého pridávaš karty. / Stohovateľné sa spoja káblom a spravujú ako jeden.
+  - typ: vypocet
+    nadpis: Forwarding rate
+    bod: Porty · rýchlosť portu
+    riadky:
+      - Počet portov | 48
+      - Rýchlosť portu | 1 Gb/s
+      - Switch musí zvládnuť | 48 Gb/s
+    hlas: Posledná vec pri výbere je výkon. Switch má štyridsaťosem portov. / Každý po jednom gigabite. / Pri plnej záťaži teda musí zvládnuť štyridsaťosem gigabitov za sekundu.
+otazka: Čo je collapsed core?
+odpoved: Dvojvrstvový model. Core a distribution sú zlúčené do jednej vrstvy, hodí sa pre menšie siete.

@@ -1,0 +1,52 @@
+nazov: SOC a práca v kyberbezpečnosti
+poznamka: 01 Predmety/Informačné a sieťové technológie/TČOZ/Kybernetická bezpečnosť – SOC a kariéra.md
+uvod: O tretej ráno príde výstraha. Kto ju prvý uvidí a čo s ňou spraví?
+sceny:
+  - typ: tok
+    nadpis: Cesta výstrahy
+    bod: Tier 1 overí, Tier 2 rieši, Tier 3 hľadá
+    kroky:
+      - Výstraha | príde do fronty
+      - Tier 1 | overí, či je skutočná
+      - Tier 2 | vyšetrí a napraví
+      - Tier 3 | loví skryté hrozby
+    hlas: Výstraha príde do fronty v bezpečnostnom centre, skrátene SOC. / Analytik prvej úrovne overí, či nejde o falošný poplach. / Druhá úroveň incident vyšetrí a napraví. / Tretia úroveň aktívne hľadá hrozby, ktoré nikto nenahlásil.
+  - typ: porovnaj
+    nadpis: SIEM a SOAR
+    bod: SIEM zbiera, SOAR koná sám
+    stlpce:
+      - SIEM
+      - SOAR
+    riadky:
+      - Čo robí | zbiera a triedi údaje | aj automaticky reaguje
+      - Podľa čoho | pravidlá a denníky | playbook
+    hlas: V centre bežia dva druhy systémov. / Síem zbiera denníky a hľadá v nich hrozby. SOAR ide ďalej a reaguje sám. / Postup má napísaný v príručke, v playbooku.
+  - typ: pojmy
+    nadpis: Ako sa meria SOC
+    bod: Zotrvanie, MTTD, MTTR, MTTC
+    polozky:
+      - Doba zotrvania | kým útočníka zistia
+      - MTTD | priemerný čas do detekcie
+      - MTTR | čas do odozvy a nápravy
+      - MTTC | čas do zadržania
+    hlas: Kvalitu ukazujú časy. Ako dlho bol útočník v sieti. / Ako rýchlo ho našli. / Za koľko zareagovali. / A kedy incident prestal robiť škody.
+  - typ: vypocet
+    nadpis: Päť deviatok
+    bod: 99,999 % = najviac 5,26 minúty ročne
+    riadky:
+      - Rok v minútach | 365,25 · 24 · 60 = 525 960
+      - Povolený výpadok | 0,001 %
+      - Spolu | 5,26 minúty
+    hlas: Sieť má byť dostupná, hovorí sa o piatich deviatkach. Rok má vyše päťstodvadsaťpäťtisíc minút. / Vypadnúť smie jedna tisícina percenta. / To je niečo vyše päť minút za celý rok.
+  - typ: tok
+    nadpis: Ako sa tam dostať
+    bod: Škola, Python a Linux, certifikát, stáž, Tier 1
+    kroky:
+      - Štúdium | informatika alebo elektrotechnika
+      - Zručnosti | Python a Linux
+      - Certifikát | CyberOps Associate, CySA+
+      - Stáž | môže prerásť do práce
+      - Tier 1 | aspoň 18 mesiacov
+    hlas: A ako sa k tejto práci dostať? Pomôže technická škola. / Nauč sa Python a Linux. / Sprav si certifikát. / Skús stáž. / A prvé miesto býva na prvej úrovni, kde sa ráta aspoň s rokom a pol.
+otazka: Prečo firma nezapne najprísnejšiu bezpečnosť, akú má?
+odpoved: Bezpečnosť nesmie brániť ľuďom v práci. Vždy je to kompromis medzi ochranou a dostupnosťou.

@@ -1,0 +1,49 @@
+nazov: Postupnosti
+poznamka: 01 Predmety/Matematika/Postupnosti.md
+uvod: Funkcia kreslí čiaru, postupnosť len bodky. Prečo?
+sceny:
+  - typ: porovnaj
+    nadpis: Funkcia a postupnosť
+    bod: Postupnosť berie len n = 1, 2, 3, …
+    stlpce:
+      - y = x + 4
+      - aₙ = n + 4
+    riadky:
+      - Dosádzaš | každé reálne číslo | prirodzené číslo
+      - Graf | súvislá priamka | samostatné body
+      - Príklad | y(1,5) = 5,5 | a₁ = 5, a₂ = 6
+    hlas: Predpis môže byť rovnaký, rozdiel je v tom, čo dosádzaš. / Do funkcie môžeš dať aj jeden a pol, do postupnosti iba prirodzené číslo. / Preto má funkcia súvislú priamku a postupnosť samostatné body. / Prvý člen je päť, druhý šesť. Nič medzi nimi nie je.
+  - typ: vypocet
+    nadpis: Členy z predpisu
+    bod: Za n dosaď poradie člena
+    riadky:
+      - Predpis | aₙ = 5 − 2n
+      - Prvý člen | 5 − 2 · 1 = 3
+      - Druhý člen | 5 − 2 · 2 = 1
+      - Člen s číslom 22 | 5 − 2 · 22 = −39
+    hlas: Predpis ti dá hociktorý člen hneď. / Prvý člen je päť mínus dva, teda tri. / Druhý je jeden. / A dvadsiaty druhý? Päť mínus štyridsaťštyri, teda mínus tridsaťdeväť. Ostatné členy počítať nemusíš.
+  - typ: porovnaj
+    nadpis: Ako sa správajú
+    bod: Mínus jedna na n strieda znamienko
+    stlpce:
+      - Prvé členy
+    riadky:
+      - aₙ = 2ⁿ | 2, 4, 8, 16
+      - aₙ = (−1)ⁿ + 10 | 9, 11, 9, 11
+      - aₙ = −4 | −4, −4, −4
+      - aₙ = 1/n | 1, 1/2, 1/3, 1/4
+    hlas: Pár predpisov sa oplatí poznať od pohľadu. / Dva na n sa stále zdvojnásobuje. / Mínus jedna na n strieda znamienko, preto členy preskakujú. / Keď v predpise n nie je, všetky členy sú rovnaké. / A jedna lomeno n sa zmenšuje k nule.
+  - typ: vypocet
+    nadpis: Rastie alebo klesá?
+    bod: Rozhodne znamienko aₙ₊₁ − aₙ
+    riadky:
+      - Predpis | aₙ = 1/n
+      - Nasledujúci člen | aₙ₊₁ = 1/(n + 1)
+      - Rozdiel | 1/(n + 1) − 1/n = −1/(n(n + 1))
+      - Záver | rozdiel < 0, klesajúca
+    hlas: Monotónnosť nestačí uhádnuť, treba ju dokázať. Vezmi jedna lomeno n. / Nasledujúci člen má v menovateli n plus jeden. / Odčítaj ich na spoločnom menovateli. V čitateli ostane mínus jedna. / Rozdiel je vždy záporný, takže postupnosť klesá.
+otazka: Ako dokážeš, že postupnosť aₙ = 4n − 1 rastie?
+odpoved: Vypočítam rozdiel aₙ₊₁ − aₙ. Vyjde 4, čo je viac ako nula pre každé n, preto je postupnosť rastúca.
+hlasy:
+  otazka: Ako dokážeš, že postupnosť štyri n mínus jeden rastie?
+  odpoved: Vypočítam rozdiel nasledujúceho a predchádzajúceho člena. Vyjdu štyri, čo je viac ako nula pre každé n, preto je postupnosť rastúca.

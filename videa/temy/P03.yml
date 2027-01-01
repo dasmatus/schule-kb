@@ -1,0 +1,54 @@
+nazov: Aritmetická postupnosť
+poznamka: 01 Predmety/Matematika/Aritmetická postupnosť – poznámky.md
+uvod: Sčítaj všetky čísla od jedna do sto. Zvládneš to za päť sekúnd?
+sceny:
+  - typ: pojmy
+    nadpis: Štyri vzorce
+    bod: Stále pripočítavaš d
+    polozky:
+      - Ďalší člen | aₙ₊₁ = aₙ + d
+      - n-tý člen | aₙ = a₁ + (n − 1) · d
+      - Skok medzi členmi | aₖ = aₙ + (k − n) · d
+      - Súčet | sₙ = n/2 · (a₁ + aₙ)
+    hlas: V aritmetickej postupnosti stále pripočítavaš to isté číslo, diferenciu. / Na entý člen ju pripočítaš n mínus jeden krát. / Medzi dvoma členmi skočíš o rozdiel ich poradí. / A súčet je polovica počtu krát prvý plus posledný.
+  - typ: vypocet
+    nadpis: Sto čísel naraz
+    bod: s₁₀₀ = 50 · 101
+    riadky:
+      - Údaje | a₁ = 1, d = 1, n = 100
+      - Posledný člen | a₁₀₀ = 100
+      - Dosadenie | s₁₀₀ = 100/2 · (1 + 100)
+      - Súčet | 50 · 101 = 5050
+    hlas: Späť k úlohe z úvodu. Prvý člen je jeden, diferencia jeden a členov je sto. / Posledný je sto. / Polovica počtu je päťdesiat, prvý plus posledný je stojeden. / Výsledok je päťtisíc päťdesiat.
+  - typ: vypocet
+    nadpis: Ktorý je to člen?
+    bod: Necelé n znamená, že tam nie je
+    riadky:
+      - Údaje | a₁ = 4, d = −5, aₙ = −121
+      - Dosadenie | −121 = 4 + (n − 1) · (−5)
+      - Úprava | n − 1 = 25
+      - Poradie | n = 26
+    hlas: Koľký v poradí je člen mínus stodvadsaťjeden? / Dosaď do vzorca pre entý člen. / Mínus stodvadsaťpäť deleno mínus päť je dvadsaťpäť. / Je to teda dvadsiaty šiesty člen. Keby n nevyšlo celé, to číslo v postupnosti nie je.
+  - typ: vypocet
+    nadpis: Sústava
+    bod: Všetko prepíš cez a₁ a d
+    riadky:
+      - Zadanie | a₂ + a₆ = 32, a₄ + a₅ = 36
+      - Cez a₁ a d | 2a₁ + 6d = 32, 2a₁ + 7d = 36
+      - Odčítanie | d = 4
+      - Dosadenie | a₁ = 4
+    hlas: Pri sústave prepíš každý člen pomocou prvého a diferencie. / Dostaneš dve rovnice s dvoma neznámymi. / Odčítaj ich a zostane diferencia štyri. / Po dosadení vyjde aj prvý člen štyri.
+  - typ: vypocet
+    nadpis: Trojuholník s AP
+    bod: Strany x − d, x, x + d
+    riadky:
+      - Pytagoras | (12 − d)² + 12² = (12 + d)²
+      - Úprava | 144 = 48d
+      - Diferencia | d = 3
+      - Strany | 9, 12, 15
+    hlas: Strany pravouhlého trojuholníka tvoria aritmetickú postupnosť a dlhšia odvesna má dvanásť. Použi Pytagorovu vetu. / Po úprave ostane stoštyridsaťštyri rovná sa štyridsaťosem d. / Diferencia je tri. / Strany sú deväť, dvanásť a pätnásť.
+otazka: Poznáš a₅ = 50 a a₁₁ = −10. Ako nájdeš d?
+odpoved: Medzi piatym a jedenástym členom je 6 skokov. Rozdiel −60 vydelím šiestimi, teda d = −10.
+hlasy:
+  otazka: Piaty člen je päťdesiat, jedenásty mínus desať. Ako nájdeš diferenciu?
+  odpoved: Medzi piatym a jedenástym členom je šesť skokov. Rozdiel mínus šesťdesiat vydelím šiestimi, teda diferencia je mínus desať.

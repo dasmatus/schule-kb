@@ -1,0 +1,62 @@
+nazov: Filozofia – úvod a antická filozofia
+poznamka: 01 Predmety/Občianska náuka/Filozofia – úvod a antická filozofia.md
+uvod: Z čoho je všetko? Prví filozofi povedali voda, vzduch a číslo. Kto mal najbližšie k dnešnej fyzike?
+sceny:
+  - typ: pojmy
+    nadpis: Čo je filozofia
+    bod: Láska k múdrosti
+    polozky:
+      - Filein + sofia | milovať + múdrosť
+      - Na začiatku | údiv a pochybnosť
+      - Pred ňou | mýtus, posvätný príbeh
+    hlas: Slovo filozofia je grécke a znamená lásku k múdrosti. / Človeka k nej priviedol údiv a pochybnosť. / Predtým svet vysvetľovali mýty, príbehy o bohoch a pôvode sveta.
+  - typ: porovnaj
+    nadpis: Filozofické disciplíny
+    bod: Bytie, poznanie, mravnosť, krása, hodnoty, myslenie
+    stlpce:
+      - Čo skúma
+    riadky:
+      - Ontológia | bytie
+      - Gnozeológia | poznanie
+      - Etika | mravné konanie
+      - Estetika | krásu
+      - Axiológia | hodnoty
+      - Logika | správne usudzovanie
+    hlas: Filozofia má šesť základných disciplín. / Ontológia skúma bytie. / Gnozeológia poznanie. / Etika mravné konanie, teda dobro a zlo. / Estetika krásu. / Axiológia hodnoty. / A logika pravidlá správneho usudzovania.
+  - typ: porovnaj
+    nadpis: Hľadanie pralátky
+    bod: Arché je prapôvod všetkého
+    stlpce:
+      - Z čoho je svet
+    riadky:
+      - Táles | voda
+      - Anaximandros | apeirón, neurčitá látka
+      - Anaximenes | vzduch
+      - Pytagoras | číslo
+      - Demokritos | atómy a prázdno
+    hlas: Prví Gréci hľadali arché, prapôvod všetkého. / Táles povedal voda. / Anaximandros neurčitá látka, apeirón. / Anaximenes vzduch. / Pytagoras videl podstatu v číslach. / A Demokritos v atómoch, ktoré sa pohybujú v prázdne.
+  - typ: pojmy
+    nadpis: Sokrates
+    bod: Viem, že nič neviem
+    polozky:
+      - Dialóg | pýta sa a necháva hľadať
+      - Maieutika | pomáha pravde na svet
+      - Daimonion | vnútorný hlas
+      - Trest smrti | obvinený z bezbožnosti
+    hlas: Sokrates nič nenapísal, poznáme ho od žiakov. Učil rozhovorom. / Otázkami pomáhal pravde na svet, podľa remesla svojej matky, pôrodnej babice. / K dobru ho viedol vnútorný hlas. / Obvinili ho z bezbožnosti a z kazenia mládeže a musel vypiť jed.
+  - typ: porovnaj
+    nadpis: Platón a Aristoteles
+    bod: Svet ideí, alebo veci samé
+    stlpce:
+      - Platón
+      - Aristoteles
+    riadky:
+      - Podstata vecí | vo svete ideí | vo veciach samých
+      - Základ poznania | rozum | zmysly
+      - Škola | Akadémia | Lykeion
+      - Dielo | Štát | Etika Nikomachova
+    hlas: Platón bol žiak Sokrata a Aristoteles žiak Platóna. / Platón hľadal podstatu vo svete ideí, Aristoteles priamo vo veciach. / Jeden veril rozumu, druhý začínal zmyslami. / Platón založil Akadémiu, Aristoteles Lykeion. / A od každého si pamätaj aspoň jedno dielo.
+otazka: Čo znamená panta rhei?
+odpoved: Všetko plynie. Herakleitos tým hovorí, že svet sa stále mení, preto nevstúpiš dvakrát do tej istej rieky.
+hlasy:
+  otazka: Čo znamená panta rei?

@@ -1,0 +1,50 @@
+nazov: Výrazové prostriedky
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Jazyk/Vyrazove prostriedky.md
+uvod: Živá mŕtvola, more svetiel, Peter pletie povraz. Pomenuješ všetky tri?
+sceny:
+  - typ: porovnaj
+    nadpis: Obrazné pomenovania
+    bod: Metafora, prirovnanie, personifikácia
+    stlpce:
+      - Čo robí
+      - Príklad
+    riadky:
+      - Metafora | podobnosť | more svetiel
+      - Prirovnanie | ako, sťa | biely ako sneh
+      - Personifikácia | vec koná ako človek | vietor spieval
+      - Epiteton | básnický prívlastok | zlaté slnko
+    hlas: Obrazné prostriedky menia význam. / Metafora pomenúva podľa podobnosti, more svetiel. / Prirovnanie má slovo ako. / Personifikácia dá veci ľudskú vlastnosť, vietor spieval. / A epiteton je básnický prívlastok, zlaté slnko.
+  - typ: porovnaj
+    nadpis: Zveličenie a protiklad
+    bod: Hyperbola, oxymoron, irónia, symbol
+    stlpce:
+      - Čo robí
+      - Príklad
+    riadky:
+      - Hyperbola | zveličí | čakal som večnosť
+      - Oxymoron | spojí protiklady | živá mŕtvola
+      - Irónia | myslí opak | no ty si šikovný
+      - Symbol | zastúpi niečo iné | holubica = mier
+    hlas: Ďalšie štyri pracujú s významom ostrejšie. / Hyperbola zveličí, čakal som večnosť. / Oxymoron spojí protiklady, napríklad živá mŕtvola. / Irónia hovorí opak toho, čo si myslí. / A symbol zastúpi niečo iné, holubica je mier.
+  - typ: porovnaj
+    nadpis: Zvuk a opakovanie
+    bod: Aliterácia hlásky, anafora slová
+    stlpce:
+      - Čo sa opakuje
+      - Príklad
+    riadky:
+      - Aliterácia | hláska | Peter pletie povraz
+      - Anafora | slovo na začiatku | Kde si? Kde spíš?
+    hlas: Opakovanie vytvára rytmus. / Pri aliterácii sa opakuje rovnaká hláska, Peter pletie povraz. / Pri anafore sa opakuje slovo na začiatku veršov alebo viet.
+  - typ: porovnaj
+    nadpis: Kontakt s čitateľom
+    bod: Otázka a oslovenie
+    stlpce:
+      - Príklad
+    riadky:
+      - Rečnícka otázka | Kto by to nepoznal?
+      - Apostrofa | Ó, vlasť moja!
+      - Litotes | Nemožno ťa neľúbiť.
+    hlas: Posledná skupina oslovuje. / Rečnícka otázka odpoveď nečaká. / Apostrofa oslovuje neprítomného alebo vec. / A litotes hovorí cez dvojitý zápor. Nemožno ťa neľúbiť znamená, že ťa ľúbim veľmi.
+otazka: Aký je rozdiel medzi metaforou a prirovnaním?
+odpoved: Prirovnanie porovnáva otvorene, má slovo ako alebo sťa. Metafora ho vynechá a pomenuje vec priamo iným slovom.

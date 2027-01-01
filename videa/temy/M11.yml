@@ -1,0 +1,49 @@
+poznamka: 01 Predmety/Prijímačky FIIT/M11 – Analytická geometria.md
+uvod: 'Najdrahšia úloha testu, desať bodov: kde priamka pretne kružnicu?'
+sceny:
+  - typ: pojmy
+    nadpis: Priamka a kružnica
+    bod: Normálový vektor je kolmý na smerový
+    polozky:
+      - Parametricky | x = a₁ + u₁t, y = a₂ + u₂t
+      - Všeobecne | ax + by + c = 0, normála (a, b)
+      - Kružnica | (x − m)² + (y − n)² = r²
+    hlas: Tri zápisy treba poznať. Priamku parametricky, cez bod a smerový vektor. / Priamku všeobecne, cez normálový vektor, ktorý je na smerový kolmý. / A kružnicu cez stred a polomer.
+  - typ: vypocet
+    nadpis: 'Krok 1: priamka cez A a B'
+    bod: A = [−2, 2], B = [2, 6]
+    riadky:
+      - Smerový vektor | (4, 4), skrátene (1, 1)
+      - Normálový vektor | (1, −1)
+      - Priamka | x − y + 4 = 0
+    hlas: Úloha za desať bodov má stred jeden tri a polomer dva. Začnem priamkou cez body A a B. / Smerový vektor je jeden jeden, normálový jeden mínus jeden. / Po dosadení bodu mám rovnicu priamky.
+  - typ: vypocet
+    nadpis: 'Krok 2: dosadím do kružnice'
+    bod: Priesečníky [1, 5] a [−1, 3]
+    riadky:
+      - y = x + 4 | (x − 1)² + (x + 1)² = 4
+      - Po úprave | x² = 1
+      - x = 1 | bod [1, 5]
+      - x = −1 | bod [−1, 3]
+    hlas: Z priamky vyjadrím ypsilon a dosadím do kružnice. / Ostane iks na druhú rovná sa jedna. / Prvý priesečník je jeden päť. / Druhý mínus jeden tri.
+  - typ: vypocet
+    nadpis: Stred zo všeobecného tvaru
+    bod: Doplň na štvorec
+    riadky:
+      - Zadanie | x² + y² − 4x − 2y − 20 = 0
+      - Na štvorce | (x − 2)² + (y − 1)² = 25
+      - Stred, polomer | S = [2, 1], r = 5
+    hlas: Opačným smerom ideš doplnením na štvorec. / Ku iks na druhú mínus štyri iks patrí štvorka, k ypsilonu jednotka. Obe pripočítam aj vpravo. / Stred je dva jeden a polomer päť.
+  - typ: pojmy
+    nadpis: Skontroluj skôr, než počítaš
+    bod: 'Priamka cez stred: tetiva = 2r'
+    polozky:
+      - Priamka cez stred | tetiva je priemer, 2r
+      - Dotyk oboch osí | |m| = |n| = r
+      - Bod na priamke | obe rovnice dajú to isté t
+    hlas: Dve skratky a jedna kontrola. Ak priamka ide cez stred, tetiva je priemer. / Ak sa kružnica dotýka oboch osí, súradnice stredu majú veľkosť polomeru. / A bod leží na priamke, len ak obe rovnice dajú to isté té.
+otazka: Ktoré kružnice sa dotýkajú oboch osí a prechádzajú bodom [6, −3]?
+odpoved: 'Dve: stred [3, −3] s polomerom 3 a stred [15, −15] s polomerom 15.'
+hlasy:
+  otazka: Ktoré kružnice sa dotýkajú oboch osí a prechádzajú bodom šesť, mínus tri?
+  odpoved: Sú dve. Jedna má stred tri, mínus tri a polomer tri. Druhá má stred pätnásť, mínus pätnásť a polomer pätnásť.

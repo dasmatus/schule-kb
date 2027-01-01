@@ -1,0 +1,60 @@
+nazov: Fantastická literatúra
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Literatúra/Literatúra IV – Fantastická literatúra.md
+uvod: Vymyslený svet, Veľký brat, ostrov plný detí. Prečo o nás hovoria viac než noviny?
+sceny:
+  - typ: porovnaj
+    nadpis: Utópia a antiutópia
+    bod: Vysnený štát, alebo štát bez slobody
+    stlpce:
+      - Utópia
+      - Antiutópia
+    riadky:
+      - Spoločnosť | dokonalá | totalitná
+      - Ľudia | rovní a šťastní | bez slobody a nádeje
+      - Načo | ideál | varovanie
+    hlas: Autor si môže vymyslieť celú krajinu. / Utópia ukazuje dokonalú spoločnosť, antiutópia totalitnú. / V jednej sú ľudia rovní a šťastní, v druhej nemajú slobodu. / Prvá je ideál, druhá varovanie.
+  - typ: porovnaj
+    nadpis: Žánre
+    bod: Sci-fi, fantasy, horor, kyberpunk
+    stlpce:
+      - Podľa čoho ho spoznáš
+    riadky:
+      - Sci-fi | veda a budúcnosť
+      - Fantasy | mágia, svet bez techniky
+      - Horor | vyvoláva strach
+      - Kyberpunk | počítače a korporácie
+    hlas: Fantastika má štyri hlavné žánre. / Sci-fi stavia na vede a budúcnosti. / Fantasy na mágii. / Horor chce vyvolať strach. / A kyberpunk ukazuje svet počítačov, ktorý ovládajú korporácie.
+  - typ: pojmy
+    nadpis: '1984'
+    bod: Strana prepisuje pravdu aj jazyk
+    polozky:
+      - Autor | George Orwell, 1949
+      - Winston Smith | prepisuje históriu
+      - Veľký brat | všetko sleduje
+      - Novoreč | menej slov, menej myšlienok
+    hlas: Román tisícdeväťstoosemdesiatštyri napísal George Orwell. / Winston Smith pracuje na Ministerstve pravdy a prepisuje minulosť. / Veľký brat všetkých sleduje. / A novoreč ruší slová, aby sa zakázané myšlienky nedali ani vysloviť. Winston sa vzbúri a zlomia ho.
+  - typ: porovnaj
+    nadpis: Boh múch
+    bod: Čo znamenajú symboly
+    stlpce:
+      - Význam
+    riadky:
+      - Lastúra | poriadok, právo hovoriť
+      - Okuliare | rozum a poznanie
+      - Ralph | demokracia
+      - Jack | moc cez strach
+      - Prasacia hlava | zlo v človeku
+    hlas: V románe Williama Goldinga stroskotajú chlapci na ostrove. / Kto drží lastúru, smie hovoriť. / Okuliare znamenajú rozum. / Ralph chce pravidlá a signálny oheň. / Jack získa moc strachom a lovom. / A hlava zabitého prasaťa je zlo, ktoré neprišlo zvonka.
+  - typ: pojmy
+    nadpis: Slovenskí autori
+    bod: Hvorecký a Klimáček varujú s iróniou
+    polozky:
+      - M. Hvorecký | Prvé víťazstvo hypermarketov
+      - Téma | reklama ovláda ľudí
+      - V. Klimáček | Pressburger Blut
+      - Téma hry | život pod stálou kontrolou
+    hlas: Aj Slováci používajú fantastiku ako kritiku. Michal Hvorecký píše o hypermarkete. / Reklama v ňom ovládne aj toho, kto ju vymyslel. / Viliam Klimáček si predstavuje Bratislavu budúcnosti. / Manželia v nej musia na príkaz blikať žiarovkami.
+otazka: Prečo bol román 1984 v totalitných režimoch zakázaný?
+odpoved: Ukazoval, ako režim kontroluje ľudí, prepisuje minulosť a obmedzuje jazyk. Čitatelia v ňom spoznávali vlastný štát.
+hlasy:
+  otazka: Prečo bol Orwellov román v totalitných režimoch zakázaný?

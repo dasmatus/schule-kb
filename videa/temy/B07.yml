@@ -1,0 +1,45 @@
+nazov: Literatúra v totalitných podmienkach
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Literatúra/Literatúra IV – Literatúra v totalitných podmienkach.md
+uvod: Štát ti povie, o čom smieš písať básne. Mlčať budeš, poslúchneš, alebo odídeš?
+sceny:
+  - typ: tok
+    nadpis: Po februári 1948
+    bod: Jediný smer, štát riadi všetko
+    kroky:
+      - Február 1948 | moc preberá strana
+      - Vydavateľstvá | súkromné zaniknú
+      - Zväz spisovateľov | dohľad
+      - Cenzúra | aj autocenzúra
+    hlas: Vo februári štyridsaťosem prevzala moc komunistická strana. / Súkromné vydavateľstvá a časopisy zanikli. / Autorov riadil zväz spisovateľov. / Texty kontrolovala cenzúra a mnohí sa zo strachu cenzurovali sami.
+  - typ: porovnaj
+    nadpis: Čo robili autori
+    bod: Mlčanie, prispôsobenie, exil
+    stlpce:
+      - Príklad
+    riadky:
+      - Odmlčal sa | Ján Smrek, písal do zásuvky
+      - Upravila dielo | Margita Figuli
+      - Prispôsobil sa | Rudolf Fabry
+      - Odišiel | Rudolf Dilong
+      - Bol odsúdený | Laco Novomeský
+    hlas: Každý to riešil inak. / Ján Smrek prestal vydávať a písal do zásuvky. / Margita Figuli pod tlakom prepísala Tri gaštanové kone. / Rudolf Fabry prijal nový smer. / Rudolf Dilong emigroval. / A Laca Novomeského odsúdili v politickom procese.
+  - typ: pojmy
+    nadpis: Socialistický realizmus
+    bod: Kladný hrdina, budovanie, oslava strany
+    polozky:
+      - Témy | priehrady, družstvá, trate
+      - Hrdina | bez chyby, za kolektív
+      - Jazyk | jednoduché symboly a klišé
+      - Funkcia | agitácia pred umením
+    hlas: Takto vyzerá povinný smer. Píše sa o stavbách a družstvách. / Hrdina je bez chyby a žije pre kolektív. / Jazyk je jednoduchý a plný klišé. / Dielo má presviedčať, umenie je až druhé. Schematizmus je presne toto.
+  - typ: dej
+    nadpis: Príbeh ozajstného človeka
+    bod: Boris Polevoj, hrdina bez nôh lieta
+    body:
+      - Zostrelenie | pilot padne za líniou
+      - Cesta späť | dostane sa k svojim
+      - Amputácia | príde o obe nohy
+      - Návrat | znova lieta a bojuje
+    hlas: Ukážkovým dielom je román Borisa Polevého. Pilota Meresieva zostrelia nad nepriateľským územím. / Zranený sa dostane späť. / Lekári mu amputujú nohy a príde kríza. / Vďaka vôli sa však naučí chodiť aj lietať a vráti sa do boja. Predlohou bol skutočný pilot.
+otazka: Čo je schematizmus?
+odpoved: 'Písanie podľa predpísanej schémy: kladní a záporní hrdinovia, budovateľské témy a jasný politický záver.'

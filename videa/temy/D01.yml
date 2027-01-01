@@ -1,0 +1,61 @@
+nazov: 'Nemčina: aby po nemecky'
+poznamka: 01 Predmety/Nemecký jazyk/Nemčina – doučovanie 24.4..md
+uvod: Slovenčina má na to jedno slovo, nemčina tri. Ako povieš aby?
+sceny:
+  - typ: porovnaj
+    nadpis: Tri spôsoby
+    bod: Želanie dass, účel damit alebo um … zu
+    stlpce:
+      - Kedy
+    riadky:
+      - dass | čo chcem, čo si želám
+      - damit | prečo to robím, rôzne osoby
+      - um … zu | prečo to robím, tá istá osoba
+    hlas: Najprv zisti, na čo sa pýtaš. / Keď na to, čo niekto chce, použi das. / Keď na účel, teda prečo to robí, použi damit. / A ak je v oboch vetách tá istá osoba, skráť to na um cu.
+  - typ: veta
+    nadpis: 'Želanie: dass'
+    bod: Po dass ide sloveso na koniec
+    slova:
+      - Ich will, | čo chcem?
+      - dass | aby
+      - sie | nová osoba
+      - arbeiten. | sloveso na koniec
+    pod: Chcem, aby oni pracovali.
+    hlas: Chcem, aby oni pracovali. Otázka znie, čo chcem. / Preto das. / Nasleduje nová osoba, oni. / A sloveso ide až na koniec. / Je to vedľajšia veta.
+  - typ: veta
+    nadpis: 'Účel: um … zu'
+    bod: Osobu vynechaj, sloveso daj do neurčitku
+    slova:
+      - Ich lerne, | prečo?
+      - um | aby
+      - die Prüfung | predmet
+      - zu bestehen. | zu + neurčitok
+    pod: Učím sa, aby som zvládol skúšku.
+    hlas: Učím sa, aby som zvládol skúšku. Otázka znie, prečo. / Osoba je stále ja, preto um. / Potom ide predmet. / A na koniec cu s neurčitkom. / Slovíčko ja už druhýkrát nepovieš.
+  - typ: porovnaj
+    nadpis: Podobné väzby
+    bod: Ohne a statt fungujú rovnako
+    stlpce:
+      - Význam
+    riadky:
+      - um … zu | aby
+      - ohne … zu | bez toho, aby
+      - statt … zu | namiesto toho, aby
+    hlas: Rovnako sa správajú ešte dve spojky. / Um cu znamená aby. / Óne cu znamená bez toho, aby. / A štat cu namiesto toho, aby. Vždy musí byť v oboch častiach tá istá osoba.
+  - typ: porovnaj
+    nadpis: Časové prídavné mená
+    bod: Der Tag, täglich
+    stlpce:
+      - Prídavné meno
+      - Po slovensky
+    riadky:
+      - der Tag | täglich | denný
+      - die Woche | wöchentlich | týždenný
+      - der Monat | monatlich | mesačný
+      - das Jahr | jährlich | ročný
+      - heute | heutig | dnešný
+    hlas: Z času sa dá spraviť prídavné meno, často príponou lich alebo ig. / Z dňa je denný. / Z týždňa týždenný. / Z mesiaca mesačný. / Z roka ročný. / A zo slova dnes vznikne dnešný.
+otazka: Kedy nemôžeš použiť um … zu?
+odpoved: Keď má každá veta inú osobu. Vtedy musí byť damit a osobu vysloviť treba.
+hlasy:
+  otazka: Kedy nemôžeš použiť um cu?

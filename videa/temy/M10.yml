@@ -1,0 +1,50 @@
+poznamka: 01 Predmety/Prijímačky FIIT/M10 – Kombinatorika a faktoriál.md
+uvod: Sedem červených a osem modrých guľôčok, šesť detí. Koľkými spôsobmi ich rozdelíš?
+sceny:
+  - typ: pojmy
+    nadpis: Rovnice s faktoriálom
+    bod: Väčší faktoriál rozpíš, menší skráť
+    polozky:
+      - '(n + 2)! : n! | (n + 2)(n + 1)'
+      - Podmienka | pod faktoriálom nezáporné celé číslo
+    hlas: Väčší faktoriál rozpíš, až kým sa menší nedá skrátiť. / Pod každým faktoriálom musí byť nezáporné celé číslo, to je podmienka.
+  - typ: vypocet
+    nadpis: Príklad z februára 2025
+    bod: Záporný koreň odpadá
+    riadky:
+      - Zadanie | (x+2)!/x! + (x+1)!/(x−1)! = 50
+      - Skrátim | (x + 2)(x + 1) + (x + 1)x = 50
+      - Kvadratická | x² + 2x − 24 = 0
+      - Výsledok | x = 4, koreň −6 odpadá
+    hlas: Vyriešme jednu z testu. / Po skrátení ostanú dva súčiny. / Z nich je kvadratická rovnica. / Korene sú štyri a mínus šesť. Záporný nevyhovuje podmienke.
+  - typ: vypocet
+    nadpis: Kombinácie druhej triedy
+    bod: Dvojíc z n prvkov je n(n − 1)/2
+    riadky:
+      - Vzorec | n(n − 1)/2 = 55
+      - Vynásobím 2 | n(n − 1) = 110
+      - Prvkov je | 11
+      - Číslo zväčšené o 2 | pôvodne 9
+    hlas: Kombinácie druhej triedy sú dvojice bez poradia. Má ich byť päťdesiatpäť. / Po vynásobení dvoma hľadám dve po sebe idúce čísla so súčinom stodesať. / Je to jedenásť. / Pozor, otázka býva na číslo pred zväčšením. Ak sme ho zväčšili o dva, pôvodne bolo deväť.
+  - typ: vypocet
+    nadpis: Rovnaké guľôčky medzi deti
+    bod: "n rovnakých medzi k ľudí: C(n + k − 1, k − 1)"
+    riadky:
+      - n predmetov, k detí | C(n + k − 1, k − 1)
+      - 7 červených, 6 detí | C(12, 5)
+      - 8 modrých, 6 detí | C(13, 5)
+      - Spolu | C(12, 5) · C(13, 5)
+    hlas: Rovnaké predmety rozdelíme kombináciami s opakovaním. / Červené vyjdú ako kombinácie piatej triedy z dvanástich. / Modré z trinástich. / Farby sú nezávislé, preto počty vynásobím.
+  - typ: pojmy
+    nadpis: Ktorý vzorec
+    bod: Záleží na poradí?
+    polozky:
+      - Variácie | vyberám a na poradí záleží
+      - Permutácie | zoradím všetky prvky, n!
+      - Kombinácie | vyberám a na poradí nezáleží
+    hlas: Vzorec vyber podľa poradia. Variácie, keď vyberáš a na poradí záleží. / Permutácie, keď zoraďuješ všetko. / Kombinácie, keď na poradí nezáleží.
+otazka: Koľko párnych štvorciferných čísel vznikne z číslic 1, 2, 3, 5, ak každú použiješ raz?
+odpoved: 6. Posledná musí byť 2 a zvyšné tri číslice sa dajú zoradiť 3! = 6 spôsobmi.
+hlasy:
+  otazka: Koľko párnych štvorciferných čísel vznikne z číslic jeden, dva, tri, päť, ak každú použiješ raz?
+  odpoved: Šesť. Posledná musí byť dvojka a zvyšné tri číslice sa dajú zoradiť šiestimi spôsobmi.

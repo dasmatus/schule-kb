@@ -1,0 +1,57 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA3 – ENSA/ENSA 07 – Koncepty WAN.md
+uvod: Pobočka v Košiciach, centrála v Bratislave. Komu patrí kábel medzi nimi?
+sceny:
+  - typ: porovnaj
+    nadpis: LAN a WAN
+    bod: WAN patrí poskytovateľovi
+    stlpce:
+      - LAN
+      - WAN
+    riadky:
+      - Rozsah | budova, kampus | mestá, kontinenty
+      - Vlastník | firma alebo domácnosť | poskytovateľ
+      - Platba | žiadna | pravidelná
+    hlas: Najprv rozdiel. / LAN je v jednej budove, WAN spája mestá. / LAN patrí tebe, WAN poskytovateľovi. / A za WAN sa platí.
+  - typ: strom
+    nadpis: Topológie WAN
+    bod: Mesh odolný a drahý, hub-and-spoke lacný
+    koren: Topológia
+    vetvy:
+      - Point-to-point | dve miesta
+      - Hub-and-spoke | centrála; pobočky cez ňu
+      - Dual-homed | pobočka; dve linky
+      - Full mesh | každý s každým
+    hlas: Pobočky sa dajú spojiť rôzne. / Dve miesta priamo. / Všetky cez centrálu, to je lacné. / S dvoma linkami kvôli zálohe. / Alebo každé s každým, to je najodolnejšie a najdrahšie.
+  - typ: tok
+    nadpis: Čo je medzi nimi
+    bod: DTE, DCE, sieť poskytovateľa
+    kroky:
+      - DTE | router zákazníka
+      - DCE | modem, dáva takt
+      - Demarcation point | tu končí tvoja zodpovednosť
+      - Local loop | posledná míľa
+      - CO | budova poskytovateľa
+    hlas: Cesta dát má vlastné názvy. DTE je router zákazníka. / DCE modem, ktorý dáva takt. / Demarkačný bod je hranica zodpovednosti. / Posledná míľa vedie k poskytovateľovi. / A tam je jeho ústredňa.
+  - typ: porovnaj
+    nadpis: Ako sa pripojiť
+    bod: Prenajatá linka stála, MPLS podľa štítkov
+    stlpce:
+      - Výhoda
+      - Nevýhoda
+    riadky:
+      - Prenajatá linka | stála kvalita | cena
+      - Metro Ethernet | ľahko sa pripojí k LAN | závisí od dostupnosti
+      - MPLS | prenesie rôzne protokoly | riadi poskytovateľ
+      - Internet a VPN | lacné | kvalita sa mení
+    hlas: Možností je viac. / Prenajatá linka má stálu kvalitu, ale je najdrahšia. / Metro Ethernet sa ľahko spojí so sieťou firmy. / MPLS smeruje podľa štítkov a prenesie rôzne protokoly. / A internet s VPN je lacný, lenže kvalita kolíše.
+  - typ: pojmy
+    nadpis: Širokopásmový internet
+    bod: DSL po telefónnom kábli, kábel po koaxiáli, FTTH optikou
+    polozky:
+      - DSL | telefónna linka, nezdieľaná po ústredňu
+      - Káblový | koaxiál, delíš sa so susedmi
+      - FTTH | optika až do domu
+      - Satelit | všade, s väčším oneskorením
+    hlas: Domáci internet ide štyrmi cestami. Po telefónnej linke. / Po koaxiáli, o ktorý sa delíš so susedmi. / Optikou až do domu. / Alebo satelitom, ten je všade, ale má väčšie oneskorenie.
+otazka: Čo je demarkačný bod?
+odpoved: Fyzická hranica zodpovednosti. Po jednej strane poruchu rieši zákazník, po druhej poskytovateľ.

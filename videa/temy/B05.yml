@@ -1,0 +1,47 @@
+nazov: Literatúra po roku 1945 – kontext
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Literatúra/Literatúra IV – Spoločenský a historický kontext.md
+uvod: Knihu napíšeš na stroji, cez kopirák, v desiatich kusoch. A môžeš za ňu prísť o prácu. Prečo by si to robil?
+sceny:
+  - typ: os
+    nadpis: Zlomy
+    bod: 1948, 1968 a 1989 menia pravidlá
+    body:
+      - 1945–48 | krátka sloboda
+      - 1949 | socialistický realizmus je povinný
+      - 60. roky | uvoľnenie
+      - 1968 | okupácia, normalizácia
+      - 1989 | pád režimu, sloboda tvorby
+    hlas: Po vojne mala slovenská literatúra pár rokov slobody. / Od roku tisícdeväťstoštyridsaťdeväť bol jediným povoleným smerom socialistický realizmus. / V šesťdesiatych rokoch prišlo uvoľnenie. / Ukončil ho vpád vojsk v auguste šesťdesiatosem. / Sloboda sa vrátila až v roku osemdesiatdeväť.
+  - typ: porovnaj
+    nadpis: Dva bloky
+    bod: Na Západe pluralita, na Východe zákazy
+    stlpce:
+      - Západ
+      - Východ
+    riadky:
+      - Podmienky | sloboda tvorby | cenzúra
+      - Literatúra | veľa smerov | oficiálna, exilová, tajná
+      - Téma | zmysel života, revolta | budovanie socializmu
+    hlas: Európa sa rozdelila a literatúra s ňou. / Na Západe mohli autori písať slobodne, na Východe rozhodovala cenzúra. / Tam bolo veľa smerov, tu literatúra oficiálna, exilová a tajná. / Jedni riešili zmysel života a revoltu, druhí mali písať o budovaní socializmu.
+  - typ: pojmy
+    nadpis: Ako obísť cenzúru
+    bod: Samizdat doma, tamizdat vonku
+    polozky:
+      - Samizdat | tajne prepísané a šírené doma
+      - Tamizdat | vytlačené v exile
+      - Disident | odporca režimu
+      - Exil | život a písanie v cudzine
+    hlas: Samizdat je dielo vydané tajne, často na písacom stroji. / Tamizdat vyšiel v zahraničí. / Disident je človek, ktorý s režimom nesúhlasí. / A exilová literatúra vznikala v cudzine, písal ju napríklad Ladislav Mňačko.
+  - typ: pojmy
+    nadpis: 'Príklad: Bratislava/nahlas'
+    bod: Samizdat z roku 1987 o meste a prírode
+    polozky:
+      - Kedy | október 1987
+      - Kto | zostavil ju Ján Budaj
+      - O čom | ovzdušie, pamiatky, ľudia na okraji
+      - Proti čomu | nečinnosť úradov
+    hlas: Najznámejší slovenský samizdat sa volá Bratislava nahlas. Vyšiel v októbri osemdesiatsedem. / Zostavil ho Ján Budaj. / Písal o zlom ovzduší, pamiatkach aj o ľuďoch na okraji spoločnosti. / A kritizoval úrady, ktoré nič nerobili.
+otazka: Aký je rozdiel medzi samizdatom a tamizdatom?
+odpoved: Samizdat vychádzal tajne doma, mimo oficiálnych vydavateľstiev. Tamizdat vydali profesionálne v zahraničí.
+hlasy:
+  otazka: Aký je rozdiel medzi samizdatom a tamizdatom?

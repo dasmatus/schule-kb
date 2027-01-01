@@ -1,0 +1,121 @@
+nazov: Meranie parametrov cievky osciloskopom
+poznamka: 01 Predmety/Elektrotechnické merania/Meranie parametrov cievky osciloskopom.md
+uvod: Na cievke je napísané tridsaťtri milihenry. Čo ak z merania vyjde trikrát toľko?
+sceny:
+  - typ: pojmy
+    nadpis: Čo má cievka v sebe
+    bod: Z = √(R² + X_L²)
+    polozky:
+      - Odpor R | odpor drôtu, stále rovnaký
+      - Reaktancia X_L | 2π · f · L, rastie s frekvenciou
+      - Impedancia Z | oboje spolu
+    hlas: Skutočná cievka má dve časti. Odpor drôtu sa s frekvenciou nemení. / Reaktancia rastie, čím rýchlejšie sa prúd strieda. / Spolu dávajú impedanciu. Sčítaš ich štvorce a odmocníš.
+  - typ: tok
+    nadpis: Postup
+    bod: Generátor, osciloskop, tabuľka
+    kroky:
+      - Zapojenie | generátor, cievka, rezistor
+      - Nastavenie | sínus, od 11 Hz
+      - Odčítanie | napätie, prúd, posun φ
+      - Ďalšia frekvencia | až do 2000 Hz
+    hlas: Cievku zapojíš s generátorom a rezistorom. / Nastavíš sínusový priebeh. / Z osciloskopu odčítaš napätie, prúd a fázový posun. / A opakuješ to od jedenástich hertzov po dvetisíc.
+  - typ: graf
+    nadpis: Impedancia rastie
+    bod: Z 91 Ω pri 11 Hz na 2209 Ω pri 2000 Hz
+    x: frekvencia
+    y: impedancia
+    krivky:
+      - meno: Namerané Z
+        body:
+          - - 0.5
+            - 4.0
+          - - 10.0
+            - 6.3
+          - - 20.0
+            - 9.0
+          - - 30.0
+            - 15.0
+          - - 40.0
+            - 21.0
+          - - 50.0
+            - 28.0
+          - - 60.0
+            - 37.0
+          - - 70.0
+            - 46.0
+          - - 80.0
+            - 53.0
+          - - 90.0
+            - 72.0
+          - - 100.0
+            - 98.0
+    znacky:
+      - x: 0.5
+        y: 4.0
+        text: 11 Hz, 91 Ω
+      - x: 50.0
+        y: 28.0
+        text: 1000 Hz, 635 Ω
+      - x: 100.0
+        y: 98.0
+        text: 2000 Hz, 2209 Ω
+    hlas: Takto vyzerá nameraná impedancia. / Pri jedenástich hertzoch je len deväťdesiatjeden ohmov, to je takmer čistý odpor. / Pri tisíc hertzoch už šesťsto tridsaťpäť. / A pri dvetisíc viac ako dvetisíc dvesto.
+  - typ: graf
+    nadpis: Fázový posun
+    bod: Posun sa blíži k 90 stupňom
+    x: frekvencia
+    y: posun φ
+    krivky:
+      - meno: Namerané φ
+        body:
+          - - 0.0
+            - 0.0
+          - - 5.0
+            - 9.0
+          - - 10.0
+            - 23.0
+          - - 15.0
+            - 36.0
+          - - 20.0
+            - 42.0
+          - - 25.0
+            - 52.0
+          - - 30.0
+            - 59.0
+          - - 35.0
+            - 61.0
+          - - 40.0
+            - 65.0
+          - - 45.0
+            - 72.0
+          - - 50.0
+            - 78.0
+          - - 60.0
+            - 82.0
+          - - 70.0
+            - 87.0
+          - - 80.0
+            - 90.0
+          - - 100.0
+            - 90.0
+    znacky:
+      - x: 20.0
+        y: 42.0
+        text: 400 Hz, 42°
+      - x: 80.0
+        y: 90.0
+        text: 1600 Hz, 90°
+    hlas: Prúd za napätím zaostáva čoraz viac. / Pri štyristo hertzoch o štyridsaťdva stupňov. / Od tisícšesťsto hertzov je to deväťdesiat a cievka sa správa ako takmer ideálna.
+  - typ: vypocet
+    nadpis: Indukčnosť pri 1000 Hz
+    bod: Výsledok vždy porovnaj so štítkom
+    riadky:
+      - Impedancia a odpor | Z = 635 Ω, R = 90 Ω
+      - Reaktancia | X_L = √(635² − 90²) ≈ 628 Ω
+      - Indukčnosť | L = 628/(2π · 1000) ≈ 0,1 H
+      - Štítok | 33 mH
+    hlas: Dopočítaj indukčnosť. Impedancia je šesťsto tridsaťpäť ohmov, odpor deväťdesiat. / Reaktancia vyjde asi šesťsto dvadsaťosem. / Vydelíš ju dva pí krát frekvencia a máš desatinu henry, teda sto milihenry. / Na štítku je tridsaťtri. Taký rozdiel tolerancia nevysvetlí, patrí do záveru protokolu.
+otazka: Prečo sa cievka pri nízkej frekvencii správa ako rezistor?
+odpoved: Reaktancia 2πfL je pri malej frekvencii takmer nulová. Ostane len odpor drôtu a prúd je vo fáze s napätím.
+hlasy:
+  odpoved: Reaktancia je pri malej frekvencii takmer nulová. Ostane len odpor drôtu a prúd je vo fáze s napätím.

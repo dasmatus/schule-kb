@@ -1,0 +1,74 @@
+nazov: Čo je ekonómia
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 01 – Čo je ekonómia/Zhrnutie – čo je ekonómia.md
+uvod: Máš voľný večer a dva plány. Koľko ťa stojí ten, ktorý si nevyberieš?
+sceny:
+  - typ: vztahy
+    nadpis: Prečo si vyberáme
+    bod: Zdrojov je málo, potreby nemajú koniec
+    uzly:
+      - Potreby | neobmedzené
+      - Zdroje | vzácne
+      - Voľba | treba sa rozhodnúť
+    hrany:
+      - Potreby > Voľba | chcem viac
+      - Zdroje > Voľba | nestačí na všetko
+    hlas: Ekonómia je veda o voľbe. / Naše potreby nemajú koniec. / Čas, peniaze aj suroviny sú však vzácne, a preto si musíme vybrať.
+  - typ: pojmy
+    nadpis: Cena voľby
+    bod: Ráta sa iba najlepšia alternatíva
+    polozky:
+      - Obetovaná príležitosť | najlepšia možnosť, ktorej sa vzdáš
+      - Vysoká škola | školné a ušlá mzda
+      - Utopené náklady | už sú preč, nerátaj ich
+    hlas: Každá voľba má cenu. Je to hodnota najlepšej možnosti, ktorej sa vzdáš. / Štúdium na vysokej nestojí len školné, ale aj mzdu, ktorú by si zatiaľ zarobil. / Čo už nevrátiš, napríklad lístok na nudný film, do rozhodnutia nerátaj.
+  - typ: graf
+    nadpis: Hranica možností
+    bod: Na krivke naplno, pod ňou rezerva
+    x: počítače, tis. kusov
+    y: obilie, tis. ton
+    krivky:
+      - meno: Hranica
+        body:
+          - - 0.0
+            - 100.0
+          - - 20.0
+            - 95.0
+          - - 40.0
+            - 85.0
+          - - 60.0
+            - 65.0
+          - - 80.0
+            - 0.0
+    znacky:
+      - x: 40.0
+        y: 85.0
+        text: efektívne
+      - x: 30.0
+        y: 45.0
+        text: nevyužité zdroje
+    hlas: Krajina vyrába počítače a obilie. Krivka ukazuje najviac, čo dokáže. Každých ďalších desaťtisíc počítačov stojí viac obilia. / Na krivke využíva všetko, čo má. / Pod ňou niečo leží bokom, napríklad ľudia bez práce.
+  - typ: porovnaj
+    nadpis: Výrobné faktory
+    bod: Renta, mzda, úrok, zisk
+    stlpce:
+      - Čo to je
+      - Odmena
+    riadky:
+      - Pôda | prírodné zdroje | renta
+      - Práca | schopnosti ľudí | mzda
+      - Kapitál | stroje a budovy | úrok
+      - Podnikanie | nápad a riziko | zisk
+    hlas: Na výrobu treba štyri faktory a každý má svoju odmenu. / Za pôdu sa platí renta. / Za prácu mzda. / Za kapitál, teda stroje a budovy, úrok. / A podnikateľ za riziko získa zisk.
+  - typ: os
+    nadpis: Kto to vymyslel
+    bod: Smith trh, Keynes štát, Friedman peniaze
+    body:
+      - 1776 | Smith, neviditeľná ruka
+      - 1817 | Ricardo, komparatívna výhoda
+      - 1867 | Marx, nadhodnota
+      - 1890 | Marshall, ponuka a dopyt
+      - 1936 | Keynes, výdavky štátu
+      - 1960–70 | Friedman, množstvo peňazí
+    hlas: Adam Smith tvrdil, že vlastný záujem ľudí prospeje všetkým. / Ricardo ukázal, prečo sa oplatí obchodovať. / Marx kritizoval kapitalistov za nadhodnotu. / Marshall nakreslil ponuku a dopyt. / Keynes chcel, aby štát v kríze míňal. / A Friedman povedal, že inflácia je vec množstva peňazí.
+otazka: Aký je rozdiel medzi ekonómiou a ekonomikou?
+odpoved: Ekonómia je veda. Ekonomika je skutočné hospodárstvo krajiny alebo podniku.

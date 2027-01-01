@@ -1,0 +1,46 @@
+nazov: Princípy prepínania
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M02 – Switching Concepts.md
+uvod: Switch dostane rámec pre adresu, ktorú nepozná. Čo s ním urobí?
+sceny:
+  - typ: tok
+    nadpis: Naučiť sa a preposlať
+    bod: Zdroj sa učí, podľa cieľa sa posiela
+    kroky:
+      - Príde rámec | ingress port
+      - Zdrojová MAC | zapíše ju s portom, časovač 5 min
+      - Cieľová MAC | hľadá ju v tabuľke
+      - Pozná ju | pošle jedným portom
+      - Nepozná ju | pošle všetkými okrem vstupného
+    hlas: Každý rámec prejde tou istou cestou. Príde na vstupný port. / Switch si zapíše zdrojovú adresu a port. / Potom hľadá cieľovú adresu. / Keď ju pozná, pošle rámec jedným portom. / Keď nie, pošle ho všetkými okrem vstupného.
+  - typ: porovnaj
+    nadpis: Dva spôsoby preposielania
+    bod: Store-and-forward kontroluje, cut-through je rýchly
+    stlpce:
+      - Store-and-forward
+      - Cut-through
+    riadky:
+      - Kedy pošle | po celom rámci | hneď po cieľovej MAC
+      - Kontrola chýb | áno, FCS | nie
+      - Použitie | hlavná metóda Cisco | najnižšia latencia
+    hlas: Switch môže posielať dvoma spôsobmi. / Prvý počká na celý rámec, druhý pošle hneď, ako prečíta cieľovú adresu. / Prvý chybné rámce zahodí, druhý ich môže poslať ďalej. / Na bežných sieťach sa používa prvý, pri najnižšej latencii druhý.
+  - typ: porovnaj
+    nadpis: Kolízna a broadcastová doména
+    bod: Broadcastovú doménu rozdelí router
+    stlpce:
+      - Kolízna
+      - Broadcastová
+    riadky:
+      - Kde vzniká | half duplex, hub | všetky prepojené switche
+      - Čo ju ukončí | full duplex | router alebo VLAN
+    hlas: Domény sú dve. / Kolízna vzniká len pri polovičnom duplexe, broadcastová zahŕňa všetky prepojené switche. / Kolízie odstráni plný duplex, broadcast zastaví router.
+  - typ: pojmy
+    nadpis: Prečo switch zvláda nápor
+    bod: Rýchle porty, buffery a hardvérové prepínanie
+    polozky:
+      - Rýchle porty | 1, 10 až 100 Gb/s
+      - ASIC | prepína hardvér, nie procesor
+      - Buffery | vyrovnajú rýchly vstup a pomalý výstup
+      - Hustota portov | prevádzka ostáva lokálna
+    hlas: Switche znižujú zahltenie štyrmi spôsobmi. Majú rýchle porty. / Prepínanie robí hardvér. / Buffery podržia rámce, keď je výstup pomalší. / A veľa portov udrží prevádzku na jednom mieste.
+otazka: Čo je unknown unicast?
+odpoved: Rámec pre jednu cieľovú MAC adresu, ktorá v tabuľke nie je. Switch ho pošle všetkými portmi okrem vstupného.

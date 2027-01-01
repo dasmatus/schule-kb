@@ -1,0 +1,56 @@
+nazov: Finančný trh
+poznamka: 01 Predmety/Ekonomika/Finančný trh.md
+uvod: Niekomu peniaze ležia, inému chýbajú. Kde sa títo dvaja stretnú?
+sceny:
+  - typ: vztahy
+    nadpis: Kto s kým obchoduje
+    bod: Trh presúva voľné peniaze
+    uzly:
+      - Sporiteľ | má navyše
+      - Finančný trh | sprostredkuje
+      - Dlžník | potrebuje
+    hrany:
+      - Sporiteľ > Finančný trh | ponuka
+      - Finančný trh > Dlžník | peniaze
+      - Dlžník > Sporiteľ | úrok, výnos
+    hlas: Na finančnom trhu sa stretáva ponuka voľných peňazí a dopyt po nich. / Ponúkajú ich tí, čo majú navyše. / Trh ich presunie k tým, čo ich potrebujú. / A dlžník za ne platí, napríklad úrokom.
+  - typ: pojmy
+    nadpis: Štyri funkcie
+    bod: Zhromaždiť, umiestniť, prerozdeliť, vybrať
+    polozky:
+      - Akumulačná | zhromaždí voľné peniaze
+      - Alokačná | umiestni ich tam, kde treba
+      - Prerozdeľovacia | presúva ich medzi ľuďmi a firmami
+      - Selektívna | dostane ich lepší projekt
+    hlas: Načo ten trh je? Najprv peniaze nazbiera. / Potom ich umiestni. / Prerozdelí ich medzi subjektmi. / A vyberá, lebo investori dajú prednosť výnosnejším projektom.
+  - typ: porovnaj
+    nadpis: Peňažný a kapitálový
+    bod: Hranicou je jeden rok
+    stlpce:
+      - Peňažný
+      - Kapitálový
+    riadky:
+      - Splatnosť | do 1 roka | nad 1 rok
+      - Cena | úrok | kurz
+      - Čo sa predáva | krátkodobé úvery | akcie a dlhopisy
+    hlas: Dva najdôležitejšie trhy oddeľuje čas. / Na peňažnom sa požičiava najviac na rok, na kapitálovom dlhšie. / Cenou na prvom je úrok, na druhom kurz. / Na jednom sú krátke úvery, na druhom akcie a dlhopisy.
+  - typ: porovnaj
+    nadpis: Primárny a sekundárny
+    bod: Nové cenné papiere, potom použité
+    stlpce:
+      - Kto predáva
+      - Kto dostane peniaze
+    riadky:
+      - Primárny | firma vydáva nové akcie | firma
+      - Sekundárny | majiteľ predáva ďalej | majiteľ
+    hlas: Kapitálový trh má dve časti. / Na primárnom firma predáva úplne nové cenné papiere a peniaze dostane ona. / Na sekundárnom si ich už predávajú investori medzi sebou.
+  - typ: pojmy
+    nadpis: Ostatné trhy
+    bod: Poistný, devízový, drahé kovy
+    polozky:
+      - Poistný trh | cenou je poistné
+      - Devízový trh | cenou je kurz meny
+      - Trh drahých kovov | trójska unca je 31,1035 g
+    hlas: Patria sem aj ďalšie trhy. Na poistnom platíš poistné a kryje ťa solidarita všetkých poistených. / Na devízovom sa vymieňajú meny za kurz. / A zlato sa váži na trójske unce. Jedna má asi tridsaťjeden gramov.
+otazka: Kde získa firma peniaze z novej akcie, na primárnom alebo na sekundárnom trhu?
+odpoved: Na primárnom. Na sekundárnom si už vydané akcie predávajú investori medzi sebou a firma z toho nič nedostane.
