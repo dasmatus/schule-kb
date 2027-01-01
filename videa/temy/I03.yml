@@ -1,0 +1,52 @@
+poznamka: 01 Predmety/Prijímačky FIIT/I03 – Číselné sústavy a kódovanie.md
+uvod: Ako z čísla 123 urobíš 7B? Stačí ti delenie so zvyškom.
+sceny:
+  - typ: vypocet
+    nadpis: 123 do šestnástkovej
+    bod: Deľ základom a zvyšky čítaj odspodu
+    riadky:
+      - '123 : 16 | 7, zvyšok 11'
+      - 11 v šestnástkovej | B
+      - '7 : 16 | 0, zvyšok 7'
+      - Zvyšky odspodu | 7B
+    hlas: Číslo delím základom sústavy. Stodvadsaťtri delené šestnástimi je sedem, zvyšok jedenásť. / Jedenásť sa v šestnástkovej píše ako B. / Sedem delené šestnástimi je nula, zvyšok sedem. / Zvyšky prečítam odspodu. Sedem B.
+  - typ: pojmy
+    nadpis: Rýchly prevod cez dvojkovú
+    bod: 4 bity = hexa číslica, 3 bity = osmičková číslica
+    polozky:
+      - Šestnástková | skupiny po štyroch bitoch sprava
+      - Osmičková | skupiny po troch bitoch sprava
+      - 111 1011 | 7 a B, teda 7B
+    hlas: Medzi dvojkovou a šestnástkovou netreba deliť. Bity rozdeľ sprava po štyroch. / Pri osmičkovej po troch. / Sedem bitov čísla stodvadsaťtri dá hneď sedem a B.
+  - typ: stlpce
+    nadpis: Koľko bitov treba
+    bod: Na n stavov treba najmenšie b, kde 2^b ≥ n
+    hodnoty:
+      - 4 bity | 16
+      - 5 bitov | 32
+      - 6 bitov | 64
+      - 7 bitov | 128
+    hlas: Každý bit zdvojnásobí počet stavov. Štyri bity dajú šestnásť. / Päť dá tridsaťdva, preto dvadsaťjeden stavov potrebuje päť bitov. / Šesť dá šesťdesiatštyri. / A sedem stodvadsaťosem. Toľko má základný kód ASCII.
+  - typ: vypocet
+    nadpis: XOR a posun
+    bod: XOR dá 1, keď sa bity líšia
+    riadky:
+      - 10 | 1010
+      - 12 | 1100
+      - 10 XOR 12 | 0110 = 6
+    hlas: Pri operácii XOR napíš čísla pod seba. Desať je jedna nula jedna nula. / Dvanásť je jedna jedna nula nula. / Jednotka vyjde tam, kde sa bity líšia, teda nula jedna jedna nula. To je šesť.
+  - typ: vypocet
+    nadpis: 'Pasca: delenie nulou'
+    bod: Najprv všetko do desiatkovej
+    riadky:
+      - 'Zadanie | 5E₁₆ : (10₂ · 1A₁₆ − 64₈)'
+      - 5E₁₆ | 94
+      - 10₂ · 1A₁₆ | 2 · 26 = 52
+      - 64₈ | 52
+      - '94 : 0 | nedefinované'
+    hlas: Tento chyták bol v teste v apríli dvetisícdvadsaťpäť. / Najprv všetko prevediem do desiatkovej. Prvé číslo je deväťdesiatštyri. / Súčin v zátvorke je päťdesiatdva. / A odčítam od neho tiež päťdesiatdva. / Nulou sa deliť nedá, správna odpoveď je nedefinované.
+otazka: Najmenej koľko bitov treba na adresovanie 8088 miest?
+odpoved: 13 bitov. Dvanásť nestačí, 2¹² = 4096, a 2¹³ = 8192 už áno.
+hlasy:
+  otazka: Najmenej koľko bitov treba na adresovanie osemtisíc osemdesiatich ôsmich miest?
+  odpoved: Trinásť. Dvanásť bitov dá len štyritisícdeväťdesiatšesť adries, trinásť ich dá osemtisícstodeväťdesiatdva.

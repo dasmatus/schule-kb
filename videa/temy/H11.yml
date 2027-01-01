@@ -1,0 +1,65 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/Pokročilý počítačový hardvér.md
+uvod: Počítač pri štarte trikrát pípne a obraz nikde. Čo ti tým hovorí?
+sceny:
+  - typ: tok
+    nadpis: Čo sa deje po zapnutí
+    bod: POST, nastavenia, disk, systém
+    kroky:
+      - POST | kontrola hardvéru
+      - BIOS alebo UEFI | nastavenia z CMOS
+      - Bootovací disk | kde je systém
+      - Operačný systém | preberie riadenie
+    hlas: Najprv beží kontrola hardvéru, volá sa POST. Ak niečo chýba, doska pípa. Význam kódu nájdeš v manuáli. / Firmvér načíta nastavenia z čipu CMOS. / Nájde disk, z ktorého má štartovať. / A spustí operačný systém.
+  - typ: pojmy
+    nadpis: Ochrana pri štarte
+    bod: TPM drží kľúče, Secure Boot overí systém
+    polozky:
+      - UEFI | novší BIOS, väčšie disky
+      - Secure Boot | iba dôveryhodný systém
+      - TPM | čip so šifrovacími kľúčmi
+      - Batéria CMOS | vybitá stratí čas aj nastavenia
+    hlas: Dnes má počítač namiesto BIOSu UEFI. / Secure Boot pustí iba systém, ktorému výrobca dôveruje. / Čip TPM drží kľúče, používa ho napríklad BitLocker. / A keď sa ti stále mení čas, býva to vybitá batéria na doske.
+  - typ: vypocet
+    nadpis: Ohm a výkon
+    bod: Napätie = prúd krát odpor, výkon = napätie krát prúd
+    riadky:
+      - Ohmov zákon | V = I · R
+      - Výkon | P = V · I
+      - Zdroj 12 V, prúd 5 A | P = 12 · 5 = 60 W
+    hlas: Na zdroj potrebuješ dva vzťahy. Napätie je prúd krát odpor. / Výkon je napätie krát prúd. / Päť ampérov pri dvanástich voltoch je teda šesťdesiat wattov.
+  - typ: porovnaj
+    nadpis: Kolísanie napájania
+    bod: Blackout nič, brownout málo, surge veľa
+    stlpce:
+      - Čo sa deje
+      - Pomôže
+    riadky:
+      - Blackout | prúd úplne vypadne | UPS
+      - Brownout | napätie klesne | UPS
+      - Spike | krátka špička | prepäťová ochrana
+      - Surge | prudký nárast | prepäťová ochrana
+    hlas: Prúd zo siete nie je vždy čistý. / Blackout je úplný výpadok. / Brownout pokles napätia. Pri oboch pomôže záložný zdroj s batériou. / Spike je krátka špička. / A surge prudký nárast, ten zachytí prepäťová ochrana.
+  - typ: porovnaj
+    nadpis: RAID
+    bod: 0 rýchlosť, 1 kópia, 5 a 6 parita
+    stlpce:
+      - Technika
+      - Zlyhanie disku
+    riadky:
+      - RAID 0 | pruhovanie | dáta sú preč
+      - RAID 1 | zrkadlenie | dáta má druhý disk
+      - RAID 5 | parita | prežije jeden
+      - RAID 6 | dvojitá parita | prežije dva
+    hlas: RAID spojí disky do jedného. / Nula delí dáta medzi ne, je rýchla, ale bez ochrany. / Jednotka drží kópiu. / Päťka má paritu a prežije stratu jedného disku. / Šestka aj dvoch.
+  - typ: porovnaj
+    nadpis: Procesor
+    bod: RISC jednoduché, CISC zložité inštrukcie
+    stlpce:
+      - Inštrukcie
+      - Príklad
+    riadky:
+      - RISC | málo, rýchle | ARM, PowerPC
+      - CISC | veľa, zložité | Intel x86
+    hlas: A ešte procesory. / RISC má málo inštrukcií a vykoná ich rýchlo, tak funguje ARM. / CISC ich má veľa a zložitejších, to je Intel x osemdesiatšesť.
+otazka: Je RAID záloha?
+odpoved: Nie. Chráni pred poruchou disku, nie pred omylom, ransomvérom alebo požiarom. Záloha musí byť na inom médiu.

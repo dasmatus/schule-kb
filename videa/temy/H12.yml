@@ -1,0 +1,50 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/Zostavenie PC.md
+uvod: Všetky diely sú kúpené a procesor nesedí do dosky. Čo si mal skontrolovať?
+sceny:
+  - typ: pojmy
+    nadpis: Čo musí sedieť
+    bod: Pätica, čipová sada, rozmer, zdroj
+    polozky:
+      - CPU a doska | pätica a čipová sada
+      - RAM a doska | typ a rýchlosť
+      - Doska a skriňa | rovnaký tvarový faktor
+      - Zdroj | výkon a konektory
+    hlas: Procesor musí pasovať do pätice a podporovať ho musí aj čipová sada. / Pamäť musí doska poznať. / Doska sa musí zmestiť do skrine. / A zdroj musí mať dosť výkonu a správne konektory.
+  - typ: vypocet
+    nadpis: Frekvencia procesora
+    bod: Takt CPU = FSB krát násobič
+    riadky:
+      - Zbernica FSB | 400 MHz
+      - Násobič | 8
+      - Procesor | 400 · 8 = 3200 MHz
+    hlas: Takt staršieho procesora vznikne z prednej zbernice. Tá beží na štyristo megahertzoch. / Násobič je osem. / Spolu tritisícdvesto megahertzov.
+  - typ: porovnaj
+    nadpis: Výber pamäte
+    bod: Do PC unbuffered, do servera buffered
+    stlpce:
+      - Unbuffered
+      - Buffered
+    riadky:
+      - Kde | stolné PC | servery
+      - Rýchlosť | vyššia | nižšia
+      - Kapacita | obmedzená | veľká
+    hlas: Pamäť je bez vyrovnávania a s ním. / Prvá je do bežného počítača, druhá do servera. / Tá bežná je rýchlejšia. / Serverová zasa zvládne väčšiu kapacitu. Moduly kupuj v pároch, aby fungovali dva kanály.
+  - typ: tok
+    nadpis: Prúdenie vzduchu
+    bod: Studený vpredu dnu, teplý vzadu von
+    kroky:
+      - Vpredu | studený vzduch dnu
+      - Chladič CPU | odoberie teplo
+      - Vzadu | teplý vzduch von
+    hlas: Ventilátory musia fúkať jedným smerom. Studený vzduch ide dnu. / Prejde cez chladič. / A teplý vyjde von. Opačne otočený ventilátor to pokazí.
+  - typ: pojmy
+    nadpis: Káble predného panela
+    bod: Pin 1 má šípku na kábli a plus na doske
+    polozky:
+      - Tlačidlo napájania | podržaním vypneš
+      - LED disku | bliká pri čítaní
+      - Pin 1 | šípka na kábli, + na doske
+      - USB | pozor, FireWire vyzerá rovnako
+    hlas: Nakoniec drobné káble. Tlačidlo napájania po piatich sekundách počítač vypne. / Kontrolka disku bliká pri práci. / Ak nesvieti, konektor je asi opačne. Prvý pin má šípku. / A USB nikdy nepripájaj do konektora FireWire, poškodí sa.
+otazka: Ako spoznáš, že disk čoskoro zlyhá?
+odpoved: Robí neobvyklé zvuky, objavujú sa chybové hlásenia, poškodené dáta a programy sa nenačítajú.

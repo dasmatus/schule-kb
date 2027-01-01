@@ -1,0 +1,46 @@
+nazov: Zmeny pohľadu na realitu
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Literatúra/Literatúra IV – Zmeny pohľadu na realitu.md
+uvod: Peklo bez ohňa a bez čerta. Len izba a dvaja ďalší ľudia. Prečo je to horšie?
+sceny:
+  - typ: pojmy
+    nadpis: Existencializmus
+    bod: Najprv existuješ, potom sa činmi tvoríš
+    polozky:
+      - Existencia | človek sa vytvára skutkami
+      - Sloboda | každá voľba je tvoja
+      - Zodpovednosť | za seba aj za svet
+      - Hraničná situácia | blízkosť smrti
+    hlas: Existencializmus hovorí, že človek najprv iba je a tvorí sa až svojimi činmi. / Je slobodný, aj keď nechce. / Preto je za všetko zodpovedný. / Naplno to pocíti v hraničnej situácii, keď ide o život.
+  - typ: citat
+    nadpis: S vylúčením verejnosti
+    bod: Mučia sa pohľadom a názorom
+    text: Peklo sú tí druhí.
+    autor: 'Jean-Paul Sartre: S vylúčením verejnosti'
+    vyznam: Tri postavy v jednej izbe potrebujú, aby ich ostatní potvrdili.
+    hlas: Peklo sú tí druhí. / Napísal to Sartre v dráme S vylúčením verejnosti. / Traja mŕtvi sú zavretí v salóne bez zrkadiel. Nikto ich nemučí, stačia si navzájom.
+  - typ: porovnaj
+    nadpis: Hraničná situácia
+    bod: Múr, Vtáčí spev, Kým kohút nezaspieva
+    stlpce:
+      - Autor
+      - Situácia
+    riadky:
+      - Múr | J.-P. Sartre | noc pred popravou
+      - Vtáčí spev | L. Lahola | advokát musí spievať na strome
+      - Kým kohút nezaspieva | I. Bukovčan | desať rukojemníkov, jeden zomrie
+    hlas: Tri diela stavajú človeka pred smrť alebo poníženie. / V Múre čakajú odsúdení na popravu. / V novele Vtáčí spev nútia vojaci židovského advokáta vyliezť na strom a spievať ako vták. / U Bukovčana majú rukojemníci sami vybrať, kto z nich zomrie.
+  - typ: porovnaj
+    nadpis: Nový román
+    bod: Rozprávač je oko kamery
+    stlpce:
+      - Tradičný román
+      - Nový román
+    riadky:
+      - Dej | súvislý | takmer chýba
+      - Postavy | majú psychológiu | často bez mena
+      - Rozprávač | vie všetko | iba zaznamenáva
+    hlas: Nový román vznikol vo Francúzsku v päťdesiatych rokoch. / Súvislý dej v ňom nenájdeš. / Postavy často nemajú ani meno. / Rozprávač nič nevysvetľuje, iba zaznamenáva ako kamera. Príkladom je Žiarlivosť od Robbe Grilleta.
+otazka: Ako súvisí názov Žiarlivosť s obsahom?
+odpoved: Francúzske slovo jalousie znamená žiarlivosť aj žalúzie. Rozprávač cez žalúzie pozoruje ženu a jej možného milenca.
+hlasy:
+  odpoved: Francúzske slovo žaluzí znamená žiarlivosť aj žalúzie. Rozprávač cez žalúzie pozoruje ženu a jej možného milenca.

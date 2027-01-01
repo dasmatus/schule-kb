@@ -1,0 +1,55 @@
+nazov: Princípy smerovania
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M14 – Routing Concepts.md
+uvod: Tri trasy sedia na tú istú adresu. Ktorú si router vyberie?
+sceny:
+  - typ: vypocet
+    nadpis: Longest match
+    bod: Vyhráva najdlhší prefix
+    riadky:
+      - Cieľ | 172.16.0.10
+      - 172.16.0.0/12 | sedí 12 bitov
+      - 172.16.0.0/18 | sedí 18 bitov
+      - 172.16.0.0/26 | sedí 26 bitov, vyhráva
+    hlas: Router porovná cieľovú adresu so všetkými trasami. / Prvá sa zhoduje v dvanástich bitoch. / Druhá v osemnástich. / Tretia v dvadsiatich šiestich. Vyhráva najdlhšia zhoda.
+  - typ: tok
+    nadpis: Čo sa deje s paketom
+    bod: IP ostáva, rámec je na každom skoku nový
+    kroky:
+      - Rozbaľ rámec | zisti cieľovú IP
+      - Hľadaj trasu | najdlhšia zhoda
+      - Našiel | nový rámec, výstupné rozhranie
+      - Nenašiel | paket zahodí
+    hlas: Router rozbalí rámec a pozrie sa na cieľovú adresu. / Nájde najlepšiu trasu. / Zabalí paket do nového rámca a pošle ho. / Ak nemá ani predvolenú trasu, paket zahodí.
+  - typ: veta
+    nadpis: Záznam v tabuľke
+    bod: V zátvorke je AD a metrika
+    slova:
+      - O | naučil ho OSPF
+      - 10.0.4.0/24 | cieľová sieť
+      - '[110/50] | AD a metrika'
+      - via 10.0.3.2 | ďalší router
+      - Serial0/1/1 | výstupné rozhranie
+    hlas: Prečítajme jeden záznam. Písmeno hovorí, kto trasu dodal. Tu OSPF. / Nasleduje cieľová sieť. / V zátvorke je administratívna vzdialenosť a metrika. / Potom adresa ďalšieho routera. / A výstupné rozhranie.
+  - typ: stlpce
+    nadpis: Administratívna vzdialenosť
+    bod: Nižšia = dôveryhodnejšia
+    hodnoty:
+      - Pripojená | 0
+      - Statická | 1
+      - EIGRP | 90
+      - OSPF | 110
+      - RIP | 120
+    hlas: Keď tú istú sieť ponúka viac zdrojov, rozhodne dôveryhodnosť. Pripojená sieť má nulu. / Statická trasa jeden. / EIGRP deväťdesiat. / OSPF stodesať. / A RIP stodvadsať.
+  - typ: porovnaj
+    nadpis: Statické a dynamické
+    bod: Statické pre malé siete, dynamické pre veľké
+    stlpce:
+      - Statické
+      - Dynamické
+    riadky:
+      - Zmena siete | zasiahne správca | prispôsobí sa samo
+      - Škálovanie | malé siete | aj veľké
+      - Zaťaženie | žiadne | procesor, pamäť, linka
+    hlas: Trasy zadáš ručne alebo ich routery nájdu samy. / Pri zmene musíš statické upraviť. / Dynamické sa hodia pre väčšie siete. / Stoja však výkon a kapacitu linky.
+otazka: Aký je rozdiel medzi administratívnou vzdialenosťou a metrikou?
+odpoved: Administratívna vzdialenosť vyberá medzi rôznymi zdrojmi trás. Metrika vyberá medzi cestami toho istého protokolu.

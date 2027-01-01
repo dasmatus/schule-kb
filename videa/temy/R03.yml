@@ -1,0 +1,87 @@
+nazov: Kapacitná reaktancia kondenzátora
+poznamka: 01 Predmety/Elektrotechnické merania/Protokol č. 6.md
+uvod: Jednosmerný prúd cez kondenzátor neprejde. Striedavý áno, a čím rýchlejší, tým ľahšie. Prečo?
+sceny:
+  - typ: pojmy
+    nadpis: Čo meriame
+    bod: Xc = 1/(2π · f · C)
+    polozky:
+      - Reaktancia Xc | odpor voči striedavému prúdu
+      - Frekvencia f | keď rastie, Xc klesá
+      - Kapacita C | vlastnosť súčiastky, nemení sa
+    hlas: Kondenzátor bráni striedavému prúdu reaktanciou. / Čím vyššia frekvencia, tým je menšia. / Kapacita sa pritom nemení, patrí k súčiastke.
+  - typ: tok
+    nadpis: Zapojenie a postup
+    bod: Napätie stále, frekvencia rastie
+    kroky:
+      - Ampérmeter | do série
+      - Voltmeter | paralelne ku kondenzátoru
+      - Zdroj | stále 6,94 V
+      - Frekvencia | od 50 do 400 Hz po 50
+    hlas: Ampérmeter zapoj do série. / Voltmeter paralelne ku kondenzátoru. / Napätie drž na necelých siedmich voltoch. / A frekvenciu zvyšuj po päťdesiatich hertzoch až na štyristo.
+  - typ: graf
+    nadpis: Reaktancia klesá
+    bod: Dvojnásobná frekvencia, polovičná reaktancia
+    x: frekvencia
+    y: reaktancia
+    krivky:
+      - meno: Teória pre 0,1 µF
+        body:
+          - - 12.5
+            - 95.5
+          - - 25.0
+            - 47.7
+          - - 37.5
+            - 31.8
+          - - 50.0
+            - 23.9
+          - - 62.5
+            - 19.1
+          - - 75.0
+            - 15.9
+          - - 87.5
+            - 13.6
+          - - 100.0
+            - 11.9
+        ciarkovane: true
+      - meno: Namerané
+        body:
+          - - 12.5
+            - 80.0
+          - - 25.0
+            - 39.0
+          - - 37.5
+            - 26.0
+          - - 50.0
+            - 19.5
+          - - 62.5
+            - 15.7
+          - - 75.0
+            - 13.0
+          - - 87.5
+            - 11.0
+          - - 100.0
+            - 9.7
+    znacky:
+      - x: 12.5
+        y: 80.0
+        text: 50 Hz, 26,7 kΩ
+    hlas: Čiarkovaná krivka je teória pre desatinu mikrofaradu. / Namerané hodnoty majú rovnaký tvar, no ležia nižšie. / Pri päťdesiatich hertzoch to bolo takmer dvadsaťsedem kiloohmov. Pri stovke už len trinásť.
+  - typ: vypocet
+    nadpis: Výpočet pri 50 Hz
+    bod: Miliampéry preveď na ampéry
+    riadky:
+      - Namerané | U = 6,94 V, I = 0,26 mA
+      - 'Reaktancia | 6,94 : 0,00026 = 26 692 Ω'
+      - Kapacita | 1/(2π · 50 · 26 692) = 0,119 µF
+    hlas: Pri päťdesiatich hertzoch tiekla štvrtina miliampéra. / Napätie vydeľ prúdom v ampéroch a máš reaktanciu. / Z nej vypočítaš kapacitu. Je to nula celá stodevätnásť mikrofaradu.
+  - typ: vypocet
+    nadpis: Záver
+    bod: Odchýlka 21,9 % od štítku
+    riadky:
+      - Štítok | 0,1 µF
+      - Priemer z merania | 0,1219 µF
+      - 'Odchýlka | 0,0219 : 0,1 = 21,9 %'
+    hlas: Na štítku je desatina mikrofaradu. / Priemer ôsmich meraní vyšiel vyšší. / Odchýlka je takmer dvadsaťdva percent. Môže za ňu tolerancia súčiastky, presnosť prístrojov a kapacita vodičov.
+otazka: Prečo prúd s frekvenciou rastie, keď napätie držíš rovnaké?
+odpoved: Reaktancia s frekvenciou klesá. Prúd je napätie delené reaktanciou, preto pri dvojnásobnej frekvencii tečie dvojnásobný.

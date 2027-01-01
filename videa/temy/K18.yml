@@ -1,0 +1,59 @@
+nazov: Odbytové činnosti podniku
+poznamka: 01 Predmety/Ekonomika/Odbytové činnosti podniku.md
+uvod: Vyrobiť vec je polovica práce. Čo ak ju nikto nekúpi?
+sceny:
+  - typ: pojmy
+    nadpis: Štyri P
+    bod: Výrobok, cena, miesto, propagácia
+    polozky:
+      - Product | čo predávaš
+      - Price | za koľko
+      - Place | kde a ako sa k tomu dostanú
+      - Promotion | ako sa to dozvedia
+    hlas: Nástroje odbytu sa volajú marketingový mix, teda štyri pé. Prvé je výrobok. / Druhé je cena. / Tretie je miesto a cesta k zákazníkovi. / A štvrté je propagácia.
+  - typ: porovnaj
+    nadpis: Prístup k zákazníkovi
+    bod: Od lacnej výroby po záujem spoločnosti
+    stlpce:
+      - Čo si firma myslí
+    riadky:
+      - Výrobný | ľudia chcú nízku cenu
+      - Výrobkový | ľudia chcú kvalitu
+      - Predajný | vyrobím a potom presvedčím
+      - Marketingový | zistím a potom vyrobím
+      - Spoločenský | myslím aj na prírodu
+    hlas: Firma sa môže na zákazníka pozerať piatimi spôsobmi. / Pri výrobnom stavia na nízkej cene. / Pri výrobkovom na kvalite. / Pri predajnom najprv vyrobí a potom presviedča. / Pri marketingovom najprv zisťuje, čo ľudia chcú. / A pri spoločenskom ráta aj s dopadom na prírodu a spoločnosť.
+  - typ: porovnaj
+    nadpis: Prieskum trhu
+    bod: Analýza = stav, sledovanie = vývoj
+    stlpce:
+      - Ako to funguje
+    riadky:
+      - Analýza | stav k jednému dňu
+      - Sledovanie | vývoj v čase
+      - Primárny | nové údaje z terénu
+      - Sekundárny | údaje, ktoré už existujú
+    hlas: Čo zákazník chce, povie prieskum trhu. / Analýza ukáže stav v jednom okamihu. / Sledovanie zachytí vývoj. / Primárny prieskum zbiera nové údaje, napríklad dotazníkom. / Sekundárny číta to, čo už niekto zistil.
+  - typ: porovnaj
+    nadpis: Štyri stratégie
+    bod: Starý alebo nový výrobok, starý alebo nový trh
+    stlpce:
+      - Starý trh
+      - Nový trh
+    riadky:
+      - Starý výrobok | využitie trhu | rozšírenie trhu
+      - Nový výrobok | diferenciácia | diverzifikácia
+    hlas: Stratégia vznikne z dvoch otázok. Aký výrobok a na aký trh? / So starým výrobkom buď posilníš na starom trhu, alebo ideš na nový, napríklad do Česka. / S novým výrobkom oslovíš doterajších zákazníkov, alebo skúsiš oboje nové.
+  - typ: porovnaj
+    nadpis: Ako sa firma ozve
+    bod: Reklama, podpora, osobne, verejnosť
+    stlpce:
+      - Príklad
+    riadky:
+      - Reklama | spot, plagát, inzerát
+      - Podpora predaja | zľava, súťaž
+      - Osobný predaj | rozhovor so zákazníkom
+      - Práca s verejnosťou | dobré meno firmy
+    hlas: Komunikácia má štyri formy. / Reklama zasiahne veľa ľudí, ale je neosobná. / Podpora predaja láka zľavou. / Osobný predaj presviedča rozhovorom. / A práca s verejnosťou buduje dobré meno.
+otazka: Ktorá stratégia je najriskantnejšia?
+odpoved: Diverzifikácia, teda nový výrobok na novom trhu. Platíš vývoj aj hľadanie nových ciest predaja, preto ju volia najmä silné podniky.

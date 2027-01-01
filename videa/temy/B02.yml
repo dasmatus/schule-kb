@@ -1,0 +1,47 @@
+nazov: Drak sa vracia – rozbor diela
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Literatúra/Drak sa vracia – rozbor diela.md
+uvod: Dedina má vinníka skôr, než sa niečo stane. Čo urobíš, keď si to ty?
+sceny:
+  - typ: pojmy
+    nadpis: Základ
+    bod: 'Naturizmus: človek spätý s prírodou'
+    polozky:
+      - Autor | Dobroslav Chrobák
+      - Smer | naturizmus
+      - Príroda | Drak ju rešpektuje
+      - Rituály | jánske ohne očisťujú
+    hlas: Novelu napísal Dobroslav Chrobák. / Patrí k naturizmu, kde je človek spätý s prírodou a mýtom. / Drak prírodu rešpektuje, neničí ani hniezda. / A ľudové zvyky, napríklad skok cez jánsky oheň, znamenajú očistu a nový začiatok.
+  - typ: vztahy
+    nadpis: Trojuholník
+    bod: Eva medzi vášňou a istotou
+    uzly:
+      - Drak | samotár
+      - Eva | rozhoduje sa
+      - Šimon | jej manžel
+    hrany:
+      - Eva > Drak | stará láska
+      - Šimon > Eva | úprimne miluje
+      - Drak > Šimon | súperi
+    hlas: V strede stojí Eva. / Kedysi milovala Draka, samotára, ktorého vychoval hrnčiar. / Zostala však sama a tehotná a vydala sa za Šimona, ktorý ju miluje. / Drak a Šimon sú preto súperi.
+  - typ: dej
+    nadpis: Dej
+    bod: Odchod, návrat, obvinenie, skúška, obrat
+    body:
+      - Odchod | Drak zmizne, Eva ostane sama
+      - Návrat | príde po rokoch
+      - Obvinenie | dedina ho viní zo zlého
+      - Skúška | zachrániť stádo pred ohňom
+      - Obrat | Eva čakala Šimona
+    hlas: Drak odíde a Eva ostane sama. / Po rokoch sa vráti. / Dedina ho obviní zo všetkého zlého. / Drak so Šimonom majú priviesť stádo z horiacich lesov. / A keď sa vracajú, Eva pochopí, že nečakala Draka, ale Šimona.
+  - typ: porovnaj
+    nadpis: Tri konflikty
+    bod: Medzi ľuďmi, s dedinou, v sebe
+    stlpce:
+      - Kto proti komu
+    riadky:
+      - Interpersonálny | Šimon a Drak
+      - Sociálny | Drak a dedina
+      - Intrapersonálny | Eva sama v sebe
+    hlas: Na tomto diele sa dajú ukázať tri druhy konfliktu. / Medzi dvoma ľuďmi stoja Šimon a Drak. / So spoločnosťou zápasí Drak, lebo dedina má predsudky. / A Eva zápasí sama so sebou.
+otazka: V čom je pointa rámcovej kompozície?
+odpoved: Príbeh rozpráva stará mama vnučke. Až na konci zistíme, že tá stará mama je Eva.

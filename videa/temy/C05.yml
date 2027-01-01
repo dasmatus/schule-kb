@@ -1,0 +1,50 @@
+nazov: Protokol STP
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M05 – STP Concepts.md
+uvod: Záložný kábel medzi switchmi a o pár sekúnd sieť stojí. Čo ju zahltilo?
+sceny:
+  - typ: pojmy
+    nadpis: Prečo slučka zabíja
+    bod: Ethernetový rámec nemá TTL, krúži donekonečna
+    polozky:
+      - Broadcast storm | broadcasty krúžia a množia sa
+      - MAC tabuľka | adresa skáče medzi portmi
+      - STP | jednu cestu zablokuje, pri výpadku ju zapne
+    hlas: Ethernetový rámec nemá počítadlo skokov, v slučke krúži donekonečna. Vznikne broadcastová búrka. / Tabuľka adries sa stále prepisuje. / Protokol STP preto jednu cestu logicky zablokuje a pri výpadku ju zapne.
+  - typ: tok
+    nadpis: Štyri kroky
+    bod: Root bridge, root porty, designated, ostatné blokovať
+    kroky:
+      - Root bridge | najnižšie BID
+      - Root port | najlacnejšia cesta k rootu
+      - Designated port | jeden na každý segment
+      - Alternate | zvyšok sa zablokuje
+    hlas: Strom bez slučiek vznikne v štyroch krokoch. Zvolí sa koreňový switch, ten s najnižším identifikátorom. / Každý ďalší si vyberie najlacnejšiu cestu k nemu. / Na každom segmente ostane jeden určený port. / A ostatné porty sa zablokujú.
+  - typ: vypocet
+    nadpis: Kto bude root?
+    bod: Priorita + číslo VLAN, pri zhode nižšia MAC
+    riadky:
+      - Predvolená priorita | 32768
+      - VLAN 1 | + 1
+      - Uvidíš | 32769
+      - Chcem root | 24576 alebo menej, násobok 4096
+    hlas: Identifikátor sa skladá z priority, čísla VLAN a adresy MAC. Predvolená priorita je tridsaťdvatisíc sedemsto šesťdesiatosem. / Pripočíta sa číslo VLAN. / Preto pri prvej VLAN vidíš číslo o jednu väčšie. / Kto má byť koreňom, tomu prioritu zníž. Mení sa po násobkoch štyritisíc deväťdesiatich šiestich.
+  - typ: stlpce
+    nadpis: Cena portu v STP
+    bod: Rýchlejšia linka je lacnejšia
+    hodnoty:
+      - 10 Gb/s | 2
+      - 1 Gb/s | 4
+      - 100 Mb/s | 19
+      - 10 Mb/s | 100
+    hlas: Cena závisí od rýchlosti. Desať gigabitov stojí dva. / Gigabit štyri. / Sto megabitov devätnásť. / Desať megabitov sto. Ceny sa po ceste ku koreňu sčítajú.
+  - typ: tok
+    nadpis: Od blokovania k prevádzke
+    bod: Spolu 30 až 50 sekúnd
+    kroky:
+      - Blocking | iba počúva BPDU
+      - Listening | 15 s, hľadá slučku
+      - Learning | 15 s, učí sa MAC
+      - Forwarding | posiela dáta
+    hlas: Port neprejde do prevádzky hneď. Najprv je blokovaný. / Pätnásť sekúnd počúva. / Pätnásť sekúnd sa učí adresy. / Až potom posiela dáta. Port s funkciou PortFast to preskočí, preto patrí len ku koncovým zariadeniam.
+otazka: Načo je BPDU Guard?
+odpoved: Na port s PortFast nemá prísť správa BPDU. Ak príde, niekto pripojil switch a BPDU Guard port vypne do stavu err-disabled.

@@ -1,0 +1,42 @@
+nazov: Vzájomné pôsobenie telies a sila
+poznamka: 01 Predmety/Fyzika/Vzájomné pôsobenie telies a sila.md
+uvod: Kopneš do lopty a zabolí ťa noha. Kto tu vlastne kopal do koho?
+sceny:
+  - typ: porovnaj
+    nadpis: Pôsobenie nie je jednostranné
+    bod: Telesá pôsobia na seba navzájom
+    stlpce:
+      - Na čo pôsobí
+      - Čo sa stane
+    riadky:
+      - Noha | na loptu | lopta odletí
+      - Lopta | na nohu | noha to cíti
+    hlas: Dve telesá pôsobia vždy na seba navzájom. / Noha zatlačí na loptu a tá odletí. / Lopta zároveň zatlačí na nohu. Preto to cítiš.
+  - typ: porovnaj
+    nadpis: Čo sila spôsobí
+    bod: Deformácia alebo zmena pohybu
+    stlpce:
+      - Príklad
+    riadky:
+      - Deformácia | plastelína pod prstom
+      - Zmena pohybového stavu | lopta sa rozbehne alebo zastaví
+    hlas: Výsledok pôsobenia môže byť dvojaký. / Teleso sa deformuje, ako plastelína pod prstom. / Alebo zmení pohyb. Rozbehne sa, zastaví alebo zatočí. Často nastane oboje naraz.
+  - typ: porovnaj
+    nadpis: Ako sa telesá ovplyvnia
+    bod: Stykom alebo cez pole
+    stlpce:
+      - Príklad
+    riadky:
+      - Priamy styk | ruka tlačí dvere
+      - Fyzikálne pole | magnet priťahuje klinec
+    hlas: Telesá sa môžu ovplyvniť dvoma spôsobmi. / Priamym stykom, keď ruka tlačí na dvere. / Alebo cez fyzikálne pole. Magnet pritiahne klinec bez dotyku.
+  - typ: pojmy
+    nadpis: Sila
+    bod: Značka F, jednotka newton
+    polozky:
+      - Značka | F
+      - Jednotka | newton, N
+      - Čo vyjadruje | mieru vzájomného pôsobenia
+    hlas: Veľkosť pôsobenia meria sila. Značíme ju písmenom ef. / Jednotkou je newton. / Čím väčšia sila, tým väčšia deformácia alebo zmena pohybu.
+otazka: Dá sa pôsobiť silou bez dotyku?
+odpoved: Áno, prostredníctvom fyzikálneho poľa. Príkladom je magnetické alebo gravitačné pole.

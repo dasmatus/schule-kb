@@ -1,0 +1,57 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/Harvardská a von Neumannova architektúra.md
+uvod: Má byť program v tej istej pamäti ako dáta? Odpoveď rozdelila počítače na dva druhy.
+sceny:
+  - typ: vztahy
+    nadpis: Von Neumannova schéma
+    bod: Radič riadi, ALJ počíta
+    uzly:
+      - Radič | riadi
+      - ALJ | počíta
+      - Pamäť | program aj dáta
+      - Vstup a výstup | zariadenia
+    hrany:
+      - Pamäť > Radič | inštrukcie
+      - Radič > ALJ | povely
+      - Pamäť > ALJ | dáta
+      - Radič > Vstup a výstup | povely
+    hlas: Počítač má štyri časti. / Radič číta inštrukcie z pamäte. / Podľa nich dáva povely jednotke, ktorá počíta. / Tá si berie dáta z tej istej pamäte. / A radič riadi aj vstupy a výstupy.
+  - typ: pojmy
+    nadpis: Pravidlá z roku 1946
+    bod: Program aj dáta binárne v jednej pamäti
+    polozky:
+      - Binárne | údaje aj inštrukcie
+      - Adresy | každé miesto v pamäti má svoju
+      - Skoky | menia poradie inštrukcií
+      - Samočinne | riadi to program
+    hlas: John von Neumann ich spísal v roku tisícdeväťsto štyridsaťšesť. Údaje aj inštrukcie sú binárne. / Ležia v pamäti na miestach s adresami. / Poradie inštrukcií menia skoky. / A všetko beží samo podľa programu.
+  - typ: porovnaj
+    nadpis: Dve architektúry
+    bod: Harvardská má dve pamäte a dve zbernice
+    stlpce:
+      - Von Neumann
+      - Harvard
+    riadky:
+      - Pamäť | jedna spoločná | program a dáta zvlášť
+      - Zbernice | jedna | dve
+      - Naraz | nie | inštrukcia aj dáta
+      - Použitie | bežné počítače | mikrokontroléry
+    hlas: Porovnajme ich. / Von Neumann má jednu pamäť, Harvard dve. / Preto má Harvard aj dve zbernice. / Inštrukciu a dáta tak spracuje súčasne. / Nájdeš ho v mikrokontroléroch a jednoúčelových počítačoch.
+  - typ: strom
+    nadpis: 'Harvard: za a proti'
+    bod: Rýchlejšia, ale zložitejšia
+    koren: Harvardská
+    vetvy:
+      - Výhody | súčasné čítanie; program sa neprepíše; zreťazenie inštrukcií
+      - Nevýhody | zložitejší radič; vyššia cena; voľnú pamäť nepožičia
+    hlas: Čo to prináša? / Je rýchlejšia a program nemôže prepísať sám seba. / Lenže dve zbernice stoja viac a nevyužitú pamäť dát nemožno použiť na program.
+  - typ: os
+    nadpis: Cesta späť
+    bod: Harvard sa vrátil s integrovanými obvodmi
+    body:
+      - 30. roky | Aiken navrhol Harvard
+      - 1944 | Harvard Mark I
+      - 1946 | von Neumann
+      - o 40 rokov | návrat k Harvardu
+    hlas: Howard Aiken prišiel s harvardskou koncepciou už v tridsiatych rokoch. / V štyridsiatom štvrtom vznikol reléový počítač Mark jeden. / Presadil sa však von Neumann, lebo Harvard sa vtedy nedal plne postaviť. / Vrátili sa k nemu asi o štyridsať rokov, keď to umožnili integrované obvody.
+otazka: Prečo sa v harvardskej architektúre program neprepíše?
+odpoved: Program má vlastnú pamäť oddelenú od dát. Zápis dát sa do nej nedostane.

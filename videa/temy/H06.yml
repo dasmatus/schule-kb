@@ -1,0 +1,43 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/Nebezpečenstvo v kybernetickom priestore.md
+uvod: V októbri 2016 zmizlo z internetu množstvo známych webov. Útočili kamery.
+sceny:
+  - typ: tok
+    nadpis: Útok na Dyn
+    bod: Botnet z IoT zhodil službu DNS
+    kroky:
+      - Zariadenia | kamery, rekordéry, smerovače
+      - Botnet | nezabezpečené ovládne útočník
+      - DDoS | záplava na firmu Dyn
+      - Výpadok | DNS neodpovedá, weby zmiznú
+    hlas: Začalo sa to obyčajnými zariadeniami na internete. / Neboli zabezpečené, a tak ich útočník ovládol. / Všetky naraz zahltili firmu Dyn, ktorá prevádzkuje DNS. / Keď neodpovedalo, známe weby sa nedali nájsť.
+  - typ: strom
+    nadpis: Tri druhy dopadov
+    bod: Osoby, firmy, národy
+    koren: Útok
+    vetvy:
+      - Osoby | účty a údaje; falošná Wi-Fi
+      - Firmy | ransomware; výkupné
+      - Národy | politika; infraštruktúra
+    hlas: Obete sú troch druhov. / Človeku útočník prevezme účty, stačí falošná otvorená Wi-Fi. / Firme zašifruje dáta a žiada výkupné. / A štáty čelia útokom na kritickú infraštruktúru.
+  - typ: pojmy
+    nadpis: Kto útočí
+    bod: Amatér, hacktivista, zločinec, štát
+    polozky:
+      - Amatéri | cudzie návody a nástroje
+      - Hacktivisti | protest a názor
+      - Zločinci | peniaze
+      - Štátni aktéri | obchodné tajomstvá, politika
+    hlas: A kto stojí na druhej strane? Amatéri používajú hotové návody a nástroje. / Hacktivistom ide o názor. / Ďalším o peniaze. / A najväčší hráči idú po obchodných tajomstvách a globálnej politike.
+  - typ: pojmy
+    nadpis: Čo chcú získať
+    bod: PII, PHI, PSI
+    polozky:
+      - PII | osobné údaje
+      - PHI | zdravotné údaje
+      - Know-how | konkurenčná výhoda firmy
+      - Infraštruktúra | priehrady, elektrická sieť
+    hlas: Najčastejšie ide o osobné údaje, ktoré sa predávajú ďalej. / Ceny majú aj zdravotné záznamy. / Firmám hrozí krádež duševného vlastníctva. / A štátom útok na priehrady či elektrickú sieť. Takým bol Stuxnet, ktorý mieril na priemyselné riadenie.
+otazka: Prečo sú zariadenia IoT riziko, aj keď na nich nemáš nič cenné?
+odpoved: Útočník ich nepotrebuje kvôli tvojim dátam. Zapojí ich do botnetu a útočí cez ne na niekoho iného.
+hlasy:
+  uvod: V októbri dvetisícšestnásť zmizlo z internetu množstvo známych webov. Útočili kamery.

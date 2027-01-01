@@ -1,0 +1,42 @@
+poznamka: 01 Predmety/Prijímačky FIIT/M01 – Úprava výrazov a polynómy.md
+uvod: Výraz ti vyjde bez x, ale bodov máš polovicu. Čo si zabudol napísať?
+sceny:
+  - typ: tok
+    nadpis: Postup pri zlomkoch
+    bod: Rozložiť, podmienky, znamienka, spoločný menovateľ
+    kroky:
+      - Rozlož menovatele | na súčin
+      - Vypíš podmienky | z pôvodného výrazu
+      - Zjednoť znamienka | 4 − x = −(x − 4)
+      - Spoločný menovateľ | roznásob a sčítaj
+      - Kontrola | v čitateli má ostať len číslo
+    hlas: Zlomky s neznámou majú pevný postup. Rozlož každý menovateľ na súčin. / Vypíš podmienky, a to z pôvodného výrazu, nie z výsledku. / Zjednoť znamienka, tu vzniká najviac chýb. / Uprav na spoločný menovateľ. / V čitateli má nakoniec ostať len číslo. Ak tam je iks, hľadaj chybu.
+  - typ: pojmy
+    nadpis: Vzorce, bez ktorých to nejde
+    bod: a² − b² = (a − b)(a + b)
+    polozky:
+      - a² − b² | (a − b)(a + b)
+      - (a ± b)² | a² ± 2ab + b²
+      - a³ − b³ | (a − b)(a² + ab + b²)
+      - a³ + b³ | (a + b)(a² − ab + b²)
+    hlas: Štyri vzorce treba vedieť naspamäť. Rozdiel štvorcov. / Druhá mocnina dvojčlena. / Rozdiel tretích mocnín. / A súčet tretích mocnín. Všimni si, že v druhej zátvorke je opačné znamienko.
+  - typ: vypocet
+    nadpis: Príklad z januára 2026
+    bod: 'Podmienky: x ≠ 4, x ≠ −4'
+    riadky:
+      - Zadanie | (1+2x)/(4+x) + (2−x)/(4−x) − x(3x−5)/(x²−16)
+      - Otočím znamienko | (2−x)/(4−x) = −(2−x)/(x−4)
+      - Spoločný menovateľ | (x + 4)(x − 4) = x² − 16
+      - Výsledok | −12 / (x² − 16)
+    hlas: Pozrime sa na príklad z januárového testu. / V druhom zlomku otočím znamienko menovateľa a pred zlomok dám mínus. / Spoločný menovateľ je iks na druhú mínus šestnásť. / Po roznásobení všetky iksy vypadnú a v čitateli ostane mínus dvanásť.
+  - typ: vypocet
+    nadpis: Korene polynómu
+    bod: 'Známy koreň r: vydeľ dvojčlenom (x − r)'
+    riadky:
+      - Polynóm | 2x³ − 7x² − 10x + 24, koreň 4
+      - Delím (x − 4) | 2x² + x − 6
+      - Rozložím | (2x − 3)(x + 2)
+      - Všetky korene | −2; 3/2; 4
+    hlas: Keď poznáš jeden koreň, zvyšok je ľahký. Tu je to štyri. / Vydelím dvojčlenom iks mínus štyri, zvyšok musí byť nula. / Kvadratický výraz rozložím na súčin. / Korene sú mínus dva, tri polovice a štyri.
+otazka: Z čoho sa určujú podmienky, z pôvodného alebo z upraveného výrazu?
+odpoved: Z pôvodného. Pri zloženom zlomku nesmie byť nula ani celý dolný zlomok.

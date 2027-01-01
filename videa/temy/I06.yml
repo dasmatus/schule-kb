@@ -1,0 +1,55 @@
+poznamka: 01 Predmety/Prijímačky FIIT/I06 – Siete a bezpečnosť.md
+uvod: Potrebuješ podsieť pre 32 zariadení. Maska /27 má 32 adries. Prečo nestačí?
+sceny:
+  - typ: tok
+    nadpis: Podsieť v troch krokoch
+    bod: Blok, najbližší nižší násobok, broadcast
+    kroky:
+      - Veľkosť bloku | 256 − číslo v maske
+      - Sieť | najbližší nižší násobok bloku
+      - Broadcast | posledná adresa pred ďalšou sieťou
+    hlas: Každú podsieť vyrátaš troma krokmi. Najprv veľkosť bloku, dvestopäťdesiatšesť mínus číslo v maske. / Sieť je najbližší nižší násobok bloku. / Broadcast je posledná adresa pred ďalšou sieťou.
+  - typ: porovnaj
+    nadpis: Tri príklady z testov
+    bod: Blok hľadaj v oktete, kde sa maska láme
+    stlpce:
+      - Blok
+      - Výsledok
+    riadky:
+      - 192.168.1.120/25 | 128 | broadcast .127
+      - 172.16.0.19/28 | 16 | broadcast .31
+      - 10.0.132.192/22 | 4 v treťom oktete | sieť 10.0.132.0
+    hlas: Tri príklady z testov. / Prefix dvadsaťpäť má blok stodvadsaťosem, broadcast sa končí stodvadsaťsedmičkou. / Prefix dvadsaťosem má blok šestnásť, broadcast sa končí tridsaťjednotkou. / Pri prefixe dvadsaťdva sa maska láme v treťom oktete a blok je štyri.
+  - typ: vypocet
+    nadpis: Koľko hostí sa zmestí
+    bod: Použiteľných adries je 2^h − 2
+    riadky:
+      - /27 | 2⁵ − 2 = 30
+      - /26 | 2⁶ − 2 = 62
+      - 32 zariadení | /26, maska 255.255.255.192
+    hlas: Od počtu adries vždy odčítaj dve, sieť a broadcast. Prefix dvadsaťsedem dá tridsať hostí. / Prefix dvadsaťšesť šesťdesiatdva. / Na tridsaťdva zariadení teda treba dvadsaťšestku.
+  - typ: tok
+    nadpis: Čo robí prepínač s rámcom
+    bod: Učí sa zdrojovú MAC a vstupný port
+    kroky:
+      - Príde rámec
+      - Zapíše zdroj | zdrojová MAC a vstupný port
+      - Hľadá cieľ | v MAC tabuľke
+      - Nepozná ho | pošle na všetky porty okrem vstupného
+    hlas: Na prepínač príde rámec. / Zapíše si zdrojovú MAC adresu a port, ktorým prišiel. / Potom hľadá cieľ v tabuľke. / Keď ho nepozná, pošle rámec na všetky porty okrem vstupného.
+  - typ: pojmy
+    nadpis: Bezpečnosť podľa testov
+    bod: Dôvernosť, integrita, autentickosť, dostupnosť
+    polozky:
+      - Dôvernosť | číta len oprávnený
+      - Integrita | údaje nikto nezmenil
+      - Autentickosť | vieme, od koho sú
+      - Dostupnosť | útočí na ňu DoS
+      - SSH | šifruje, Telnet nie
+    hlas: Testy chcú štyri vlastnosti. Dôvernosť. / Integritu. / Autentickosť. / A dostupnosť, na ktorú útočí DoS. / Na vzdialenú správu patrí SSH, lebo Telnet nešifruje.
+otazka: Koľko podsietí dá IPv6 blok /56 pri 64-bitovom Interface ID?
+odpoved: 256. Na podsiete ostáva 64 − 56 = 8 bitov a 2⁸ = 256.
+hlasy:
+  uvod: Potrebuješ podsieť pre tridsaťdva zariadení. Prefix dvadsaťsedem má tridsaťdva adries. Prečo nestačí?
+  otazka: Koľko podsietí dá IPv6 blok s prefixom päťdesiatšesť?
+  odpoved: Dvestopäťdesiatšesť. Na podsiete ostáva osem bitov, lebo šesťdesiatštyri mínus päťdesiatšesť je osem.

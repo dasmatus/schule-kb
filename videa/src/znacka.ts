@@ -15,14 +15,31 @@ export const C = {
   linajka: '#CBD9D2',
 };
 
-export type Predmet = 'L' | 'J' | 'E' | 'T' | 'A';
+export type Predmet = 'L' | 'J' | 'E' | 'T' | 'A' | 'I' | 'M' | 'C' | 'N' | 'H' | 'R' | 'K' | 'P' | 'D' | 'O' | 'F' | 'B' | 'S' | 'G';
+/** Predmety príbuzné maturitnému okruhu majú jeho farbu. */
 export const PREDMET: Record<Predmet, { nazov: string; farba: string }> = {
   L: { nazov: 'Literatúra', farba: '#F2606A' },
   J: { nazov: 'Slovenský jazyk', farba: '#6BB6F5' },
   E: { nazov: 'Ekonomika', farba: '#E9CC45' },
   T: { nazov: 'TČOZ', farba: '#58D08F' },
   A: { nazov: 'English', farba: '#3FC8C8' },
+  // mimo maturitných tém: hodiny a prijímačky
+  I: { nazov: 'FIIT – informatika', farba: '#A3D65C' },
+  M: { nazov: 'FIIT – matematika', farba: '#A3D65C' },
+  C: { nazov: 'CCNA2 SRWE', farba: '#58D08F' },
+  N: { nazov: 'CCNA3 ENSA', farba: '#58D08F' },
+  H: { nazov: 'Hardvér a IT', farba: '#58D08F' },
+  R: { nazov: 'Elektrotechnické merania', farba: '#58D08F' },
+  K: { nazov: 'Aplikovaná ekonomika', farba: '#E9CC45' },
+  P: { nazov: 'Matematika', farba: '#F08FB8' },
+  D: { nazov: 'Nemecký jazyk', farba: '#E6D3A0' },
+  O: { nazov: 'Občianska náuka', farba: '#B5C7F2' },
+  F: { nazov: 'Fyzika', farba: '#9ADBE8' },
+  B: { nazov: 'Literatúra – hodiny', farba: '#F2606A' },
+  S: { nazov: 'Slovenčina – hodiny', farba: '#6BB6F5' },
+  G: { nazov: 'English lessons', farba: '#3FC8C8' },
 };
+export const poAnglicky = (p: Predmet) => p === 'A' || p === 'G';
 
 export const PISMO = '"Atkinson Hyperlegible Next Variable", sans-serif';
 export const MONO = '"Atkinson Hyperlegible Mono Variable", monospace';

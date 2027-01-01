@@ -1,0 +1,51 @@
+nazov: Lineárna a nelineárna záťaž
+poznamka: 01 Predmety/Elektrotechnické merania/Protokol č. 5 – lineárna a nelineárna záťaž.md
+uvod: Žiarovka a úsporná žiarivka visia na tej istej zásuvke. Prečo si jedna berie prúd po kúskoch?
+sceny:
+  - typ: porovnaj
+    nadpis: Dva druhy záťaže
+    bod: Sínus ostane, alebo sa zdeformuje
+    stlpce:
+      - Lineárna
+      - Nelineárna
+    riadky:
+      - Príklad | rezistor, žiarovka | usmerňovač, LED zdroj
+      - Impedancia | stála | mení sa s napätím
+      - Tvar prúdu | sínus | krátke impulzy
+    hlas: Záťaže delíme podľa toho, čo urobia s prúdom. / Lineárna je rezistor alebo žiarovka, nelineárna usmerňovač alebo LED so spínaným zdrojom. / Prvá má stálu impedanciu, druhej sa mení s napätím. / Preto prvá nechá prúdu tvar sínusu a druhá ho berie v krátkych impulzoch.
+  - typ: pojmy
+    nadpis: Harmonické skreslenie
+    bod: Nelineárna záťaž pridá vyššie frekvencie
+    polozky:
+      - Základná zložka | 50 Hz
+      - Vyššie harmonické | najmä 3., 5., 7. a 9.
+      - THD | pomer vyšších zložiek k základnej
+    hlas: Deformovaný prúd sa dá rozložiť. Základ má päťdesiat hertzov. / K nemu sa pridajú násobky, najmä tretia, piata, siedma a deviata harmonická. / Ich podiel voči základnej zložke vyjadruje činiteľ THD. Pri rezistore je takmer nula, pri zdrojoch aj nad sto percent.
+  - typ: vypocet
+    nadpis: Lineárna záťaž
+    bod: P = S, účinník je 1
+    riadky:
+      - Namerané | 230 V, 0,23 A, 52,9 W
+      - Zdanlivý výkon | S = 230 · 0,23 = 52,9 VA
+      - 'Účinník | 52,9 : 52,9 = 1'
+    hlas: Najprv rezistor. Wattmeter ukázal takmer päťdesiattri wattov. / Zdanlivý výkon je napätie krát prúd a vyjde rovnako. / Účinník je jedna, takže všetok výkon sa využije.
+  - typ: vypocet
+    nadpis: Nelineárna záťaž
+    bod: P < S, účinník klesne na 0,54
+    riadky:
+      - Namerané | 230 V, 0,15 A, 18,5 W
+      - Zdanlivý výkon | S = 230 · 0,15 = 34,5 VA
+      - 'Účinník | 18,5 : 34,5 = 0,54'
+    hlas: Teraz usmerňovač s LED. Odoberá iba osemnásť a pol wattu. / Zdanlivý výkon je však tridsaťštyri a pol. / Účinník je nula celá päťdesiatštyri. Sieť dodáva takmer dvojnásobok toho, čo sa využije.
+  - typ: pojmy
+    nadpis: Ako to zmerať
+    bod: True RMS a osciloskop
+    polozky:
+      - True RMS | správna hodnota aj pri skreslenom prúde
+      - Osciloskop | ukáže tvar prúdu
+      - PFC | obvod, ktorý prúd vyrovná
+    hlas: Obyčajný multimeter sa pri skreslenom prúde mýli. Treba prístroj s označením true er em es. / Tvar uvidíš na osciloskope. / A v lepších zdrojoch skreslenie opraví obvod PFC.
+otazka: Prečo nízky účinník prekáža, keď spotrebič odoberá málo wattov?
+odpoved: Sieť musí dodať väčší prúd, než zodpovedá využitému výkonu. Tým rastú straty vo vedení aj zaťaženie transformátorov.
+hlasy:
+  uvod: Žiarovka a úsporná žiarivka visia na tej istej zásuvke. Prečo si jedna berie prúd po kúskoch?

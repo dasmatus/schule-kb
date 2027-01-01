@@ -1,0 +1,53 @@
+nazov: Moduly pamäte, karty a sloty
+poznamka: 01 Predmety/Informačné a sieťové technológie/Pamäť, adaptérové karty a rozširujúce sloty.md
+uvod: Kúpiš dve pamäte namiesto jednej a počítač je rýchlejší. Čo sa zmenilo?
+sceny:
+  - typ: tok
+    nadpis: Od čipu k modulu
+    bod: DIP na doske, DIMM v slote
+    kroky:
+      - DIP | samostatný čip, dva rady pinov
+      - Modul | viac čipov na jednej doske
+      - DIMM | stolný počítač
+      - SO-DIMM | notebook
+    hlas: Kedysi sa čipy osádzali priamo na dosku a ťažko sa menili. / Preto ich dali viac na jeden modul. / V stolnom počítači je to DIMM. / V notebooku menší SO-DIMM.
+  - typ: stlpce
+    nadpis: Koľko modulov naraz
+    bod: Viac kanálov, viac dát naraz
+    hodnoty:
+      - Jednokanálová | 1
+      - Dvojkanálová | 2
+      - Trojkanálová | 3
+      - Štvorkanálová | 4
+    hlas: Pri jednom kanáli ide procesor k jednému modulu. / Pri dvoch k dvom súčasne. / Pri troch k trom. / A pri štyroch k štyrom. Čipová sada to však musí podporovať a moduly musia byť v správnych slotoch.
+  - typ: pojmy
+    nadpis: Adaptérové karty
+    bod: NIC sieť, eSATA disky, video obraz
+    polozky:
+      - NIC | sieť káblom
+      - Video adaptér | obraz na monitor
+      - eSATA | ďalšie porty SATA
+      - Záznamová karta | uloží video signál
+      - Radič USB | ďalšie porty USB
+    hlas: Karty pridávajú počítaču funkcie. Sieťová karta ho pripojí káblom. / Grafická pošle obraz na monitor. / Karta eSATA pridá porty pre disky. / Záznamová nahrá video. / A radič USB pridá porty.
+  - typ: stlpce
+    nadpis: Rýchlosť PCIe x16
+    bod: Každá verzia približne dvakrát rýchlejšia
+    jednotka: GB/s
+    hodnoty:
+      - PCIe 2 | 8
+      - PCIe 3 | 15.75
+      - PCIe 4 | 31.5
+      - PCIe 5 | 63
+    hlas: Karta ide do slotu PCI Express. Druhá verzia so šestnástimi linkami zvládla osem gigabajtov za sekundu. / Tretia takmer šestnásť. / Štvrtá vyše tridsaťjeden. / A piata šesťdesiattri.
+  - typ: pojmy
+    nadpis: Pravidlá slotu
+    bod: Platí nižšia verzia, grafika dostane 75 W
+    polozky:
+      - x1, x4, x8, x16 | počet liniek
+      - Verzie | spätne kompatibilné
+      - Rýchlosť | podľa nižšej verzie
+      - Napájanie | 25 W, grafika 75 W
+    hlas: Číslo za x hovorí, koľko liniek slot má. / Staršia karta v novšom slote funguje. / Pobeží však rýchlosťou nižšej verzie. / Slot dodá bežnej karte dvadsaťpäť wattov, grafickej sedemdesiatpäť.
+otazka: Čo obmedzuje, koľko RAM môžeš do počítača dať?
+odpoved: Základná doska. Určuje najväčšiu kapacitu a počet slotov.

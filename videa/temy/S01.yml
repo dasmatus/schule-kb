@@ -1,0 +1,57 @@
+nazov: Jazyk, vývin písma a slovenské nárečia
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Jazyk/Jazyk, vývin písma a slovenské nárečia.md
+uvod: Cyril vytvoril hlaholiku. My píšeme latinkou. Kde sa to teda vzalo?
+sceny:
+  - typ: tok
+    nadpis: Cesta k latinke
+    bod: Féničania, Gréci, Etruskovia, Rím
+    kroky:
+      - Fénické písmo | 22 znakov, len spoluhlásky
+      - Grécke písmo | vychádza z fénického
+      - Etruské písmo | Taliansko
+      - Latinka | Rimania
+      - Slovenská abeceda | dĺžne a mäkčene
+    hlas: Naša abeceda má za sebou dlhú cestu. Féničania mali dvadsaťdva znakov a iba pre spoluhlásky. / Gréci ich písmo prevzali. / Od nich Etruskovia. / Od tých Rimania a vznikla latinka. / My sme pridali dĺžne a mäkčene.
+  - typ: porovnaj
+    nadpis: Staré písma
+    bod: Hieroglyfy a klinové písmo vznikli samostatne
+    stlpce:
+      - Čo si pamätať
+    riadky:
+      - Piktogram | kresba ryby znamená rybu
+      - Hieroglyfy | Egypt, slová aj hlásky
+      - Klinové písmo | Sumeri, hlinené tabuľky
+    hlas: Pred abecedou boli iné písma. / Piktogram jednoducho nakreslí to, čo označuje. / Egyptské hieroglyfy označovali slová aj hlásky. / Sumeri v Mezopotámii vtláčali kliny do hliny. Jedno z druhého nevzniklo.
+  - typ: porovnaj
+    nadpis: Písmo, alebo jazyk?
+    bod: Hlaholika je písmo, staroslovienčina jazyk
+    stlpce:
+      - Čo to je
+    riadky:
+      - Hlaholika | najstaršie slovanské písmo, Cyril
+      - Staroslovienčina | prvý slovanský spisovný jazyk
+      - Cyrilika | mladšie písmo z gréckych písmen
+      - Azbuka | ruská podoba cyriliky
+    hlas: Toto sa na skúške najviac pletie. / Hlaholika je písmo a vytvoril ho Cyril v deviatom storočí. / Staroslovienčina je jazyk, do ktorého s Metodom prekladali. / Cyrilika vznikla neskôr z gréckych písmen. / A azbuka je jej ruská podoba.
+  - typ: tok
+    nadpis: Pôvod slovenčiny
+    bod: Od prajazyka k západoslovanskej vetve
+    kroky:
+      - Indoeurópsky prajazyk | predok aj nemčiny a hindčiny
+      - Praslovančina | predok slovanských jazykov
+      - Západoslovanská vetva | s češtinou a poľštinou
+      - Slovenčina | dnes
+    hlas: Slovenčina patrí medzi indoeurópske jazyky, spolu s nemčinou aj hindčinou. / Z prajazyka sa oddelila praslovančina. / Z nej západoslovanská vetva s češtinou, poľštinou a lužickou srbčinou. / A v nej slovenčina.
+  - typ: strom
+    nadpis: Nárečia
+    bod: Spisovná slovenčina stojí na stredoslovenských
+    koren: Slovenské nárečia
+    vetvy:
+      - Západoslovenské | záhorské; trnavské; nitrianske
+      - Stredoslovenské | oravské; liptovské; turčianske
+      - Východoslovenské | spišské; šarišské; zemplínske
+    hlas: Nárečia majú tri skupiny. / Na západe je napríklad záhorské. / V strede oravské, liptovské a turčianske. Na stredoslovenských Štúr postavil spisovný jazyk. / Na východe šarišské či zemplínske.
+otazka: Čím sa slovenčina líši od češtiny?
+odpoved: Má dvojhlásky ia, ie, iu, ô, písmená ä, ĺ, ŕ a rytmický zákon. Čeština má ě, ř, ů a rytmický zákon nepozná.
+hlasy:
+  odpoved: Slovenčina má viac dvojhlások, napríklad v slovách mlieko a kôň, a pozná rytmický zákon. Čeština má iné hlásky a rytmický zákon nepozná.

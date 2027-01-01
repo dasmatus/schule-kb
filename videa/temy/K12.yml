@@ -1,0 +1,61 @@
+nazov: Peniaze a banky
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 12 – Peniaze a banky/Banky.md
+uvod: Vložíš do banky desaťtisíc eur a v ekonomike ich je zrazu päťdesiattisíc. Ako?
+sceny:
+  - typ: porovnaj
+    nadpis: Dva stupne bánk
+    bod: NBS dohliada, obchodné banky podnikajú
+    stlpce:
+      - NBS
+      - Obchodné banky
+    riadky:
+      - Komu slúži | štátu a bankám | ľuďom a firmám
+      - Čo robí | vydáva peniaze, dohliada | vklady a úvery
+      - Cieľ | stabilita | zisk
+    hlas: Banky majú dva stupne. / Centrálna banka slúži štátu a ostatným bankám, obchodné banky nám. / Centrálna vydáva peniaze a dohliada, obchodné prijímajú vklady a dávajú úvery. / Jednej ide o stabilitu, druhým o zisk.
+  - typ: stlpce
+    nadpis: Ako vznikajú peniaze
+    bod: Pri rezerve 20 % sa dá požičať 80 %
+    jednotka: €
+    hodnoty:
+      - Vklad | 10000
+      - 1. úver | 8000
+      - 2. úver | 6400
+      - Ďalšie spolu | 25600
+    hlas: Niekto vloží desaťtisíc eur. Banka si v príklade nechá pätinu ako rezervu. / Osemtisíc požičia. Peniaze skončia v ďalšej banke. / Tá z nich požičia šesťtisícštyristo. / A tak to ide ďalej, kým je z čoho. Spolu päťdesiattisíc.
+  - typ: vypocet
+    nadpis: Multiplikátor
+    bod: 'Peniaze spolu = vklad : rezerva'
+    riadky:
+      - Rezerva | 20 % = 0,2
+      - 'Multiplikátor | 1 : 0,2 = 5'
+      - Spolu | 10 000 · 5 = 50 000 €
+    hlas: Dá sa to vypočítať naraz. Rezerva je dvadsať percent. / Jedna delené nula celá dva je päť. / Desaťtisíc krát päť je päťdesiattisíc eur.
+  - typ: vypocet
+    nadpis: Zložené úročenie
+    bod: Druhý rok sa úročia aj úroky
+    riadky:
+      - Vklad | 100 €, úrok 5 % p. a.
+      - Po 1. roku | 100 · 1,05 = 105 €
+      - Po 2. roku | 105 · 1,05 = 110,25 €
+    hlas: Vložíš sto eur pri päťpercentnom ročnom úroku. / Po roku máš stopäť. / Druhý rok sa úročí už stopäť, takže máš stodesať eur a dvadsaťpäť centov.
+  - typ: pojmy
+    nadpis: Úver bez prekvapenia
+    bod: Porovnávaj RPMN, nie iba úrok
+    polozky:
+      - Istina | suma, ktorú si požičiaš
+      - RPMN | úrok aj poplatky za rok
+      - p. a., p. m. | ročne, mesačne
+      - Tri K | kvalita, kapacita, kapitál
+    hlas: Pri úvere vraciaš istinu a úrok. / Skutočnú cenu ukáže RPMN, lebo zahŕňa aj poplatky. / Pri úroku si všimni, či je ročný alebo mesačný. / A banka hodnotí teba, či si spoľahlivý, koľko zarábaš a čo vlastníš.
+  - typ: vrstvy
+    nadpis: Výnos a riziko
+    bod: Vyšší výnos, vyššie riziko
+    vrstvy:
+      - Akcie | vyšší výnos aj riziko
+      - Dlhopisy | vopred daný výnos
+      - Termínovaný vklad | vyšší úrok, peniaze viazané
+      - Bežný účet | nízky úrok, hneď dostupné
+    hlas: Peniaze môžeš uložiť rôzne. Akcie môžu zarobiť najviac, ale aj stratiť. / Dlhopis má dohodnutý výnos. / Termínovaný vklad dá vyšší úrok, no peniaze sú viazané. / Na bežnom účte sú hneď po ruke, ale takmer nerastú.
+otazka: Čo sa stane s tvojím vkladom, keď banka skrachuje?
+odpoved: Vklady občanov chráni Fond na ochranu vkladov, do ktorého musia banky povinne prispievať.

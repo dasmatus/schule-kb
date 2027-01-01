@@ -1,0 +1,62 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/Elektrická bezpečnosť a hardvér PC.md
+uvod: Výboj, ktorý ani necítiš, môže zničiť pamäť. Ako sa chytá hardvér?
+sceny:
+  - typ: stlpce
+    nadpis: Statický výboj
+    bod: Súčiastku zničí aj 30 V
+    jednotka: V
+    hodnoty:
+      - Človek cíti bolesť | 10000
+      - Človek výboj zacíti | 3000
+      - Súčiastku poškodí | 30
+    hlas: Výboj nad desaťtisíc voltov už bolí. / Zacítiš ho asi od troch tisíc. / Súčiastke však môže uškodiť aj menej než tridsať voltov, takže o tom ani nevieš.
+  - typ: pojmy
+    nadpis: Ako sa chrániť
+    bod: Vrecko, podložka, náramok, uzemnenie
+    polozky:
+      - Vrecko | súčiastka v ňom čaká na montáž
+      - Podložka | uzemnená, na stole aj podlahe
+      - Náramok | pri práci vnútri PC
+      - Dotyk | uzemneného predmetu pred prácou
+    hlas: Súčiastku nechaj v antistatickom vrecku, kým ju nemontuješ. / Pracuj na uzemnenej podložke. / Vnútri počítača používaj antistatický náramok. / A pred prácou sa dotkni uzemneného predmetu.
+  - typ: strom
+    nadpis: Čo dodáva zdroj
+    bod: Zdroj mení striedavý prúd na jednosmerný
+    koren: Zdroj
+    vetvy:
+      - 3,3 V | digitálne obvody
+      - 5 V | digitálne obvody
+      - 12 V | motory diskov; ventilátory
+    hlas: Zdroj mení striedavý prúd zo zásuvky na jednosmerný s nízkym napätím. / Tri celé tri volta potrebujú digitálne obvody. / Päť voltov takisto. / A dvanásť voltov poháňa motory diskov a ventilátorov.
+  - typ: porovnaj
+    nadpis: Pätica procesora
+    bod: PGA má piny na procesore, LGA v pätici
+    stlpce:
+      - PGA
+      - LGA
+    riadky:
+      - Piny | na procesore | v pätici
+      - Montáž | nulová sila, ZIF | procesor sa položí
+    hlas: Procesor sedí v pätici a sú dva druhy. / Pri PGA má piny procesor, pri LGA ich má pätica. / Procesor PGA vložíš bez sily, procesor LGA na piny položíš.
+  - typ: porovnaj
+    nadpis: Chyby pamäte
+    bod: ECC jednobitovú chybu aj opraví
+    stlpce:
+      - Čo robí
+      - Kde
+    riadky:
+      - Neparitná | nekontroluje | bežné PC
+      - Paritná | chybu zistí | jeden bit navyše
+      - ECC | chybu opraví | servery
+    hlas: Pamäť sa môže pomýliť. / Bežná pamäť to nekontroluje. / Paritná má na osem bitov jeden navyše a chybu zistí. / Pamäť ECC opraví jeden chybný bit, preto je v serveroch.
+  - typ: pojmy
+    nadpis: Čo si neplieť
+    bod: Adaptér spája, prevodník prekladá
+    polozky:
+      - Adaptér | len spojí dva konektory
+      - Prevodník | navyše preloží signál
+      - LED | LCD s iným podsvietením
+      - OLED | každý pixel svieti sám
+    hlas: Na záver časté zámeny. Adaptér iba spojí dva konektory. / Prevodník navyše preloží signál. / Monitor LED je stále LCD, len s iným podsvietením. / Pri OLED svieti každý pixel sám.
+otazka: Aký je rozdiel medzi pasívnym a aktívnym chladením?
+odpoved: Pasívne nepotrebuje energiu, je to chladič alebo zníženie rýchlosti. Aktívne má ventilátor a energiu potrebuje.

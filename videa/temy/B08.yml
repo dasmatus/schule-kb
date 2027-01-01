@@ -1,0 +1,54 @@
+nazov: Snaha o zachovanie autorskej identity
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Literatúra/Literatúra IV – Snaha o zachovanie autorskej identity.md
+uvod: Solženicyn opísal jediný deň. Prečo sa toho režim tak bál?
+sceny:
+  - typ: os
+    nadpis: Uvoľnenie a návrat
+    bod: Po 1953 povolilo, po 1968 pritvrdilo
+    body:
+      - 1953 | zomrie Stalin aj Gottwald
+      - 1956 | Bednárove Hodiny a minúty
+      - 60. roky | nové časopisy a divadlá
+      - 1968 | vpád vojsk
+      - 70. roky | normalizácia, zákazy
+    hlas: Po smrti Stalina a Gottwalda režim trochu povolil. / Alfonz Bednár vydal Hodiny a minúty, kde Povstanie nemá dokonalých hrdinov. / V šesťdesiatych rokoch ožili časopisy, poézia aj malé divadlá. / Potom prišiel vpád vojsk. / A s ním normalizácia a zákaz publikovať.
+  - typ: porovnaj
+    nadpis: Tri diela
+    bod: Kolíska, Jeden deň, Ako chutí moc
+    stlpce:
+      - Autor
+      - O čom
+    riadky:
+      - Kolíska | A. Bednár | SNP a procesy 50. rokov
+      - Jeden deň Ivana Denisoviča | A. Solženicyn | život v gulagu
+      - Ako chutí moc | L. Mňačko | pád funkcionára
+    hlas: Zapamätaj si tri diela. / Kolíska od Bednára spája Povstanie s politickými procesmi. / Solženicyn opisuje tábor nútených prác. / A Mňačko v románe Ako chutí moc ukáže človeka, ktorého moc zničila.
+  - typ: pojmy
+    nadpis: Kolíska
+    bod: Dva časy, jedna kuchyňa
+    polozky:
+      - Zita | ostane čestná
+      - Kuchyňa | miesto oboch príbehov
+      - Strih | vojna a rok 1952 sa striedajú
+      - Zvuk kolísky | vratké charaktery
+    hlas: V novele Kolíska ostáva Zita čestná, aj keď príde o lásku a ilúzie. / Dej sa odohráva v tej istej kuchyni cez vojnu aj po nej. / Časy sa striedajú ako strihy vo filme. / A dutý zvuk kolísky naznačuje, že charaktery sa kolíšu. Hrdinovia vedia aj zradiť.
+  - typ: pojmy
+    nadpis: Jeden deň Ivana Denisoviča
+    bod: Pokojný opis neľudského miesta
+    polozky:
+      - Šuchov | obyčajný väzeň
+      - Čas | od budíčka po večierku
+      - Štýl | pokojný, bez krutých scén
+      - Otázka | čo ešte spravíš, aby si prežil?
+    hlas: Šuchov je obyčajný väzeň. / Jeho deň sa začne budíčkom o piatej ráno v mraze. / Autor ho opisuje pokojne, bez krutých scén. Práve preto to tak pôsobí. / A pýta sa, či je prežitie dôležitejšie ako dôstojnosť.
+  - typ: pojmy
+    nadpis: Ako chutí moc
+    bod: Politický pamflet z pohľadu fotografa
+    polozky:
+      - Frank | fotograf a priateľ
+      - Mŕtvy politik | kedysi partizán
+      - Retrospektíva | spomienky nad fotkami
+      - Pamflet | útočná kritika
+    hlas: Frank fotí pohreb vysokého politika. / Kedysi spolu vyrastali a politik bol partizán s ideálmi. / Nad fotografiami sa vracia do minulosti a vidí, ako ho moc zmenila. / Takému útočnému dielu sa hovorí pamflet.
+otazka: Čím Bednár narušil schematizmus?
+odpoved: Odmietol dokonalých povstaleckých hrdinov. Ukázal strach, zbabelosť aj zradu a otvorene písal o vykonštruovaných procesoch.

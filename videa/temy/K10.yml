@@ -1,0 +1,59 @@
+nazov: Marketing
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 10 – Marketing/Čo je marketing.md
+uvod: Zákazník nechce vrták. Čo teda v obchode naozaj kupuje?
+sceny:
+  - typ: tok
+    nadpis: Od potreby k dopytu
+    bod: Dopyt = želanie a kúpna sila
+    kroky:
+      - Potreba | diera v stene
+      - Želanie | konkrétny nástroj
+      - Kúpna sila | mám na to
+      - Dopyt | kúpim to
+    hlas: Zákazník potrebuje dieru v stene. / Želanie je predstava, čím ju spraví. / Aby mohol kúpiť, potrebuje peniaze. / Až želanie s peniazmi je dopyt.
+  - typ: strom
+    nadpis: Marketingový mix
+    bod: Produkt, cena, distribúcia, komunikácia
+    koren: Marketingový mix
+    vetvy:
+      - Produkt | kvalita; balenie
+      - Cena | koľko zaplatí
+      - Distribúcia | kde ho dostane
+      - Komunikácia | ako sa o ňom dozvie
+    hlas: Marketing začína pred výrobou, nie až reklamou. / Rieši, aký má byť produkt. / Koľko bude stáť. / Ako sa dostane k zákazníkovi. / A ako sa o ňom zákazník dozvie.
+  - typ: porovnaj
+    nadpis: Prieskum trhu
+    bod: Primárny = nové dáta, sekundárny = hotové
+    stlpce:
+      - Odkiaľ
+      - Príklad
+    riadky:
+      - Primárny | zozbieraš ho sám | dotazník pre zákazníkov
+      - Sekundárny | už existuje | štúdia alebo štatistika
+    hlas: Najprv treba zistiť, čo ľudia chcú. / Pri primárnom prieskume zbieraš údaje sám. / Pri sekundárnom použiješ tie, ktoré už niekto zverejnil.
+  - typ: porovnaj
+    nadpis: Ako oslovíš zákazníka
+    bod: Reklama, podpora, osobne, PR, priamo
+    stlpce:
+      - Ako
+      - Na čo sa hodí
+    riadky:
+      - Reklama | platená, v médiách | veľa ľudí naraz
+      - Podpora predaja | zľavy, vzorky, súťaže | rýchly nákup
+      - Osobný predaj | rozhovor | zložité výrobky
+      - PR | články, podujatia | dobré meno
+      - Priamy marketing | na meno zákazníka | presný výber
+    hlas: Na komunikáciu má firma päť nástrojov. / Reklama osloví veľa ľudí. / Podpora predaja láka zľavou alebo vzorkou a pôsobí rýchlo. / Osobný predaj pomôže pri zložitých veciach. / Public relations budujú dobré meno. / A priamy marketing píše konkrétnemu človeku.
+  - typ: porovnaj
+    nadpis: Cesta k zákazníkovi
+    bod: Priamo, cez obchod, cez veľkoobchod
+    stlpce:
+      - Kadiaľ
+      - Výhoda
+    riadky:
+      - Bez sprostredkovateľa | výrobca, zákazník | všetko pod kontrolou
+      - Jeden | cez maloobchod | je blízko k ľuďom
+      - Dvaja | veľkoobchod, maloobchod | veľký dosah
+    hlas: Tovar môže ísť tromi cestami. / Priamo od výrobcu, napríklad z vlastného e-shopu. / Cez obchod. / Alebo cez veľkoobchod a obchod.
+otazka: Čo je marketingová krátkozrakosť?
+odpoved: Firma stále vylepšuje výrobok a prehliadne, že zákazník chce uspokojiť potrebu, na ktorú už možno existuje lepší nástroj.

@@ -1,0 +1,54 @@
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 06 – Podnikanie/Podnikanie.md
+uvod: Dáš do nápadu čas aj úspory a nikto ti nesľúbi, že to vyjde. Prečo to ľudia robia?
+sceny:
+  - typ: tok
+    nadpis: Čo je podnikanie
+    bod: Príležitosť, investícia, riziko, zisk
+    kroky:
+      - Príležitosť | niekto má problém
+      - Investícia | čas a peniaze
+      - Riziko | firma nemusí prežiť
+      - Zisk | odmena za úspech
+    hlas: Podnikateľ si všimne príležitosť. / Vloží do nej čas a peniaze. / Nesie riziko, že to nevyjde. / A keď to vyjde, má zisk.
+  - typ: pojmy
+    nadpis: Kto môže podnikať
+    bod: Plnoletý, spôsobilý, tvorivý
+    polozky:
+      - Plnoletosť | dovŕšených 18 rokov
+      - Spôsobilosť | na právne úkony
+      - Tvorivosť | nové riešenia
+      - Inovatívnosť | prenesie ich do praxe
+    hlas: Zákon žiada, aby mal osemnásť rokov. / A aby bol spôsobilý na právne úkony. / Trh od neho chce tvorivosť. / A schopnosť dostať nápad do praxe.
+  - typ: strom
+    nadpis: Právne formy
+    bod: Jednotlivec, spoločnosť, družstvo
+    koren: Podnik
+    vetvy:
+      - Jednotlivec | živnosť
+      - Obchodná spoločnosť | s. r. o.; a. s.; v. o. s.; k. s.
+      - Družstvo | členovia
+    hlas: Podnikať môžeš v rôznej forme. / Sám na živnosť. / V obchodnej spoločnosti, najčastejšie je to eseročka. / Alebo v družstve.
+  - typ: porovnaj
+    nadpis: Štyri typy inovácie
+    bod: Produkt, proces, pozícia, paradigma
+    stlpce:
+      - Čo sa mení
+      - Príklad
+    riadky:
+      - Produkt | samotný výrobok | telefón s lepším fotoaparátom
+      - Proces | spôsob výroby | robot na linke
+      - Pozícia | kontext a zákazník | pracovné džínsy ako móda
+      - Paradigma | celý model | predplatné namiesto predaja
+    hlas: Inovácia je nápad, ktorý už funguje v praxi. / Môže zmeniť výrobok. / Spôsob, akým sa vyrába. / To, komu a ako sa ponúka. / Alebo celý model podnikania.
+  - typ: porovnaj
+    nadpis: Ktorý zákon čo rieši
+    bod: Živnostenský, obchodný, občiansky
+    stlpce:
+      - Upravuje
+    riadky:
+      - Živnostenský zákon | podmienky živnosti a kontrolu
+      - Obchodný zákonník | vzťahy v podnikaní
+      - Občiansky zákonník | napríklad reklamácie
+    hlas: Pravidlá určujú tri predpisy. / Živnostenský zákon hovorí o živnostiach. / Obchodný zákonník o vzťahoch medzi podnikateľmi. / A občiansky zákonník napríklad o reklamáciách.
+otazka: Je každý nápad inovácia?
+odpoved: Nie. Inováciou sa stane, až keď sa dostane do praxe a prináša hodnotu.

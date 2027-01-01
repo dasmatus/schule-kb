@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Nahravka, Tema } from '../src/typy';
+import { poAnglicky } from '../src/znacka';
 
 export const NAHRAVKY = process.env.HLAS_DIR ?? join(import.meta.dir, '../hlas');
 export const NASTAVENIE = JSON.parse(readFileSync(join(import.meta.dir, '../hlas.json'), 'utf8')) as {
@@ -23,7 +24,7 @@ export type Usek = { casti: string[]; text: string; jazyk: 'sk' | 'en'; sha: str
 /** Úseky v poradí: úvod, scény, otázka, odpoveď. V texte scény oddeľuje „ / “ slová k jednotlivým prvkom. */
 export function useky(t: Tema): Usek[] | null {
   if (t.sceny.some((s) => !s.hlas)) return null;
-  const jazyk = t.predmet === 'A' ? 'en' : 'sk';
+  const jazyk = poAnglicky(t.predmet) ? 'en' : 'sk';
   return [t.hlasy?.uvod ?? t.uvod, ...t.sceny.map((s) => s.hlas!), t.hlasy?.otazka ?? t.otazka, t.hlasy?.odpoved ?? t.odpoved].map((x) => {
     const casti = vyslov(x.replaceAll('\u00a0', ' '), jazyk).split(' / ').map((c) => c.trim()).filter(Boolean);
     const text = casti.join(' ');

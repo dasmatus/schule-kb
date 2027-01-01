@@ -1,0 +1,57 @@
+nazov: 'Towns and Places: describing your town'
+poznamka: 01 Predmety/Anglický jazyk/Towns and Places – úlohy 1, 2, 7 a 8.md
+uvod: What makes the place where you live special? You have ten seconds. What do you say?
+sceny:
+  - typ: pojmy
+    nadpis: Four questions
+    bod: Home, pros and cons, favourite, dream
+    polozky:
+      - Question 1 | Where do you live? What is special?
+      - Question 2 | Good and bad sides of town life
+      - Question 7 | The place you like most
+      - Question 8 | The place you want to visit
+    hlas: The homework has four questions. First, where do you live and what makes it special? / Second, what is good and bad about living in a town? / Then describe the place you have been to and like most. / And finally, which place would you like to visit, and why?
+  - typ: strom
+    nadpis: What is in your town?
+    bod: Culture, sport, services, nature
+    koren: My town
+    vetvy:
+      - Culture | museum; theatre; castle
+      - Sport | swimming pool; stadium
+      - Services | bank; hospital; post office
+      - Nature | river; hill; park
+    hlas: Start with what you can find there. / Culture is a museum, a theatre or a castle. / For sport there is a swimming pool or a stadium. / Services are a bank, a hospital or a post office. / And nature can be a river, a hill or a park.
+  - typ: porovnaj
+    nadpis: Adjectives in pairs
+    bod: Choose three and give a reason
+    stlpce:
+      - Positive
+      - Negative
+    riadky:
+      - Noise | peaceful | loud, hectic
+      - Money | cheap | expensive
+      - Safety | safe | dangerous
+      - Look | historic, clean | damaged
+    hlas: Learn adjectives in pairs. / A town can be peaceful, or loud and hectic. / It can be cheap or expensive. / Safe or dangerous. / Historic and clean, or damaged.
+  - typ: porovnaj
+    nadpis: Living in a town
+    bod: More options, less peace
+    stlpce:
+      - Because
+    riadky:
+      - Advantage | shops and doctors are near
+      - Advantage | more jobs and schools
+      - Disadvantage | noise and traffic
+      - Disadvantage | flats are expensive
+    hlas: For the second question, give two reasons on each side. / Shops and doctors are near. / There are more jobs and schools. / On the other hand, there is noise and traffic. / And flats are expensive.
+  - typ: pojmy
+    nadpis: Build an answer
+    bod: Place, feature, adjective, reason
+    polozky:
+      - Place | I live in a medium-sized town.
+      - Feature | There is a castle above the river.
+      - Adjective | It is historic and peaceful.
+      - Reason | I like it because everything is near.
+    hlas: Put it together in four sentences. I live in a medium sized town. / There is a castle above the river. / It is historic and peaceful. / And I like it because everything is near. Change the details and it's yours.
+otazka: Which place in the world would you most like to visit one day?
+odpoved: 'Name one place, say what you would do there and give a reason. For example: I would love to visit London because of its museums.'

@@ -1,0 +1,42 @@
+poznamka: 01 Predmety/Prijímačky FIIT/M09 – Postupnosti a úrok.md
+uvod: Stodesať eur, dve percentá ročne, osem rokov. Koľko bude na účte?
+sceny:
+  - typ: pojmy
+    nadpis: Aritmetická postupnosť
+    bod: aₙ = a₁ + (n − 1)d
+    polozky:
+      - Člen | aₙ = a₁ + (n − 1)d
+      - Súčet | sₙ = n/2 · (a₁ + aₙ)
+      - d | o koľko sa člen zmení
+    hlas: V aritmetickej postupnosti pripočítavaš stále to isté číslo. Takto nájdeš ľubovoľný člen. / Súčet je počet členov lomeno dva, krát prvý plus posledný. / Číslo dé je diferencia.
+  - typ: vypocet
+    nadpis: Sústava z februára 2025
+    bod: Každý člen prepíš cez a₁ a d
+    riadky:
+      - Zadanie | −a₂ + 2a₄ = 22, a₁ − 2a₅ = −34
+      - Prvá rovnica | a₁ + 5d = 22
+      - Druhá rovnica | −a₁ − 8d = −34
+      - Sčítam | −3d = −12, d = 4, a₁ = 2
+      - s₇ | 98
+    hlas: Typová úloha dá dve rovnice s členmi. / Prvú prepíšem cez prvý člen a diferenciu. / Druhú tiež. / Sčítam ich. Diferencia je štyri, prvý člen dva. / Súčet siedmich členov je deväťdesiatosem.
+  - typ: pojmy
+    nadpis: Geometrická postupnosť
+    bod: aₙ = a₁ · q^(n − 1)
+    polozky:
+      - Člen | aₙ = a₁ · q^(n − 1)
+      - Súčet | sₙ = a₁ · (qⁿ − 1)/(q − 1), q ≠ 1
+      - Nekonečný rad | s = a₁/(1 − q), len ak |q| < 1
+    hlas: V geometrickej postupnosti násobíš stále tým istým číslom, kvocientom. / Pre súčet platí tento vzorec, ak kvocient nie je jedna. / Nekonečný rad má súčet, len ak je kvocient medzi mínus jednotkou a jednotkou.
+  - typ: vypocet
+    nadpis: Zložené úrokovanie
+    bod: Kₙ = K₀ · (1 + p/100)ⁿ
+    riadky:
+      - Vklad a úrok | 110 €, 2 % ročne
+      - Ročný násobok | 1,02
+      - 8 rokov | 110 · 1,02⁸
+      - Na konci | asi 128,88 €
+    hlas: Teraz úvodná otázka. Vklad je stodesať eur, úrok dve percentá. / Každý rok sa suma vynásobí číslom jedna celá nula dva. / Osem rokov znamená ôsmu mocninu. / Na konci je tam takmer stodvadsaťdeväť eur. V teste uznali aj samotný vzorec.
+otazka: Kedy má nekonečný geometrický rad súčet a aký?
+odpoved: Keď |q| < 1. Súčet je s = a₁/(1 − q).
+hlasy:
+  odpoved: Keď je absolútna hodnota kvocientu menšia ako jedna. Súčet je prvý člen lomeno jedna mínus kvocient.

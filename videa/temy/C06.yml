@@ -1,0 +1,50 @@
+nazov: EtherChannel
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M06 – EtherChannel.md
+uvod: Dva káble medzi switchmi, a STP jeden zablokuje. Ako využiješ oba?
+sceny:
+  - typ: pojmy
+    nadpis: Viac liniek ako jedna
+    bod: STP vidí jednu logickú linku
+    polozky:
+      - Port channel | logická linka z viacerých fyzických
+      - Kapacita | prevádzka sa rozdelí
+      - Redundancia | výpadok jednej linky nič nezastaví
+      - Najviac 8 liniek | rovnaký typ rozhraní
+    hlas: EtherChannel spojí viac káblov do jednej logickej linky. / Prevádzka sa medzi ne rozdelí. / Keď jeden kábel vypadne, ostatné idú ďalej. / Aktívnych liniek môže byť najviac osem a musia byť rovnakého typu.
+  - typ: porovnaj
+    nadpis: Ktoré režimy sa dohodnú
+    bod: Aspoň jedna strana musí začať
+    stlpce:
+      - PAgP (Cisco)
+      - LACP (štandard)
+    riadky:
+      - Začína | desirable | active
+      - Čaká | auto | passive
+      - Nevznikne | auto + auto | passive + passive
+      - Bez protokolu | on + on | on + on
+    hlas: Kanál vyjednávajú dva protokoly. / Režimy desirable a active začínajú rozhovor. / Auto a passive iba čakajú. / Keď čakajú obe strany, kanál nevznikne. / Režim on nevyjednáva a funguje len s on.
+  - typ: kod
+    nadpis: Konfigurácia LACP
+    bod: Nastavenia dávaj na port-channel
+    kod: |
+      interface range fa0/1 - 2
+       channel-group 1 mode active
+      interface port-channel 1
+       switchport mode trunk
+       switchport trunk allowed vlan 1,2,20
+    vysvetli:
+      - 1-2 | porty dám do skupiny
+      - 3 | vznikne logické rozhranie
+      - 4-5 | trunk nastavím tu, nie na portoch
+    hlas: Konfigurácia má dva kroky. / Porty vložím do skupiny s režimom active. / Vznikne rozhranie port channel. / A trunk s povolenými VLAN nastavím na ňom, porty to prevezmú.
+  - typ: tok
+    nadpis: Keď kanál nejde
+    bod: Všetky porty musia mať rovnaké nastavenie
+    kroky:
+      - Režimy | nie auto + auto
+      - Rýchlosť a duplex | rovnaké
+      - VLAN alebo trunk | rovnaké na všetkých
+      - Native a allowed VLAN | zhodné
+    hlas: Keď kanál nevznikne, hľadaj rozdiel. Najprv režimy. / Potom rýchlosť a duplex. / Všetky porty musia byť access v jednej VLAN, alebo všetky trunk. / A musí sedieť natívna VLAN aj zoznam povolených.
+otazka: Prečo STP pri EtherChanneli nič neblokuje?
+odpoved: Vidí jedno logické rozhranie port-channel, nie viac káblov. Slučka teda z jeho pohľadu neexistuje.

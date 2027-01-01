@@ -1,8 +1,21 @@
-# Videá k maturitným témam
+# Vysvetľujúce videá
 
-Krátke vysvetľujúce video ku každej zo 153 tém v `02 Maturita`. Video je kód: obsah jednej témy je jeden súbor `temy/<KÓD>.yml`, obraz z neho kreslí [Remotion](https://www.remotion.dev) a komentár číta Supertonic 3 na tvojom počítači.
+Krátke vysvetľujúce video ku každej zo 153 tém v `02 Maturita` a k 122 témam z `01 Predmety`. Video je kód: obsah jednej témy je jeden súbor `temy/<KÓD>.yml`, obraz z neho kreslí [Remotion](https://www.remotion.dev) a komentár číta Supertonic 3 na tvojom počítači.
 
 Fakty pochádzajú z poznámky danej témy. Keď sa zmení poznámka, treba upraviť aj jej `.yml`. Videá k angličtine sú po anglicky, rovnako ako poznámky.
+
+Písmeno v kóde je predmet. Maturitná téma má rovnaký kód ako jej poznámka, video k hodine má cestu k poznámke v poli `poznamka`.
+
+| Kód | Obsah | Počet |
+| --- | --- | --- |
+| `L`, `J`, `E`, `T`, `A` | maturita: literatúra, jazyk, ekonomika, TČOZ, angličtina | 35, 30, 33, 25, 30 |
+| `I`, `M` | prijímačky na FIIT: informatika, matematika | 8, 13 |
+| `C`, `N` | siete: CCNA2 SRWE, CCNA3 ENSA | 16, 14 |
+| `H`, `R` | hardvér a IT, elektrotechnické merania | 14, 4 |
+| `K` | aplikovaná ekonomika | 19 |
+| `P`, `F` | matematika, fyzika | 7, 1 |
+| `B`, `S` | literatúra a slovenčina z hodín | 13, 6 |
+| `G`, `D`, `O` | angličtina, nemčina, občianska náuka | 3, 3, 1 |
 
 ## Ako to spustiť
 
@@ -46,6 +59,8 @@ Kód Supertonicu je pod MIT, model pod [OpenRAIL-M](https://huggingface.co/Super
 ## Súbor témy
 
 ```yaml
+poznamka: 01 Predmety/Fyzika/Názov.md   # iba videá mimo maturity
+nazov: Kratší názov                      # nepovinné, inak názov poznámky
 uvod: Prečo sa program zastaví presne tam, kde chcem?
 sceny:
   - typ: pojmy

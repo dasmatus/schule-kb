@@ -1,0 +1,55 @@
+nazov: Plánovanie a podnikateľský plán
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 07 – Plánovanie a podnikateľský plán/Podnikateľský plán.md
+uvod: Investor ti dá päť minút. Čo mu položíš na stôl?
+sceny:
+  - typ: tok
+    nadpis: Ako vzniká stratégia
+    bod: Poslanie, ciele, stratégia, taktika
+    kroky:
+      - Poslanie | prečo firma existuje
+      - Ciele | čo chce dosiahnuť
+      - Stratégia | ako sa tam dostane
+      - Taktika | konkrétne kroky
+    hlas: Plánovanie je prvá funkcia manažmentu. Začína poslaním, teda prečo firma existuje. / Potom si určí ciele. / Zvolí stratégiu. / A rozpíše ju na konkrétne kroky.
+  - typ: porovnaj
+    nadpis: SWOT
+    bod: S a W vnútri, O a T zvonka
+    stlpce:
+      - Pomáha
+      - Škodí
+    riadky:
+      - Vnútri firmy | S, silné stránky | W, slabé stránky
+      - V okolí | O, príležitosti | T, hrozby
+    hlas: Najprv sa však treba poobzerať. Na to slúži analýza SWOT. / Vnútri firmy hľadáš silné a slabé stránky. / V okolí príležitosti a hrozby.
+  - typ: pojmy
+    nadpis: Cieľ má byť SMART
+    bod: Špecifický, merateľný, akcieschopný, realistický, v čase
+    polozky:
+      - S | špecifický
+      - M | merateľný
+      - A | akcieschopný
+      - R | realistický
+      - T | časovo ohraničený
+    hlas: Dobrý cieľ sa dá overiť. Je konkrétny. / Dá sa zmerať. / Dá sa naň niečo urobiť. / Je reálny. / A má termín.
+  - typ: strom
+    nadpis: Podnikateľský plán
+    bod: Firma, trh, ľudia, peniaze
+    koren: Plán
+    vetvy:
+      - Firma | zhrnutie; predmet
+      - Trh | konkurencia; marketing
+      - Riziká | analýza
+      - Ľudia | štruktúra
+      - Peniaze | rozpočet; finančný plán
+    hlas: Všetko spojíš v podnikateľskom pláne. / Predstavíš firmu a čo robí. / Opíšeš trh a konkurenciu. / Priznáš riziká. / Ukážeš, kto bude pracovať. / A spočítaš peniaze.
+  - typ: pojmy
+    nadpis: Kedy ho potrebuješ
+    bod: Pri štarte, investorovi, kapitáli a zmene
+    polozky:
+      - Začiatok | overíš si vlastný nápad
+      - Investor | chce vedieť, kam dáva peniaze
+      - Úver | banka chce čísla
+      - Veľká zmena | rozšírenie firmy
+    hlas: Plán sa píše na začiatku, aby si si nápad overil. / Keď prichádza investor. / Keď si chceš požičať. / A keď sa firma výrazne mení.
+otazka: Čím sa startup líši od bežnej novej firmy?
+odpoved: Ponúka niečo inovatívne, má vyššie riziko a model, ktorý sa dá rýchlo zväčšiť aj za hranicami.

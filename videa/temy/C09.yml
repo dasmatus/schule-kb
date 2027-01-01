@@ -1,0 +1,46 @@
+nazov: Záložná brána a FHRP
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M09 – FHRP Concepts.md
+uvod: V sieti sú dva routery. Jeden padne a počítače sú aj tak bez internetu. Prečo?
+sceny:
+  - typ: pojmy
+    nadpis: Problém a riešenie
+    bod: Hostitelia majú ako bránu virtuálnu IP
+    polozky:
+      - Jedna brána | počítač pozná len jednu adresu
+      - Virtuálny router | virtuálna IP a virtuálna MAC
+      - Active | posiela prevádzku
+      - Standby | sleduje a čaká
+    hlas: Počítač má nastavenú iba jednu bránu. / Preto sa viac routerov tvári ako jeden virtuálny, so spoločnou adresou. / Aktívny posiela prevádzku. / Záložný ho sleduje.
+  - typ: tok
+    nadpis: Čo sa stane pri výpadku
+    bod: Hostitelia nič nezbadajú
+    kroky:
+      - Aktívny padne | prestane posielať Hello
+      - Standby to zistí | po 10 sekundách
+      - Prevezme IP aj MAC | virtuálne adresy ostanú
+      - Prevádzka ide ďalej | na počítačoch netreba nič meniť
+    hlas: Výpadok prebehne potichu. Aktívny router prestane posielať správy Hello. / Záložný po desiatich sekundách usúdi, že je mŕtvy. / Prevezme virtuálnu adresu IP aj MAC. / Počítače nič nezbadajú.
+  - typ: porovnaj
+    nadpis: Ktorý protokol
+    bod: HSRP a GLBP sú od Cisca, VRRP je štandard
+    stlpce:
+      - Pôvod
+      - Čím sa líši
+    riadky:
+      - HSRP | Cisco | active a standby
+      - VRRP | otvorený štandard | master a backup
+      - GLBP | Cisco | aj rozkladá záťaž
+    hlas: Protokoly sú tri. / HSRP je od Cisca. / VRRP je otvorený štandard. / GLBP vie navyše deliť záťaž medzi viac routerov.
+  - typ: pojmy
+    nadpis: Kto bude aktívny v HSRP
+    bod: Najvyššia priorita, potom najvyššia IP
+    polozky:
+      - Priorita | 0 až 255, predvolene 100
+      - Zhoda | rozhodne najvyššia IP adresa
+      - Preemption | predvolene vypnutá
+      - Časovače | hello 3 s, hold 10 s
+    hlas: V HSRP vyhráva najvyššia priorita, predvolene je sto. / Pri zhode najvyššia adresa IP. / Silnejší router, ktorý sa zapne neskôr, prevezme úlohu len so zapnutou preempciou. / Hello chodí každé tri sekundy, čaká sa desať.
+otazka: Router s prioritou 150 sa vrátil po oprave, ale aktívny ostal ten so 100. Prečo?
+odpoved: Preemption je predvolene vypnutá. Bez nej ostáva aktívny ten, kto už beží.
+hlasy:
+  otazka: Router s vyššou prioritou sa vrátil po oprave, ale aktívny ostal ten s nižšou. Prečo?

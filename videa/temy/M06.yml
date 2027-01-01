@@ -1,0 +1,56 @@
+poznamka: 01 Predmety/Prijímačky FIIT/M06 – Goniometria.md
+uvod: V teste je vždy posunutý uhol. Ako sa posunu zbavíš skôr, než začneš počítať?
+sceny:
+  - typ: porovnaj
+    nadpis: Hodnoty, ktoré treba vedieť
+    bod: cos je sínus čítaný odzadu
+    stlpce:
+      - '0'
+      - π/6
+      - π/4
+      - π/3
+      - π/2
+    riadky:
+      - sin x | 0 | 1/2 | √2/2 | √3/2 | 1
+      - cos x | 1 | √3/2 | √2/2 | 1/2 | 0
+    hlas: Päť uhlov a ich hodnoty. / Sínus rastie od nuly po jednotku. / Kosínus má tie isté čísla v opačnom poradí.
+  - typ: pojmy
+    nadpis: Najprv zjednoduš posun
+    bod: Posun o π/2 zmení sínus na kosínus
+    polozky:
+      - sin(x + π/2) | cos x
+      - cos(x − π/2) | sin x
+      - cos(x + π/2) | −sin x
+      - cos(x − π) | −cos x
+    hlas: Posunutý argument hneď prepíš. Sínus posunutý o pí polovíc doľava je kosínus. / Kosínus posunutý doprava je sínus. / Kosínus posunutý doľava je mínus sínus. / A posun o celé pí iba zmení znamienko.
+  - typ: vypocet
+    nadpis: Príklad
+    bod: Kosínus má dve riešenia, plus aj mínus
+    riadky:
+      - Zadanie | 2 sin(x + π/2) = √3
+      - Bez posunu | 2 cos x = √3
+      - cos x | √3/2
+      - Riešenie | x = ±π/6 + 2kπ
+    hlas: Skúsme to na príklade. / Posunutý sínus je kosínus. / Kosínus iks sa rovná odmocnine z troch lomeno dvoma. / Z tabuľky je to pí šestín. Riešenia sú dve, kladné aj záporné, a opakujú sa po dvoch pí.
+  - typ: pojmy
+    nadpis: Základné rovnice
+    bod: 'Sínus: α a π − α. Kosínus: ±α'
+    polozky:
+      - cos x = c | x = ±α + 2kπ
+      - sin x = s | x = α + 2kπ alebo x = π − α + 2kπ
+    hlas: Zapamätaj si obe možnosti. Pri kosínuse je druhé riešenie opačné číslo. / Pri sínuse je druhé riešenie pí mínus alfa.
+  - typ: vypocet
+    nadpis: Nerovnica cez substitúciu
+    bod: sin²x = 1 − cos²x
+    riadky:
+      - Zadanie | 6 sin²x − 7 cos x − 1 ≤ 0
+      - c = cos x | 6c² + 7c − 5 ≥ 0
+      - Korene | 1/2 a −5/3
+      - c je od −1 po 1 | ostáva cos x ≥ 1/2
+      - Riešenie | x ∈ ⟨−π/3 + 2kπ, π/3 + 2kπ⟩
+    hlas: Nerovnica so sínusom aj kosínusom. / Sínus na druhú nahradím a všetko je v kosínuse. / Korene sú polovica a mínus päť tretín. / Kosínus nikdy nie je menší ako mínus jedna, druhý koreň teda nehrá rolu. / Ostáva interval od mínus pí tretín po pí tretín.
+otazka: 'Rieš: 2 cos(x − π) = 1'
+odpoved: x = ±2π/3 + 2kπ. Posun o π zmení znamienko, takže cos x = −1/2.
+hlasy:
+  otazka: Vyrieš rovnicu s kosínusom posunutým o pí.
+  odpoved: Posun o pí zmení znamienko, kosínus iks je teda mínus polovica. Riešením je plus a mínus dve tretiny pí, s periódou dve pí.

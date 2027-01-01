@@ -1,0 +1,53 @@
+nazov: Konfigurácia Wi-Fi
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M13 – WLAN Configuration.md
+uvod: Nový router z krabice, heslo admin. Čo zmeníš ako prvé?
+sceny:
+  - typ: tok
+    nadpis: Domáci router
+    bod: Najprv heslo správcu, potom sieť, potom Wi-Fi
+    kroky:
+      - Prihlás sa | napríklad 192.168.0.1
+      - Zmeň heslo správcu | hneď ako prvé
+      - Sieť | IP, rozsah DHCP, typ pripojenia
+      - Wi-Fi | SSID, kanál, WPA2 a heslo
+    hlas: Postup má štyri kroky. Prihlás sa na adresu routera. / Hneď zmeň heslo správcu, predvolené pozná každý. / Nastav adresu, rozsah DHCP a typ pripojenia. / Nakoniec názov siete, kanál a zabezpečenie.
+  - typ: pojmy
+    nadpis: Čo router ešte robí
+    bod: NAT prekladá, port forwarding otvára zvonka
+    polozky:
+      - NAT | súkromné adresy na jednu verejnú
+      - QoS | hlas a video majú prednosť
+      - Port forwarding | cesta zvonka na vnútorný server
+    hlas: Domáci router má ďalšie tri úlohy. Prekladá súkromné adresy na verejnú. / Uprednostní hlas a video. / A vie otvoriť port zvonka na server v sieti.
+  - typ: tok
+    nadpis: WPA2-Enterprise na WLC
+    bod: RADIUS, rozhranie, DHCP, WLAN
+    kroky:
+      - Server RADIUS | adresa, spoločné heslo, port 1812
+      - Nové rozhranie | VLAN 5, IP, brána
+      - Rozsah DHCP | od, do, brána, DNS
+      - WLAN | WPA2 a 802.1X
+    hlas: Vo firme má každý vlastné prihlásenie. Na kontroléri najprv zadám server RADIUS. / Vytvorím rozhranie pre novú VLAN. / Nastavím rozsah adries. / A vytvorím sieť so zabezpečením, ktoré overuje cez RADIUS.
+  - typ: tok
+    nadpis: Šesť krokov riešenia problému
+    bod: Problém, teória, test, plán, overenie, zápis
+    kroky:
+      - Problém | čo nejde
+      - Teória | možné príčiny
+      - Test | potvrď príčinu
+      - Plán | naprav
+      - Overenie | funguje všetko?
+      - Zápis | zdokumentuj
+    hlas: Postup je rovnaký pri každej poruche. Identifikuj problém. / Navrhni možné príčiny. / Otestuj ich. / Naplánuj a urob opravu. / Over celý systém. / A všetko zapíš.
+  - typ: pojmy
+    nadpis: Dve časté sťažnosti
+    bod: Adresa 169.254 = DHCP neodpovedalo
+    polozky:
+      - Nepripojí sa | pozri IP adresu, heslo, SSID
+      - 169.254.x.x | adresa od DHCP neprišla
+      - Je to pomalé | video daj na 5 GHz
+    hlas: Keď sa klient nepripojí, pozri jeho adresu, heslo a názov siete. / Adresa začínajúca stošesťdesiatdeväťkou znamená, že server neodpovedal. / Keď je sieť pomalá, presuň video na päť gigahertzov. Pomôže aj výmena starých zariadení.
+otazka: Aký je rozdiel medzi WPA2-Personal a WPA2-Enterprise?
+odpoved: Personal má jedno spoločné heslo. Enterprise overuje každého používateľa zvlášť cez 802.1X a server RADIUS.
+hlasy:
+  odpoved: Personal má jedno spoločné heslo. Enterprise overuje každého používateľa zvlášť cez server RADIUS.

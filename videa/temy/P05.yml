@@ -1,0 +1,53 @@
+nazov: Kombinatorika
+poznamka: 01 Predmety/Matematika/Kombinatorika.md
+uvod: Z tej istej triedy vyberáš štyroch na súťaž alebo troch do funkcií. Prečo sa to ráta inak?
+sceny:
+  - typ: tok
+    nadpis: Dve otázky
+    bod: Poradie? Opakovanie?
+    kroky:
+      - Všetky prvky? | áno, permutácie
+      - Záleží na poradí? | nie, kombinácie
+      - Opakujú sa? | áno, n na k
+      - Inak | variácie
+    hlas: Pri každej úlohe si polož otázky. Používaš všetky prvky? Ak áno, sú to permutácie. / Nezáleží na poradí? Potom kombinácie. / Môžu sa prvky opakovať? Variácie s opakovaním. / A ak nie, variácie bez opakovania.
+  - typ: porovnaj
+    nadpis: Vzorce
+    bod: Kombinácie = variácie delené k!
+    stlpce:
+      - Bez opakovania
+      - S opakovaním
+    riadky:
+      - Variácie | n(n − 1) … (n − k + 1) | nᵏ
+      - Permutácie | n! | n!/(k₁! · … · kᵣ!)
+      - Kombinácie | n!/((n − k)! · k!) | —
+    hlas: Vzorcov je päť. / Variácie násobia klesajúce čísla, alebo mocninu, keď sa prvky opakujú. / Permutácie sú faktoriál. Pri opakovaní ho vydelíš faktoriálmi rovnakých prvkov. / Kombinácie delíš aj faktoriálom vybraných, lebo poradie nerátaš.
+  - typ: vypocet
+    nadpis: Trieda s 28 žiakmi
+    bod: Funkcie majú poradie, súťaž nie
+    riadky:
+      - Predseda, podpredseda, pokladník | 28 · 27 · 26 = 19 656
+      - Štyria na súťaž | 28!/(24! · 4!) = 20 475
+    hlas: Späť do triedy. Pri funkciách záleží, kto je predseda a kto pokladník. Sú to variácie. / Na súťaž idú štyria a je jedno, koho si zavolal prvého. Sú to kombinácie.
+  - typ: vypocet
+    nadpis: Rovnaké písmená
+    bod: Vydeľ faktoriálmi opakovaní
+    riadky:
+      - Slovo | ABRAKADABRA, 11 písmen
+      - Opakovania | A 5-krát, B 2-krát, R 2-krát
+      - Vzorec | 11!/(5! · 2! · 2!)
+      - Počet slov | 83 160
+    hlas: Koľko slov vznikne z písmen slova abrakadabra? Má jedenásť písmen. / Á je tam päťkrát, bé a er dvakrát. / Jedenásť faktoriál vydelíš týmito opakovaniami. / Vyjde osemdesiattritisíc stošesťdesiat.
+  - typ: vypocet
+    nadpis: Pozor na nulu
+    bod: Odčítaj zápisy s nulou na začiatku
+    riadky:
+      - Všetky štvorice | 10 · 9 · 8 · 7 = 5040
+      - Začínajú nulou | 9 · 8 · 7 = 504
+      - Štvorciferné čísla | 5040 − 504 = 4536
+    hlas: Koľko je štvorciferných čísel s rôznymi číslicami? Všetkých štvoríc je päťtisíc štyridsať. / Niektoré ale začínajú nulou a to štvorciferné číslo nie je. / Odčítaš ich a ostane štyritisíc päťsto tridsaťšesť.
+otazka: Variácií druhej triedy z n prvkov je 650. Koľko je prvkov?
+odpoved: Platí n · (n − 1) = 650. Dve susedné čísla s týmto súčinom sú 26 a 25, teda n = 26.
+hlasy:
+  otazka: Variácií druhej triedy bez opakovania je šesťsto päťdesiat. Koľko je prvkov?
+  odpoved: Hľadám dve susedné čísla, ktorých súčin je šesťsto päťdesiat. Sú to dvadsaťšesť a dvadsaťpäť, takže prvkov je dvadsaťšesť.

@@ -1,0 +1,59 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA3 – ENSA/ENSA 03 – Koncepty sieťovej bezpečnosti.md
+uvod: Vírus, červ, trójsky kôň. Ktorý z nich potrebuje, aby si klikol?
+sceny:
+  - typ: tok
+    nadpis: Od slabiny k škode
+    bod: Riziko = pravdepodobnosť a dôsledok
+    kroky:
+      - Zraniteľnosť | slabina systému
+      - Exploit | spôsob, ako ju zneužiť
+      - Hrozba | niekto to môže urobiť
+      - Riziko | s akou pravdepodobnosťou a škodou
+    hlas: Pojmy na seba nadväzujú. Zraniteľnosť je slabina. / Exploit ju zneužije. / Hrozba je možné nebezpečenstvo. / A riziko hovorí, aké je pravdepodobné a čo spôsobí.
+  - typ: porovnaj
+    nadpis: Malvér
+    bod: Vírus čaká na akciu, červ sa šíri sám
+    stlpce:
+      - Ako sa šíri
+      - Čo robí
+    riadky:
+      - Vírus | s hostiteľským programom | spustí ho používateľ
+      - Červ | sám po sieti | zahltí ju
+      - Trójsky kôň | nešíri sa | tvári sa ako užitočný
+      - Ransomware | rôzne | zašifruje súbory
+    hlas: Malvér rozlišuj podľa šírenia. / Vírus potrebuje program a akciu používateľa. / Červ sa šíri sám. / Trójsky kôň sa nešíri, tvári sa ako užitočný softvér. / A ransomware zašifruje súbory a chce výkupné.
+  - typ: strom
+    nadpis: Tri kategórie útokov
+    bod: Prieskum, prístup, DoS
+    koren: Útoky na sieť
+    vetvy:
+      - Prieskum | ping sweep; port scan
+      - Prístup | heslá; spoofing; MitM
+      - DoS | záplava; botnet
+    hlas: Útoky na sieť majú tri kategórie. / Prieskum mapuje, čo v sieti beží. / Prístupový útok sa dostane dnu. / A útok odopretím služby ju zahltí.
+  - typ: spravy
+    nadpis: TCP SYN flood
+    bod: Polootvorené spojenia zahltia server
+    ucastnici:
+      - Útočník
+      - Server
+      - Falošné adresy
+    spravy:
+      - Útočník > Server | SYN | tisíce žiadostí
+      - Server > Falošné adresy | SYN-ACK | čaká na odpoveď
+      - Falošné adresy > Server | nič | ACK nikdy nepríde
+    hlas: Takto zneužijú nadviazanie spojenia. Útočník pošle tisíce žiadostí z falošných adries. / Server na každú odpovie a čaká. / Potvrdenie nepríde a pamäť sa zaplní polootvorenými spojeniami.
+  - typ: porovnaj
+    nadpis: Šifrovanie
+    bod: Symetrické je rýchle, asymetrické vyrieši výmenu kľúča
+    stlpce:
+      - Kľúče
+      - Príklad
+    riadky:
+      - Hash | žiadny, chráni integritu | SHA-2
+      - HMAC | tajný, aj overí pôvod | hash a kľúč
+      - Symetrické | jeden spoločný | AES
+      - Asymetrické | verejný a súkromný | RSA
+    hlas: Obranou je kryptografia. / Hash odhalí zmenu dát. / HMAC pridá kľúč a overí aj odosielateľa. / Symetrické šifrovanie má jeden spoločný kľúč a je rýchle. / Asymetrické má dva kľúče a je pomalšie.
+otazka: Aký je rozdiel medzi IDS a IPS?
+odpoved: IDS útok iba zistí a ohlási. IPS stojí priamo v ceste, takže ho vie aj zablokovať.

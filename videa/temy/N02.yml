@@ -1,0 +1,57 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA3 – ENSA/ENSA 02 – Konfigurácia OSPFv2.md
+uvod: Dva routery, rovnaký príkaz, a susedmi sa aj tak nestanú. Kde je rozdiel?
+sceny:
+  - typ: kod
+    nadpis: Základ
+    bod: Wildcard = 255.255.255.255 − maska
+    kod: |
+      router ospf 10
+       router-id 1.1.1.1
+       network 10.10.1.0 0.0.0.255 area 0
+       network 10.1.1.4 0.0.0.3 area 0
+       passive-interface g0/0/2
+    vysvetli:
+      - 1 | číslo procesu platí len na tomto routeri
+      - 2 | meno routera v OSPF
+      - 3-4 | ktoré siete ohlasujem
+      - 5 | do LAN Hello neposielam
+    hlas: Základná konfigurácia má päť riadkov. / Spustím proces, jeho číslo platí len tu. / Nastavím identifikátor routera. / Ohlásim siete s opačnou maskou. / A rozhranie do LAN dám ako pasívne. Sieť sa ohlasuje ďalej.
+  - typ: tok
+    nadpis: Odkiaľ je Router ID
+    bod: Ručne, loopback, najvyššia aktívna IP
+    kroky:
+      - router-id | ak je zadané, platí
+      - Loopback | najvyššia IP adresa
+      - Rozhranie | najvyššia aktívna IP
+    hlas: Identifikátor sa vyberá v tomto poradí. Najprv ručne zadaný. / Potom najvyššia adresa na rozhraní loopback. / A nakoniec najvyššia aktívna adresa. Zmena platí až po reštarte procesu.
+  - typ: stlpce
+    nadpis: Cena pri referencii 10 000 Mb/s
+    bod: 'Cena = referencia : rýchlosť linky'
+    hodnoty:
+      - 10 Gb/s | 1
+      - 1 Gb/s | 10
+      - 100 Mb/s | 100
+      - 10 Mb/s | 1000
+    hlas: Predvolená referencia je sto megabitov, preto majú rýchle linky rovnakú cenu jeden. Po zvýšení referencie stojí desať gigabitov jeden. / Gigabit desať. / Sto megabitov sto. / A desať megabitov tisíc. Referenciu nastav na všetkých routeroch rovnako.
+  - typ: pojmy
+    nadpis: Kto bude DR
+    bod: Najvyššia priorita, potom najvyššie Router ID
+    polozky:
+      - Priorita | 0 až 255, predvolene 1
+      - Priorita 0 | nikdy nebude DR ani BDR
+      - Zhoda | rozhodne vyššie Router ID
+      - Bez preempcie | silnejší nováčik DR nezosadí
+    hlas: Hlavný router vyhrá najvyššou prioritou. / S nulou sa voľby nezúčastní. / Pri zhode rozhodne identifikátor. / A kto raz vyhral, ostáva, kým nevypadne.
+  - typ: kod
+    nadpis: Predvolená trasa pre všetkých
+    bod: default-information originate
+    kod: |
+      ip route 0.0.0.0 0.0.0.0 loopback 1
+      router ospf 10
+       default-information originate
+    vysvetli:
+      - 1 | trasa k poskytovateľovi
+      - 2-3 | rozošle ju do OSPF
+    hlas: Hraničný router rozošle cestu do internetu. / Má statickú predvolenú trasu. / A týmto príkazom ju ohlási ostatným.
+otazka: Čo sa musí zhodovať, aby sa dva routery stali susedmi?
+odpoved: Oblasť, časovače Hello a Dead, maska podsiete a typ siete. Router ID musí byť naopak rôzne.

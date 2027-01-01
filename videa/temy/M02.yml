@@ -1,0 +1,52 @@
+poznamka: 01 Predmety/Prijímačky FIIT/M02 – Rovnice a nerovnice.md
+uvod: Nerovnicu vynásobíš výrazom x − 2 a si bez bodov. Prečo sa to nesmie?
+sceny:
+  - typ: tok
+    nadpis: Rovnica s neznámou v menovateli
+    bod: Podmienky, vynásobiť, vyriešiť, vyhodiť zlé korene
+    kroky:
+      - Podmienky | menovateľ nie je nula
+      - Vynásob | spoločným menovateľom
+      - Vyrieš | zvyčajne kvadratickú rovnicu
+      - Skontroluj | vyhoď korene mimo podmienok
+    hlas: Pri rovnici s neznámou v menovateli začni podmienkami. / Potom vynásob spoločným menovateľom. / Vyrieš, čo ostalo. / A vyhoď korene, ktoré podmienkam nevyhovujú.
+  - typ: vypocet
+    nadpis: Príklad z testov 2024 aj 2025
+    bod: x² − x − 12 = (x + 3)(x − 4)
+    riadky:
+      - Zadanie | 2x/(x+3) − x/(x²−x−12) + 3 = (2x−4)/(x−4)
+      - Podmienky | x ≠ −3, x ≠ 4
+      - Po vynásobení | 3x² − 14x − 24 = 0
+      - Riešenie | K = {6; −4/3}
+    hlas: Táto rovnica sa v testoch opakuje. / Menovateľ rozložím a mám podmienky. Iks nie je mínus tri ani štyri. / Po vynásobení ostane kvadratická rovnica. / Korene sú šesť a mínus štyri tretiny, oba vyhovujú.
+  - typ: tok
+    nadpis: Nerovnica s neznámou v menovateli
+    bod: Nikdy nenásob výrazom s neznámou
+    kroky:
+      - Všetko na jednu stranu | na druhej ostane nula
+      - Jeden zlomok | rozlož čitateľa aj menovateľa
+      - Nulové body na os | urči znamienka v intervaloch
+      - Krajné body | nulové body menovateľa nikdy
+    hlas: Nerovnicu nenásob výrazom s neznámou, nepoznáš jeho znamienko. Všetko presuň na jednu stranu. / Uprav na jeden zlomok a rozlož. / Nulové body nakresli na os a urč znamienka. / Nulové body menovateľa do riešenia nikdy nepatria.
+  - typ: vypocet
+    nadpis: Príklad z januára 2026
+    bod: 'Interval ⟨−2, 2): celé čísla od −2 po 1'
+    riadky:
+      - Zadanie | (3−x)/(2−x) − 2 ≥ (x+5)/(x−2)
+      - Jeden zlomok | (−2x − 4)/(x − 2) ≥ 0
+      - Nulové body | −2 a 2
+      - Riešenie | x ∈ ⟨−2, 2)
+    hlas: Ukážka z januárového testu. / Po úprave ostane jeden zlomok. / Nulové body sú mínus dva a dva. / Mínus dva do riešenia patrí, dva nie, lebo je z menovateľa. Najväčšie celé číslo je teda jedna.
+  - typ: pojmy
+    nadpis: Dve pasce
+    bod: Skrátený koreň ostáva zakázaný
+    polozky:
+      - Krátenie | skrátiš x − 1, ale x = 1 stále neplatí
+      - Množina M | ak má len celé čísla, vymenuj ich
+    hlas: Dve pasce nakoniec. Keď skrátiš iks mínus jedna, jednotka do riešenia stále nepatrí. / A ak zadanie chce celé čísla z nejakej množiny, odpoveďou je ich zoznam, nie interval.
+otazka: 'Rieš: (7x − 7)/(x² + x − 2) > 1'
+odpoved: K = (−2, 1) ∪ (1, 5). Výraz x − 1 sa skráti, ale koreň x = 1 ostáva vynechaný.
+hlasy:
+  uvod: Nerovnicu vynásobíš výrazom iks mínus dva a si bez bodov. Prečo sa to nesmie?
+  otazka: Vyrieš túto nerovnicu. Pozor na krátenie.
+  odpoved: Riešením je interval od mínus dva po päť bez jednotky. Výraz iks mínus jedna sa skráti, ale jednotka ostáva vynechaná.

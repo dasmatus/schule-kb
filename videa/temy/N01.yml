@@ -1,0 +1,59 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA3 – ENSA/ENSA 01 – Koncepty OSPFv2.md
+uvod: Ako môže router poznať najlepšiu cestu cez sieť, v ktorej nikdy nebol?
+sceny:
+  - typ: tok
+    nadpis: Päť krokov
+    bod: Susedia, LSA, databáza, SPF, trasa
+    kroky:
+      - Susedia | pakety Hello
+      - LSA | stav a cena vlastných liniek
+      - LSDB | rovnaká mapa na všetkých
+      - SPF | Dijkstrov algoritmus
+      - Najlepšia cesta | do smerovacej tabuľky
+    hlas: OSPF pracuje v piatich krokoch a poradie sa skúša. Router nájde susedov paketmi Hello. / Pošle im stav a cenu svojich liniek. / Zo všetkých správ zostaví databázu, na všetkých routeroch rovnakú. / Dijkstrov algoritmus v nej nájde najkratšie cesty. / A najlepšie idú do smerovacej tabuľky.
+  - typ: porovnaj
+    nadpis: Tri databázy
+    bod: Susedia, mapa, trasy
+    stlpce:
+      - Tabuľka
+      - Príkaz
+    riadky:
+      - Susedia | neighbor table | show ip ospf neighbor
+      - Mapa siete | topology table, LSDB | show ip ospf database
+      - Trasy | routing table | show ip route
+    hlas: OSPF si drží tri databázy. / V prvej sú susedia. / V druhej mapa celej oblasti. / V tretej hotové trasy.
+  - typ: vrstvy
+    nadpis: Päť typov paketov
+    bod: Hello, DBD, LSR, LSU, LSAck
+    vrstvy:
+      - Hello | nájde a udržiava susedov
+      - DBD | skrátený obsah databázy
+      - LSR | pýta si chýbajúce záznamy
+      - LSU | pošle ich
+      - LSAck | potvrdí prijatie
+    hlas: Paketov je päť. Hello udržiava susedstvo. / DBD pošle skrátený zoznam databázy. / LSR si vypýta, čo chýba. / LSU to pošle. / A LSAck potvrdí prijatie.
+  - typ: tok
+    nadpis: Stavy susedstva
+    bod: Down, Init, Two-Way, ExStart, Exchange, Loading, Full
+    kroky:
+      - Down | žiadne Hello
+      - Init | prišlo Hello
+      - Two-Way | vidíme sa navzájom
+      - ExStart | kto začne
+      - Exchange | výmena DBD
+      - Loading | dopĺňanie záznamov
+      - Full | databázy sa zhodujú
+    hlas: Susedstvo prejde siedmimi stavmi. Najprv nič. / Potom príde prvé Hello. / V stave Two Way sa routery vidia navzájom a na Ethernete si zvolia hlavný router. / Dohodnú sa, kto začne. / Vymenia si zoznamy. / Doplnia chýbajúce záznamy. / A v stave Full majú rovnakú databázu.
+  - typ: stlpce
+    nadpis: Prečo DR a BDR
+    bod: Bez nich n(n − 1)/2 susedstiev
+    jednotka: susedstiev
+    hodnoty:
+      - 5 routerov | 10
+      - 10 routerov | 45
+      - 20 routerov | 190
+    hlas: Na spoločnej sieti by sa mal každý router zosúladiť s každým. Pri piatich je to desať susedstiev. / Pri desiatich štyridsaťpäť. / Pri dvadsiatich stodeväťdesiat. Preto sa zvolí jeden hlavný router, DR, a jeho záloha BDR.
+otazka: Aké sú predvolené časovače Hello a Dead?
+odpoved: Hello 10 sekúnd a Dead 40 sekúnd, teda štvornásobok. Musia sa zhodovať so susedom.
+hlasy:
+  odpoved: Hello desať sekúnd a Dead štyridsať sekúnd, teda štvornásobok. Musia sa zhodovať so susedom.

@@ -1,0 +1,65 @@
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA3 – ENSA/ENSA 10 – Správa siete.md
+uvod: Sieť bez dokumentácie a o polnoci prestala fungovať. Čo ti o nej povedia samotné zariadenia?
+sceny:
+  - typ: porovnaj
+    nadpis: Kto je môj sused
+    bod: CDP je od Cisca, LLDP štandard
+    stlpce:
+      - CDP
+      - LLDP
+    riadky:
+      - Pôvod | Cisco | otvorený štandard
+      - Predvolene | zapnutý | vypnutý
+      - Príkaz | show cdp neighbors | show lldp neighbors
+    hlas: Susedov ukážu dva protokoly. / Jeden je od Cisca, druhý funguje medzi výrobcami. / Prvý je zapnutý, druhý treba zapnúť. / Smerom von ich vypni, prezrádzajú priveľa.
+  - typ: vrstvy
+    nadpis: 'NTP: presný čas'
+    bod: Nižšie stratum = bližšie k zdroju
+    vrstvy:
+      - Stratum 0 | atómové hodiny, GPS
+      - Stratum 1 | server priamo pri nich
+      - Stratum 2 | synchronizuje sa zo stratum 1
+      - Stratum 16 | nesynchronizované
+    hlas: Bez presného času sa logy nedajú porovnať. Na vrchu sú atómové hodiny. / Pod nimi servery, ktoré sú k nim pripojené. / Potom ďalšia úroveň. / Šestnástka znamená, že zariadenie čas nemá.
+  - typ: spravy
+    nadpis: SNMP
+    bod: Get číta, set mení, trap príde sám
+    ucastnici:
+      - Manažér
+      - Agent
+    spravy:
+      - Manažér > Agent | get | aké je vyťaženie?
+      - Agent > Manažér | response | hodnota z MIB
+      - Manažér > Agent | set | zmeň nastavenie
+      - Agent > Manažér | trap | sám hlási problém
+    hlas: Protokol SNMP má manažéra a agentov. Manažér sa pýta na hodnoty. / Agent ich prečíta z databázy MIB. / Príkazom set sa dá nastavenie zmeniť. / A pri probléme pošle agent správu trap bez opýtania. Šifruje až tretia verzia.
+  - typ: porovnaj
+    nadpis: Úrovne syslogu
+    bod: 0 je najhoršia, 7 najmenej závažná
+    stlpce:
+      - Názov
+      - Význam
+    riadky:
+      - 0 | Emergency | systém nepoužiteľný
+      - 2 | Critical | kritický stav
+      - 5 | Notification | významné, ale normálne
+      - 7 | Debugging | ladenie
+    hlas: Syslog posiela správy s úrovňou od nuly po sedem. / Nula je najzávažnejšia. / Dvojka je kritický stav. / Päťka bežná, ale významná udalosť. / Sedmička slúži na ladenie. Server zbiera správy na porte päťstoštrnásť.
+  - typ: kod
+    nadpis: Záloha a obnova hesla
+    bod: 0x2142 preskočí startup-config
+    kod: |
+      copy running-config startup-config
+      copy running-config tftp
+      confreg 0x2142
+      config-register 0x2102
+    vysvetli:
+      - 1-2 | záloha do NVRAM a na server
+      - '3 | v ROMMON: štart bez konfigurácie'
+      - 4 | naspäť na normálny štart
+    hlas: Dve činnosti nakoniec. / Konfiguráciu ulož do routera aj na server. / Keď zabudneš heslo, v režime ROMMON nastav štart bez konfigurácie. / Po zmene hesla vráť pôvodnú hodnotu.
+otazka: Čo znamená správa %LINK-3-UPDOWN?
+odpoved: Zariadenie hlási zmenu stavu linky. LINK je zdroj, 3 závažnosť a UPDOWN krátky názov udalosti.
+hlasy:
+  otazka: Čo znamená správa LINK, tri, UPDOWN?
+  odpoved: Zariadenie hlási zmenu stavu linky. Prvé slovo je zdroj, trojka závažnosť a posledné slovo názov udalosti.

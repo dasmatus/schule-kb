@@ -1,0 +1,58 @@
+nazov: Revolta v literatúre
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Literatúra/Literatúra IV – Revolta ako prejav spoločenskej angažovanosti.md
+uvod: Máš dosť peňazí, auto aj dom na predmestí. A predsa chceš utiecť. Pred čím?
+sceny:
+  - typ: porovnaj
+    nadpis: Kto sa búri
+    bod: USA konzum, Británia triedy, u nás okupácia
+    stlpce:
+      - Dielo alebo skupina
+    riadky:
+      - USA | bítnici, Kto chytá v žite
+      - Británia | rozhnevaní mladí muži
+      - Slovensko | Osamelí bežci, Narcis
+    hlas: Mladí sa po vojne búrili na rôznych miestach. / V Amerike proti konzumu a pokrytectvu. / V Británii písali rozhnevaní mladí muži, napríklad John Osborne. / U nás to boli Osamelí bežci a próza Rudolfa Slobodu.
+  - typ: porovnaj
+    nadpis: Bítnici
+    bod: Vytie, Na ceste, Lunapark mysle
+    stlpce:
+      - Autor
+      - Čím je známe
+    riadky:
+      - Vytie | A. Ginsberg | súd pre obscénnosť
+      - Na ceste | J. Kerouac | putovanie po Amerike
+      - Lunapark mysle | L. Ferlinghetti | svet je úžasné miesto
+    hlas: Bítnikom vadila vojna, rasizmus aj konzum. / Ginsbergova báseň Vytie skončila na súde. / Kerouac opísal cestu naprieč Amerikou. / A Ferlinghetti opakuje, že svet je úžasné miesto, kam sa narodiť. Je to irónia, lebo hneď vymenuje vojnu a bombu.
+  - typ: pojmy
+    nadpis: Ako písali
+    bod: Voľný verš, džez, reč ulice
+    polozky:
+      - Voľný verš | bez rýmu a pevného rytmu
+      - Prednes | kluby, ulice, džez
+      - Jazyk | hovorový, drsný
+      - Asociácie | prúd myšlienok
+    hlas: Bítnická poézia je na počúvanie. Má voľný verš. / Čítala sa v kluboch, často s džezom. / Jazyk je z ulice. / A myšlienky plynú jedna za druhou, ako u surrealistov.
+  - typ: pojmy
+    nadpis: Kto chytá v žite
+    bod: Holden nenávidí falošnosť dospelých
+    polozky:
+      - Autor | J. D. Salinger, 1951
+      - Holden Caulfield | rozpráva sám, nedá sa mu veriť
+      - Konflikt | dieťa proti svetu dospelých
+      - Jazyk | študentský slang
+    hlas: Román Kto chytá v žite napísal Salinger. / Holden rozpráva svoj príbeh sám a nie vždy mu môžeš veriť. / Dospelí mu pripadajú falošní a chce chrániť detskú nevinnosť. / Hovorí študentským slangom, preto bola kniha vtedy šokom.
+  - typ: porovnaj
+    nadpis: Osamelí bežci
+    bod: Laučík, Repka, Štrpka
+    stlpce:
+      - Čím sa líši
+    riadky:
+      - Ivan Štrpka | pohyb, osobná lyrika
+      - Ivan Laučík | symbol jaskyne
+      - Peter Repka | viera a zrozumiteľný jazyk
+    hlas: Osamelí bežci boli traja slovenskí básnici. / Ivan Štrpka písal o pohybe, neskôr aj texty piesní. / Ivan Laučík mal symbol jaskyne. / Peter Repka sa opieral o vieru a písal najzrozumiteľnejšie.
+otazka: Prečo sa volajú beat generation?
+odpoved: Beat znamená zbitý, ale aj rytmus. Kerouac ho spájal aj so slovom beatitude, teda blaženosť.
+hlasy:
+  otazka: Prečo sa bítnici volajú bít generácia?
+  odpoved: Slovo bít znamená zbitý, ale aj rytmus. Kerouac ho spájal aj s blaženosťou.

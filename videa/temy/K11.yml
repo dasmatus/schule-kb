@@ -1,0 +1,52 @@
+nazov: Financovanie podniku
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 11 – Financovanie podniku/Formy financovania podniku.md
+uvod: Firma má plný sklad a zákazky na rok dopredu. Aj tak môže skrachovať. Na čom?
+sceny:
+  - typ: strom
+    nadpis: Odkiaľ vziať peniaze
+    bod: Vlastné zdroje alebo cudzie
+    koren: Zdroje financovania
+    vetvy:
+      - Vlastné | vklad majiteľa; nerozdelený zisk; odpisy
+      - Cudzie | bankový úver; obchodný úver; dlhopisy
+      - Iné cesty | rodina a priatelia; crowdfunding; lízing
+    hlas: Peniaze do podniku idú dvoma hlavnými cestami. / Vlastné zdroje sú vklad majiteľa, zisk, ktorý vo firme ostal, a odpisy. / Cudzie si firma požičia a musí ich vrátiť. / A na začiatku pomáhajú rodina, dav na internete alebo lízing.
+  - typ: porovnaj
+    nadpis: Majetok podniku
+    bod: Dlhodobý slúži roky, obežný sa točí
+    stlpce:
+      - Čo sem patrí
+      - Premena na peniaze
+    riadky:
+      - Dlhodobý | budovy, stroje, licencie | pomalá
+      - Obežný | zásoby, pohľadávky, hotovosť | rýchla
+    hlas: Za peniaze firma nakúpi majetok. / Dlhodobý používa roky. Sú to budovy, stroje, ale aj licencie. Na peniaze sa mení pomaly. / Obežný sa stále obracia, napríklad zásoby alebo hotovosť. Ten je najlikvidnejší.
+  - typ: stlpce
+    nadpis: Samofinancovanie a zadlženosť
+    bod: Spolu dajú vždy 100 %
+    jednotka: '%'
+    hodnoty:
+      - Vlastný kapitál | 40
+      - Cudzí kapitál | 60
+    hlas: Zober firmu, ktorá má štyridsať percent vlastných zdrojov. / Zvyšných šesťdesiat percent sú dlhy. Nad polovicou cudzích zdrojov hovoríme o vysokej zadlženosti.
+  - typ: porovnaj
+    nadpis: Akcia, alebo dlhopis
+    bod: Veriteľ dostane peniaze skôr
+    stlpce:
+      - Kto si
+      - Čo dostaneš
+    riadky:
+      - Akcia | spoluvlastník | podiel na zisku
+      - Dlhopis | veriteľ | vopred dohodnutý úrok
+    hlas: Veľká firma môže osloviť aj investorov. / S akciou si spoluvlastník a čakáš podiel na zisku. / S dlhopisom si veriteľ. Ak firma padne, vyplatia ťa skôr ako akcionárov.
+  - typ: tok
+    nadpis: Obchodný úver
+    bod: Tovar hneď, peniaze neskôr
+    kroky:
+      - Dodávka | tovar príde hneď
+      - Faktúra | splatnosť 30, 60 či 90 dní
+      - Predaj | zákazník zaplatí
+      - Úhrada | zaplatíš dodávateľovi
+    hlas: Dodávateľ ti dá tovar hneď. / Na faktúre je splatnosť tridsať, šesťdesiat alebo deväťdesiat dní. / Za ten čas tovar predáš. / A až potom platíš. Ak však tvoji zákazníci meškajú, chýba hotovosť tebe.
+otazka: Prečo môže skrachovať aj zisková firma?
+odpoved: Zisk na papieri nie je hotovosť. Ak odberatelia neplatia načas, firma nemá z čoho uhradiť svoje záväzky.

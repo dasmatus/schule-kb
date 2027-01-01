@@ -1,0 +1,53 @@
+poznamka: 01 Predmety/Prijímačky FIIT/I04 – Jednotky a prenos dát.md
+uvod: Máš linku 10 megabitov za sekundu. Prečo za dve sekundy nestiahneš 20 megabajtov?
+sceny:
+  - typ: porovnaj
+    nadpis: kB a KiB nie je to isté
+    bod: kB ráta po 1000, KiB po 1024
+    stlpce:
+      - Desiatkové
+      - Dvojkové
+    riadky:
+      - Kilo | kB = 1 000 B | KiB = 1 024 B
+      - Mega | MB = 10⁶ B | MiB = 2²⁰ B
+      - Giga | GB = 10⁹ B | GiB = 2³⁰ B
+    hlas: Predpony sú dvojaké, pozri na malé i. / Kilobajt má tisíc bajtov, kibibajt tisícdvadsaťštyri. / Megabajt je milión, mebibajt dva na dvadsiatu. / Pri gigabajtoch je rozdiel ešte väčší.
+  - typ: pojmy
+    nadpis: Bit a bajt
+    bod: Rýchlosť je v bitoch, súbor v bajtoch
+    polozky:
+      - b | bit, v ňom sa udáva rýchlosť siete
+      - B | bajt = 8 bitov, v ňom je veľkosť súboru
+      - 'Čas | veľkosť v bajtoch · 8 : rýchlosť'
+    hlas: Rýchlosť siete sa udáva v bitoch, píše sa malé b. / Veľkosť súboru v bajtoch, veľké B. / Pri výpočte času preto takmer vždy násobíš ôsmimi.
+  - typ: vypocet
+    nadpis: 5 KiB rýchlosťou 128 b/s
+    bod: 'Čas = bajty · 8 : rýchlosť'
+    riadky:
+      - Na bajty | 5 · 1024 = 5 120 B
+      - Na bity | 5 120 · 8 = 40 960 b
+      - 'Delím rýchlosťou | 40 960 : 128 = 320 s'
+    hlas: Úloha z testu. Päť kibibajtov prevediem na bajty. / Bajty vynásobím ôsmimi a mám bity. / Vydelím rýchlosťou. Prenos trvá tristodvadsať sekúnd.
+  - typ: vypocet
+    nadpis: Obrázok bez kompresie
+    bod: 'Šírka · výška · farebná hĺbka : 8'
+    riadky:
+      - Počet bodov | 640 · 480 = 307 200
+      - 24 bitov na bod | 3 bajty
+      - Veľkosť | 921 600 B
+      - 'V KiB | 921 600 : 1024 = 900'
+    hlas: Nekomprimovaný obrázok má toľko bodov, koľko je šírka krát výška. / Dvadsaťštyri bitov na jeden bod sú tri bajty. / Spolu deväťstodvadsaťjedentisíc šesťsto bajtov. / Po delení tisícdvadsiatimi štyrmi je to presne deväťsto kibibajtov.
+  - typ: vypocet
+    nadpis: Stihneš 3 GiB za 320 sekúnd?
+    bod: GiB je väčší ako GB, a to rozhodne
+    riadky:
+      - 3 GiB na bity | 3 · 2³⁰ · 8
+      - Rýchlosť | 80 · 10⁶ b/s
+      - Čas | asi 322 s
+      - Odpoveď | nie, o dve sekundy
+    hlas: Tri gibibajty prevediem na bity. / Linka má osemdesiat megabitov za sekundu, to je osemdesiat miliónov. / Čas vyjde asi tristodvadsaťdva sekúnd. / Nestihneš to o dve sekundy. S gigabajtmi by to vyšlo, v tom je pasca.
+otazka: Koľko celých MB prenesieš za 2 s pri 10 Mbit/s?
+odpoved: Dva. Prenesie sa 20 Mbit, a to je po delení ôsmimi 2,5 MB.
+hlasy:
+  otazka: Koľko celých megabajtov prenesieš za dve sekundy pri desiatich megabitoch za sekundu?
+  odpoved: Dva. Prenesie sa dvadsať megabitov a to je po delení ôsmimi dva a pol megabajtu.

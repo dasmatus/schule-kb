@@ -1,0 +1,60 @@
+nazov: 'Role-play: The Job Interview'
+poznamka: 01 Predmety/Anglický jazyk/Role-play – The Job Interview.md
+uvod: You are eighteen, you have no experience and you can only work at weekends. How do you still get the job?
+sceny:
+  - typ: porovnaj
+    nadpis: Two roles
+    bod: Good skills, but little experience
+    stlpce:
+      - Applicant
+      - Employer
+    riadky:
+      - Wants | weekend job, fair pay | a reliable student
+      - Strong point | computers, English | training on the job
+      - Problem | no work experience | needs help on Fridays
+    hlas: The task is a conversation, not two separate speeches. / The applicant wants a weekend job with fair pay. The employer wants a reliable student. / One is good with computers and English, the other can offer training. / And you need a problem to solve, for example the missing experience or Fridays.
+  - typ: tok
+    nadpis: Plan the talk
+    bod: Introduce, ask, disagree, agree
+    kroky:
+      - Introduction | say why you are here
+      - Questions | skills, school, free days
+      - Problem | time or money
+      - Compromise | each side gives something
+      - Decision | hired, and on what terms
+    hlas: Follow five steps. Introduce yourselves and the situation. / Ask and answer questions about skills, school and free days. / Then bring in a problem. / Look for a compromise. / And finish with a clear decision.
+  - typ: porovnaj
+    nadpis: Phrases that score
+    bod: Opinion, disagreement, suggestion, deal
+    stlpce:
+      - Say this
+    riadky:
+      - Opinion | From my point of view…
+      - Disagreement | I see your point, but…
+      - Suggestion | Another option would be to…
+      - Deal | I'd be willing to… if…
+    hlas: Don't repeat I think and it's good. / For an opinion, say from my point of view. / To disagree politely, say I see your point, but. / For a suggestion, try another option would be to. / And for a deal, I'd be willing to, if.
+  - typ: spravy
+    nadpis: A short example
+    bod: Reason first, then an offer
+    ucastnici:
+      - Employer
+      - Applicant
+    spravy:
+      - Employer > Applicant | You have little experience.
+      - Applicant > Employer | I see your point, but I learn fast.
+      - Employer > Applicant | Could you work on Fridays?
+      - Applicant > Employer | I'd be willing to, if I finish by six.
+      - Employer > Applicant | Then you can start next week.
+    hlas: You have little experience. / I see your point, but I learn fast. / Could you work on Fridays? / I'd be willing to, if I finish by six. / Then you can start next week.
+  - typ: pojmy
+    nadpis: Checklist
+    bod: Twelve sentences each, short notes only
+    polozky:
+      - Time | five to seven minutes together
+      - You | at least twelve sentences
+      - Notes | key words, not a script
+      - React | answer what your partner really said
+    hlas: Before you finish, check four things. The talk takes five to seven minutes. / Each of you says at least twelve sentences. / Use short notes, not a full script. / And react to what your partner really said.
+otazka: What should you do if your partner says something unexpected?
+odpoved: React to it. Ask a question, agree or disagree with a reason, and then lead the talk back to the problem.

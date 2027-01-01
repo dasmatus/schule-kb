@@ -1,0 +1,48 @@
+nazov: Diskusný príspevok
+poznamka: 01 Predmety/Slovenský jazyk a literatúra/Sloh/Diskusný príspevok – obsah a kritériá.md
+uvod: Pol triedy hovorí o zákaze mobilov a ty nesúhlasíš. Ako to povieš, aby ťa počúvali?
+sceny:
+  - typ: pojmy
+    nadpis: Čo to je
+    bod: Reakcia s vlastným názorom a dôkazmi
+    polozky:
+      - Štýl | rečnícky, s prvkami náučného
+      - Cieľ | presvedčiť publikum
+      - Reakcia | nadväzuje na to, čo odznelo
+      - Osoba | ja, alebo my
+    hlas: Diskusný príspevok patrí k rečníckemu štýlu, no požičiava si z náučného. / Chceš ním presvedčiť. / Vždy reaguje na niečo, čo už zaznelo. / A hovoríš za seba, v prvej osobe. Aj keď ho píšeš, má znieť ako reč.
+  - typ: tok
+    nadpis: Kompozícia
+    bod: Oslovenie, úvod, jadro, záver, poďakovanie
+    kroky:
+      - Oslovenie | samostatný odsek s výkričníkom
+      - Úvod | nadviaž na predrečníka
+      - Jadro | názor a argumenty
+      - Záver | zhrnutie a návrh
+      - Poďakovanie | samostatný odsek
+    hlas: Má päť častí. Oslovenie je samostatný odsek a končí sa výkričníkom. / V úvode nadviažeš na to, čo povedal niekto pred tebou. / V jadre povieš názor a podložíš ho. / V závere zhrnieš a navrhneš riešenie. / A na konci poďakuješ.
+  - typ: porovnaj
+    nadpis: Hotové frázy
+    bod: Podľa mňa, lebo, na záver
+    stlpce:
+      - Čo povieš
+    riadky:
+      - Oslovenie | Milí spolužiaci!
+      - Úvod | Dovoľte, aby som nadviazal na…
+      - Jadro | Som presvedčený, že… lebo…
+      - Protiargument | Na druhej strane…
+      - Záver | Na záver by som chcel zdôrazniť…
+    hlas: Na každú časť si priprav jednu vetu. / Osloviť môžeš spolužiakov. / V úvode nadviažeš. / V jadre povieš, o čom si presvedčený, a hneď dodáš prečo. / Uznaj aj druhú stranu. / A v závere zdôrazni, čo si majú odniesť.
+  - typ: porovnaj
+    nadpis: Jazyk
+    bod: Fakty vecne, názor živo
+    stlpce:
+      - Vysvetľuješ
+      - Presviedčaš
+    riadky:
+      - Slová | odborné, čísla | hodnotiace
+      - Vety | súvetia s príčinou | otázky, výzvy
+      - Príklad | podľa prieskumu | skúsme sa zamyslieť
+    hlas: Jazyk sa v príspevku strieda. / Keď vysvetľuješ, používaj odborné slová a čísla. Keď presviedčaš, hodnotiace. / Fakty daj do súvetí, názor do otázok a výziev. / Kratšia veta sa lepšie počúva.
+otazka: Ako udržíš stanovisko v celom texte rovnaké?
+odpoved: 'Na koncept si napíšem jednu vetu: Som za alebo proti, lebo. Celý príspevok potom dokazuje iba ju.'

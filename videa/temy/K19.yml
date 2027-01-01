@@ -1,0 +1,50 @@
+nazov: Finančné hospodárenie podniku
+poznamka: 01 Predmety/Ekonomika/Podstata finančného hospodárenia podniku.md
+uvod: Investícia stojí stotisíc a ročne zarobí dvadsaťtisíc. Oplatí sa?
+sceny:
+  - typ: porovnaj
+    nadpis: Majetok a kapitál
+    bod: Majetok = kapitál
+    stlpce:
+      - Otázka
+      - Príklad
+    riadky:
+      - Majetok | čo firma má? | stroj, zásoby, peniaze
+      - Kapitál | odkiaľ to má? | vklad, zisk, úver
+    hlas: Finančné hospodárenie stojí na jednej rovnosti. / Majetok hovorí, čo firma má. / Kapitál hovorí, odkiaľ to má. Je to ten istý balík z dvoch strán, preto sa rovnajú.
+  - typ: pojmy
+    nadpis: Keď nechceš úver
+    bod: Lízing, faktoring, forfaiting
+    polozky:
+      - Lízing | prenájom stroja, platíš splátky
+      - Faktoring | predaj krátkych pohľadávok
+      - Forfaiting | predaj dlhodobých pohľadávok
+    hlas: Okrem úveru sú aj iné externé zdroje. Pri lízingu si stroj prenajmeš. / Pri faktoringu predáš faktúry, ktoré ti ešte nezaplatili. / Forfaiting je to isté pri dlhodobých pohľadávkach.
+  - typ: porovnaj
+    nadpis: Zlaté bilančné pravidlo
+    bod: Dlhodobé veci z dlhodobých peňazí
+    stlpce:
+      - Z čoho ho zaplatiť
+    riadky:
+      - Budova, stroj | vlastný kapitál, dlhodobý úver
+      - Zásoby | krátkodobý úver, dodávateľ
+    hlas: Zlaté bilančné pravidlo hovorí, že majetok a zdroje majú trvať rovnako dlho. / Budova sa splatí až za roky, preto ju financuj dlhodobými zdrojmi. / Zásoby sa predajú rýchlo a stačia na ne krátkodobé.
+  - typ: vypocet
+    nadpis: Oplatí sa to?
+    bod: Výnosnosť a doba návratnosti
+    riadky:
+      - Náklady | 100 000 €
+      - Čistý zisk za rok | 20 000 €
+      - 'Výnosnosť | 20 000 : 100 000 = 20 %'
+      - 'Návratnosť | 100 000 : 20 000 = 5 rokov'
+    hlas: Vezmi náš príklad. Investícia stojí stotisíc eur. / Ročne prinesie dvadsaťtisíc čistého zisku. / Výnosnosť je zisk delený nákladmi, teda dvadsať percent. / Doba návratnosti je náklady delené ziskom, teda päť rokov.
+  - typ: pojmy
+    nadpis: Tri výkazy
+    bod: Súvaha, zisk a strata, cash flow
+    polozky:
+      - Súvaha | majetok a zdroje k jednému dňu
+      - Výkaz ziskov a strát | výnosy a náklady
+      - Cash flow | skutočný pohyb peňazí
+    hlas: Zdravie firmy ukážu tri výkazy. Súvaha je stav majetku a zdrojov k jednému dňu. / Výkaz ziskov a strát porovná výnosy a náklady. / A cash flow ukáže, koľko peňazí naozaj prišlo a odišlo.
+otazka: Čo je likvidita a čo rentabilita?
+odpoved: Likvidita je schopnosť platiť záväzky načas. Rentabilita je schopnosť dosahovať zisk. Zdravý podnik potrebuje oboje.

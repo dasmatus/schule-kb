@@ -1,0 +1,65 @@
+nazov: 'Nemčina: minulý čas, predložky a koncovky'
+poznamka: 01 Predmety/Nemecký jazyk/Nemčina – doučovanie 29.4..md
+uvod: Lampa visí nad stolom alebo ju vešiaš nad stôl. Prečo sa v nemčine zmení člen?
+sceny:
+  - typ: porovnaj
+    nadpis: Minulé časy
+    bod: Pri zmene miesta sein, inak haben
+    stlpce:
+      - Jednoduchý
+      - Zložený
+    riadky:
+      - wohnen | ich wohnte | ich habe gewohnt
+      - fahren | ich fuhr | ich bin gefahren
+      - schreiben | ich schrieb | ich habe geschrieben
+      - beginnen | ich begann | ich habe begonnen
+    hlas: Nemčina má na minulosť dva časy. / Pravidelné sloveso dostane te, v zloženom ge a té. / Cestovať sa mení a v zloženom má bin, lebo ide o pohyb z miesta na miesto. / Písať mení samohlásku raz. / A začať ju mení dvakrát.
+  - typ: porovnaj
+    nadpis: Tri skupiny nepravidelných
+    bod: Sleduj samohlásku v troch tvaroch
+    stlpce:
+      - Neurčitok
+      - Minulý
+      - Príčastie
+    riadky:
+      - A – B – A | fahren | fuhr | gefahren
+      - A – B – B | schreiben | schrieb | geschrieben
+      - A – B – C | beginnen | begann | begonnen
+    hlas: Nepravidelné slovesá sa učia po skupinách. / V prvej sa samohláska zmení a vráti. / V druhej sa zmení a ostane. / V tretej je zakaždým iná.
+  - typ: porovnaj
+    nadpis: Predložky a pády
+    bod: Pri deviatich rozhodne otázka
+    stlpce:
+      - Predložky
+    riadky:
+      - 4. pád | durch, für, gegen, ohne, um
+      - 3. pád | aus, bei, mit, nach, von, zu, seit
+      - 3. aj 4. pád | auf, an, in, vor, über, unter
+    hlas: Predložka určuje pád. / Päť predložiek má vždy štvrtý. / Ďalšia skupina vždy tretí. / A pri predložkách miesta môže byť oboje.
+  - typ: porovnaj
+    nadpis: Kde, alebo kam?
+    bod: Wo = 3. pád, wohin = 4. pád
+    stlpce:
+      - Otázka
+      - Príklad
+    riadky:
+      - 3. pád | wo? kde? | Die Lampe hängt über dem Tisch.
+      - 4. pád | wohin? kam? | Ich hänge die Lampe über den Tisch.
+    hlas: A tu je odpoveď z úvodu. / Lampa visí, pýtaš sa kde, preto tretí pád a člen dem. / Lampu vešiaš, pýtaš sa kam, preto štvrtý pád a člen den.
+  - typ: porovnaj
+    nadpis: Po neurčitom člene
+    bod: Koncovka ukáže rod, ktorý ein skrýva
+    stlpce:
+      - Mužský
+      - Stredný
+      - Ženský
+    riadky:
+      - 1. pád | ein hoher Mann | ein altes Auto | eine junge Frau
+      - 3. pád | einem hohen Mann | einem alten Auto | einer jungen Frau
+      - 4. pád | einen hohen Mann | ein altes Auto | eine junge Frau
+    hlas: Prídavné meno po neurčitom člene mení koncovku. / V prvom páde ukáže rod, er, es alebo e. / V treťom páde je všade en. / V štvrtom sa zmení len mužský rod, zvyšok je ako v prvom.
+otazka: Aký je rozdiel medzi wenn a falls?
+odpoved: Wenn znamená keď, falls znamená ak. Obe uvádzajú vedľajšiu vetu, preto ide sloveso na koniec.
+hlasy:
+  otazka: Aký je rozdiel medzi spojkami ven a fals?
+  odpoved: Ven znamená keď, fals znamená ak. Obe uvádzajú vedľajšiu vetu, preto ide sloveso na koniec.

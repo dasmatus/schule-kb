@@ -1,0 +1,45 @@
+nazov: Bezpečnosť v LAN
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M10 – LAN Security Concepts.md
+uvod: Firewall stráži internet. Kto stráži zásuvku v chodbe?
+sceny:
+  - typ: strom
+    nadpis: AAA
+    bod: Kto si, čo smieš, čo si robil
+    koren: AAA
+    vetvy:
+      - Authentication | kto si
+      - Authorization | čo smieš
+      - Accounting | záznam, čo si robil
+    hlas: Prístup riadia tri áčka. / Autentifikácia overí, kto si. / Autorizácia určí, čo smieš. / A účtovanie zaznamená, čo si robil.
+  - typ: tok
+    nadpis: 802.1X na porte
+    bod: Supplicant, authenticator, server RADIUS
+    kroky:
+      - Supplicant | klient, ktorý sa pripája
+      - Authenticator | switch, pustí až po overení
+      - Authentication server | RADIUS, rozhodne
+    hlas: Štandard osemsto dva bodka jeden iks overuje priamo na porte switchu. Klient sa predstaví. / Switch ho nepustí a údaje pošle ďalej. / Server RADIUS rozhodne.
+  - typ: porovnaj
+    nadpis: Útok a ochrana
+    bod: Na každý útok druhej vrstvy je funkcia switchu
+    stlpce:
+      - Útok
+      - Ochrana
+    riadky:
+      - MAC tabuľka | MAC flooding | port security
+      - DHCP | falošný server | DHCP snooping
+      - ARP | ja som brána | DAI
+      - STP | falošný root | BPDU Guard
+      - VLAN | VLAN hopping | vypnúť DTP
+    hlas: Druhá vrstva je najslabší článok, útokov je viac. / Zaplnenie tabuľky MAC zastaví port security. / Falošný server DHCP zastaví snooping. / Podvrhnuté ARP odhalí dynamická inšpekcia. / Falošný koreň zastaví BPDU Guard. / A skákanie medzi VLAN sťaží vypnutý protokol DTP.
+  - typ: tok
+    nadpis: MAC flooding krok za krokom
+    bod: Plná tabuľka urobí zo switchu hub
+    kroky:
+      - macof | tisíce falošných MAC
+      - Tabuľka je plná | nové adresy sa nezmestia
+      - Switch posiela všade | každý rámec je neznámy
+      - Útočník počúva | vidí prevádzku svojej VLAN
+    hlas: Ako prebieha zaplavenie tabuľky? Nástroj macof posiela rámce s falošnými adresami. / Tabuľka sa naplní. / Switch nové adresy nepozná a posiela rámce všetkými portmi. / Útočník tak vidí cudziu prevádzku.
+otazka: Prečo na portoch k používateľom vypnúť CDP?
+odpoved: Posiela sa nešifrovane a prezradí IP adresu, platformu, verziu IOS aj native VLAN. Útočníkovi to uľahčí prieskum.

@@ -1,0 +1,59 @@
+nazov: Hľadanie chýb v trasách
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M16 – Troubleshoot Static and Default Routes.md
+uvod: Ping z routera ide, z počítača nie. Kde je chyba, keď linka je v poriadku?
+sceny:
+  - typ: vztahy
+    nadpis: Cesta tam a cesta späť
+    bod: Prevádzka potrebuje trasu oboma smermi
+    uzly:
+      - PC1 | odosielateľ
+      - R1 | default route
+      - R2 | statické trasy
+      - PC3 | cieľ
+    hrany:
+      - PC1 > R1 | paket
+      - R1 > R2 | predvolená trasa
+      - R2 > PC3 | statická trasa
+      - PC3 > PC1 | aj odpoveď potrebuje trasu
+    hlas: Sledujme jeden paket. / Počítač ho pošle svojej bráne. / Tá použije predvolenú trasu. / Druhý router použije statickú. / A odpoveď musí nájsť cestu späť. Práve na ňu sa zabúda.
+  - typ: pojmy
+    nadpis: Čo sa mení na každom skoku
+    bod: IP adresy ostávajú, MAC sa mení
+    polozky:
+      - IP adresy | rovnaké od začiatku po koniec
+      - MAC adresy | nové na každom ethernetovom skoku
+      - Sériová linka | v cieli samé jednotky
+    hlas: Adresy IP sú po celej ceste rovnaké. / Adresy MAC sa menia na každom skoku, lebo router robí nový rámec. / Na sériovej linke je cieľ rámca zo samých jednotiek.
+  - typ: tok
+    nadpis: Postup z kurzu
+    bod: ping so source odhalí chýbajúcu trasu späť
+    kroky:
+      - ping so source | z adresy LAN, nejde
+      - ping na suseda | ide, linka je v poriadku
+      - ping bez source | ide, chyba je v ceste späť
+      - Tabuľka na R2 | zlý next hop
+      - Oprava a test | no ip route, nová trasa
+    hlas: Takto sa chyba hľadá. Ping zo siete LAN neprejde. / Ping na susedný router áno, linka teda funguje. / Ping bez zdrojovej adresy tiež prejde, chyba je v ceste späť. / Na druhom routeri nájdem zlý ďalší skok. / Trasu zmažem, zadám správnu a znova otestujem.
+  - typ: porovnaj
+    nadpis: Ktorý príkaz na čo
+    bod: ping, traceroute, show ip route
+    stlpce:
+      - Príkaz
+      - Čo povie
+    riadky:
+      - Ide to? | ping 192.168.2.1 source g0/0/0
+      - Kde sa to zastaví? | traceroute
+      - Je tam trasa? | show ip route
+      - Je rozhranie hore? | show ip interface brief
+    hlas: Štyri príkazy stačia. / Ping povie, či to ide. / Traceroute, kde sa cesta zastaví. / Tabuľka smerovania, či trasa existuje. / A prehľad rozhraní, či sú hore.
+  - typ: pojmy
+    nadpis: Typické chyby
+    bod: Preklep v adrese, chýbajúca trasa späť
+    polozky:
+      - Zlý next hop | preklep alebo nie je pripojený
+      - Zlá maska | trasa vedie inam
+      - Rozhranie je down | trasa z tabuľky zmizne
+      - Záloha s nízkou AD | stane sa hlavnou
+    hlas: Najčastejšie ide o preklep v adrese ďalšieho skoku. / O zlú masku. / Keď je rozhranie dole, trasa zmizne z tabuľky. / A záložná trasa s nízkou vzdialenosťou sa stane hlavnou.
+otazka: Prečo testovať ping aj s parametrom source?
+odpoved: Bez neho router použije adresu výstupného rozhrania. So source overíš aj trasu späť do siete LAN.

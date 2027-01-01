@@ -1,0 +1,67 @@
+nazov: Zabezpečenie switchu
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M11 – Switch Security Configuration.md
+uvod: Niekto vytiahne kábel od tlačiarne a pripojí svoj notebook. Čo urobí dobre nastavený port?
+sceny:
+  - typ: kod
+    nadpis: Port security
+    bod: Funguje len na access porte
+    kod: |
+      interface fa0/1
+       switchport mode access
+       switchport port-security
+       switchport port-security maximum 2
+       switchport port-security mac-address sticky
+    vysvetli:
+      - 2 | najprv režim access
+      - 3 | zapne ochranu, predvolene 1 MAC
+      - 4 | koľko adries smie byť
+      - 5 | naučí sa adresu a zapíše ju
+    hlas: Port security obmedzí, kto sa smie pripojiť. / Port musí byť v režime access. / Zapnem ochranu, predvolene povolí jednu adresu. / Môžem ich povoliť viac. / A voľba sticky sa adresu naučí a uloží do konfigurácie.
+  - typ: porovnaj
+    nadpis: Čo urobí pri porušení
+    bod: Predvolený je shutdown
+    stlpce:
+      - Zahodí rámec
+      - Hlási
+      - Vypne port
+    riadky:
+      - Protect | áno | nie | nie
+      - Restrict | áno | áno | nie
+      - Shutdown | áno | áno | áno
+    hlas: Režimy sú tri a všetky cudzí rámec zahodia. / Protect mlčí. / Restrict to zapíše do logu. / Shutdown, ten je predvolený, port aj vypne do stavu err-disabled.
+  - typ: kod
+    nadpis: DHCP snooping
+    bod: Trusted len smerom k skutočnému serveru
+    kod: |
+      ip dhcp snooping
+      interface f0/1
+       ip dhcp snooping trust
+      interface range f0/5 - 24
+       ip dhcp snooping limit rate 6
+      ip dhcp snooping vlan 5,10
+    vysvetli:
+      - 1 | zapnúť globálne
+      - 2-3 | dôveryhodný port k serveru
+      - 4-5 | obmedziť počet žiadostí
+      - 6 | pre ktoré VLAN platí
+    hlas: DHCP snooping pustí ponuky adries len z dôveryhodného portu. / Zapnem ho globálne. / Označím port k serveru. / Na ostatných obmedzím počet žiadostí. / A určím VLAN.
+  - typ: pojmy
+    nadpis: Čo na to nadväzuje
+    bod: DAI potrebuje tabuľku z DHCP snoopingu
+    polozky:
+      - DAI | porovná ARP s tabuľkou snoopingu
+      - PortFast | port ide hneď do prevádzky
+      - BPDU Guard | príde BPDU, port sa vypne
+    hlas: Na snoopingu stojí dynamická inšpekcia ARP. Porovná každú správu s jeho tabuľkou. / PortFast zrýchli port pre koncové zariadenie. / A BPDU Guard ho vypne, ak tam niekto pripojí switch.
+  - typ: tok
+    nadpis: Päť krokov proti VLAN útokom
+    bod: Access ručne, trunk ručne, DTP vypnúť
+    kroky:
+      - Access ručne | switchport mode access
+      - Nepoužité porty | vypnúť, dať do inej VLAN
+      - Trunk ručne | switchport mode trunk
+      - DTP vypnúť | switchport nonegotiate
+      - Native VLAN | nie VLAN 1
+    hlas: Proti skákaniu medzi VLAN pomáha päť krokov. Porty používateľov nastav ručne na access. / Nepoužité vypni a daj do zvláštnej VLAN. / Trunky nastav tiež ručne. / Vypni vyjednávanie DTP. / A zmeň natívnu VLAN.
+otazka: Port je err-disabled. Ako ho vrátiš do prevádzky?
+odpoved: Najprv odstrániš príčinu, potom na rozhraní zadáš shutdown a no shutdown.

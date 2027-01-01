@@ -1,0 +1,54 @@
+poznamka: 01 Predmety/Prijímačky FIIT/M03 – Iracionálne rovnice a absolútna hodnota.md
+uvod: Vyjdú ti dva korene a jeden z nich rovnici nevyhovuje. Odkiaľ sa vzal?
+sceny:
+  - typ: pojmy
+    nadpis: Iracionálna rovnica
+    bod: Umocnenie môže pridať nepravý koreň
+    polozky:
+      - Pod odmocninou | nezáporné číslo
+      - Umocnenie | nie je ekvivalentná úprava
+      - Skúška | povinná, ak strany môžu byť záporné
+      - Rovnaká odmocnina | zaveď substitúciu
+    hlas: Iracionálna rovnica má neznámu pod odmocninou. Pod ňou musí byť nezáporné číslo. / Keď umocníš obe strany, môžeš pridať nepravý koreň. / Preto rob skúšku. / A keď sa tá istá odmocnina opakuje, zaveď substitúciu.
+  - typ: vypocet
+    nadpis: Príklad z januára 2026, skupina A
+    bod: s = √(2x + 5), vyhovuje s = 4
+    riadky:
+      - Zadanie | √(2x+5) − 1 = √(1 + 2√(2x+5))
+      - Substitúcia s | s − 1 = √(1 + 2s)
+      - Umocním | s² − 4s = 0, teda s = 0 alebo s = 4
+      - s = 0 | vľavo −1, nevyhovuje
+      - s = 4 | 2x + 5 = 16, x = 11/2
+    hlas: Odmocnina sa tu opakuje, to je signál. / Nahradím ju písmenom es. / Po umocnení vyjde es nula alebo štyri. / Nula nevyhovuje, vľavo by bola mínus jednotka. / Štvorka dáva dva iks plus päť rovná sa šestnásť, teda iks je jedenásť polovíc.
+  - typ: vypocet
+    nadpis: Skupina B, rovnaký nápad
+    bod: Jedna substitúcia, jedna skúška
+    riadky:
+      - Zadanie | √(5 − √(x+8)) = √(x+8) − 3
+      - s = √(x + 8) | s² − 5s + 4 = 0
+      - s = 1 | vpravo −2, nevyhovuje
+      - s = 4 | x + 8 = 16, x = 8
+    hlas: Skupina B mala podobnú rovnicu. / Substitúcia dá kvadratickú rovnicu s koreňmi jeden a štyri. / Jednotka nevyhovuje, vpravo by vyšlo záporné číslo. / Zo štvorky vyjde iks rovná sa osem.
+  - typ: tok
+    nadpis: Rovnica s absolútnou hodnotou
+    bod: Nulové body, intervaly, kontrola
+    kroky:
+      - Nulové body | kde je vnútro nula
+      - Rozdeľ os | na intervaly
+      - Odstráň hodnotu | v každom intervale zvlášť
+      - Skontroluj | patrí výsledok do intervalu?
+    hlas: Absolútnu hodnotu rieš po intervaloch. Nájdi nulové body. / Rozdeľ nimi číselnú os. / V každom intervale odstráň absolútnu hodnotu. / A pozri, či výsledok do intervalu naozaj patrí.
+  - typ: vypocet
+    nadpis: Vnorené absolútne hodnoty
+    bod: Postupuj zvnútra von
+    riadky:
+      - Zadanie | ||x − 1| − 1| = 4 − |x|
+      - Skúška x = −2 | |3 − 1| = 2 a 4 − 2 = 2
+      - Skúška x = 3 | |2 − 1| = 1 a 4 − 3 = 1
+      - Riešenia | x = −2 a x = 3
+    hlas: Pri vnorených hodnotách idem zvnútra von. / Skúška pre mínus dva. Obe strany sú dva. / Pre tri sú obe strany jedna. / Rovnica má teda dve riešenia, mínus dva a tri.
+otazka: Čomu sa rovná √(x²)?
+odpoved: Absolútnej hodnote |x|, nie x. Pre x = −3 je to 3.
+hlasy:
+  otazka: Čomu sa rovná odmocnina z iks na druhú?
+  odpoved: Absolútnej hodnote iks, nie samotnému iks. Pre mínus tri je to tri.

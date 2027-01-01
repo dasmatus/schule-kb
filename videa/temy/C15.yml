@@ -1,0 +1,46 @@
+nazov: Statické smerovanie
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M15 – IP Static Routing.md
+uvod: Hlavná linka k poskytovateľovi padne. Ako sa router sám prepne na záložnú?
+sceny:
+  - typ: pojmy
+    nadpis: Ako zadať ďalší skok
+    bod: Na Ethernete vždy s IP adresou
+    polozky:
+      - Next-hop | len IP ďalšieho routera, odporúčané
+      - Directly connected | len rozhranie, na sériovej linke
+      - Fully specified | rozhranie aj IP
+    hlas: Statickú trasu zapíšeš tromi spôsobmi. Najčastejšie adresou ďalšieho routera. / Na sériovej linke stačí výstupné rozhranie. / Alebo zadáš oboje, to treba v IPv6 pri lokálnej adrese linky.
+  - typ: kod
+    nadpis: Tri príkazy
+    bod: Sieť, maska, ďalší skok
+    kod: |
+      ip route 172.16.1.0 255.255.255.0 172.16.2.2
+      ip route 0.0.0.0 0.0.0.0 172.16.2.2
+      ipv6 route ::/0 2001:db8:acad:2::2
+    vysvetli:
+      - 1 | trasa do jednej siete
+      - 2 | predvolená trasa v IPv4
+      - 3 | predvolená trasa v IPv6
+    hlas: Zápis je vždy rovnaký. / Cieľová sieť, maska a ďalší router. / Predvolená trasa má samé nuly a použije sa, keď nič lepšie nie je. / V IPv6 sú to dve dvojbodky lomeno nula.
+  - typ: kod
+    nadpis: Floating static route
+    bod: Záloha má vyššiu AD ako hlavná trasa
+    kod: |
+      ip route 0.0.0.0 0.0.0.0 172.16.2.2
+      ip route 0.0.0.0 0.0.0.0 10.10.10.2 5
+    vysvetli:
+      - 1 | hlavná trasa, AD 1
+      - 2 | záloha, AD 5
+    hlas: Teraz záložná linka. / Hlavná trasa má vzdialenosť jeden. / Záložnej pridám na koniec päťku. V tabuľke sa objaví, až keď hlavná zmizne.
+  - typ: vypocet
+    nadpis: Akú AD dať zálohe?
+    bod: Vyššiu, než má primárny zdroj
+    riadky:
+      - Hlavná je statická | AD 1, záloha napríklad 5
+      - Hlavná je EIGRP | AD 90, záloha napríklad 95
+      - Hlavná je OSPF | AD 110, záloha napríklad 115
+    hlas: Číslo zálohy závisí od hlavnej trasy. Za statickou stačí päť. / Za EIGRP musí byť viac ako deväťdesiat. / Za OSPF viac ako stodesať.
+otazka: Čo je host route?
+odpoved: Trasa na jediné zariadenie, s prefixom /32 v IPv4 a /128 v IPv6. Pre vlastné adresy si ju router vytvorí sám.
+hlasy:
+  odpoved: Trasa na jediné zariadenie. V IP vé štyri má prefix tridsaťdva, v IP vé šesť stodvadsaťosem. Pre vlastné adresy si ju router vytvorí sám.

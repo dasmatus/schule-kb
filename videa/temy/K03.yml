@@ -1,0 +1,89 @@
+poznamka: 01 Predmety/Ekonomika/Aplikovaná ekonomika/Kap. 03 – Dopyt/Dopyt.md
+uvod: Lístok do kina zlacnie na polovicu. Príde viac ľudí, no zarobí kino viac?
+sceny:
+  - typ: graf
+    nadpis: Zákon dopytu
+    bod: Nižšia cena, viac kúpených kusov
+    x: množstvo
+    y: cena
+    krivky:
+      - meno: Dopyt
+        body:
+          - - 10.0
+            - 90.0
+          - - 30.0
+            - 70.0
+          - - 50.0
+            - 50.0
+          - - 70.0
+            - 30.0
+          - - 90.0
+            - 10.0
+    znacky:
+      - x: 30.0
+        y: 70.0
+        text: drahšie, málo
+      - x: 70.0
+        y: 30.0
+        text: lacnejšie, veľa
+    hlas: Dopyt je to, čo sú ľudia ochotní a schopní kúpiť pri rôznych cenách. / Keď je cena vysoká, kúpia málo. / Keď klesne, kúpia viac. To je zákon dopytu.
+  - typ: pojmy
+    nadpis: Prečo to platí
+    bod: Kúpna sila, klesajúci úžitok, náhrady
+    polozky:
+      - Kúpna sila | za tie isté peniaze viac
+      - Hraničný úžitok | tretí kebab už nechutí
+      - Substitút | kúpiš lacnejšiu náhradu
+    hlas: Má to tri dôvody. Pri nižšej cene si za tie isté peniaze kúpiš viac. / Každý ďalší kus ťa poteší menej. / A keď niečo zdražie, vezmeš náhradu.
+  - typ: graf
+    nadpis: Posun krivky
+    bod: Zmena ceny = po krivke, iný dôvod = celá krivka
+    x: množstvo
+    y: cena
+    krivky:
+      - meno: Pôvodný dopyt
+        body:
+          - - 10.0
+            - 80.0
+          - - 30.0
+            - 60.0
+          - - 50.0
+            - 40.0
+          - - 70.0
+            - 20.0
+      - meno: Vyšší dopyt
+        body:
+          - - 30.0
+            - 80.0
+          - - 50.0
+            - 60.0
+          - - 70.0
+            - 40.0
+          - - 90.0
+            - 20.0
+        ciarkovane: true
+    znacky:
+      - x: 70.0
+        y: 40.0
+        text: rovnaká cena, viac kusov
+    hlas: Toto je pôvodný dopyt. / Keď sa dopyt zvýši, celá krivka sa posunie doprava. / Pri rovnakej cene ľudia kúpia viac.
+  - typ: pojmy
+    nadpis: Čo krivku posunie
+    bod: Príjem, náhrady, doplnky, sezóna, očakávania
+    polozky:
+      - Príjem | viac peňazí, viac nákupov
+      - Substitúty | zdražela náhrada
+      - Komplementy | veci, čo sa kupujú spolu
+      - Sezóna | plavky v lete
+      - Očakávania | zajtra to zdražie
+    hlas: Krivku posunie všetko okrem ceny samotnej. Zmena príjmu. / Cena náhrady. / Cena doplnku, napríklad kapsúl ku kávovaru. / Ročné obdobie. / Alebo obava, že tovar zajtra zdražie.
+  - typ: vypocet
+    nadpis: Elasticita a tržba
+    bod: Pri vysokej elasticite sa oplatí zlacniť
+    riadky:
+      - Tržba | TR = P · Q
+      - Pred zľavou | 8 € · 100 = 800 €
+      - Po zľave | 4 € · 250 = 1000 €
+    hlas: Tržba je cena krát množstvo. / Kino predá sto lístkov po osem eur, má osemsto. / Po zľave na štyri eurá príde dvestopäťdesiat ľudí a má tisíc. Ľudia na cenu silno reagujú, dopyt je elastický.
+otazka: Čo robí dopyt elastickým?
+odpoved: Veľa náhrad, veľký podiel na výdavkoch a dosť času na rozhodnutie.

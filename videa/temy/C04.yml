@@ -1,0 +1,57 @@
+nazov: Smerovanie medzi VLAN
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M04 – Inter-VLAN Routing.md
+uvod: Dva počítače na jednom switchi, každý v inej VLAN. Kadiaľ pôjde ping?
+sceny:
+  - typ: porovnaj
+    nadpis: Tri spôsoby
+    bod: Dnes sa používa L3 switch so SVI
+    stlpce:
+      - Ako
+      - Poznámka
+    riadky:
+      - Legacy | rozhranie routera na každú VLAN | zastarané
+      - Router-on-a-stick | jeden trunk a subrozhrania | do asi 50 VLAN
+      - L3 switch | SVI a ip routing | najrýchlejšie
+    hlas: Medzi VLAN sa dá smerovať tromi spôsobmi. / Kedysi mala každá VLAN vlastné rozhranie routera. / Potom jeden trunk so subrozhraniami, to stačí asi na päťdesiat VLAN. / Dnes smeruje priamo switch tretej vrstvy, v hardvéri.
+  - typ: kod
+    nadpis: Router-on-a-stick
+    bod: Číslo za dot1Q je číslo VLAN
+    kod: |
+      interface g0/0/1.10
+       encapsulation dot1Q 10
+       ip address 192.168.10.1 255.255.255.0
+      interface g0/0/1
+       no shutdown
+    vysvetli:
+      - 1 | subrozhranie pre VLAN 10
+      - 2 | prijme rámce so značkou 10
+      - 3 | predvolená brána tejto VLAN
+      - 4-5 | fyzické rozhranie musí byť zapnuté
+    hlas: Pri routeri na paličke rozdelím jedno rozhranie. / Vytvorím subrozhranie pre každú VLAN. / Poviem mu, ktorú značku má prijať. / Dám mu adresu, ktorá bude bránou. / A zapnem fyzické rozhranie, tým ožijú všetky.
+  - typ: kod
+    nadpis: L3 switch
+    bod: Bez ip routing switch nesmeruje
+    kod: |
+      interface vlan 10
+       ip address 192.168.10.1 255.255.255.0
+       no shutdown
+      ip routing
+    vysvetli:
+      - 1 | virtuálne rozhranie VLAN
+      - 2-3 | brána pre počítače vo VLAN
+      - 4 | zapne smerovanie
+    hlas: Na switchi tretej vrstvy je to kratšie. / Vytvorím virtuálne rozhranie pre VLAN. / Dám mu adresu brány. / A zapnem smerovanie. Bez posledného riadka nič nepôjde.
+  - typ: tok
+    nadpis: Kde hľadať chybu
+    bod: VLAN, trunk, access port, router
+    kroky:
+      - VLAN existuje? | show vlan brief
+      - Trunk funguje? | show interfaces trunk
+      - Access port? | správna VLAN a podsieť
+      - Router | sedí číslo za dot1Q?
+    hlas: Keď ping nejde, choď po poradí. Existuje VLAN? / Je trunk hore a povolí ju? / Je port počítača v správnej VLAN? / A nemá subrozhranie preklep v čísle VLAN?
+otazka: Čo spraví preklep encapsulation dot1Q 100 namiesto 10?
+odpoved: VLAN 10 nemá bránu. Subrozhranie prijíma len rámce so značkou 100, takže počítače z VLAN 10 sa von nedostanú.
+hlasy:
+  otazka: Čo sa stane, keď subrozhraniu zadáš stovku namiesto desiatky?
+  odpoved: VLAN desať nemá bránu. Subrozhranie prijíma len rámce so značkou sto, takže počítače z desiatky sa von nedostanú.

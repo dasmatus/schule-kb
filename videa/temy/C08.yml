@@ -1,0 +1,61 @@
+nazov: SLAAC a DHCPv6
+poznamka: 01 Predmety/Informačné a sieťové technológie/CCNA2 – SRWE/M08 – SLAAC and DHCPv6.md
+uvod: V IPv6 dostane počítač adresu aj bez DHCP servera. Od koho?
+sceny:
+  - typ: porovnaj
+    nadpis: Tri príznaky v správe RA
+    bod: A = vytvor si adresu, O = zvyšok, M = všetko od servera
+    stlpce:
+      - A
+      - O
+      - M
+    riadky:
+      - Len SLAAC | 1 | 0 | 0
+      - SLAAC a stateless DHCPv6 | 1 | 1 | 0
+      - Stateful DHCPv6 | 0 | 0 | 1
+    hlas: Router posiela správu Router Advertisement s tromi príznakmi. / Predvolene platí len prvý, adresu si počítač vytvorí sám. / Ak je zapnutý aj druhý, DNS a doménu zoberie zo servera. / Ak je zapnutý tretí, adresu pridelí server.
+  - typ: tok
+    nadpis: Ako funguje SLAAC
+    bod: Prefix od routera, zvyšok si vytvorí hostiteľ
+    kroky:
+      - RS | počítač hľadá router
+      - RA | router pošle prefix
+      - Interface ID | náhodné alebo EUI-64
+      - DAD | nikto neodpovie, adresa je voľná
+    hlas: SLAAC nepotrebuje server. Počítač sa opýta na router. / Router pošle prefix siete. / Druhú polovicu adresy si počítač vytvorí sám. / A overí, či ju nemá niekto iný.
+  - typ: pojmy
+    nadpis: Na čo sa zabúda
+    bod: Bránu dáva RA, DHCPv6 nikdy
+    polozky:
+      - ipv6 unicast-routing | bez neho router RA neposiela
+      - Brána | link-local adresa routera z RA
+      - Link-local | FE80::/10, vytvorí sa vždy
+    hlas: Tri veci si zapamätaj. Bez príkazu na IPv6 smerovanie router prefix neohlasuje. / Predvolená brána je vždy adresa routera zo správy RA, DHCP ju nedáva. / A lokálnu adresu linky má každé aktívne rozhranie.
+  - typ: spravy
+    nadpis: DHCPv6
+    bod: Server UDP 547, klient UDP 546
+    ucastnici:
+      - Klient
+      - Server
+    spravy:
+      - Klient > Server | SOLICIT | hľadám server
+      - Server > Klient | ADVERTISE | som tu
+      - Klient > Server | REQUEST | chcem adresu alebo údaje
+      - Server > Klient | REPLY | posielam ich
+    hlas: Ak je v hre server, správy sú štyri. Klient hľadá server. / Server sa ohlási. / Klient požiada o adresu. Pri bezstavovom variante iba o ostatné údaje. / A server odpovie.
+  - typ: porovnaj
+    nadpis: Stateless a stateful
+    bod: Stateful si pamätá, komu čo dal
+    stlpce:
+      - Stateless
+      - Stateful
+    riadky:
+      - Adresa | zo SLAAC | od servera
+      - Zo servera | DNS, doména | aj adresa
+      - Pamätá si klientov | nie | áno
+      - Príznak | O = 1 | M = 1
+    hlas: Dva varianty servera. / Bezstavový adresu nedáva. / Pošle iba DNS a doménu, stavový aj adresu. / Stavový si pamätá, komu ju dal. / Podľa toho nastav príznak na rozhraní.
+otazka: Odkiaľ má hostiteľ predvolenú bránu v IPv6?
+odpoved: Zo správy Router Advertisement. Je to link-local adresa routera, ktorý ju poslal.
+hlasy:
+  uvod: V IP vé šesť dostane počítač adresu aj bez DHCP servera. Od koho?
