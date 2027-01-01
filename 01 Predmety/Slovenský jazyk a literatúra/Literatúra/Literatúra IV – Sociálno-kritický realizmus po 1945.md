@@ -36,7 +36,7 @@ tags:
 - Smerovanie k **realistickému dokumentu**; jazyk prispôsobený prostrediu (sociálny žargón, regionálne prvky).
 - Vplyvy [[Naturalizmus|naturalizmu]] aj [[Existencializmus|existencializmu]] (ľahostajnosť, nuda ako životný pocit).
 - Častá **totožnosť hlavnej postavy s rozprávačom** (rozprávanie v 1. osobe) – vyššia autenticita.
-- Predstavitelia v učebnici: režiséri **Federico Fellini** (napr. *Rím, otvorené mesto*, *Darmošľapi*, *Sladký život*, *8½*), **Vittorio De Sica** (*Vrchárka*), spisovateľ **Alberto Moravia**.
+- Predstavitelia v učebnici: režiséri **Roberto Rossellini** (*Rím, otvorené mesto*), **Federico Fellini** (napr. *Darmošľapi*, *Sladký život*, *8½*), **Vittorio De Sica** (*Vrchárka*), spisovateľ **Alberto Moravia**.
 
 ### Alberto Moravia (1907 – 1990)
 - Jeden z najvýznamnejších talianskych spisovateľov 20. storočia, predstaviteľ neorealizmu; venoval sa aj novinárstvu.

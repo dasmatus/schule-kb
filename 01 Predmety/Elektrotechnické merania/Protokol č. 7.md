@@ -18,6 +18,15 @@ tags:
 > [!info] Zdrojový dokument
 > `pc7.docx` — [[pc7.docx|otvoriť originál]]
 
+> [!warning] Opravené oproti originálu
+> Originál uvádza indukčnosť cievky 33 H a 10 H, vypočítanú indukčnosť v µH a odpor vinutia 0,09 Ω.
+> Prúd je však v mA, takže impedancia vychádza v stovkách ohmov, odpor asi 91 Ω a indukčnosť v mH.
+> Opravené sú jednotky, text, závery, grafy |Z| a XL a označenie cievky v schéme. Namerané hodnoty ostali bez zmeny.
+
+> [!todo] Treba overiť v zošite
+> - **Rref = 0,09 Ω:** pri takom bočníku by na ňom pri 39 mA boli len asi 3,5 mV. Číslo sa zhoduje s chybne vypočítaným odporom vinutia, skutočná hodnota bočníka chýba.
+> - **Cievka 33 mH pri 900 Hz:** podľa Tab. 3 má impedanciu asi 134 Ω, podľa Tab. 2 asi 534 Ω. Jedna z tabuliek zrejme patrí inej cievke.
+
 | **Stredná priemyselná škola elektrotechnická**<br>**Hálova 16, 851 01 Bratiislava** |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Meno a priezvisko:** |  | N. N. |  |  | **Protokol** **číslo:** |  |  |  | 7 |  |  |
@@ -46,7 +55,7 @@ tags:
 
 ## 1. Úloha
 
-Úlohou merania je určiť základné parametre cievky (indukčnosť L) pri striedavom napätí rôznych frekvencií. Meraním s [[Osciloskop|osciloskopom]] sa má zistiť závislosť [[Impedancia|impedancie]] |Z|, [[Fázový posun|fázového posunu]] φ medzi napätím a prúdom a [[Induktívna reaktancia|induktívnej reaktancie]] XL od frekvencie striedavého signálu. Z nameraných hodnôt sa má overiť teoretický vzťah pre impedanciu cievky Z = R + jXL, kde XL = 2πfL, a potvrdiť, že fázový posun sa pri čistej indukčnosti blíži k 90°. Okrem toho sa má zistiť efektívna hodnota indukčnosti z nameraných dát a porovnať s nominálnou hodnotou cievky L = 33 H. Doplňujúcim cieľom je pozorovanie vplyvu parazitných javov (najmä odporu vinutia R a medzikapacitných javov) na správanie sa cievky pri rôznych frekvenciách a dokumentovanie odchýlok od ideálneho induktívneho prvku.
+Úlohou merania je určiť základné parametre cievky (indukčnosť L) pri striedavom napätí rôznych frekvencií. Meraním s [[Osciloskop|osciloskopom]] sa má zistiť závislosť [[Impedancia|impedancie]] |Z|, [[Fázový posun|fázového posunu]] φ medzi napätím a prúdom a [[Induktívna reaktancia|induktívnej reaktancie]] XL od frekvencie striedavého signálu. Z nameraných hodnôt sa má overiť teoretický vzťah pre impedanciu cievky Z = R + jXL, kde XL = 2πfL, a potvrdiť, že fázový posun sa pri čistej indukčnosti blíži k 90°. Okrem toho sa má zistiť efektívna hodnota indukčnosti z nameraných dát a porovnať s nominálnou hodnotou cievky L = 33 mH. Doplňujúcim cieľom je pozorovanie vplyvu parazitných javov (najmä odporu vinutia R a medzikapacitných javov) na správanie sa cievky pri rôznych frekvenciách a dokumentovanie odchýlok od ideálneho induktívneho prvku.
 
 ## 2. Teoretický rozbor
 
@@ -72,7 +81,7 @@ Osciloskop umožňuje priame meranie [[Fázový posun|fázového posunu]] medzi 
 
 ## 3. Opis meraného predmetu
 
-Meraným predmetom je cievka s nominálnou indukčnosťou L = 33 H. Cievka je navinutá z medeného vodiča na feritovom jadre, ktoré zabezpečuje vysokú permeabilitu a tým aj vysokú indukčnosť pri relatívne kompaktných rozmeroch. Vinutie cievky pozostáva z viacvrstvového zvinutia s veľkým počtom závitov, čo je charakteristické pre cievky s vysokou indukčnosťou. Parazitný odpor vinutia R je nezanedbateľný vzhľadom na dĺžku a prierez vodiča – z nameraných dát pri nízkej frekvencii (f = 11 Hz, φ ≈ 0°) vyplýva, že odpor vinutia je približne R ≈ 0,09 Ω. Cievka je určená pre aplikácie v nízkofrekvenčných obvodoch, napríklad v filtroch, tlmičkách sieťových rušení alebo v spínaných zdrojoch. Kvalita cievky (činiteľ kvality Q = XL/R) rastie s frekvenciou, keďže induktívna reaktancia narastá lineárne, kým odpor vinutia zostáva približne konštantný.
+Meraným predmetom je cievka s nominálnou indukčnosťou L = 33 mH. Cievka je navinutá z medeného vodiča na feritovom jadre, ktoré zabezpečuje vysokú permeabilitu a tým aj vysokú indukčnosť pri relatívne kompaktných rozmeroch. Vinutie cievky pozostáva z viacvrstvového zvinutia s veľkým počtom závitov, čo je charakteristické pre cievky s vysokou indukčnosťou. Parazitný odpor vinutia R je nezanedbateľný vzhľadom na dĺžku a prierez vodiča – z nameraných dát pri nízkej frekvencii (f = 11 Hz, φ ≈ 0°) vyplýva, že odpor vinutia je približne R ≈ 91 Ω. Cievka je určená pre aplikácie v nízkofrekvenčných obvodoch, napríklad v filtroch, tlmičkách sieťových rušení alebo v spínaných zdrojoch. Kvalita cievky (činiteľ kvality Q = XL/R) rastie s frekvenciou, keďže induktívna reaktancia narastá lineárne, kým odpor vinutia zostáva približne konštantný.
 
 ## 4. Schéma zapojenia
 
@@ -89,7 +98,7 @@ Obr. 1: Schéma zapojenia meracieho obvodu
 | Osciloskop | Digitálny 2-kanálový | 0 – 100 MHz | ±2 % |
 | Funkčný generátor | Generátor signálov | 0 – 2 MHz | ±1 % |
 | Referenčný odpor | Shunt Rref | 0,09 Ω | ±1 % |
-| Cievka | Feritové jadro | L = 33 H | ±10 % |
+| Cievka | Feritové jadro | L = 33 mH | ±10 % |
 | Multimeter | Digitálny | 0 – 1000 V / 0 – 10 A | ±0,5 % |
 
 Tab. 1: Súpis meracích prístrojov
@@ -107,7 +116,7 @@ Tab. 1: Súpis meracích prístrojov
 
 ## 7. Tabuľka nameraných hodnôt
 
-Nasledujúca tabuľka obsahuje namerané hodnoty pre cievku L = 33 H pri rôznych frekvenciách. Stĺpce udávajú: frekvenciu f, efektívnu hodnotu napätia Urms, amplitúdu prúdu Ip, efektívnu hodnotu prúdu Irms a fázový posun φ medzi napätím a prúdom.
+Nasledujúca tabuľka obsahuje namerané hodnoty pre cievku L = 33 mH pri rôznych frekvenciách. Stĺpce udávajú: frekvenciu f, efektívnu hodnotu napätia Urms, amplitúdu prúdu Ip, efektívnu hodnotu prúdu Irms a fázový posun φ medzi napätím a prúdom.
 
 | **f [Hz]** | **Urms [V]** | **Ip [mA]** | **Irms [mA]** | **φ [°]** |
 | --- | --- | --- | --- | --- |
@@ -129,16 +138,16 @@ Nasledujúca tabuľka obsahuje namerané hodnoty pre cievku L = 33 H pri rôznyc
 | 1800 | 6.84 | 6.00 | 4.24 | 90 |
 | 2000 | 6.87 | 4.40 | 3.11 | 90 |
 
-Tab. 2: Namerané hodnoty pre cievku L = 33 H
+Tab. 2: Namerané hodnoty pre cievku L = 33 mH
 
 Doplnková tabuľka porovnania dvoch cievok pri frekvencii f = 900 Hz:
 
-| **L [H]** | **U [V]** | **f [Hz]** | **I [mA]** | **φ [°]** |
+| **L [mH]** | **U [V]** | **f [Hz]** | **I [mA]** | **φ [°]** |
 | --- | --- | --- | --- | --- |
 | 10 | 4.60 | 900 | 72.4 | 76.6 |
 | 33 | 4.09 | 900 | 30.5 | 71.2 |
 
-Tab. 3: Porovnanie cievok L = 10 H a L = 33 H pri f = 900 Hz
+Tab. 3: Porovnanie cievok L = 10 mH a L = 33 mH pri f = 900 Hz
 
 Tabuľka nameraných parametrov cievok (Umax, odpor, prúd):
 
@@ -166,7 +175,7 @@ Komplexná impedance cievky sa vypočíta z nameraného napätia a prúdu:
 
 kde Ucomplex = Urms (napätie na cievke ako referenčný fázor) a Icomplex = Irms × e^(jφ) (prúd s fázovým posunom φ). Realná časť impedancie ZR = Re{Z} zodpovedá odporu vinutia, imaginárna časť ZI = Im{Z} zodpovedá induktívnej reaktancii XL s opačným znamienkom (prúd zaostáva za napätím). Výsledky výpočtov sú uvedené v tabuľke nižšie.
 
-| **f [Hz]** | **Re{Z} [Ω]** | **Im{Z} [Ω]** | **XL [Ω]** | **\|Z\| [Ω]** | **Lm [µH]** |
+| **f [Hz]** | **Re{Z} [kΩ]** | **Im{Z} [kΩ]** | **XL [kΩ]** | **\|Z\| [kΩ]** | **Lm [mH]** |
 | --- | --- | --- | --- | --- | --- |
 | 11 | 0.0908 | 0.0000 | 0.0000 | 0.0908 | 0.00 |
 | 100 | 0.1152 | -0.0182 | 0.0182 | 0.1166 | 29.03 |
@@ -186,23 +195,23 @@ Z nameranej reaktancie XL je možné vypočítať efektívnu indukčnosť cievky
 
 *Lm = XL / (2πf)*
 
-Vypočítané hodnoty Lm sú uvedené v tabuľke 4. Pre vyššie frekvencie (f ≥ 500 Hz) sa vypočítaná indukčnosť pohybuje v rozsahu približne 68 až 176 µH. Tieto hodnoty sú výrazne nižšie ako nominálna hodnota L = 33 H uvedená na cievke. Tento rozdiel naznačuje, že nominálna hodnota 33 H pravdepodobne nezodpovedá skutočnej indukčnosti cievky v danom meranom rozsahu, alebo že označenie cievky bolo interpretované inak (napríklad ako poradové číslo typu cievky). Skutočná indukčnosť zodpovedajúca nameraným dátam je v ráde stotín milihenry, čo je typické pre menšie cievky používané v elektronických obvodoch.
+Vypočítané hodnoty Lm sú uvedené v tabuľke 4. Pre vyššie frekvencie (f ≥ 500 Hz) sa vypočítaná indukčnosť pohybuje v rozsahu približne 68 až 176 mH. To je dvojnásobok až päťnásobok nominálnej hodnoty L = 33 mH a s frekvenciou to ďalej rastie. Taký rozdiel tolerancia súčiastky nevysvetľuje. Meranie teda nominálnu hodnotu nepotvrdilo.
 
 ### 8.3 Analýza fázového posunu
 
-Fázový posun φ rastie s frekvenciou od 0° pri f = 11 Hz až po 90° pri frekvenciách f ≥ 1600 Hz. Toto správanie je v súlade s teóriou: pri nízkych frekvenciách prevaľuje odporová zložka (ωL \<\< R), takže fázový posun je malý. S rastúcou frekvenciou narastá induktívna reaktancia ωL rýchlejšie ako odpor R zostáva konštantný, a teda pomer XL/R rastie, čo vedie k nárastu fázového posunu. Pri dostatočne vysokej frekvencii (f ≥ 1600 Hz) je XL \>\> R a fázový posun dosahuje teoretickú limitnú hodnotu 90° pre čisto induktívny prvok. Prechodová oblasť, v ktorej sa fázový posun mení najrýchlejšie, leží približne medzi 200 Hz a 1000 Hz, Čo zodpovedá frekvencii, kde XL ≈ R.
+Fázový posun φ rastie s frekvenciou od 0° pri f = 11 Hz až po 90° pri frekvenciách f ≥ 1600 Hz. Toto správanie je v súlade s teóriou: pri nízkych frekvenciách prevaľuje odporová zložka (ωL \<\< R), takže fázový posun je malý. S rastúcou frekvenciou narastá induktívna reaktancia ωL a odpor R zostáva konštantný, a teda pomer XL/R rastie, čo vedie k nárastu fázového posunu. Pri dostatočne vysokej frekvencii (f ≥ 1600 Hz) je XL \>\> R a fázový posun dosahuje teoretickú limitnú hodnotu 90° pre čisto induktívny prvok. Prechodová oblasť, v ktorej sa fázový posun mení najrýchlejšie, leží približne medzi 200 Hz a 1000 Hz, Čo zodpovedá frekvencii, kde XL ≈ R.
 
-### 8.4 Porovnanie cievok L = 10 H a L = 33 H
+### 8.4 Porovnanie cievok L = 10 mH a L = 33 mH
 
-Pri frekvencii f = 900 Hz vykazuje cievka L = 10 H vyšší prúd (72,4 mA) v porovnaní s [[Cievka|cievkou]] L = 33 H (30,5 mA) pri podobnom napätí (4,6 V vs. 4,09 V). To je v súlade s teóriou – cievka s vyššou indukčnosťou má vyššiu reaktanciu pri rovnakej frekvencii, a teda menší prúd pri rovnakom napätí. Fázový posun cievky L = 10 H (76,6°) je o niečo väčší než u cievky L = 33 H (71,2°), čo naznačuje, že cievka L = 10 H má relatívne menší odpor vinutia v pomere k svojej reaktancii (vyšší činiteľ kvality Q) pri tejto frekvencii. Avšak rozdiel nie je veľký, Čo svedčí o podobnom konštrukčnom prevedení oboch cievok.
+Pri frekvencii f = 900 Hz vykazuje cievka L = 10 mH vyšší prúd (72,4 mA) v porovnaní s [[Cievka|cievkou]] L = 33 mH (30,5 mA) pri podobnom napätí (4,6 V vs. 4,09 V). To je v súlade s teóriou – cievka s vyššou indukčnosťou má vyššiu reaktanciu pri rovnakej frekvencii, a teda menší prúd pri rovnakom napätí. Fázový posun cievky L = 10 mH (76,6°) je o niečo väčší než u cievky L = 33 mH (71,2°), čo naznačuje, že cievka L = 10 mH má relatívne menší odpor vinutia v pomere k svojej reaktancii (vyšší činiteľ kvality Q) pri tejto frekvencii. Avšak rozdiel nie je veľký, Čo svedčí o podobnom konštrukčnom prevedení oboch cievok.
 
 ## 9. Záver
 
-Meranie parametrov cievky pomocou osciloskopu preukázalo základné fyzikálne javy spojené so správaním sa indukčnosti v striedavom obvode. Z nameraných dát jasne vyplýva, že impedance cievky rastie s frekvenciou, čo je v plnom súlade s teoretickým vzťahom |Z| = √(R² + (ωL)²). Pri nízkych frekvenciách (f = 11 Hz) prevaľuje odporová zložka a impedance sa blíži k odporu vinutia R ≈ 0,09 Ω. Pri vyšších frekvenciách (f ≥ 1600 Hz) dominuje induktívna reaktancia a impedancia rastie takmer lineárne s frekvenciou.
+Meranie parametrov cievky pomocou osciloskopu preukázalo základné fyzikálne javy spojené so správaním sa indukčnosti v striedavom obvode. Z nameraných dát jasne vyplýva, že impedance cievky rastie s frekvenciou, čo je v plnom súlade s teoretickým vzťahom |Z| = √(R² + (ωL)²). Pri nízkych frekvenciách (f = 11 Hz) prevaľuje odporová zložka a impedance sa blíži k odporu vinutia R ≈ 91 Ω. Pri vyšších frekvenciách (f ≥ 1600 Hz) dominuje induktívna reaktancia a impedancia rastie takmer lineárne s frekvenciou.
 
 Fázový posun φ preukázal očakávaný prechod od prevažne odporového správania (φ ≈ 0° pri nízkych frekvenciách) k prevažne induktívnemu správaniu (φ → 90° pri vysokých frekvenciách). Tento prebeh je plynulý a dobre zodpovedá teoretickému vzťahu φ = arctan(ωL/R). Skutočnosť, že fázový posun pri frekvenciách 1600 Hz, 1800 Hz a 2000 Hz dosiahol presne 90°, potvrdzuje, že pri týchto frekvenciách je induktívna reaktancia oveľa väčšia než odpor vinutia a cievka sa správa ako takmer čistý induktívny prvok.
 
-Efektívna indukčnosť vypočítaná z nameraných hodnôt (Lm v ráde 68 až 176 µH) sa výrazne líši od nominálnej hodnoty L = 33 H uvedenej na cievke. Tento rozdiel môže byť spôsobený viacerými faktormi: (1) nominálna hodnota môže byť označenie typu cievky, nie jej skutočnej indukčnosti; (2) cievka môže byť navrhnutá pre iné pracovné podmienky (napríklad so superponovaným jednosmerným prúdom, ktorý mení permeabilitu jadra); (3) pri vysokých frekvenciách môže dochádzať k zníženiu efektívnej permeability jadra v dôsledku vírivých prúdov a skin-efektu. Napriek tejto nekonzistencii v absolútnych hodnotách, relatívne trendy nameraných dát (rast impedancie a fázového posunu s frekvenciou) sú plne v súlade s teóriou lineárnej indukčnosti.
+Efektívna indukčnosť vypočítaná z nameraných hodnôt (pri f ≥ 500 Hz Lm približne 68 až 176 mH) je dvojnásobkom až päťnásobkom nominálnej hodnoty L = 33 mH. Tolerancia ±10 % taký rozdiel nevysvetľuje. Možné príčiny: (1) merala sa iná cievka, než je v protokole uvedená; (2) prúd alebo napätie boli odčítané s chybou; (3) pri vyšších frekvenciách sa prejavuje parazitná kapacita vinutia, ktorá vypočítanú indukčnosť zdanlivo zväčšuje. Z nameraných dát sa nedá určiť, ktorá z nich platí. Rast impedancie a fázového posunu s frekvenciou je v súlade s teóriou.
 
 Meranie bolo úspešné v tom zmysle, že potvrdilo hlavné teoretické predpovede o správaní cievky v striedavom obvode. Kvalita merania bola dobrá, o čom svedčí plynulý a monotónny priebeh všetkých sledovaných veličín. Pre ďalšie meranie by bolo vhodné overiť skutočnú indukčnosť cievky nezávislou metódou (napríklad RLC mostíkom) a zmerať odpor vinutia priamo jednosmerným prúdom, aby sa umožnila presnejšia kvantitatívna analýza.
 

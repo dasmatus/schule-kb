@@ -17,6 +17,9 @@ tags:
 > [!info] Zdrojový dokument
 > `Protokol_Cievka.docx` — [[Protokol_Cievka.docx|otvoriť originál]]
 
+> [!warning] Opravené oproti originálu
+> Záver originálu tvrdil, že vypočítaná indukčnosť je blízko 33 mH. Z tabuľky a zo vzťahu L = √(Z² − R²)/(2πf) však vychádza 74 až 198 mH. Namerané hodnoty ostali bez zmeny.
+
 # Meranie parametrov cievky pomocou osciloskopu - Závislosť impedancie a fázového posunu od frekvencie
 
 ## 1. Úloha
@@ -119,7 +122,7 @@ L = X\_L/ω = X\_L/(2πf)
 
 ## 9. Záver
 
-Meraním sme overili, že impedancia cievky rastie s frekvenciou. Pri nízkych frekvenciách sa cievka správa prevažne ako rezistor (Z ≈ R). S rastúcou frekvenciou rastie indukčná reaktancia X\_L a fázový posun sa blíži k 90°. Vypočítaná indukčnosť sa pohybuje okolo nominálnej hodnoty (s určitou odchýlkou danou toleranciou súčiastky a presnosťou merania).
+Meraním sme overili, že impedancia cievky rastie s frekvenciou. Pri nízkych frekvenciách sa cievka správa prevažne ako rezistor (Z ≈ R). S rastúcou frekvenciou rastie indukčná reaktancia X\_L a fázový posun sa blíži k 90°. Vypočítaná indukčnosť vyšla približne 74 až 198 mH podľa frekvencie, teda dvojnásobok až šesťnásobok nominálnej hodnoty 33 mH. Meranie nominálnu hodnotu nepotvrdilo a tolerancia súčiastky taký rozdiel nevysvetľuje. Treba overiť, či sa merala správna cievka a či je správne odčítaný prúd.
 
 ## 10. Grafy
 
