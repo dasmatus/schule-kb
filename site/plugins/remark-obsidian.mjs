@@ -53,8 +53,11 @@ function transformCallout(node) {
     hName: fold ? 'details' : 'div',
     hProperties: { className: classes, 'data-callout': type, ...(fold === '+' ? { open: true } : {}) },
   };
+  // one inline box: the title is a flex row, where text and maths side by side
+  // would each become a column
+  const titleText = { type: 'calloutTitleText', data: { hName: 'span' }, children: titleChildren };
   node.children = [
-    { type: 'calloutTitle', data: { hName: fold ? 'summary' : 'div', hProperties: { className: ['callout-title'] } }, children: titleChildren },
+    { type: 'calloutTitle', data: { hName: fold ? 'summary' : 'div', hProperties: { className: ['callout-title'] } }, children: [titleText] },
     ...(body.length ? [{ type: 'calloutContent', data: { hName: 'div', hProperties: { className: ['callout-content'] } }, children: body }] : []),
   ];
 }
