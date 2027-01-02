@@ -59,7 +59,7 @@ jobs:
         shell: bash
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          KODY: ${{ github.event_name == 'pull_request' && 'F01' || inputs.kody }}
+          KODY: ${{ github.event_name == 'pull_request' && 'R01' || inputs.kody }}
         run: |
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           read -ra kody <<< "$KODY"
@@ -95,7 +95,10 @@ jobs:
             playwright-driver.selectBrowsers { withChromium = false; withChromiumHeadlessShell = true; withFirefox = false; withWebkit = false; withFfmpeg = false; }')
           chromium=$(find -L "$prehliadace" -type f \( -name headless_shell -o -name chrome-headless-shell \) | head -n 1)
           test -x "$chromium"
-          echo "CHROMIUM_PATH=$chromium" >> "$GITHUB_ENV"
+          # Obraz nemá žiadne systémové písma. Na znaku, ktorý v Atkinson Hyperlegible chýba (Ω, π, ≈), Chromium spadne.
+          pisma=$(nix build --impure --no-link --print-out-paths --expr 'with import /etc/nix/nixpkgs {}; makeFontsConf { fontDirectories = [ inter dejavu_fonts ]; }')
+          test -f "$pisma"
+          { echo "CHROMIUM_PATH=$chromium"; echo "FONTCONFIG_FILE=$pisma"; } >> "$GITHUB_ENV"
 
       - name: Install dependencies
         run: |
