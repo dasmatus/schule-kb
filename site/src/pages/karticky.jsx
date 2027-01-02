@@ -55,7 +55,7 @@ const MODES = [
   { id: 'choice', label: 'ABCD', title: 'Vždy výber zo štyroch možností' },
   { id: 'type', label: 'Písanie', title: 'Vždy napíšeš odpoveď' },
 ];
-const LETTERS = ['A', 'B', 'C', 'D'];
+const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 const READ = { correct: 'Správne!', partial: 'Čiastočne.', wrong: 'Vedľa.' };
 
 const themeByCode = new Map(deck.themes.map((t) => [t.code, t]));
@@ -154,7 +154,10 @@ function countBoxes(cards, progress, today) {
 // What is on the card right now: the question, and either four options (each
 // remembers the card it came from, to say why it is wrong, and is shown with
 // its question's terms hidden until answered) or a box to type in. A card with
-// no three close wrong answers is typed even in ABCD mode.
+// no three close wrong answers is typed even in ABCD mode. A card from a past
+// entrance test brings the test's own options (up to six) and is never typed:
+// its question makes no sense without them. They keep the test's order, so
+// the letters match the key and the reasons that name them.
 const option = (c, correct) => ({ html: c.a, masked: maskOption(c.a, sharedTerms(c)), correct, from: c });
 function makeView(item) {
   const { card } = item;
@@ -163,6 +166,9 @@ function makeView(item) {
     return { kind: 'choice', question: card.q, ec, options: shuffle(ec.o).map((o) => ({ html: o.h, masked: o.h, correct: Boolean(o.ok), why: o.why })) };
   }
   if (ec) return { kind: 'type', question: card.q, ec, accepted: ec.k };
+  if (card.o) {
+    return { kind: 'choice', question: card.q, options: card.o.map((o) => ({ html: o.h, masked: o.h, correct: Boolean(o.ok) })) };
+  }
   if (item.mode === 'choice') {
     const wrong = distractors(card, deck.cards, subjectOf);
     if (wrong.length === 3) {
@@ -568,8 +574,8 @@ export default function Karticky() {
       const { view, phase } = session;
       if (!view) return;
       if (phase === 'ask' && view.kind === 'choice') {
-        const i = '1234'.indexOf(e.key) >= 0 ? '1234'.indexOf(e.key) : 'abcd'.indexOf(e.key.toLowerCase());
-        if (i >= 0 && e.key.length === 1) { e.preventDefault(); choose(i); }
+        const i = '123456'.indexOf(e.key) >= 0 ? '123456'.indexOf(e.key) : 'abcdef'.indexOf(e.key.toLowerCase());
+        if (i >= 0 && i < view.options.length && e.key.length === 1) { e.preventDefault(); choose(i); }
       } else if (phase === 'checked' && view.kind === 'choice') {
         if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowRight') { e.preventDefault(); advance(); }
       } else if (phase === 'checked') {
@@ -806,7 +812,7 @@ export default function Karticky() {
           )}
         </div>
         <p className={styles.keys}>
-          {view?.kind === 'choice' && phase === 'ask' && <><kbd>1</kbd>–<kbd>4</kbd> alebo <kbd>A</kbd>–<kbd>D</kbd> vybrať · </>}
+          {view?.kind === 'choice' && phase === 'ask' && <><kbd>1</kbd>–<kbd>{view.options.length}</kbd> alebo <kbd>A</kbd>–<kbd>{LETTERS[view.options.length - 1]}</kbd> vybrať · </>}
           {view?.kind === 'type' && phase === 'ask' && <><kbd>Enter</kbd> skontrolovať · <kbd>Shift+Enter</kbd> nový riadok · </>}
           {checked && view.kind === 'type' && !result.empty && <><kbd>←</kbd> neviem · <kbd>→</kbd> viem · </>}
           {checked && <><kbd>Enter</kbd> ďalej · </>}

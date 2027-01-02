@@ -554,6 +554,7 @@ const SUBJECTS = [
   { id: 'O', label: 'Občianska náuka' },
   { id: 'P', label: 'Programovanie' },
   { id: 'U', label: 'Prijímačky FIIT STU' },
+  { id: 'Q', label: 'Prijímačky FEI STU' },
 ];
 const THEME_RE = /^([ETJLA])(\d{2}) – (.+)$/;
 const PREDMETY = {
@@ -568,8 +569,11 @@ const PREDMETY = {
   'Občianska náuka': 'O',
   'Programovanie': 'P',
   'Prijímačky FIIT': 'U',
+  'Prijímačky FEI': 'Q',
 };
 const QUESTION_RE = /^>[ \t]*\[!(?:question|help|faq)\][-+]?[ \t]*(.*)$/i;
+// a past test's own options in a question callout: "- **a)** …", the right one "- **b) ✓** …"
+const OPTION_RE = /^- \*\*[a-f]\)( ✓)?\*\*\s+(.+)$/;
 const HEADING_RE = /^(#{2,4})\s+(.+?)\s*#*\s*$/;
 // "- **ACL** = …", "- **ACL** – …", "- **ACL:** …"
 const DEF_RE = /^(\s*)[-*+]\s+\*\*([^*]{1,60}?)\*\*\s*(?:=|–|—|:|\s-)\s*(\S.{10,})$/;
@@ -688,15 +692,16 @@ const askSection = {
   default: (t) => `Čo vieš o téme <strong>${t}</strong>?`,
 };
 
-// Cards of one note: [{ key, q (html), a (html), h (heading) }]
+// Cards of one note: [{ key, q (html), a (html), h (heading), o? }]; o are the
+// test's own options [{ h (html), ok? }] when the callout lists them.
 function noteCards(note, subject, lesson) {
   const lines = splitFences(note.body).map((c) => (c.type === 'text' ? c.text : '')).join('\n').split('\n');
   const out = [];
   const seen = new Set();
-  const add = (key, q, a, h) => {
+  const add = (key, q, a, h, o) => {
     if (seen.has(key)) return;
     seen.add(key);
-    out.push({ key, q, a, h });
+    out.push({ key, q, a, h, o });
   };
   let heading = '';
   const sections = []; // { h, lines } for the fallback
@@ -713,7 +718,12 @@ function noteCards(note, subject, lesson) {
       if (!q[1].trim()) continue;
       const answer = [];
       while (i + 1 < lines.length && /^>/.test(lines[i + 1])) answer.push(lines[++i].replace(/^>[ \t]?/, ''));
-      if (answer.some((l) => l.trim())) add(q[1].trim().toLowerCase(), cardInline(q[1].trim()), cardBlocks(answer), heading);
+      const options = answer.map((l) => l.match(OPTION_RE)).filter(Boolean).map((m) => ({ h: cardInline(m[2]), ...(m[1] && { ok: 1 }) }));
+      if (options.length) {
+        const right = options.filter((o) => o.ok);
+        if (right.length !== 1) throw new Error(`${note.rel}: „${q[1].trim()}“ má ${right.length} správnych možností, nie jednu`);
+        add(q[1].trim().toLowerCase(), cardInline(q[1].trim()), `<p>${right[0].h}</p>`, heading, options);
+      } else if (answer.some((l) => l.trim())) add(q[1].trim().toLowerCase(), cardInline(q[1].trim()), cardBlocks(answer), heading);
       continue;
     }
     if (!lesson || SKIP_SECTION.test(heading)) continue;
@@ -770,6 +780,7 @@ for (const note of notes.values()) {
     ids.add(id);
     const card = { id, t: code, q: c.q, a: c.a };
     if (c.h) card.w = [c.h, headingAnchor(c.h)];
+    if (c.o) card.o = c.o;
     deckCards.push(card);
   }
   cardsByNote.set(note, { code, count: cards.length });
@@ -967,9 +978,9 @@ import data from '@site/src/data/canvas/${jsonName}';
 const deckJson = JSON.stringify({ subjects: SUBJECTS.filter((s) => deckThemes.some((t) => t.subject === s.id)), themes: deckThemes, cards: deckCards });
 fs.writeFileSync(OUT_DECK, deckJson);
 // id → [question, answer] as text, published for the grading service (grader/).
-// Past tests are left out: NIVaM's key marks those.
+// Cards with a test's own options are left out: nobody types those.
 fs.writeFileSync(OUT_GRADER, JSON.stringify(Object.fromEntries(
-  deckCards.filter((c) => !c.ec).map((c) => [c.id, [plainText(c.q), plainText(c.a)]]),
+  deckCards.filter((c) => !c.ec && !c.o).map((c) => [c.id, [plainText(c.q), plainText(c.a)]]),
 )));
 fs.writeFileSync(OUT_EC, JSON.stringify(ecTests));
 const { reasons, missing, orphans } = readReasons(VAULT, deckCards.filter((c) => !c.ec), cardMarkup);

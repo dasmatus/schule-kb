@@ -29,6 +29,7 @@ aktualizované: 2026-12-30
 - [[Kombinatorika]] — *poznámky* · variácie, permutácie, kombinácie, slovné úlohy
 - [[Faktoriál – úpravy a rovnice]] — *poznámky*
 - [[Prijímačky FIIT]] — celá stredoškolská matematika po témach, s kartičkami
+- [[Prijímačky FEI]] — testy z matematiky na FEI STU ako kartičky
 
 ## Učebná osnova
 

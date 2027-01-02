@@ -36,6 +36,7 @@ aktualizované: 2026-12-30
   predmetom (nájdené cez [FMHY](https://fmhy.net), overené 11/2026)
 - [[Prijímačky FIIT]] — zadania 2023 – 2026, 21 tém a kartičky (skúška
   22. 1. a 16. 4. 2027)
+- [[Prijímačky FEI]] — testy z matematiky 2024 – 2026 ako kartičky
 
 ## 🧠 Prepojenia a mapy
 
@@ -61,6 +62,7 @@ aktualizované: 2026-12-30
 | [[Občianska náuka]] | — |
 | [[Programovanie]] | — |
 | [[Prijímačky FIIT]] | prijímacia skúška |
+| [[Prijímačky FEI]] | prijímacia skúška |
 
 
 ## 🗂️ Ako je trezor usporiadaný
