@@ -14,6 +14,8 @@ tags:
 ---
 # Podnikateľský plán
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K07)
+
 > [!info] Aplikovaná ekonomika · kap. 7
 > [[Aplikovaná ekonomika]] → Plánovanie a podnikateľský plán
 

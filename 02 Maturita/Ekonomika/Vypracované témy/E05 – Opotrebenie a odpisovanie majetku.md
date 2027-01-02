@@ -13,6 +13,8 @@ tags:
 
 # E05 – Opotrebenie a odpisovanie majetku
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E05)
+
 > [!abstract] Zadanie
 > dokáže zaradiť PC do majetku podniku, dokáže vysvetliť jeho opotrebenie a odpisovanie
 

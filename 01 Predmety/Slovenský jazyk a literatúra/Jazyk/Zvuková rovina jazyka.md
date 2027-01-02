@@ -13,6 +13,8 @@ tags:
 
 # Zvuková rovina jazyka
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=S03)
+
 > [!info] Zdrojový dokument
 > `zvukova_rovina_jazyka.docx` — [[zvukova_rovina_jazyka.docx|otvoriť originál]]
 

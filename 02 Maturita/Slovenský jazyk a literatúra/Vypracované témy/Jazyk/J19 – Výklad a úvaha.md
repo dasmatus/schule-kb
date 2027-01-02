@@ -13,6 +13,8 @@ tags:
 
 # J19 – Výklad a úvaha
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J19)
+
 > [!abstract] Zadanie
 > Výklad – úvaha
 

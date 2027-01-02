@@ -13,6 +13,8 @@ tags:
 
 # L05 – Literárny klasicizmus
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L05)
+
 > [!abstract] Zadanie
 > Literárny klasicizmus – znaky, predstavitelia, lit. diela – Molière - Lakomec
 

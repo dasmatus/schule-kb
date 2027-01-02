@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, dhcp, poznámky]
 
 # M07 – DHCPv4
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C07)
+
 > [!info] Súvisí s maturitou
 > [[T16 – Protokol DHCP]] · späť na [[CCNA2 – SRWE]]
 

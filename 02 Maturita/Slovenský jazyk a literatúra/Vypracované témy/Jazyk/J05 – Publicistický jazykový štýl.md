@@ -13,6 +13,8 @@ tags:
 
 # J05 – Publicistický jazykový štýl
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J05)
+
 > [!abstract] Zadanie
 > Publicistický jazykový štýl – znaky, útvary (správa, interview, reportáž, fejtón...)
 

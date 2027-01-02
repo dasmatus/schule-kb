@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T01 – Základy číslicovej techniky
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T01)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > ZÁKLADY ČÍSLICOVEJ TECHNIKY – binárny kód, kombinačné a sekvenčné logické obvody, klopné obvody, číselné sústavy
 

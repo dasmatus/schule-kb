@@ -15,6 +15,8 @@ aktualizované: 2026-11-26
 
 # Rekurentné postupnosti
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=P02)
+
 > [!info] Zdroj
 > Tabuľa z hodín 21. 9. a 22. 9. 2026. Pojem: [[Rekurentná postupnosť]].
 

@@ -15,6 +15,8 @@ aktualizované: 2026-12-03
 
 # Postupnosti
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=P01)
+
 > [!info] Zdroj
 > Tabuľa z hodín Kataríny Baškovej (8. 9., 14. 9. a 15. 9. 2026).
 > Fotografie z tabule v trezore nie sú. Súvisí s pojmom

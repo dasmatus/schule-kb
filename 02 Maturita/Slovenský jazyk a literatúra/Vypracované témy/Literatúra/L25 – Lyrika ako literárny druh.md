@@ -13,6 +13,8 @@ tags:
 
 # L25 – Lyrika ako literárny druh
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L25)
+
 > [!abstract] Zadanie
 > Lyrika ako literárny druh – typy a žánre.
 

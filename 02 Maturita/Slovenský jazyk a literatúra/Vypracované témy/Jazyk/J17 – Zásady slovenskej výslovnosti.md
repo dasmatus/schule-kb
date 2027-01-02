@@ -13,6 +13,8 @@ tags:
 
 # J17 – Zásady slovenskej výslovnosti
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J17)
+
 > [!abstract] Zadanie
 > Zásady slovenskej výslovnosti.
 

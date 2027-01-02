@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T08 – IP protokoly
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T08)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > IP PROTOKOLY – IPv6, dĺžka prefixu, maska, typy adries IPv4
 

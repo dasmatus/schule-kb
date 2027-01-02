@@ -13,6 +13,8 @@ tags:
 
 # J24 – Synonymá, homonymá a antonymá
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J24)
+
 > [!abstract] Zadanie
 > Synonymá, homonymá, antonymá, viacvýznamovosť, jednovýznamovosť slov. Slová podľa zaradenia do jazykových štýlov.
 

@@ -14,6 +14,8 @@ tags:
 ---
 # Zhrnutie – úloha vlády
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K14)
+
 > [!info] Aplikovaná ekonomika · kap. 14
 > [[Aplikovaná ekonomika]] → Úloha vlády
 

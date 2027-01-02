@@ -16,6 +16,8 @@ aktualizované: 2026-12-03
 
 # Kombinatorika
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=P05)
+
 > [!info] Zdroj
 > Tabuľa z hodín 26. 10., 27. 10., 4. 11. a 18. 11. 2026 a dokumenty
 > `PERMUTÁCIE.docx`, `Variácia bez opakovania – skratena forma.docx`,

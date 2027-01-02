@@ -14,6 +14,8 @@ tags:
 ---
 # Rovnovážna cena
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K05)
+
 > [!info] Aplikovaná ekonomika · kap. 5
 > [[Aplikovaná ekonomika]] → Trhová rovnováha a ceny
 

@@ -58,7 +58,9 @@ Kód Supertonicu je pod MIT, model pod [OpenRAIL-M](https://huggingface.co/Super
 
 ## Stavanie na GitHube
 
-Workflow [Build videos](../.github/workflows/videa.yml) stavia videá aj s komentárom a uloží každé ako artefakt `<KÓD>.mp4`. Nájdeš ich na karte Actions dole pod behom. Stiahnuť ich môže každý, kto je prihlásený na GitHube. Do gitu MP4 nepatria.
+Workflow [Build videos](../.github/workflows/videa.yml) stavia videá aj s komentárom a uloží každé ako artefakt `<KÓD>`, čo je ZIP s jedným MP4. Do gitu MP4 nepatria.
+
+Poznámka odkazuje na svoje video cez `https://abitur.dasmat.us/video.html?t=<KÓD>`. Táto stránka (`site/static/video.html`) nájde najnovší platný artefakt a stiahne ho cez [nightly.link](https://nightly.link), takže odkaz platí aj po obnove a netreba účet na GitHube. Po pridaní novej témy doplní odkaz do poznámky `bun run odkazy`.
 
 Čo sa má postaviť, určí `scripts/plan.ts`. Po zmene v `temy/` na vetve `main` a dvakrát denne postaví videá, ktoré:
 

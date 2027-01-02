@@ -13,6 +13,8 @@ tags:
 
 # J25 – Hlavné a rozvíjacie vetné členy
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J25)
+
 > [!abstract] Zadanie
 > Hlavné a rozvíjacie vetné členy.
 

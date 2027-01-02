@@ -13,6 +13,8 @@ tags:
 
 # E26 – Priame a nepriame dane
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E26)
+
 > [!abstract] Zadanie
 > dokáže charakterizovať priame a nepriame dane FO a PO
 

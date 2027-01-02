@@ -13,6 +13,8 @@ tags:
 
 # L16 – Téma prvej svetovej vojny v literatúre
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L16)
+
 > [!abstract] Zadanie
 > Téma 1. svetovej vojny vo svetovej literatúre, stratená generácia, expresionizmus, predstavitelia, diela (Na západe nič nové)
 

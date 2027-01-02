@@ -13,6 +13,8 @@ tags:
 
 # E11 – Náklady a výnosy podniku
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E11)
+
 > [!abstract] Zadanie
 > dokáže charakterizovať náklady, výnosy, ktoré vznikajú v podniku pri výrobe rôznych komponentov vo výrobe automobilov
 

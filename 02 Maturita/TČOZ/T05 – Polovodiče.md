@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T05 – Polovodiče
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T05)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > POLOVODIČE – rozdelenie materiálov z hľadiska elektrickej vodivosti, typy polovodičov, typy vodivosti, PN priechod, priebehy signálov po usmernení, usmerňovače, diódy, tyristory, triak, tranzistor
 

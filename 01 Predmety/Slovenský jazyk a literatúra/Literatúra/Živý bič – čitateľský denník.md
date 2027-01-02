@@ -13,6 +13,8 @@ tags:
 
 # Živý bič – čitateľský denník
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=B04)
+
 > [!info] Zdrojový dokument
 > `zivy_bic_citatelsky_dennik.docx` — [[zivy_bic_citatelsky_dennik.docx|otvoriť originál]]
 

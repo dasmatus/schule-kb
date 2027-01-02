@@ -13,6 +13,8 @@ tags:
 
 # E29 – Kalkulácia – tlač farebných osvedčení
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E29)
+
 > [!abstract] Zadanie
 > dokáže navrhnúť najekonomickejšie riešenie tlače farebných osvedčení pre firmu, ktorá vykonáva školenia a skúšky z elektrotechnickej spôsobilosti podľa vyhlášky č. 508/2009 Z. z. a vyargumentujte voľbu navrhnutého riešenia na základe cenovej kalkulácie zriaďovacích a prevádzkových nákladov tlačiarne pri tlači 5000 osvedčení ročne
 

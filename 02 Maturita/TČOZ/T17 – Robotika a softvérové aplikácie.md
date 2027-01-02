@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T17 – Robotika a softvérové aplikácie
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T17)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > ROBOTIKA A SOFTVÉROVÉ APLIKÁCIE – definujte Arduino a jeho časti, servomotory, robot, manipulátor, kinematická štruktúra, typy podvozkov, sieťová dokumentácia
 

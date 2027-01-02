@@ -13,6 +13,8 @@ tags:
 
 # E09 – Finančné zdroje a finančný manažér
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E09)
+
 > [!abstract] Zadanie
 > dokáže vysvetliť, aké finančné zdroje môže využívať výrobca PC a dokáže opísať obsah práce finančného manažéra podniku
 

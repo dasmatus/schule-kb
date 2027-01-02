@@ -13,6 +13,8 @@ tags:
 
 # L21 – Slovenská próza po roku 1945
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L21)
+
 > [!abstract] Zadanie
 > Vývinové tendencie v slovenskej próze po r. 1945. (A. Bednár – Kolíska, Mňačko – Ako chutí moc, D. Dušek, Kufor na sny)
 

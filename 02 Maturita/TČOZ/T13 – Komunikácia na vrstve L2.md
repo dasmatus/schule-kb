@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T13 – Komunikácia na vrstve L2
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T13)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > KOMUNIKÁCIA NA VRSTVE L2 – sieťové zariadenie switch, spôsoby prístupu na spoločné médium, datalinková vrstva, VLANy, spôsoby preposielania framov, zapojenie viacerých switchov – schéma, metódy a funkcie v programe
 

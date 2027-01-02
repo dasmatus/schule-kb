@@ -14,6 +14,8 @@ tags:
 ---
 # Podnikanie
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K06)
+
 > [!info] Aplikovaná ekonomika · kap. 6
 > [[Aplikovaná ekonomika]] → Podnikanie
 

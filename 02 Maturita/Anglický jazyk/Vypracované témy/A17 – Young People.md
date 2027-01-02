@@ -13,6 +13,8 @@ tags:
 
 # A17 – Young People
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A17)
+
 > [!abstract] Zadanie
 > Talk about the characteristic features of young people, their appearance,
 > lifestyle and interests, the advantages and disadvantages of being young,

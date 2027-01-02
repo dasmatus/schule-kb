@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # M02 – Rovnice a nerovnice
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=M02)
+
 > [!info] Okruh FIIT
 > Lineárne a kvadratické rovnice a nerovnice; rovnice a nerovnice s neznámou v menovateli. V každom teste 11 až 15 bodov.
 

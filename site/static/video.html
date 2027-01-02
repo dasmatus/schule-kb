@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="sk">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Video k téme</title>
+<!-- Stály odkaz z poznámok: /video.html?t=T16. Videá sú artefakty GitHub Actions, po každom postavení
+     majú iné číslo. Stránka nájde najnovší platný a stiahne ho cez nightly.link. -->
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 1.1rem/1.5 system-ui, sans-serif; max-width: 34rem; margin: 20vh auto 0; padding: 0 1.25rem; }
+</style>
+<h1 id="nadpis">Video k téme</h1>
+<p id="stav" role="status">Hľadám najnovšie video…</p>
+<p id="dalej" hidden><a></a></p>
+<noscript><p>Stránka potrebuje JavaScript. Videá sú aj na <a href="https://github.com/dasmatus/schule-kb/actions/workflows/videa.yml">GitHube</a>.</p></noscript>
+<script type="module">
+  const REPO = 'dasmatus/schule-kb';
+  const kod = new URLSearchParams(location.search).get('t') ?? '';
+  const ukaz = (text, url, popis) => {
+    document.getElementById('stav').textContent = text;
+    const p = document.getElementById('dalej'), a = p.firstElementChild;
+    a.href = url; a.textContent = popis; p.hidden = false;
+  };
+  const beh = (text) => ukaz(text, `https://github.com/${REPO}/actions/workflows/videa.yml`, 'Videá na GitHube');
+
+  if (!/^[A-Z]\d\d$/.test(kod)) beh('V odkaze chýba kód témy.');
+  else {
+    document.title = document.getElementById('nadpis').textContent = `Video ${kod}`;
+    try {
+      const r = await fetch(`https://api.github.com/repos/${REPO}/actions/artifacts?name=${kod}&per_page=100`);
+      if (!r.ok) throw new Error(r.status);
+      // Iba videá z vetvy main, nie ukážky z pull requestov a forkov.
+      const a = (await r.json()).artifacts
+        .filter(({ expired, workflow_run: w }) => !expired && w?.head_branch === 'main' && w.head_repository_id === w.repository_id)
+        .sort((x, y) => y.created_at.localeCompare(x.created_at))[0];
+      if (!a) beh('Toto video práve nie je k dispozícii, zatiaľ nebolo postavené. Skús to neskôr.');
+      else {
+        const url = `https://nightly.link/${REPO}/actions/artifacts/${a.id}.zip`;
+        ukaz(`Video sa sťahuje (${(a.size_in_bytes / 1e6).toFixed(1).replace('.', ',')} MB). V ZIP súbore je ${kod}.mp4.`, url, 'Stiahnuť znova');
+        location.href = url;
+      }
+    } catch {
+      beh('GitHub neodpovedal alebo je dopytov priveľa. Skús to o chvíľu.');
+    }
+  }
+</script>
+</html>

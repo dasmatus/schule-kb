@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # M11 – Analytická geometria
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=M11)
+
 > [!info] Okruh FIIT
 > Bod, vektor, priamka a kružnica v rovine, polohové a metrické úlohy. Najdrahšia jednotlivá úloha testu, až 10 bodov.
 

@@ -13,6 +13,8 @@ tags:
 
 # J27 – Nadvetná syntax a kompozícia textu
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J27)
+
 > [!abstract] Zadanie
 > Nadvetná syntax, prostriedky nadväznosti textu, vonkajšia kompozícia textu
 

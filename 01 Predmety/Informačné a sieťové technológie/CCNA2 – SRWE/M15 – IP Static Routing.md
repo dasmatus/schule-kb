@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, routing, poznámky]
 
 # M15 – IP Static Routing
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C15)
+
 > [!info] Súvisí s maturitou
 > [[T11 – Smerovanie a smerovacie protokoly]] · [[T21 – Jednoduché a zložené údajové typy]] (DualStack) · späť na [[CCNA2 – SRWE]]
 

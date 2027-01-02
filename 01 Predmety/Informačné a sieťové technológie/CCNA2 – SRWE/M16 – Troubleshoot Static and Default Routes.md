@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, routing, diagnostika, poznámky]
 
 # M16 – Troubleshoot Static and Default Routes
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C16)
+
 > [!info] Súvisí s maturitou
 > [[T12 – Diagnostika sietí]] · [[T11 – Smerovanie a smerovacie protokoly]] · späť na [[CCNA2 – SRWE]]
 

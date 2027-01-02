@@ -13,6 +13,8 @@ tags:
 
 # A26 – The United Kingdom
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A26)
+
 > [!abstract] Zadanie
 > Talk about the general information on the United Kingdom, its location,
 > population, industry and educational system, the interesting places in

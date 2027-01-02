@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # I04 – Jednotky a prenos dát
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=I04)
+
 > [!info] Okruh FIIT
 > Výpočty veľkosti súborov a času prenosu. V okruhoch samostatne nie sú, v testoch sa však opakujú.
 

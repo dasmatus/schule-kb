@@ -17,6 +17,8 @@ tags:
 
 # ENSA 02 – Konfigurácia single-area OSPFv2
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=N02)
+
 > [!abstract] Ciele modulu
 > Router ID · OSPF v point-to-point sieťach · DR/BDR a priorita v multiaccess sieťach · úprava cost a časovačov · šírenie default route · overovanie.
 > Teória je v [[ENSA 01 – Koncepty OSPFv2]]. Na maturite (PČOZ) sa OSPF často konfiguruje v [[Packet Tracer]].

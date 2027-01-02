@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T14 – Architektúra počítača a operačné systémy
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T14)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > ARCHITEKTÚRA POČÍTAČA A OPERAČNÉ SYSTÉMY – základné komponenty PC, operačné systémy, blokové schémy rôznych architektúr počítača, druhy pamätí v počítači, aplikačné programy, druhy adries IPv6, objektovo orientované programovanie – trieda, objekt, ...
 

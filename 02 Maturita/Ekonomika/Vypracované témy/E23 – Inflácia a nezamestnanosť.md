@@ -13,6 +13,8 @@ tags:
 
 # E23 – Inflácia a nezamestnanosť
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E23)
+
 > [!abstract] Zadanie
 > dokáže zhodnotiť dôsledky cyklického vývoja ekonomiky (inflácia, nezamestnanosť)
 

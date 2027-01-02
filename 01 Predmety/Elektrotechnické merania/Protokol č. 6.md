@@ -15,6 +15,8 @@ tags:
 
 # Protokol č. 6
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=R03)
+
 > [!info] Zdrojový dokument
 > `pc6.docx` — [[pc6.docx|otvoriť originál]]
 

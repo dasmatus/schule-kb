@@ -14,6 +14,8 @@ tags:
 
 # Protokol č. 5 – lineárna a nelineárna záťaž
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=R02)
+
 > [!info] Zdrojový dokument
 > `pc5.pdf` — [[pc5.pdf|otvoriť originál]]
 

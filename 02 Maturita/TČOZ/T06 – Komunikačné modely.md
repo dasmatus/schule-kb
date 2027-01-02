@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T06 – Komunikačné modely
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T06)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > KOMUNIKAČNÉ MODELY – typy modelov, PDU na jednotlivých vrstvách, IPv4, algoritmus
 

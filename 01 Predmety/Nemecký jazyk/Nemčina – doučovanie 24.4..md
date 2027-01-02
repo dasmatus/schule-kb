@@ -14,6 +14,8 @@ tags:
 
 # Nemčina – doučovanie 24.4.
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=D01)
+
 > [!info] Zdrojový dokument
 > `UTF-8''24-4. -N..docx` — [[UTF-8''24-4. -N..docx|otvoriť originál]]
 

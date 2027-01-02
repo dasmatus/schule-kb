@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, vlan, routing, poznámky]
 
 # M04 – Inter-VLAN Routing
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C04)
+
 > [!info] Súvisí s maturitou
 > [[T15 – Virtuálne siete VLAN]] (InterVlan routing) · [[T20 – Riadiace príkazy]] (MLS) · späť na [[CCNA2 – SRWE]]
 

@@ -13,6 +13,8 @@ tags:
 
 # J20 – Obohacovanie slovnej zásoby
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J20)
+
 > [!abstract] Zadanie
 > Spôsoby obohacovania slovnej zásoby v slovenčine.
 

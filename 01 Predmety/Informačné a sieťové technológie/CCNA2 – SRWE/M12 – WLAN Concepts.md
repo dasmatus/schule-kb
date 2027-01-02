@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, wlan, poznámky]
 
 # M12 – WLAN Concepts
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C12)
+
 > [!info] Súvisí s maturitou
 > [[T09 – Siete LAN, WAN, VLAN]] · [[T07 – Kybernetická bezpečnosť]] · späť na [[CCNA2 – SRWE]]
 

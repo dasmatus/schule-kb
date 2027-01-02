@@ -13,6 +13,8 @@ tags:
 
 # L04 – Baroková literatúra
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L04)
+
 > [!abstract] Zadanie
 > Baroková literatúra - znaky, predstavitelia, lit. diela – H. Gavlovič Valaská škola mravúv stodola
 

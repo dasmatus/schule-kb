@@ -13,6 +13,8 @@ tags:
 
 # E10 – Nulový bod a plánovanie zisku
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E10)
+
 > [!abstract] Zadanie
 > dokáže vypočítať nulový bod a naplánovať zisk v podniku
 

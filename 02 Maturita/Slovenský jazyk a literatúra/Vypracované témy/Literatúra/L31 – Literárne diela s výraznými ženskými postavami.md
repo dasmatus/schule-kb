@@ -13,6 +13,8 @@ tags:
 
 # L31 – Literárne diela s výraznými ženskými postavami
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L31)
+
 > [!abstract] Zadanie
 > Literárne diela s výraznými ženskými postavami.
 

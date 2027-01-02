@@ -13,6 +13,8 @@ tags:
 
 # J30 – Národný jazyk a jeho formy
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J30)
+
 > [!abstract] Zadanie
 > Pojem národný jazyk – spisovná, štandardná a subštandardná forma jazyka.
 

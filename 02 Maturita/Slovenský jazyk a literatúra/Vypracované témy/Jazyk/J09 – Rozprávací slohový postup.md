@@ -13,6 +13,8 @@ tags:
 
 # J09 – Rozprávací slohový postup
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J09)
+
 > [!abstract] Zadanie
 > Rozprávací slohový postup, pásmo rozprávača a pásmo postáv, dialóg, replika, vnútorný monológ.
 

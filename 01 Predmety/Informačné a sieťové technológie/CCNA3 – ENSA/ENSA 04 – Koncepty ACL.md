@@ -16,6 +16,8 @@ tags:
 
 # ENSA 04 – Koncepty ACL (Access Control Lists)
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=N04)
+
 > [!abstract] Ciele modulu
 > Ako ACL filtrujú prevádzku · wildcard masky · zásady tvorby ACL · štandardné vs. rozšírené ACL a ich umiestnenie.
 > Konfigurácia je v [[ENSA 05 – Konfigurácia IPv4 ACL]].

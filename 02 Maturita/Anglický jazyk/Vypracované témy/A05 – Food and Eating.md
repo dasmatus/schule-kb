@@ -13,6 +13,8 @@ tags:
 
 # A05 – Food and Eating
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A05)
+
 > [!abstract] Zadanie
 > Talk about your eating habits, healthy eating, the food you like and
 > dislike, fast food, diets and vegetarians, and food around the world.

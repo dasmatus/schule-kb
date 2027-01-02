@@ -14,6 +14,8 @@ tags:
 ---
 # Zhrnutie – výroba a produktivita
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K08)
+
 > [!info] Aplikovaná ekonomika · kap. 8
 > [[Aplikovaná ekonomika]] → Výroba a produktivita
 

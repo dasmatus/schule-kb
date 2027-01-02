@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # I02 – Podmienky a logické výrazy
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=I02)
+
 > [!info] Okruh FIIT
 > Logické uvažovanie a zápis podmienok. Úloha „zapíšte podmienku“ býva za 10 až 12 bodov.
 

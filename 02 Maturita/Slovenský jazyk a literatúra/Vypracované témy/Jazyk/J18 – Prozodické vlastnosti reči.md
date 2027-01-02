@@ -13,6 +13,8 @@ tags:
 
 # J18 – Prozodické vlastnosti reči
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J18)
+
 > [!abstract] Zadanie
 > Prozodické vlastnosti reči – časová, silová a tónová modulácia reči.
 

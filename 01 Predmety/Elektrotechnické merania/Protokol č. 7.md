@@ -15,6 +15,8 @@ tags:
 
 # Protokol č. 7
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=R04)
+
 > [!info] Zdrojový dokument
 > `pc7.docx` — [[pc7.docx|otvoriť originál]]
 

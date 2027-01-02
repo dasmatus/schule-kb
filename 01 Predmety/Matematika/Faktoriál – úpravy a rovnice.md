@@ -16,6 +16,8 @@ aktualizované: 2026-11-26
 
 # Faktoriál – úpravy a rovnice
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=P06)
+
 > [!info] Zdroj
 > Tabuľa z hodín 10. 11., 16. 11. a 23. 11. 2026 (fotografia z 4. 11.
 > s úlohami na faktoriál je tá istá ako z 10. 11.). Pojem: [[Faktoriál]].

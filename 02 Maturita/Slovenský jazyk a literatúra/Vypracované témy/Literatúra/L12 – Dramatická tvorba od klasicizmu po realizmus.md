@@ -13,6 +13,8 @@ tags:
 
 # L12 – Dramatická tvorba od klasicizmu po realizmus
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L12)
+
 > [!abstract] Zadanie
 > Dramatická tvorba od klasicizmu po realizmus. Ján Chalupka, J. Palárik – Zmierenie alebo Dobrodružstvo pri obžinkoch a J. Gregor Tajovský Statky – zmätky
 

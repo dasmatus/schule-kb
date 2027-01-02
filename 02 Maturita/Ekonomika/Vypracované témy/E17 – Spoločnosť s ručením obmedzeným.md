@@ -13,6 +13,8 @@ tags:
 
 # E17 – Spoločnosť s ručením obmedzeným
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E17)
+
 > [!abstract] Zadanie
 > dokáže uviesť základné znaky s. r. o., výhody a nevýhody
 

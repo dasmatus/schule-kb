@@ -13,6 +13,8 @@ tags:
 
 # L33 – Román – charakteristika, vývin, typy
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L33)
+
 > [!abstract] Zadanie
 > Román – charakteristika, vývin, typy – práca s konkrétnymi dielami (zoznam povinných diel)
 

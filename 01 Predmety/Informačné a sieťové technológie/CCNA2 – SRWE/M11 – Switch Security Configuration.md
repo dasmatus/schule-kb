@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, bezpečnosť, poznámky]
 
 # M11 – Switch Security Configuration
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C11)
+
 > [!info] Súvisí s maturitou
 > [[T07 – Kybernetická bezpečnosť]] (zabezpečenie sietí a zariadení) · späť na [[CCNA2 – SRWE]]
 

@@ -13,6 +13,8 @@ tags:
 
 # E02 – Marketingové nástroje a stratégie
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E02)
+
 > [!abstract] Zadanie
 > dokáže uviesť základné marketingové nástroje a stratégie využívané v podniku
 

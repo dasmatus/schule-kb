@@ -13,6 +13,8 @@ tags:
 
 # L10 – Slovenský a svetový romantizmus
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L10)
+
 > [!abstract] Zadanie
 > Slovenský a svetový romantizmus – typy hrdinov Chalupka – Mor ho!, Botto – Smrť Jánošíkova, Kráľ – Zakliata panna vo Váhu a divný Janko, Sládkovič – Marína, A. S. Puškin – Kapitánova dcéra
 

@@ -16,6 +16,8 @@ aktualizované: 2026-12-10
 
 # Diskusný príspevok – obsah a kritériá
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=S05)
+
 > [!abstract] Prečo je to dôležité
 > Podľa [[SJL – pravidlá a hodnotenie 2026-2027]] sú kontrolné slohové práce
 > vo 4. ročníku **diskusný príspevok** a **príhovor** a hodnotia sa podľa

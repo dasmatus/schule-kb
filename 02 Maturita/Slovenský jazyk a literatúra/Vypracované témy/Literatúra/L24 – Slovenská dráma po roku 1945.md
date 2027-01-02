@@ -13,6 +13,8 @@ tags:
 
 # L24 – Slovenská dráma po roku 1945
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L24)
+
 > [!abstract] Zadanie
 > Slovenská dráma po r. 1945 – Bukovčan - Kým kohút nazaspieva, Karvaš, Štepka, L+S - Soirée...
 

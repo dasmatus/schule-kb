@@ -13,6 +13,8 @@ tags:
 
 # E28 – Úloha štátu v trhovej ekonomike
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E28)
+
 > [!abstract] Zadanie
 > dokáže popísať úlohu štátu v trhovej ekonomike
 

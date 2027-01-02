@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, poznámky]
 
 # M01 – Basic Device Configuration
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C01)
+
 > [!info] Súvisí s maturitou
 > [[T12 – Diagnostika sietí]] · [[T24 – Objektovo orientované programovanie]] (základná konfigurácia sieťových zariadení) · späť na [[CCNA2 – SRWE]]
 

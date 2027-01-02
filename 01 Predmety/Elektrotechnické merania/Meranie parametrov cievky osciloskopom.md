@@ -14,6 +14,8 @@ tags:
 
 # Meranie parametrov cievky osciloskopom
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=R01)
+
 > [!info] Zdrojový dokument
 > `Protokol_Cievka.docx` — [[Protokol_Cievka.docx|otvoriť originál]]
 

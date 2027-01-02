@@ -14,6 +14,8 @@ tags:
 
 # Jozef Mak – rozbor diela
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=B01)
+
 > [!info] Zdrojový dokument
 > `SJL 10.4.26.docx` — [[SJL 10.4.26.docx|otvoriť originál]]
 

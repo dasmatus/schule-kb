@@ -13,6 +13,8 @@ tags:
 
 # E15 – Životný cyklus výrobku
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E15)
+
 > [!abstract] Zadanie
 > dokáže popísať na grafe životný cyklus daného výrobku
 

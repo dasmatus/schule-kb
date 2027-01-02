@@ -13,6 +13,8 @@ tags:
 
 # E24 – Pasívne a aktívne operácie bánk
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E24)
+
 > [!abstract] Zadanie
 > dokáže popísať pasívne a aktívne operácie obchodných bánk
 

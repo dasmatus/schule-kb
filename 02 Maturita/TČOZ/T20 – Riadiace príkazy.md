@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T20 – Riadiace príkazy
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T20)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > RIADIACE PRÍKAZY – PODMIENENÉ PRÍKAZY, PREPÍNAČ, CYKLY - relačné a logické operátory, podmienené výrazy, cykly, MLS – funkcia, konfigurácia
 

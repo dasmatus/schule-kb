@@ -17,6 +17,8 @@ tags:
 
 # ENSA 06 – NAT pre IPv4
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=N06)
+
 > [!abstract] Ciele modulu
 > Účel NAT · typy NAT (statický, dynamický, PAT) · výhody a nevýhody · konfigurácia v CLI · NAT64.
 > Súvisí s [[T08 – IP protokoly]] (typy IPv4 adries) a [[T21 – Jednoduché a zložené údajové typy]] (DualStack).

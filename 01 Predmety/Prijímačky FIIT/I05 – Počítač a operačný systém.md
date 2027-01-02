@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # I05 – Počítač a operačný systém
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=I05)
+
 > [!info] Okruh FIIT
 > Základné pojmy konštrukcie počítača a základy práce s operačným systémom.
 

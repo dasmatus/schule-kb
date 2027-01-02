@@ -13,6 +13,8 @@ tags:
 
 # J14 – Ohybné slovné druhy a gramatické kategórie
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J14)
+
 > [!abstract] Zadanie
 > Ohybné slovné druhy a gramatické kategórie.
 

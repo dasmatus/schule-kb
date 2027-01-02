@@ -13,6 +13,8 @@ tags:
 
 # J15 – Neohybné slovné druhy
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J15)
+
 > [!abstract] Zadanie
 > Neohybné slovné druhy.
 

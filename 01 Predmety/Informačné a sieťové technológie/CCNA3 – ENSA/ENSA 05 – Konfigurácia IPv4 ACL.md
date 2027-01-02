@@ -17,6 +17,8 @@ tags:
 
 # ENSA 05 – Konfigurácia IPv4 ACL
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=N05)
+
 > [!abstract] Ciele modulu
 > Štandardné ACL (číslované aj pomenované) · úprava ACL cez sekvenčné čísla · zabezpečenie VTY liniek · rozšírené ACL.
 > Teória: [[ENSA 04 – Koncepty ACL]].

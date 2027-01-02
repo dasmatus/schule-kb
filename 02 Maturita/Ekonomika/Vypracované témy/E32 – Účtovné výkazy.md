@@ -13,6 +13,8 @@ tags:
 
 # E32 – Účtovné výkazy
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E32)
+
 > [!abstract] Zadanie
 > dokáže popísať účtovné výkazy, ktoré sú potrebné pri zhodnotení finančnej situácie v podniku
 

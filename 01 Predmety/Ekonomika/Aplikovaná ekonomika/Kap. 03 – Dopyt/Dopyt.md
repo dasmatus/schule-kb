@@ -14,6 +14,8 @@ tags:
 ---
 # Dopyt
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K03)
+
 > [!info] Aplikovaná ekonomika · kap. 3
 > [[Aplikovaná ekonomika]] → Dopyt
 

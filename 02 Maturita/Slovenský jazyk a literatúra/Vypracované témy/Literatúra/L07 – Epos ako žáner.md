@@ -13,6 +13,8 @@ tags:
 
 # L07 – Epos ako žáner
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L07)
+
 > [!abstract] Zadanie
 > Epos – charakteristika žánru, znaky, kompozícia, diela (Epos o Gilgamešovi, Ilias, Odysea, rytiersky epos, Svatopluk, zemiansky epos – Ežo Vlkolinský, Hájnikova žena)
 

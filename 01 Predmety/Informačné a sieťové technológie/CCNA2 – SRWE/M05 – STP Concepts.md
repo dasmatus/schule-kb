@@ -11,6 +11,8 @@ tags: [ist, siete, ccna, srwe, stp, poznámky]
 
 # M05 – STP Concepts
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=C05)
+
 > [!info] Súvisí s maturitou
 > [[T18 – Algoritmy, vývojové diagramy a VLSM]] (redundancia na L2) · [[T13 – Komunikácia na vrstve L2]] · späť na [[CCNA2 – SRWE]]
 

@@ -14,6 +14,8 @@ tags:
 
 # Cacheovanie a monitoring databázy
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=H01)
+
 > [!info] Zdrojový dokument
 > `Cacheovanie_a_Monitoring_DB.pptx` — [[Cacheovanie_a_Monitoring_DB.pptx|otvoriť originál]]
 

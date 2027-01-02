@@ -124,7 +124,8 @@ jobs:
 
       - uses: actions/upload-artifact@v7
         with:
+          name: ${{ matrix.kod }}
           path: videa/out/${{ matrix.kod }}.mp4
-          archive: false # stiahne sa priamo .mp4, artefakt sa volá ako súbor
+          compression-level: 0 # MP4 sa už zmenšiť nedá; ZIP potrebuje nightly.link
           retention-days: 90
           if-no-files-found: error

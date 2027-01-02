@@ -13,6 +13,8 @@ tags:
 
 # Finančný trh
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K16)
+
 > [!info] Zdrojový dokument
 > `Finančný trh (1).docx` — [[Finančný trh (1).docx|otvoriť originál]]
 

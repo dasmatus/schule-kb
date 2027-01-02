@@ -13,6 +13,8 @@ tags:
 
 # Pamäť, adaptérové karty a rozširujúce sloty
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=H09)
+
 > [!info] Zdrojový dokument
 > `Externe karty.pdf` — PC Essentials, kap. 1.2.5 *Pamäť* a 1.2.7 *Adaptérové
 > karty a rozširujúce sloty* (materiál z 7. 10. 2026). Nadväzuje na

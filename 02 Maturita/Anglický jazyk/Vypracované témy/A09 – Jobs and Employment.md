@@ -13,6 +13,8 @@ tags:
 
 # A09 – Jobs and Employment
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A09)
+
 > [!abstract] Zadanie
 > Talk about jobs and professions, choosing a career, applying for a job,
 > working conditions and unemployment, and your own plans for the future.

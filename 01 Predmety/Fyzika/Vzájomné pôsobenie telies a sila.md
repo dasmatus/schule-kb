@@ -12,6 +12,8 @@ tags:
 
 # Vzájomné pôsobenie telies a sila
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=F01)
+
 > [!info] Zdrojový dokument
 > `FYZ - vycuc.docx` — [[FYZ - vycuc.docx|otvoriť originál]]
 

@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # M01 – Úprava výrazov a polynómy
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=M01)
+
 > [!info] Okruh FIIT
 > Úprava výrazov, rozklad mnohočlenov a práca s polynómami. V testoch 2023 – 2025 15 až 20 bodov, v januári 2026 6 bodov.
 

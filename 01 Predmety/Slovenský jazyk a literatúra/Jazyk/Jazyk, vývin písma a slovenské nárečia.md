@@ -16,6 +16,8 @@ aktualizované: 2026-12-17
 
 # Jazyk, vývin písma a slovenské nárečia
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=S01)
+
 > [!important] Maturitná otázka
 > **Definícia jazyka** a **porovnanie rozdielu medzi SJ a CJ** (slovenčinou
 > a češtinou). Patrí k téme [[J29 – Jazyk a reč – vývin, jazykové rodiny]];

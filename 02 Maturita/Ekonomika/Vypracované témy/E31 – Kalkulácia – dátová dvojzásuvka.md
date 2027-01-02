@@ -13,6 +13,8 @@ tags:
 
 # E31 – Kalkulácia – dátová dvojzásuvka
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E31)
+
 > [!abstract] Zadanie
 > dokáže vypočítať cenu za použitý materiál, náklady na montáž potrebnej na realizáciu predmetnej dátovej dvojzásuvky a ktoré metódy tvorby ceny pri výpočte použijete
 

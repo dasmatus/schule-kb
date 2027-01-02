@@ -16,6 +16,8 @@ aktualizované: 2026-12-03
 
 # Harvardská a von Neumannova architektúra
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=H04)
+
 > [!info] Zdrojové dokumenty
 > `Harvardská architektúra.pdf` (3 strany) a `Koncepcia Johna von
 > Neumanna.pdf` (1 strana), zadanie z 21. 9. 2026 (PC architektúra,

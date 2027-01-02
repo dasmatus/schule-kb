@@ -13,6 +13,8 @@ tags:
 
 # A20 – Travelling
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A20)
+
 > [!abstract] Zadanie
 > Talk about the reasons why people travel, the means of transport and their
 > advantages and disadvantages, travelling on holiday, and your own travel

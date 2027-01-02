@@ -14,6 +14,8 @@ tags:
 
 # Odbytové činnosti podniku
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K18)
+
 > [!info] Zdrojový dokument
 > `Odbytové činnosti podniku (1) (1).docx` — [[Odbytové činnosti podniku (1) (1).docx|otvoriť originál]]
 

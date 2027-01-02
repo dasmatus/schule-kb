@@ -13,6 +13,8 @@ tags:
 
 # J08 – Informačný slohový postup
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J08)
+
 > [!abstract] Zadanie
 > Informačný slohový postup – znaky, útvary
 

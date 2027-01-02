@@ -14,6 +14,8 @@ tags:
 ---
 # Zhrnutie – čo je ekonómia
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K01)
+
 > [!info] Aplikovaná ekonomika · kap. 1
 > [[Aplikovaná ekonomika]] → Čo je ekonómia
 

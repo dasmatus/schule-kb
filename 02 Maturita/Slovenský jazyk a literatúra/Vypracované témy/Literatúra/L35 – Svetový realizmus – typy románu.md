@@ -13,6 +13,8 @@ tags:
 
 # L35 – Svetový realizmus – typy románu
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=L35)
+
 > [!abstract] Zadanie
 > Svetový realizmus – typy románu (Otec Goriot, Zločin a trest, Anna Kareninová, Vojna a mier)
 

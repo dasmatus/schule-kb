@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T02 – Digitalizácia signálu a spracovanie informácií
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T02)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > DIGITALIZÁCIA SIGNÁLU A SPRACOVANIE INFORMÁCIÍ – porovnanie rôznych druhov signálov, časovače
 

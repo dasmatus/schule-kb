@@ -13,6 +13,8 @@ tags:
 
 # A16 – Mass Media
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A16)
+
 > [!abstract] Zadanie
 > Talk about the kinds of mass media, television, the press, radio and the
 > internet, their influence on people, and your own use of the media.

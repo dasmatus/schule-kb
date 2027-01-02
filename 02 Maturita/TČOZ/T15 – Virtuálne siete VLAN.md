@@ -5,6 +5,8 @@ tags: [maturita, TČOZ, IST, vypracovaná-téma]
 ---
 # T15 – Virtuálne siete VLAN
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=T15)
+
 > [!info] Oficiálne znenie okruhu (PDF sylabus)
 > VIRTUÁLNE SIETE VLAN – zariadenia, na ktorých konfigurujeme VLANy, defaultné nastavenie VLAN1, konfigurácia VLAN, InterVlan routing, konštruktor, prístupové metódy v OOP
 

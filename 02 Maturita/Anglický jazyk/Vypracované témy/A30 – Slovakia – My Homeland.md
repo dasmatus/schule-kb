@@ -13,6 +13,8 @@ tags:
 
 # A30 – Slovakia – My Homeland
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A30)
+
 > [!abstract] Zadanie
 > Talk about the general information on Slovakia, its geography, climate,
 > industry and political system, Bratislava as the capital city, the places

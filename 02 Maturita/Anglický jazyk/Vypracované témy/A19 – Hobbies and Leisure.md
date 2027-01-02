@@ -13,6 +13,8 @@ tags:
 
 # A19 – Hobbies and Leisure
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A19)
+
 > [!abstract] Zadanie
 > Talk about leisure activities in general, your own free time, the
 > after-school activities at your school, and men's and women's hobbies.

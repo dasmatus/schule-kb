@@ -13,6 +13,8 @@ tags:
 
 # A11 – Man and Nature
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A11)
+
 > [!abstract] Zadanie
 > Talk about the seasons of the year, the most serious ecological problems,
 > the protection of the environment, and the organizations that protect

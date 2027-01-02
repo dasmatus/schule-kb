@@ -14,6 +14,8 @@ tags:
 
 # Banková sústava
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K17)
+
 > [!info] Zdrojový dokument
 > `Banková sústava.docx` — [[Banková sústava.docx|otvoriť originál]]
 

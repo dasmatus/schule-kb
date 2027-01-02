@@ -15,6 +15,8 @@ aktualizované: 2026-11-26
 
 # História počítačov
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=H05)
+
 > [!info] Zdrojový dokument
 > `Historia pocitacov.pdf`. Súvisí s [[T14 – Architektúra počítača a operačné systémy]] a [[Pamäte]].
 

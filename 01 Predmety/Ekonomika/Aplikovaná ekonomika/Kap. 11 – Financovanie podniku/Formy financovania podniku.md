@@ -14,6 +14,8 @@ tags:
 ---
 # Formy financovania podniku
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K11)
+
 > [!info] Aplikovaná ekonomika · kap. 11
 > [[Aplikovaná ekonomika]] → Financovanie podniku
 

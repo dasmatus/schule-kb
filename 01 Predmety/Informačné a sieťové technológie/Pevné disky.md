@@ -16,6 +16,8 @@ aktualizované: 2026-12-03
 
 # Pevné disky
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=H10)
+
 > [!info] Zdrojový dokument
 > `Pevné disky.docx` — [[Pevné disky.docx|otvoriť originál]]
 

@@ -14,6 +14,8 @@ tags:
 
 # Podstata finančného hospodárenia podniku
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K19)
+
 > [!info] Zdrojový dokument
 > `Podstata finančného hospodárenia podniku.docx` — [[Podstata finančného hospodárenia podniku.docx|otvoriť originál]]
 

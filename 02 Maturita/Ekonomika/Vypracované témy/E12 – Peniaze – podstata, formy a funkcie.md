@@ -13,6 +13,8 @@ tags:
 
 # E12 – Peniaze – podstata, formy a funkcie
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E12)
+
 > [!abstract] Zadanie
 > dokáže vysvetliť podstatu peňazí, vývojové formy a funkcie
 

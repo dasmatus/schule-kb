@@ -14,6 +14,8 @@ aktualizované: 2026-12-30
 
 # I06 – Siete a bezpečnosť
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=I06)
+
 > [!info] Okruh FIIT
 > V zverejnených okruhoch siete nie sú, vo väčšine testov od roku 2023 do januára 2026 sa však pýtajú. Pre teba sú to body navyše, preberáš ich v odbore.
 

@@ -17,6 +17,8 @@ tags:
 
 # ENSA 14 – Automatizácia sietí (Network Automation)
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=N14)
+
 > [!abstract] Ciele modulu
 > Čo je automatizácia · dátové formáty JSON, YAML, XML · API · REST · nástroje na správu konfigurácie (Ansible, Chef, Puppet, SaltStack) · IBN a Cisco DNA Center.
 > Prepája siete s programovaním – hodí sa k [[T21 – Jednoduché a zložené údajové typy]], [[T23 – Súbory – zápis a čítanie]] (serializácia) a [[T24 – Objektovo orientované programovanie]].

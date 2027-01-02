@@ -13,6 +13,8 @@ tags:
 
 # E33 – Podstata finančného trhu a jeho segmentov
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E33)
+
 > [!abstract] Zadanie
 > dokáže vysvetliť podstatu finančného trhu a jeho segmentov
 

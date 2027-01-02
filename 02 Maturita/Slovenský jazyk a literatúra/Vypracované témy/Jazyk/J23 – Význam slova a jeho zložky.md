@@ -13,6 +13,8 @@ tags:
 
 # J23 – Význam slova a jeho zložky
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J23)
+
 > [!abstract] Zadanie
 > Pojem slovo, lexikálny a gramatický význam slova, jednovýznamové/viacvýznamové slová, spisovné/nespisovné slová, metafora a metonymia.
 

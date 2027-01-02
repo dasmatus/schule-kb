@@ -13,6 +13,8 @@ tags:
 
 # A18 – Fashion and Clothing
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A18)
+
 > [!abstract] Zadanie
 > Talk about men's and women's fashion, your own wardrobe, your attitude to
 > fashion, and how the weather and the occasion influence what people wear.

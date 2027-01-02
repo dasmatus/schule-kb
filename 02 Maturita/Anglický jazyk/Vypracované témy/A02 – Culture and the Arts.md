@@ -13,6 +13,8 @@ tags:
 
 # A02 – Culture and the Arts
 
+🎬 [Download the explainer video (ZIP)](https://abitur.dasmat.us/video.html?t=A02)
+
 > [!abstract] Zadanie
 > Talk about the branches of art, the cultural events you attend, theatre,
 > cinema and museums, and your own attitude to culture.

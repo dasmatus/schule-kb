@@ -13,6 +13,8 @@ tags:
 
 # J28 – Vývin slovenského jazyka v spisovnom období
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=J28)
+
 > [!abstract] Zadanie
 > Vývin slovenského jazyka v spisovnom období – osobnosti, kodifikačné príručky.
 

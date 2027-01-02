@@ -14,6 +14,8 @@ tags:
 ---
 # Banky
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=K12)
+
 > [!info] Aplikovaná ekonomika · kap. 12
 > [[Aplikovaná ekonomika]] → Peniaze a banky
 

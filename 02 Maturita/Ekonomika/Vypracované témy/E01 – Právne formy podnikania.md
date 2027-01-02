@@ -13,6 +13,8 @@ tags:
 
 # E01 – Právne formy podnikania
 
+🎬 [Stiahnuť vysvetľujúce video (ZIP)](https://abitur.dasmat.us/video.html?t=E01)
+
 > [!abstract] Zadanie
 > dokáže vysvetliť, akú právnu formu podniku môže mať výrobca napájacích zdrojov
 
