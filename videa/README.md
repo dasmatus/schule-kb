@@ -70,7 +70,7 @@ Poznámka odkazuje na svoje video cez `https://abitur.dasmat.us/video.html?t=<K�
 
 Jeden beh postaví najviac 250 videí, zvyšok si vezme ďalší.
 
-Zmena spoločného kódu (`src/`, `scripts/`, `hlas.json`) hotové videá neprestavia. V pull requeste sa iba overí na ukážke `F01`. Keď ich má dostať každé video, spusti workflow ručne a do poľa `kody` napíš písmená predmetov, napríklad `L J E T A`, a v druhom behu ostatné. Pole berie aj jednotlivé kódy.
+Zmena spoločného kódu (`src/`, `scripts/`, `hlas.json`) hotové videá neprestavia. V pull requeste sa iba overí na ukážke `R01`, ktorá má aj grafy a grécke písmená. Keď ich má dostať každé video, spusti workflow ručne a do poľa `kody` napíš písmená predmetov, napríklad `L J E T A`, a v druhom behu ostatné. Pole berie aj jednotlivé kódy.
 
 GitHub vypne plánované behy vo verejnom repozitári, v ktorom sa 60 dní nič nedialo. Potom ich treba na karte Actions znova zapnúť.
 
